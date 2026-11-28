@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c89c87625554",
-      "text": "$68.8 million of short liquidations bought Bitcoin back above $60,000 from a two-year low, and that is covering, not a reclaim.\n\nI give that bounce no weight as fresh buying until Monday holds $60,000 without a new liquidation wave.\n\nShow me buyers stepping in after the shorts finish closing, and I will call it a reclaim.\n\n$BTC #Bitcoin #Liquidations",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-squeeze-coinscreamer-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-21T21:52:53.259236Z"
-    },
-    {
       "id": "3f83463e7202",
       "text": "BTCS cut its Aave loan to $54 million and told the SEC it still cannot rule out liquidation, with liquidation modeled at $1,446 in Ether.\n\nI read that as a treasury that sold Ether at a loss to defend the loan, then cut the debt, and still ended no safer, because Ether's fall largely offset the paydown.\n\nDoes the next filing show more collateral, or does $1,446 arrive first?\n\n$ETH #Ethereum #Aave",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btcs-aave-kucoin-crop-2026-11-22.png",
@@ -2783,6 +2775,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-28T21:47:44.117819Z"
+    },
+    {
+      "id": "03f485607fdf",
+      "text": "Vitalik Buterin: \"Given its breaking nature, Glamsterdam should not be rushed.\"\n\nDevelopers had already kept the gas rules unchanged and locked the Hoodi test for December 15, with 24 findings still needing an upgrade or a move.\n\nI read his caution as a support demand, not a redesign: fixed gas budgets break when the price of new state rises, and he backs the proposal while calling the complaints valid.\n\nCaution heeded or calendar kept, which does the Hoodi test prove?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/vitalik-glamsterdam-crop-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-28T22:07:21.137988Z"
     }
   ]
 }
