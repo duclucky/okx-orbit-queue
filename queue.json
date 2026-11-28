@@ -2815,6 +2815,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-28T23:21:32.514211Z"
+    },
+    {
+      "id": "bd04df8bc601",
+      "text": "Hyperliquid's $2.19 billion Bitcoin book is 63% short across its largest positions, and it grew into the fall.\n\nThat is new shorts entering against the move, not longs capitulating, because capitulation closes positions.\n\nI give the open-interest print more weight than the funding print: shorts pay longs to hold, yet shorts keep arriving.\n\nNew shorts crowding in, or longs already flushed: which side does the next liquidation print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hyperliquid-oi-skew-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-28T23:42:13.563628Z"
     }
   ]
 }
