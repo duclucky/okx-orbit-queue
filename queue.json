@@ -2807,6 +2807,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-28T23:03:40.687962Z"
+    },
+    {
+      "id": "6b2643651e93",
+      "text": "655 validators were told to upgrade now, and none of them was told why.\n\nAnza calls Agave v4.4.2 urgent for every mainnet node, staked or not, while insisting all clusters are secure and operating normally.\n\nI read it as trust on a timer: developers can release a fix, but independent operators have to install it without knowing what it fixes.\n\nPrecaution or an undisclosed fault, the adoption print settles it.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-agave-442-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-28T23:21:32.514211Z"
     }
   ]
 }
