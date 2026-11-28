@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3f83463e7202",
-      "text": "BTCS cut its Aave loan to $54 million and told the SEC it still cannot rule out liquidation, with liquidation modeled at $1,446 in Ether.\n\nI read that as a treasury that sold Ether at a loss to defend the loan, then cut the debt, and still ended no safer, because Ether's fall largely offset the paydown.\n\nDoes the next filing show more collateral, or does $1,446 arrive first?\n\n$ETH #Ethereum #Aave",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btcs-aave-kucoin-crop-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-21T22:59:01.793971Z"
-    },
-    {
       "id": "7ce4feba565b",
       "text": "Bitcoin bottomed at $15,476 four years ago to the day, and the market answered with a two-year low and a bounce back above $60,000.\n\nI read that bounce as covering, not conviction, and I give the anniversary no weight until the low is retested without a liquidation wave doing the buying.\n\nAnniversary bottom, or the same bounce wearing a prettier date?\n\n$BTC #Bitcoin #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-twoyear-low-cna-crop-2026-11-22.png",
@@ -2807,6 +2799,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-28T22:47:51.651556Z"
+    },
+    {
+      "id": "53903fc793bf",
+      "text": "Kairos Research counts $203 million in treasury-firm sales, and only two firms told shareholders first.\n\nFirms trading below NAV sold the coins in mid-November to defend loan lines, while the filing clock runs to February for the rest.\n\nI read it as balance-sheet pressure, not a changed view: below NAV, a firm cannot issue its way out.\n\nPressure or conviction: which does the next filing prove?\n\n$BTC $ETH $SOL #Treasury",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kairos-dat-203m-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-28T23:03:40.687962Z"
     }
   ]
 }
