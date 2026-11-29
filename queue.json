@@ -3239,6 +3239,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T18:18:11.599541Z"
+    },
+    {
+      "id": "b64be631066e",
+      "text": "$60,000 was reclaimed by liquidating both sides, not by buyers stepping in.\n\n$69 million in longs died in a one-minute drop, and the shorts were liquidated on the climb back up.\n\nI give the reclaim no trend weight until spot buying, not covering, holds the level: a liquidation is a forced market order, and forced orders move price both ways.\n\nForced flow or real demand, the next $60,000 test settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-reclaim-60k-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T18:25:29.458591Z"
     }
   ]
 }
