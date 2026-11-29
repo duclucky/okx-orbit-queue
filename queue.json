@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "94aa2bf8b7bf",
-      "text": "Bitcoin, Ether and Tether may trade on Russian exchanges from today, but a retail buyer is capped at $3,700 a year per intermediary.\n\nI give the headline no weight until an exchange's rules are actually approved, because the central bank still signs off on every venue and only three coins qualify.\n\nOpening, or a pilot with a gatekeeper and a ceiling?\n\n$BTC $ETH $USDT #Russia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/russia-crypto-trading-cryptobriefing-crop-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T03:53:48.807979Z"
-    },
-    {
       "id": "6d23c789025f",
       "text": "Tesla claims FSD v15 is 25x better at safety-critical cases, with no intervention rate published behind the multiplier.\n\nI give Reality View weight as a showcase, none as safety proof, until that rate lands.\n\nThe claim arrived after Friday's $345.82 close, so Monday is its first market test.\n\nDemo or safety leap: does Monday buy it, or file it as weekend marketing?\n\n$TSLAB #Tesla #FSD",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tesla-fsd-v15-2026-11-22.png",
@@ -2911,6 +2903,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T03:38:56.389816Z"
+    },
+    {
+      "id": "dacabf037e15",
+      "text": "The fear is dated, not gone: Christmas calls beat puts at a 0.69 put-call ratio.\n\nEvery expiry through December 4 runs put-heavy, worst 2.95 to 1 on the November 30 book, while traders paid more for near-term volatility than for far-dated cover.\n\nI give the near-term book more weight: puts expiring next week are insurance paid for now, and Christmas calls only pay if the tape breaks higher.\n\nDated fear or Christmas patience: which does the December 4 settle prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/deribit-expiry-contrast-2026-11-29-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T04:12:16.127393Z"
     }
   ]
 }
