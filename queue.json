@@ -2991,6 +2991,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T07:46:46.574796Z"
+    },
+    {
+      "id": "4e5671fafe0c",
+      "text": "An estimated $25 million loss says the price failed this whale, not the staking.\n\nThe whale staked years ago, redeemed more ETH than it staked, and sold into this week's price.\n\nI give the arithmetic more weight than the staking-failure story: 989 extra ETH is yield working, and the exit price is what erased the money.\n\nYield failed or price failed, the extra coins settle it.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-whale-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T08:08:25.289821Z"
     }
   ]
 }
