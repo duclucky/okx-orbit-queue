@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2315ef9625e8",
-      "text": "$26.3 million of Ether moving into Galaxy Digital proves a deposit, not a dump, and the dumping call skips the lender in the middle.\n\nI read the same transfer a second way, because Galaxy is also Bit Digital's lender on roughly $100 million backed by its staked Ether, and a lender can demand more collateral as Ether falls.\n\nSale out of Galaxy, or a lender getting topped up: which print lands first?\n\n$ETH #Ethereum #GalaxyDigital",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitdigital-galaxy-lookonchain-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T00:46:31.101084Z"
-    },
-    {
       "id": "c00cbb78ba18",
       "text": "More than $11.3 billion in realized losses over seven days cleared the largest leveraged-long cluster Glassnode had tracked for months.\n\nI read that as the forced sellers finishing, not buyers arriving, because the cluster that kept forcing sales down is cleared, and nothing in the rebound yet shows fresh bids stepping in.\n\nBottom, or a bounce that still has to take $62,000 to prove buyers arrived?\n\n$BTC #Bitcoin #Liquidations",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-realized-losses-kucoin-crop-2026-11-22.png",
@@ -2839,6 +2831,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T00:19:13.283028Z"
+    },
+    {
+      "id": "96b97e7c985c",
+      "text": "65% of the XRP Ledger's order-book trading came from 10 accounts in the third quarter, and I read that growth as plumbing, not demand.\n\nEvernorth itself says one busy desk can churn more volume than thousands of occasional users, and that churn does not mean a large trade moves less.\n\nEveryone else traded less than the quarter before, while the account count roughly halved, so this is one ledger's sample, not the whole XRP market.\n\nProfessional plumbing or hollowed-out demand?\n\n$XRP #XRPL",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-ten-accounts-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T00:47:17.032758Z"
     }
   ]
 }
