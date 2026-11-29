@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0d4780077387",
-      "text": "The bounty is Chainflip admitting the key failed, not the code: 90% back by 18:38 UTC tomorrow.\n\nI read the key-exposure finding as planned access, not a bug hunt, because Chainflip traced the preparation back ten days, to Tornado Cash funding and a validator account registered the day before the drain.\n\nDoes the 90% come back by the deadline, or does the deadline pass with Chainflip still in safe mode?\n\n#Chainflip #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/chainflip-bounty-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T14:56:15.090750Z"
-    },
-    {
       "id": "1b07ca9cdd7f",
       "text": "CoinGlass reads minus 0.23% for a 60th straight day, and the read is that US demand has gone quiet.\n\nI read the gap as Tether's discount in disguise: Binance prices in USDT, and USDT itself traded below a dollar while the streak ran.\n\nShow me the discount surviving USDT back at par, or admit the streak measured the stablecoin, not the buyer?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-premium-usdt-dcforecasts-2026-11-22.png",
@@ -3167,6 +3159,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T14:48:40.278166Z"
+    },
+    {
+      "id": "a67f08fdaf7d",
+      "text": "A $1 million bitcoin buy its buyer will not price is a pilot no outsider can check.\n\nThe Czech National Bank booked the bitcoin at cost, parked it with a custodian it will not name, and will not say how much it owns or what it paid.\n\nI give the silence more weight than the size: $1 million against roughly $180 billion in reserves reads as a headline, not a holding, until the bank names a price.\n\nMilestone or mirage: does the next central bank copy the buy, or copy the silence?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/czech-cnb-bitcoin-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T15:17:28.582457Z"
     }
   ]
 }
