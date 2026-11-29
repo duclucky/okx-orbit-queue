@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "28884205f0b2",
-      "text": "About 16.6 billion MON unlocks on Tuesday, 140% of the float, before a single coin has to sell.\n\nI read an unlock as transferable, not sold, so this is a float that more than doubles on paper until the wallets move.\n\nShow me those wallets hitting exchanges after the unlock and I will call it a flood.\n\n$MON #Monad",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mon-unlock-tokenomist-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T16:54:32.122930Z"
-    },
-    {
       "id": "eb92750d3fa4",
       "text": "Two-thirds of $240.8 million in liquidations were shorts, and that is what the weekend high was made of.\n\nI read the $61,568 high as bears forced to buy, not fresh money arriving, while Friday's ETF table still has IBIT blank.\n\nShow me a spot inflow behind the next leg up, or admit the rebound ran on covers, not buyers?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-weekend-rebound-coinscreamer-2026-11-23.png",
@@ -3215,6 +3207,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T16:53:03.696162Z"
+    },
+    {
+      "id": "d3d94e3e4f81",
+      "text": "11.1 million BTC underwater is a record that arrived eight days late.\n\nOn Coinglass's own series, the count peaked at 11.42 million and was already easing when the record was posted.\n\nI give the easing series more weight than the record headline: a rebound returns coins to profit without a single sale.\n\nA record already easing, or a record just hit: which does the next print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-loss-record-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T17:08:37.405110Z"
     }
   ]
 }
