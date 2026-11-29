@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2d497d73fd8a",
-      "text": "Bitcoin open interest is still down 28.2% over the last month, so this bounce is running on a shrunken leverage book, not a rebuilt one.\n\nI give the bounce in dollar open interest no weight until the BTC-denominated pile grows, because a rising price lifts dollar open interest with no new position opened.\n\nLeverage returning, or the same shrunken book repriced higher?\n\n$BTC #Bitcoin #Derivatives",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-oi-coinperps-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T10:57:52.860557Z"
-    },
-    {
       "id": "1559d66e5048",
       "text": "One wallet sold 3,700 ETH to cut its losses, two weeks after buying the dip.\n\nI read that sale as capitulation only because 92,100 BTC had moved to exchanges at a loss the day before, and one wallet alone proves nothing about the market.\n\nOne wallet giving up, or the whole recent-buyer cohort handing coins to exchanges at a loss?\n\n$ETH $BTC #Ethereum #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-stoploss-3700-lookonchain-2026-11-22.png",
@@ -3071,6 +3063,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T10:46:05.130610Z"
+    },
+    {
+      "id": "ff498206e621",
+      "text": "Better than even odds on Bitcoin touching $55,000 is not a hedge. It is a crowd that stopped paying for a recovery.\n\nThe way back is priced at 3% on Bitcoin, Ether and Solana alike.\n\nI give the identical upside prices more weight than any single coin's story: a crowd pricing no recovery anywhere is pricing the slump, not hedging it.\n\nPriced slump or paid hedge, the Dec 31 touches settle it.\n\n$BTC $ETH $SOL #PredictionMarkets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/prediction-markets-3pct-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T11:02:57.506518Z"
     }
   ]
 }
