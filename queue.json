@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c9d8196bd962",
-      "text": "ARK asked the SEC to pull 2 CoinDesk 20 ETFs that never traded, and that is a pipeline cut, not paperwork.\n\nOne of them was built without Bitcoin, while ARK kept its Bitcoin fund running.\n\nI give the withdrawal weight as caution, not housekeeping, because ARK gave no reason for walking away.\n\nShow me a diversified crypto filing that advances this month and I will call this routine.\n\n$BTC #ARK #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ark-coindesk20-kucoin-crop-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T05:50:32.856140Z"
-    },
-    {
       "id": "ca37d333bdba",
       "text": "11 for ten straight days is not a contrarian buy signal, it is the gauge reading a market that just printed a two-year low.\n\nI give the 11 no bottom-calling weight until it climbs past 25, because Bitcoin crossed back above sixty thousand and the gauge still fell.\n\nCapitulation bottom, or fear correctly priced until the gauge itself moves?\n\n$BTC #Bitcoin #FearAndGreed",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fear-greed-11-altcoinbuzz-2026-11-22-crop.png",
@@ -2959,6 +2951,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T05:47:35.014464Z"
+    },
+    {
+      "id": "7b637a020673",
+      "text": "Cutting 11 chains while a fund buys 407,300 LINK is not a retreat. It is Chainlink charging for distribution.\n\nCCIP support ends Nov 30 on networks Chainlink judged too costly to serve, and the same protocol now powers Aave's new mobile app.\n\nI give the pruning more weight than the panic: a network that serves only chains that pay their way is concentrating, not shrinking.\n\nPruning or retreat, which does the Nov 30 cutover prove?\n\n$LINK #Chainlink",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/link-ccip-cut-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T06:05:15.995100Z"
     }
   ]
 }
