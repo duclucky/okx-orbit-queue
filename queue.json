@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "49a7d8a37441",
-      "text": "5 more chains would pay the new protocol fee, and that still buys UNI holders no payout.\n\nI give this vote no payout weight until the on-chain vote passes and a burn from one of these chains lands, because the fees feed UNI burns, not holder payouts.\n\nIs this a bigger burn, or the payout holders keep waiting for?\n\n$UNI #Uniswap #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/uni-v4-fee-five-chains-gov-tall-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T08:50:13.791333Z"
-    },
-    {
       "id": "c051c78d2997",
       "text": "One of the three new wallets added 52.73 BTC to its 20x long instead of closing it.\n\nI read the add as conviction, not a hedge, because adding to 20x raises what a flush takes, and I give the one-bet read more weight until the three wallets split.\n\nOne whale pressing, or three buyers copying each other?\n\n$BTC $ETH #Bitcoin #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wallets-add-e3d4-2026-11-22.png",
@@ -3023,6 +3015,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T08:46:03.714692Z"
+    },
+    {
+      "id": "47c0141f0308",
+      "text": "A 10.2-day wait to stake against a 4.1-hour wait to leave is not holders voting with their feet.\n\nConviction says they lock through the drawdown. Plumbing says the same churn limit is clearing old stake slowly, and I give the queue no demand weight until the active stake rises.\n\nLocked conviction or locked plumbing, the next closed-day print settles it.\n\n$ETH #Ethereum #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-queues-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T09:07:39.649853Z"
     }
   ]
 }
