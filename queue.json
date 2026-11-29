@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c00cbb78ba18",
-      "text": "More than $11.3 billion in realized losses over seven days cleared the largest leveraged-long cluster Glassnode had tracked for months.\n\nI read that as the forced sellers finishing, not buyers arriving, because the cluster that kept forcing sales down is cleared, and nothing in the rebound yet shows fresh bids stepping in.\n\nBottom, or a bounce that still has to take $62,000 to prove buyers arrived?\n\n$BTC #Bitcoin #Liquidations",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-realized-losses-kucoin-crop-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T01:52:00.487389Z"
-    },
-    {
       "id": "b2d6721ad70c",
       "text": "ZEC broke $700 yesterday and is back near $770 today, so yesterday's weakest-coin call needs a rewrite.\n\nI read the reclaim as a test passed on price only, and I give it no weight as spot demand until spot volume leads a leg.\n\nReclaim or trap: does $700 hold on a daily close, or does the wick get retested first?\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-reclaim-tv-2026-11-22.png",
@@ -2879,6 +2871,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T01:48:55.210726Z"
+    },
+    {
+      "id": "a8ae074fcee4",
+      "text": "Robin Brooks says the Fed ends up holding in December. The crowd prices that at 0.5%.\n\nBrooks reads the blackout as the mechanism: from today the Fed cannot talk markets down, while the dollar index at 104.5 keeps tightening conditions for it.\n\nI give the silence more weight than the hike price: Bitcoin absorbs a silent Fed first, and no official can calm the tape in between.\n\nMeltdown forces a hold or the hike lands anyway: which does December 9 settle?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/brooks-fed-blackout-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T02:03:35.788758Z"
     }
   ]
 }
