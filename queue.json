@@ -2855,6 +2855,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T01:18:26.851921Z"
+    },
+    {
+      "id": "ee489859d999",
+      "text": "67.9% of Solana's stake moved to Agave v4.4.2 in under a day, and I read that speed as trust in Anza, not proof the fix mattered.\n\nAnza ordered every Agave node to upgrade without naming the fault the QUIC change guards against, while calling clusters safe.\n\nStake moved first, nodes lagged: the build holds most of the stake on a minority of gossip nodes, so the slow tail is the small operators.\n\nTrust answered or disclosure still owed, Anza naming the fault settles it.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/agave-adoption-cwd-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T01:22:48.429202Z"
     }
   ]
 }
