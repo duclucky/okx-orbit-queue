@@ -3015,6 +3015,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T08:39:15.538504Z"
+    },
+    {
+      "id": "c12bb043a1de",
+      "text": "Futures volume runs 10.71 times spot volume on Binance, so leverage is setting Bitcoin's tape, not buyers.\n\nSpot volume fell 28.8% since June 7 while futures fell far less, and I read that split as the cash market leaving while the leveraged market stayed.\n\nI give the derivatives tape more weight than any spot bounce until spot volume comes back: a thin cash market moves on positions, not conviction.\n\nDerivatives lead or spot leads: which tape moves first on Monday?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-futures-spot-107x-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T08:46:03.714692Z"
     }
   ]
 }
