@@ -3279,6 +3279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T19:41:52.863890Z"
+    },
+    {
+      "id": "5bcb0cc15e2b",
+      "text": "Nvidia's token added 21 wallets while Tesla's lost 59, and I read that as a weekend with no new money arriving.\n\nOn Robinhood Chain, a wallet is an address, not a buyer, and both counts barely moved in a day.\n\nI give the weekend prints no demand weight until Monday's open: the holders already there did the repricing, and the new arrivals are a rounding error.\n\nNew money or old holders, Monday's holder print settles it.\n\n#TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/robinhood-nvda-wallets-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T19:48:31.866938Z"
     }
   ]
 }
