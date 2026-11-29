@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ca37d333bdba",
-      "text": "11 for ten straight days is not a contrarian buy signal, it is the gauge reading a market that just printed a two-year low.\n\nI give the 11 no bottom-calling weight until it climbs past 25, because Bitcoin crossed back above sixty thousand and the gauge still fell.\n\nCapitulation bottom, or fear correctly priced until the gauge itself moves?\n\n$BTC #Bitcoin #FearAndGreed",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fear-greed-11-altcoinbuzz-2026-11-22-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T06:50:26.196467Z"
-    },
-    {
       "id": "6705bc0186d5",
       "text": "$86,000 is JPMorgan's estimate of what it costs to mine a Bitcoin, and it is a model, not a bill anyone pays.\n\nI give the estimate no floor weight until miners actually shut machines down, because the estimate itself has moved all year and cash costs decide what runs.\n\nFloor or moving model: do miners sell reserves first, or does the estimate move down first?\n\n$BTC #Bitcoin #Mining",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/jpmorgan-btc-mining-cost-tv-2026-11-22.png",
@@ -2975,6 +2967,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T06:34:18.482523Z"
+    },
+    {
+      "id": "e4694ed06a80",
+      "text": "An estimated $1.83 billion is what keeping depositors whole cost the insurance fund. That is the price of a contained failure.\n\nUnited Fidelity closed Friday, the biggest US bank failure since April 2024, and reopened Saturday as First Citizens branches.\n\nI give the Saturday reopening more weight than the failure count: this transfer absorbed the loss overnight instead of queuing depositors.\n\nContained failure or first crack, Monday's reopening settles it.\n\n#Banking #FDIC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/united-fidelity-fdic-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T07:10:00.195290Z"
     }
   ]
 }
