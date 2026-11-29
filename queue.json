@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6705bc0186d5",
-      "text": "$86,000 is JPMorgan's estimate of what it costs to mine a Bitcoin, and it is a model, not a bill anyone pays.\n\nI give the estimate no floor weight until miners actually shut machines down, because the estimate itself has moved all year and cash costs decide what runs.\n\nFloor or moving model: do miners sell reserves first, or does the estimate move down first?\n\n$BTC #Bitcoin #Mining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/jpmorgan-btc-mining-cost-tv-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T07:46:29.986214Z"
-    },
-    {
       "id": "49a7d8a37441",
       "text": "5 more chains would pay the new protocol fee, and that still buys UNI holders no payout.\n\nI give this vote no payout weight until the on-chain vote passes and a burn from one of these chains lands, because the fees feed UNI burns, not holder payouts.\n\nIs this a bigger burn, or the payout holders keep waiting for?\n\n$UNI #Uniswap #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/uni-v4-fee-five-chains-gov-tall-2026-11-22.png",
@@ -2991,6 +2983,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T07:40:16.720963Z"
+    },
+    {
+      "id": "2c0cc82b66db",
+      "text": "75.5% of perpetual accounts are long, and I read that as a crowd already positioned, not a crowd still buying.\n\nThe biggest traders lean the same way by position, yet takers sold more than they bought, at 0.92.\n\nTwo readings fit one print: conviction, or longs trapped above Friday's low, where a drop forces closes together.\n\nI give the trapped read more weight until aggressive buying shows up in the taker print.\n\nConviction or a crowded exit queue: which does Sunday's close prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-longshort-752-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T07:46:46.574796Z"
     }
   ]
 }
