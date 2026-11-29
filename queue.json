@@ -2871,6 +2871,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T01:36:50.389874Z"
+    },
+    {
+      "id": "0fa7ca3f0a7e",
+      "text": "60,845 Bitcoin sold by MARA and Riot is not a treasury trim, it is miners quitting the holder business.\n\nRiot sold 4.3 times what it mined, and MARA used its sale to repay loans backed by its own coins.\n\nI read that as price-insensitive supply: the coins leave because power bills and lenders come due, not because miners called a top.\n\nFunding the pivot or spending the treasury, the next miner update settles it.\n\n$BTC #Bitcoin #Mining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/miner-sales-60845-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T01:48:55.210726Z"
     }
   ]
 }
