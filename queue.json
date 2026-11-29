@@ -2959,6 +2959,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T06:05:15.995100Z"
+    },
+    {
+      "id": "b28bd2ec94e5",
+      "text": "Minting 1 billion IBS tokens is not a market dump. It is a governance account printing the supply it was supposed to guard.\n\nBlockaid traced the mint to a privileged governance account, and the sales took $5.71 million in USDT from the PancakeSwap pool.\n\nI give the governance label no weight until Pots Money names who held that key and revokes the mint authority.\n\nStolen key or governance flaw, the next Pots Money statement settles it.\n\n$IBS #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibs-pots-money-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T06:19:37.864742Z"
     }
   ]
 }
