@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4dd6aa82afe4",
-      "text": "5.21 million CYBER appeared on Solana with no deposit behind them, and the Ethereum lockbox paid out anyway two minutes later.\n\nI read that as a bridge honoring a message instead of a mint: the lockbox released the matching tokens because the Solana side said so, while two exchanges froze transfers and Cyber still names no cause.\n\nShow me the message that backed the mint, or admit the lockbox paid on nothing?\n\n$CYBER #Cyber #Bridge",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cyber-bridge-cointelegraph-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T19:53:11.337974Z"
-    },
-    {
       "id": "95afee3f555c",
       "text": "Shares fell to $83.05 on Friday, five cents above the IPO price, yet ANTB priced the weekend above the shares' $88.91 close, as if Friday never happened.\n\nI read that gap as churn, not tracking: it turned over more than its whole market value in a day while the shares nearly retested the IPO price on Friday.\n\nMonday's open settles it: does the token premium survive the share open, or does the IPO price break first?\n\n$ANTB #Anthropic #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/antb-castle-2026-11-23.png",
@@ -3287,6 +3279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T19:48:31.866938Z"
+    },
+    {
+      "id": "2ece52dadbd5",
+      "text": "A whale unstaked 11,106 ETH after four years and came out 989 coins richer, so the loss headline is not the story.\n\nThe same wallet gets two different losses in two outlets, because the headline entry price does not fit late 2022, when the stake supposedly opened.\n\nI give the token count more weight than either dollar loss: the coins grew, the dollars fell, and neither outlet shows a sale.\n\nSold or just unstaked, which does the wallet's next transaction show?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-unstake-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T20:17:30.542254Z"
     }
   ]
 }
