@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "eb92750d3fa4",
-      "text": "Two-thirds of $240.8 million in liquidations were shorts, and that is what the weekend high was made of.\n\nI read the $61,568 high as bears forced to buy, not fresh money arriving, while Friday's ETF table still has IBIT blank.\n\nShow me a spot inflow behind the next leg up, or admit the rebound ran on covers, not buyers?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-weekend-rebound-coinscreamer-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T17:43:21.489045Z"
-    },
-    {
       "id": "80a24d04f3a3",
       "text": "82 million eligible Galaxy phones is distribution, not demand, and none of them needs to hold SUI.\n\nI read that as invisible plumbing: the transfer is gasless, needs no separate wallet, and Samsung Wallet will not hold the SUI token at launch.\n\nDevice count or user count: which number lands first?\n\n$SUI #Sui #Samsung",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sui-samsung-usdc-2026-11-23.png",
@@ -3231,6 +3223,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T17:32:18.946423Z"
+    },
+    {
+      "id": "5ec2c1017bdf",
+      "text": "$6.3 billion is what complacency cost, and CZ said so himself in Bangkok.\n\nHackers posed as recruiters, targeted more than 1,000 staff, and used AI to read the stolen code. The team, he admitted, had grown complacent because nothing had gone wrong for years.\n\nI give the admission more weight than the alliance pitch: joint audits need rivals to open their systems, and no member has signed up yet.\n\nAlliance or apology, the first member list settles it.\n\n#Security",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cz-alliance-national-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T17:49:48.226989Z"
     }
   ]
 }
