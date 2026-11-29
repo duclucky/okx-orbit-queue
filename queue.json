@@ -2935,6 +2935,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T05:09:02.825535Z"
+    },
+    {
+      "id": "b2e47f4749e8",
+      "text": "Seoul's draft caps the penalty for a security lapse at 10% of revenue, and the payout is a separate bill.\n\nThe draft would make exchanges compensate hack victims without proof of fault, then fine them again only when their own security failure caused the incident.\n\nI read that as two triggers doing two jobs: the payout lands regardless, the fine lands where the lapse is.\n\nDeterrent or dead letter, the Assembly timetable settles it.\n\n#SouthKorea #CryptoRegulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/korea-fsc-10pct-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T05:20:05.378465Z"
     }
   ]
 }
