@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a67f3b059bd6",
-      "text": "10 quadrillion ACE minted in one transaction is not a theft total, it is a mint count.\n\nI read the mint as supply printed from nothing, not money taken: Fusionist named no cause and gave no dollar-loss figure, while trackers already disagree on the dollar figure.\n\nShow me the swaps that turned the mint into a confirmed loss, or admit the quadrillion is only the print?\n\n$ACE #Fusionist",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ace-fusionist-x-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T21:49:46.483157Z"
-    },
-    {
       "id": "a6b1956adc87",
       "text": "$73,000 is the max-pain level for Friday's $6.8 billion expiry, and it is not a magnet, it is a book already paying the bears.\n\nI read the expiry as puts already in the money, not calls waiting for a rally: the heaviest puts sit above the price, while the biggest calls need a recovery of almost half.\n\nFriday settles it: does price drift toward max pain, or does the put book just collect where it stands?\n\n$BTC #Bitcoin #Options",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/options-expiry-deribit-2026-11-23.png",
@@ -3327,6 +3319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T21:36:40.622311Z"
+    },
+    {
+      "id": "994b14af7d2b",
+      "text": "$12.9 billion of USDT drained from Ethereum and Tron since May, and none of Bitcoin's 39 record closes since 2022 came on a shrinking supply.\n\nTron used to cushion Ethereum's losses, but it sat flat while Tether burned billions, leaving this drain nowhere to hide.\n\nI give the fuel read more weight than the plumbing read, and I will drop it if supply turns positive before the next record.\n\nFuel gone or plumbing only, which does the next supply print prove?\n\n$BTC $USDT #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/usdt-liquidity-drain-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T22:41:01.416260Z"
     }
   ]
 }
