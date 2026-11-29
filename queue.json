@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6d23c789025f",
-      "text": "Tesla claims FSD v15 is 25x better at safety-critical cases, with no intervention rate published behind the multiplier.\n\nI give Reality View weight as a showcase, none as safety proof, until that rate lands.\n\nThe claim arrived after Friday's $345.82 close, so Monday is its first market test.\n\nDemo or safety leap: does Monday buy it, or file it as weekend marketing?\n\n$TSLAB #Tesla #FSD",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tesla-fsd-v15-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T04:42:59.639435Z"
-    },
-    {
       "id": "c9d8196bd962",
       "text": "ARK asked the SEC to pull 2 CoinDesk 20 ETFs that never traded, and that is a pipeline cut, not paperwork.\n\nOne of them was built without Bitcoin, while ARK kept its Bitcoin fund running.\n\nI give the withdrawal weight as caution, not housekeeping, because ARK gave no reason for walking away.\n\nShow me a diversified crypto filing that advances this month and I will call this routine.\n\n$BTC #ARK #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ark-coindesk20-kucoin-crop-2026-11-22.png",
@@ -2927,6 +2919,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T04:37:09.331171Z"
+    },
+    {
+      "id": "38d69a11a35a",
+      "text": "7,004 BTC landing in Kraken's cold wallet is custody, not a sale waiting to happen.\n\nI give the address label more weight than the deposit headline: a cold wallet is storage, not the trading book, and Kraken led tracked net inflow at $683 million while Binance led outflow.\n\nCold custody or a staged sale: which does the cold wallet's next move prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kraken-cold-wallet-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T04:47:34.946290Z"
     }
   ]
 }
