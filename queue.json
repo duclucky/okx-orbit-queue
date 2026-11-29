@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1559d66e5048",
-      "text": "One wallet sold 3,700 ETH to cut its losses, two weeks after buying the dip.\n\nI read that sale as capitulation only because 92,100 BTC had moved to exchanges at a loss the day before, and one wallet alone proves nothing about the market.\n\nOne wallet giving up, or the whole recent-buyer cohort handing coins to exchanges at a loss?\n\n$ETH $BTC #Ethereum #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-stoploss-3700-lookonchain-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T12:02:08.324435Z"
-    },
-    {
       "id": "0e724cdc05f2",
       "text": "$1 trillion was the price SoftBank explored for SK Hynix, and SoftBank already shelved it before Monday.\n\nI give the dead deal no weight on Monday, because a foreign buyout needs Korean approval for a company that says it has no knowledge of it, and the shares already sit on their $102.45 52-week low.\n\nMonday holds the low, or it breaks on a deal SoftBank already shelved?\n\n$SKHYB #SKHynix #SoftBank",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/skhyb-softbank-cna-2026-11-22.png",
@@ -3095,6 +3087,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T11:46:08.178628Z"
+    },
+    {
+      "id": "cc02252ece5c",
+      "text": "TrendForce dated the memory turn to 2028, and Friday's rebound bought the shares anyway.\n\nMicron is down 39.3% since late September, yet its chief says most of next year's supply is already committed.\n\nI give the dated forecast more weight than one short session, because supply keeps growing while buyers slowed their orders.\n\nTurn dated or shortage extended: which does the next contract-price print settle?\n\n$MUB #Micron",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/micron-trendforce-2028-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T12:08:34.909107Z"
     }
   ]
 }
