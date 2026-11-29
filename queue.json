@@ -2839,6 +2839,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T00:47:17.032758Z"
+    },
+    {
+      "id": "7c6f1098d96b",
+      "text": "The ledger held. The app around it did not.\n\nAn attacker wrote fake refunds into xrp.cafe's launchpad, and the platform's own payout code paid them out. 14,476 NFTs from 598 issuers were released from the minting wallet.\n\nNo key was stolen and no user wallet was touched. The launchpad stays paused until the upload checks are fixed.\n\nI read this as an app-layer break, not a chain break.\n\nApp-layer break, or chain break in disguise? The relaunch settles it.\n\n$XRP #XRPL",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpcafe-exploit-cointurk-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T00:56:25.431710Z"
     }
   ]
 }
