@@ -3175,6 +3175,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T15:21:11.345269Z"
+    },
+    {
+      "id": "86cd852ed0b8",
+      "text": "1,637 BTC long is not conviction. It is a liquidation line walking up to meet the price.\n\nThe position grew after the flip from short, and the liquidation level climbed with it while the entry barely moved.\n\nI read the adds as the long tightening its own noose: the line now sits at $59,393, closer to the price than the flip left it.\n\nBigger long or forced seller: which does the $59,393 print settle?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-long-1637-2026-11-29-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T15:41:34.238401Z"
     }
   ]
 }
