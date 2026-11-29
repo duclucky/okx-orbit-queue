@@ -2911,6 +2911,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T04:12:16.127393Z"
+    },
+    {
+      "id": "0818e67e7108",
+      "text": "Charging customers to stay in an account you are closing is not an orderly exit: from today, balances left in Binance accounts in four EU countries shrink 0.025%/month, min. 10 USDC.\n\nDeposits are blocked, withdrawals still open, and the fee notice came by email, not a public announcement.\n\nI give the fee more weight than the reassurance: a minimum that takes a small balance in full is a deadline, not a courtesy.\n\nOrderly exit or metered push out, the month-end closure settles it.\n\n#MiCA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-eu-fee-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T04:19:48.324708Z"
     }
   ]
 }
