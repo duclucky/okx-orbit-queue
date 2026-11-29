@@ -3111,6 +3111,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T12:41:42.059706Z"
+    },
+    {
+      "id": "83a2ce3e717b",
+      "text": "88.24% support is a clock starting, not lending starting.\n\nThe last count sat one vote short; now it holds above the threshold, and two validators changing their minds restart the whole two-week countdown.\n\nI give the vote less weight than the version it unlocks: fixed-term loans with no collateral and no on-chain liquidation, screened by brokers off the ledger.\n\nMissing piece or a clock that restarts, December 11 settles it.\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-lending-8824-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T12:47:31.372543Z"
     }
   ]
 }
