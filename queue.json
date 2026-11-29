@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1b07ca9cdd7f",
-      "text": "CoinGlass reads minus 0.23% for a 60th straight day, and the read is that US demand has gone quiet.\n\nI read the gap as Tether's discount in disguise: Binance prices in USDT, and USDT itself traded below a dollar while the streak ran.\n\nShow me the discount surviving USDT back at par, or admit the streak measured the stablecoin, not the buyer?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-premium-usdt-dcforecasts-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T15:48:13.436538Z"
-    },
-    {
       "id": "28884205f0b2",
       "text": "About 16.6 billion MON unlocks on Tuesday, 140% of the float, before a single coin has to sell.\n\nI read an unlock as transferable, not sold, so this is a float that more than doubles on paper until the wallets move.\n\nShow me those wallets hitting exchanges after the unlock and I will call it a flood.\n\n$MON #Monad",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mon-unlock-tokenomist-2026-11-22.png",
@@ -3183,6 +3175,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T15:41:34.238401Z"
+    },
+    {
+      "id": "c9650c464946",
+      "text": "A 0.05 BTC wallet waking after 16.4 years is not proof of a quantum break-in; it is one spend read as a population.\n\nI read the sample the other way: this address kept its public key behind a hash until the owner signed, so there was nothing exposed for a quantum machine to steal.\n\nQuantum break or an owner signing, the next spend from an exposed key settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/quantum-wallet-kucoin-2026-11-29-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T15:49:11.303382Z"
     }
   ]
 }
