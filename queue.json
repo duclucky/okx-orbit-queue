@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b2d6721ad70c",
-      "text": "ZEC broke $700 yesterday and is back near $770 today, so yesterday's weakest-coin call needs a rewrite.\n\nI read the reclaim as a test passed on price only, and I give it no weight as spot demand until spot volume leads a leg.\n\nReclaim or trap: does $700 hold on a daily close, or does the wick get retested first?\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-reclaim-tv-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T02:54:52.096862Z"
-    },
-    {
       "id": "94aa2bf8b7bf",
       "text": "Bitcoin, Ether and Tether may trade on Russian exchanges from today, but a retail buyer is capped at $3,700 a year per intermediary.\n\nI give the headline no weight until an exchange's rules are actually approved, because the central bank still signs off on every venue and only three coins qualify.\n\nOpening, or a pilot with a gatekeeper and a ceiling?\n\n$BTC $ETH $USDT #Russia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/russia-crypto-trading-cryptobriefing-crop-2026-11-22.png",
@@ -2903,6 +2895,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T02:49:37.535773Z"
+    },
+    {
+      "id": "5383763403bb",
+      "text": "Peter Schiff: \"I can't think of any reason to buy right now, but there are plenty of reasons to sell.\"\n\nFriday already delivered the weekend he warns about: $228 million in leveraged bets was liquidated in one hour, while no daily close has broken Galaxy's $58,525 tripwire.\n\nI give the flush more weight than the warning: a market that already forced its longs out has less left to force.\n\nRough weekend ahead or the flush already happened: which does Sunday's close prove?\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/schiff-sell-reasons-full-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T03:19:04.202434Z"
     }
   ]
 }
