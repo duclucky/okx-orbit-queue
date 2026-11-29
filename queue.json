@@ -2967,6 +2967,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T06:19:37.864742Z"
+    },
+    {
+      "id": "589bd579c5b6",
+      "text": "47% is all Aave proposes to lend against Strategy's tokenized shares, and the bitcoin pile buys no better rate.\n\nThe proposal prices the token on its own volatility, and its worst falls cluster on weekends, when bitcoin trades and the shares do not.\n\nI give the frozen weekend feed more weight than the pile: the collateral moves while its price sleeps.\n\nBacked pile or frozen feed: which does the first weekend prove?\n\n$MSTRc #Aave",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aave-mstrc-factors-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T06:34:18.482523Z"
     }
   ]
 }
