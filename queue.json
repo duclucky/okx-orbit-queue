@@ -3087,6 +3087,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T11:45:40.513105Z"
+    },
+    {
+      "id": "e6c4ba67ec7c",
+      "text": "The staking yield is advertised, the exit fee is not: one ETH fund swung from 76.05% staked to 50.9% at September's end.\n\nWhen redemptions drain the reserve, a trading firm fronts the cash while the ETH waits in the exit queue, for a fixed fee that lands on the seller's price.\n\nI read the yield as the advertised half and the exit fee as the contingent half: it only bites when everyone leaves at once.\n\nYield earned or exit priced in: which does the next redemption week prove?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/staking-eth-etf-exit-fee-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T11:46:08.178628Z"
     }
   ]
 }
