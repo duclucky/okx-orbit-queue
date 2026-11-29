@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a6b1956adc87",
-      "text": "$73,000 is the max-pain level for Friday's $6.8 billion expiry, and it is not a magnet, it is a book already paying the bears.\n\nI read the expiry as puts already in the money, not calls waiting for a rally: the heaviest puts sit above the price, while the biggest calls need a recovery of almost half.\n\nFriday settles it: does price drift toward max pain, or does the put book just collect where it stands?\n\n$BTC #Bitcoin #Options",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/options-expiry-deribit-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T22:59:25.003776Z"
-    },
-    {
       "id": "c35fb0820e1c",
       "text": "53.7 million real ACE left the bridge, which ended the day holding 0.08 ACE, after a mint that was supposed to be the whole story.\n\nI read that as the second exploit: the bridge kept swapping crashed tokens for real ones as if they were backed, and Fusionist's pause landed after the payouts had started.\n\nShow me a redemption the bridge checked before paying, or admit it paid until it was empty?\n\n$ACE #Fusionist",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ace-bridge-theblock-x-2026-11-23.png",
@@ -3327,6 +3319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T22:41:01.416260Z"
+    },
+    {
+      "id": "7a014d803d81",
+      "text": "Seoul called ₩10.76 trillion into its rescue fund on Sunday, two days after the KOSPI bounced without it.\n\nAt 0.3% of the market's capitalisation, it can signal, not absorb, and President Lee himself said its impact may be limited.\n\nI give the president's doubt more weight than the capital call: the fund's 2020 and 2022 preparations never led to a purchase, so it is an announcement until it buys.\n\nRescue or announcement, Monday's open settles it.\n\n$EWYB #KOSPI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kospi-stabilization-fund-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T23:12:27.463616Z"
     }
   ]
 }
