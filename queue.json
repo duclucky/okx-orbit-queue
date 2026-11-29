@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0e724cdc05f2",
-      "text": "$1 trillion was the price SoftBank explored for SK Hynix, and SoftBank already shelved it before Monday.\n\nI give the dead deal no weight on Monday, because a foreign buyout needs Korean approval for a company that says it has no knowledge of it, and the shares already sit on their $102.45 52-week low.\n\nMonday holds the low, or it breaks on a deal SoftBank already shelved?\n\n$SKHYB #SKHynix #SoftBank",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/skhyb-softbank-cna-2026-11-22.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-22T12:52:11.309538Z"
-    },
-    {
       "id": "24b8e9fc1cb2",
       "text": "17,597 BTC left Binance and Kraken in the dip, and the headlines call it a $1.04 billion buy.\n\nI want the fills before I call it a buy, because a withdrawal proves the coins left the exchanges, not that Abraxas bought them there.\n\nA billion-dollar buy, or a billion-dollar move off the exchanges?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/abraxas-17597btc-lookonchain-2026-11-22.png",
@@ -3119,6 +3111,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T12:47:31.372543Z"
+    },
+    {
+      "id": "a6637c3a6ecf",
+      "text": "960 ETH is all that waits to leave Ethereum staking, against 580,068 ETH waiting to enter.\n\nI read the empty exit line two ways: nobody wants out, or everybody who wanted out already left. I give the second more weight, because the line cleared in a week while the entry line barely moved.\n\nThe buyers are queued, or the sellers are just regrouping?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-queues-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T13:13:12.917889Z"
     }
   ]
 }
