@@ -2983,6 +2983,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-29T07:19:00.920932Z"
+    },
+    {
+      "id": "9256673fca67",
+      "text": "A rumor says AI labs cracked factoring, and the custodian holding 12% of all bitcoin says the crack hits RSA, a math blockchains do not use.\n\nI give the denial more weight than the rumor until a public paper shows an elliptic-curve break.\n\nThe advance the rumor points to is a mild RSA improvement, and that is not the signature math securing bitcoin.\n\nBreak or bluff, the next public proof settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-ai-crypto-denial-2026-11-29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-29T07:40:16.720963Z"
     }
   ]
 }
