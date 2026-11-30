@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "684722550038",
-      "text": "457 BTC and 7,819 ETH look small next to a week of ETF redemptions, not like the buying that sets a floor.\n\nI give the ETF tape more weight than the treasury filings: Strategy sold its own shares in the same week, and both adds are fractions of piles already held.\n\nShow me a treasury week that outsizes an ETF outflow week, and I will call it the floor.\n\n$BTC $ETH #Bitcoin #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-457btc-bitcoinmagazine-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T16:22:37.817985Z"
-    },
-    {
       "id": "4d4d56d7ce02",
       "text": "Shares went from a $125.53 Friday close to a $171.50 high today, hours after the board unanimously reinstated Jensen Huang as CEO.\n\nI read NVDAB, the most-traded tokenized stock in the last day, as the onchain market pricing the reversal over the resignation.\n\nWhich breaks first: the priced-in reinstatement, or the probe that has not been priced in?\n\n$NVDAB #NVIDIA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvidia-reinstatement-2026-11-23.png",
@@ -3719,6 +3711,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T16:07:36.086863Z"
+    },
+    {
+      "id": "eadc57b16524",
+      "text": "$403 million parked at one $58,000 put is not a prediction, it is a hedge wall the market has to trade through.\n\nI read it as insurance with a trigger: the traders who sold those puts may have to sell futures to hedge if price slides toward the strike, so the wall can feed the fall it insures against.\n\nOne strike is not the whole book: a hedge looks identical to a bet in open interest.\n\nHedge or bet, Dec 4 does not care which one you are.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/deribit-dec4-options-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T16:32:19.063902Z"
     }
   ]
 }
