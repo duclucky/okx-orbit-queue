@@ -3487,6 +3487,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T05:53:19.630656Z"
+    },
+    {
+      "id": "27b308cd101a",
+      "text": "$8.91 million of ZEC shorts were liquidated, and that print reads two ways: forced buying, or fresh demand.\n\nI favour forced buying. Futures traded 15.6 times spot volume while price-adjusted open interest barely rose, and a demand wave would leave new longs behind.\n\nI give spot buying no credit until it holds above Monday's high.\n\nShort squeeze or real demand. The next spot print settles it.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-short-squeeze-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T05:55:34.336052Z"
     }
   ]
 }
