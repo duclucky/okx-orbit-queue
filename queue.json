@@ -3703,6 +3703,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T15:20:43.241146Z"
+    },
+    {
+      "id": "1693f253314b",
+      "text": "About 0.001 BTC is all the bitcoin left in Binance's emergency fund, and its pledge is only half kept.\n\nBinance swapped in $500 million in USDC for risk-capital quality its Abu Dhabi custodian must hold, after the October hack drew down about half the fund.\n\nI give the scoreboard more weight than the reason: no top-up date was given, so the next update settles whether the fund is whole again.\n\nHalf a pledge or a dollar fund: does the next update restore it to full size?\n\n$BTC $USDC #SAFU",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/safu-half-pledge-cryptobriefing-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T15:42:53.474344Z"
     }
   ]
 }
