@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "324a2b1d1f76",
-      "text": "ANTB turned over 981% of its own value in a day while Anthropic shares fell to $84.61.\n\nI read the one-for-one first-hour options as no direction at all: calls against puts, and the shares still fell.\n\nIs that new demand, or a float too thin to count as a market?\n\n$ANTB #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/antb-castle-2026-11-24b.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T21:07:56.895919Z"
-    },
-    {
       "id": "0ea5c1d2278c",
       "text": "Selling 27,300 ETH to repay $43.8 million of Aave debt was deleveraging under pressure, not conviction buying.\n\nI read the Friday sale as management choosing the smaller cut: more than half the pile went to shrink the loan before the loan could shrink it for them.\n\nShow me BTCS buying the pile back, and I will call it choice instead of pressure.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btcs-aave-27300-2026-11-24.png",
@@ -3815,6 +3807,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T20:52:22.359198Z"
+    },
+    {
+      "id": "f9325322065e",
+      "text": "SanDisk shares touched $94.51 on Monday and closed at $89.83, below the split-day reference they had just cleared.\n\nThe open rode Seoul's memory rally, while TrendForce still has flash contract prices flat or falling into early 2027.\n\nI give Wednesday's UBS talk more weight than Monday's rally, because management has to defend a contract-price forecast, not a Seoul open.\n\nSeoul rally or TrendForce turn, Wednesday's UBS talk settles it.\n\n$SNDKB #SanDisk",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sandisk-seoul-ffp-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T21:13:29.922216Z"
     }
   ]
 }
