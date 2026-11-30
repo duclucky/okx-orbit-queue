@@ -3447,6 +3447,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T04:13:01.815036Z"
+    },
+    {
+      "id": "93948f8b361f",
+      "text": "Rune borrowed against his own SKY until the stUSDS pool ran dry, and withdrawals queued behind one loan.\n\nThe fix is an OTC sale to institutions, with the $77 million landing in the pool, and an update due within 48 hours either way.\n\nI give the deal weight only when that money lands, not when the update lands.\n\nRescue sale or paper promise, the 48-hour update settles it.\n\n$SKY #Sky",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sky-rune-sale-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T04:28:07.301951Z"
     }
   ]
 }
