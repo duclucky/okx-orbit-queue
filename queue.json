@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "820fcb09b5be",
-      "text": "I read the Binance hack as still being washed, not closed: at least $247 million has passed through coinjoins while $2.35 billion remained in linked wallets, mostly unlaundered, as of Elliptic's latest check.\n\nElliptic says the coinjoins are coordinated by one individual known as Kruw, with activity increasingly falling into a core set of daily hours, and I read that pattern as one operation working set hours.\n\nShow a freeze that cuts the remaining pile.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/elliptic-binance-mixer-tu-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T19:26:52.789927Z"
-    },
-    {
       "id": "5fd7020b0caa",
       "text": "$127 million of XRP left Binance in a week, ending sixteen months of whales sending it in.\n\nI call it a trend break, not proof of accumulation: Darkfost flagged that some of it may be Binance shuffling coins between its own wallets after the hack.\n\nNext CryptoQuant print still negative and XRP holding $1, or this was housekeeping?\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-whale-netflow-2026-11-24.png",
@@ -3791,6 +3783,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T19:20:33.143327Z"
+    },
+    {
+      "id": "bbb964f58daa",
+      "text": "$382 million moved in BlackRock-linked transfers to Coinbase Prime, and headlines called it a sale the transfer record cannot prove.\n\nBitcoin arrived in 300 BTC batches, and ether moved with it, after eight days of outflows, on rails BlackRock says settle creations and redemptions.\n\nI give the deposit address less weight than headlines: movement is not a sale until a sale or redemption print exists.\n\nFresh sale or counted redemption, the next flow print settles it.\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/blackrock-transfer-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T19:38:23.061453Z"
     }
   ]
 }
