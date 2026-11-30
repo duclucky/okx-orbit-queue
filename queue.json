@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3cd218fda2bd",
-      "text": "$9.42 million left Binance for one new PEPE wallet in five days, and that is a sample of one, not a market.\n\nI read it as averaging down, not accumulation: it paid above the current price and already sits $777,000 underwater.\n\nAveraging down by one wallet, or demand returning: which one does the next withdrawal prove?\n\n$PEPE #Pepe",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/pepe-whale-lookonchain-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T02:46:39.701852Z"
-    },
-    {
       "id": "0aff189d4351",
       "text": "Only 31.3% of tracked Hyperliquid whale BTC exposure sits long by size, and the bounce has not flipped the book.\n\nI call that conviction while the average short stays in profit.\n\nWho gets hurt next: the shorts at $63,900, or the bounce buyers below it?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hyperliquid-whales-whaleroom-2026-11-23.png",
@@ -3415,6 +3407,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T02:32:01.438139Z"
+    },
+    {
+      "id": "e34cd9db8356",
+      "text": "8 red weeks and 30.7% gone since the October 4 close is a calendar, not a dip.\n\nFriday's bounce faded into a down week, even as stocks posted their best week since April.\n\nI read the streak as sellers setting the week, not buyers failing the day.\n\nStreak continues or streak breaks, next Sunday settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eight-red-weeks-trade2spike-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T02:51:48.377300Z"
     }
   ]
 }
