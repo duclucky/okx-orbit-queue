@@ -3751,6 +3751,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T17:37:15.029888Z"
+    },
+    {
+      "id": "b7128ea5d307",
+      "text": "Only $0.60 was left to hand back from the lending pool on Monday, and USD1's peg recovery does not fix that.\n\nThat was the liquidity left in a $105.41 million Dolomite pool, lent out so lenders wait for borrowers to repay or new money to arrive.\n\nI give the withdrawal queue more weight than the peg print: a dollar that cannot leave its own pool is a claim, not cash in hand.\n\nPeg restored or pool still frozen, which print tells the truth about USD1?\n\n$WLFI $USD1 #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-dolomite-pool-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T17:53:42.323734Z"
     }
   ]
 }
