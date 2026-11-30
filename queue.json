@@ -3591,6 +3591,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T10:08:35.515241Z"
+    },
+    {
+      "id": "99d1d55e5310",
+      "text": "$2.48 billion of HIP-3 stock perps traded in 24 hours while the shares were closed, against $2.14 billion still open.\n\nI read that as a weekend session, not a hedge book: the volume already exceeds the positions it is supposed to protect.\n\nPreview or parallel market: Monday's open or the perp print?\n\n#Hyperliquid #HIP3",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hip3-weekend-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T10:16:46.772029Z"
     }
   ]
 }
