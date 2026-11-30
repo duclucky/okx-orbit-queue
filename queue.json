@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "498cdaad95c2",
-      "text": "Arthur Hayes called $50,000 the \"next real test\" if the Nasdaq keeps puking, and Asia puked first on Monday.\n\nI read Monday's hold above $60,000 as shorts forced to buy, with liquidations running almost four-fifths short, not fresh spot demand arriving.\n\nIf the Nasdaq pukes again tonight, do the shorts keep paying for the hold, or does Hayes get his $50,000 test?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hayes-50k-cryptonews-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T11:46:05.678039Z"
-    },
-    {
       "id": "f058e0503d85",
       "text": "$4.4 million is not a comeback after $197.4 million left in six weeks.\n\nI read it as one Monday doing the work, the rest of the week giving most of it back.\n\nShow me a second straight positive week on Farside's table before anyone calls this a return.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-etf-cryptonews-crop-2026-11-23.png",
@@ -3623,6 +3615,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T11:37:28.277763Z"
+    },
+    {
+      "id": "2ad0e841e612",
+      "text": "Tether did not buy 119.6 million Rumble shares, it converted rights it already held into stock.\n\nSeptember already counted those warrant shares, so the exercise moved the register and not the total.\n\nI give the headline zero weight as new demand until a filing shows Tether holding more than September counted.\n\nThe $0.0001 exercise price is the tell: pre-funded rights get exercised, not bought.\n\nNew Tether buying, or a register entry catching up with September?\n\n#Tether",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tether-rumble-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T11:49:46.098842Z"
     }
   ]
 }
