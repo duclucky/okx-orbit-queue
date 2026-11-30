@@ -3711,6 +3711,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T15:50:25.532468Z"
+    },
+    {
+      "id": "15387c3261cd",
+      "text": "A $925 million draw on day one is not flexibility held in reserve, it is a build already being paid for.\n\nCore Scientific's bridge starts at SOFR plus 3.50%, then the spread steps up after 90 days and again twice more, so waiting costs more every quarter.\n\nI read it as a clock, not a cushion: the project bonds due in early 2027 are the takeout, and the undrawn remainder sits behind a market-cap gate.\n\nBridge or burden: do the bonds land before the spread steps up?\n\n#AI #DataCenters",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/core-scientific-bridge-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T16:07:36.086863Z"
     }
   ]
 }
