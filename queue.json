@@ -3567,6 +3567,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T09:04:48.320384Z"
+    },
+    {
+      "id": "ee90ab272e6f",
+      "text": "The flagged wallet held the haul at mid-morning, and $4.61 million of it had moved on by Saturday night.\n\nThe wallets that received it held almost none, so the money did not stop at the first hop.\n\nI give the dispersal more weight than the drain itself: a wallet that sits still can be frozen, and each hop makes that freeze harder to land.\n\nRecovery or gone: does the $1.12 million still in that wallet move next, or get frozen?\n\n$IBS #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/pots-funds-moved-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T09:18:41.637803Z"
     }
   ]
 }
