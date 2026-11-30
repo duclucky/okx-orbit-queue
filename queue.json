@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "db78454ea7d0",
-      "text": "Binance Bitcoin open interest fell nearly 40% in a year, less in percent than the 53% fall in 2022.\n\nI read it as a bigger market drained by closures and liquidations, not a deeper flush.\n\nShow me open interest back above its 180-day average, or admit thinner is not cleaner?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-oi-deleveraging-wu-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T09:47:21.985818Z"
-    },
-    {
       "id": "c5ee490cc136",
       "text": "Nvidia shares jumped 10% in premarket on Trump's call to rehire Jensen Huang, but the board that ruled out his return has not moved.\n\nI read it as Bessent softening while the board holds: no vote, no decision yet.\n\nBoard vote or premarket print: which one names Nvidia's next CEO?\n\n$NVDAB #NVIDIA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-trump-rehire-cryptopotato-2026-11-23.png",
@@ -3583,6 +3575,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T09:40:42.096302Z"
+    },
+    {
+      "id": "24b32a8d000a",
+      "text": "$62,000 is still Friday's max pain, and I read the book holding that line as a hedge, not a magnet.\n\nThe biggest single line on that expiry is a $58,000 put, and puts now hold more open interest than calls.\n\nI give the hedge read more weight than the magnet read, and a Friday settlement at $62,000 would prove me wrong.\n\nGravity or insurance: does Friday settle at $62,000, or under $58,000 with the puts paying out?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/maxpain-dec4-coinclass-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T09:52:40.501295Z"
     }
   ]
 }
