@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "978f957376e5",
-      "text": "A $31.8 million ask wall at $62,200 looks like a ceiling built before the bounce, not demand arriving after it.\n\nI read the coins still landing on Coinbase the same way: supply stacking where the price has to go, not bids arriving to defend it.\n\nIf the close clears $62,200 and eats the wall, the ceiling read dies; if it fails, the bounce was just a pause under pre-loaded supply.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinglass-ask-wall-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T18:57:14.793466Z"
-    },
-    {
       "id": "820fcb09b5be",
       "text": "I read the Binance hack as still being washed, not closed: at least $247 million has passed through coinjoins while $2.35 billion remained in linked wallets, mostly unlaundered, as of Elliptic's latest check.\n\nElliptic says the coinjoins are coordinated by one individual known as Kruw, with activity increasingly falling into a core set of daily hours, and I read that pattern as one operation working set hours.\n\nShow a freeze that cuts the remaining pile.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/elliptic-binance-mixer-tu-2026-11-24.png",
@@ -3783,6 +3775,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T18:56:40.352971Z"
+    },
+    {
+      "id": "0b511130eb2d",
+      "text": "5% of every BNB Smart Chain block is reserved for payments from December 8, yet the new compliant token standard stays off until governance opens it.\n\nI read that as capacity before demand: the lane is enforced at block level, but the tokens it is built for cannot be created yet.\n\nPayment lane or empty reservation, December 8 settles which one the fork really built.\n\n$BNB #BNBChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bnb-jenner-fork-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T19:15:38.836605Z"
     }
   ]
 }
