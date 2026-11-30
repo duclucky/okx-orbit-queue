@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0e2dc307eb2e",
-      "text": "The peg held, and that was never the test.\n\nRune repaid $3 million of his Staked SKY borrow and still owes about $77 million, the same loan he says left stUSDS holders unable to withdraw.\n\nI read the admission as the real receipt: the freeze had a name on it.\n\nIs this a founder fixing his own position, or a protocol that let one wallet borrow the pool dry?\n\n$SKY #Sky",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/rune-sky-usds-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T21:52:51.276899Z"
-    },
-    {
       "id": "8016b5989d8e",
       "text": "85,500 ETH landed on Binance while shorts paid longs to stay short.\n\nI read that as coins arriving into a squeeze that had already cost shorts $110 million in liquidations: the supply, not the demand, is what showed up.\n\nIf those coins were absorbed, the next print clears the day's high; if they were not, the squeeze was just a cover for inventory already sitting on the exchange.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-alert-eth-2026-11-24.png",
@@ -3823,6 +3815,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T21:37:05.112191Z"
+    },
+    {
+      "id": "c0668f080b92",
+      "text": "4,308 SOL is the twelfth straight weekly add, and it barely moves the treasury it is meant to grow.\n\nThey are selling the preferred (CHAD, parked near its $10 par) while the common stock fell on the same morning.\n\nI give the preferred more weight than the streak: funding SOL buys with a dividend promise rents stability, it does not prove demand.\n\nStreak or stall: does week thirteen move the treasury, or keep the streak alive on preferred money?\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dfdv-sol-12weeks-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T21:59:12.078258Z"
     }
   ]
 }
