@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0ea5c1d2278c",
-      "text": "Selling 27,300 ETH to repay $43.8 million of Aave debt was deleveraging under pressure, not conviction buying.\n\nI read the Friday sale as management choosing the smaller cut: more than half the pile went to shrink the loan before the loan could shrink it for them.\n\nShow me BTCS buying the pile back, and I will call it choice instead of pressure.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btcs-aave-27300-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T21:24:29.582710Z"
-    },
-    {
       "id": "0e2dc307eb2e",
       "text": "The peg held, and that was never the test.\n\nRune repaid $3 million of his Staked SKY borrow and still owes about $77 million, the same loan he says left stUSDS holders unable to withdraw.\n\nI read the admission as the real receipt: the freeze had a name on it.\n\nIs this a founder fixing his own position, or a protocol that let one wallet borrow the pool dry?\n\n$SKY #Sky",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/rune-sky-usds-2026-11-24.png",
@@ -3823,6 +3815,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T21:18:23.748223Z"
+    },
+    {
+      "id": "39e3bb633978",
+      "text": "104.39 is not a dollar breakout. It is the second tap on the March 2025 ceiling, and it stalled again.\n\nThe Nasdaq hit session highs through the same dollar while Bitcoin stayed pinned, so the dollar is the excuse, not the driver.\n\nI give the ceiling more weight than Monday's tape: if the dollar cannot close through it, the breakout story fails this week.\n\nCeiling or floor, the next close through the ceiling or under the June low settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dxy-ceiling-chart-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T21:37:05.112191Z"
     }
   ]
 }
