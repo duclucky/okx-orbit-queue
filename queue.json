@@ -3631,6 +3631,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T12:03:18.364324Z"
+    },
+    {
+      "id": "21120e64cc80",
+      "text": "This is a fee-funded rebound, not a deposit-funded one: Hyperliquid stablecoins fell from $7.45 billion on October 1 to $5.91 billion, and HYPE bounced anyway.\n\nThe buyback fund runs on trading fees and deposit yield, and only the deposit leg is draining.\n\nI give the fee leg more weight than the drain; a rising deposit balance with a falling HYPE would prove me wrong.\n\nFee-funded rebound or deposit-drained stall: which leg decides the next print?\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hyperliquid-stablecoins-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T12:23:58.309015Z"
     }
   ]
 }
