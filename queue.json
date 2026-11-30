@@ -3871,6 +3871,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T23:35:08.549120Z"
+    },
+    {
+      "id": "54233dce5f31",
+      "text": "A $250 million USDC mint on Solana is not demand, and $352.8 million in USDT sent back to Tether Treasury says the plumbing runs both ways.\n\nCircle's mint is treasury inventory, not circulation, and Bitfinex's transfer went to the issuer, not to a buyer.\n\nI give the inventory read more weight than the liquidity headline, because neither print names a buyer paying for coins.\n\nInventory or inflow, the next exchange stablecoin balance settles it.\n\n$USDC $USDT #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/usdc-mint-250m-solana-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T23:56:37.677693Z"
     }
   ]
 }
