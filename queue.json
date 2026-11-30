@@ -3671,6 +3671,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T13:47:03.051862Z"
+    },
+    {
+      "id": "6dd9faceec43",
+      "text": "1,195 Bitcoin is not accumulation first in MSCI-exit week; it is funding defense with a buy attached.\n\nIt spent $227.1 million buying back preferred shares, more than it spent on Bitcoin, while index funds must sell the shares that fund the next buy.\n\nI give the buyback more weight than the buy: if Monday's close holds, the engine survives, and if it breaks toward the yearly low, the next buy shrinks.\n\nAccumulation or funding defense: does Monday's close leave the engine intact?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-msci-buy-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T14:02:30.875815Z"
     }
   ]
 }
