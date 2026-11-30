@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "95c76f7ca604",
-      "text": "Shares ran about 12% today, the same day JPMorgan called FSD v15 another illustration of Tesla's head start in consumer autonomy.\n\nI read the praise against the rating it kept: neutral, while FSD still needs a supervising driver and the wider rollout waits until December.\n\nDoes December settle the head start, or the neutral rating?\n\n$TSLAB #Tesla",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tsla-fsd-v15-sawyer-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T20:30:36.038194Z"
-    },
-    {
       "id": "324a2b1d1f76",
       "text": "ANTB turned over 981% of its own value in a day while Anthropic shares fell to $84.61.\n\nI read the one-for-one first-hour options as no direction at all: calls against puts, and the shares still fell.\n\nIs that new demand, or a float too thin to count as a market?\n\n$ANTB #Anthropic",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/antb-castle-2026-11-24b.png",
@@ -3807,6 +3799,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T20:23:54.442930Z"
+    },
+    {
+      "id": "bc358190a4d8",
+      "text": "A crypto wallet for 100 million customers opens today, and almost none of them can buy much.\n\nEach ordinary buyer is capped at about $3,800 a year for Bitcoin, Ethereum or Tether, after a knowledge test, and iPhone users still wait for an update.\n\nI give the cap more weight than the customer count: a gateway that rations size is a showcase until the first week's volume says otherwise.\n\nGateway or showcase, the first week's volume settles it.\n\n$BTC $ETH $USDT #Sberbank",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sberbank-wallet-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T20:34:42.808218Z"
     }
   ]
 }
