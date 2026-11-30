@@ -3503,6 +3503,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T06:53:38.109738Z"
+    },
+    {
+      "id": "8a168dd184f4",
+      "text": "$27.68 billion of ETH futures changed hands in a day, and that reads as churn, not a recovery.\n\nOpen interest fell 0.68% in ETH terms over the same day, so the busiest tape in weeks left fewer contracts standing than it found.\n\nI read volume without new exposure as churn until open interest rebuilds: a recovery needs fresh contracts, not just faster turnover.\n\nRecovery or churn: which does the next open interest print settle?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-futures-churn-newsbtc-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T06:57:44.142049Z"
     }
   ]
 }
