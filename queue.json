@@ -3743,6 +3743,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T17:23:41.941459Z"
+    },
+    {
+      "id": "d7b62916cb8a",
+      "text": "KB Securities expects HBM to claim 32% of the big three memory makers' DRAM wafers in 2027, and that wafer math breaks the glut story.\n\nMicron shares rose around 6% in Monday morning trading, and every wafer spent on HBM is a wafer lost to PC memory.\n\nI give the wafer math more weight than BNP's glut call: buyers prepaying for 2028 and 2029 chips are not how a glut starts.\n\nShortage pricing or glut pricing, Monday's close picks the side the market believes.\n\n$MUB #Micron",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/micron-kb-hbm-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T17:37:15.029888Z"
     }
   ]
 }
