@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4d4d56d7ce02",
-      "text": "Shares went from a $125.53 Friday close to a $171.50 high today, hours after the board unanimously reinstated Jensen Huang as CEO.\n\nI read NVDAB, the most-traded tokenized stock in the last day, as the onchain market pricing the reversal over the resignation.\n\nWhich breaks first: the priced-in reinstatement, or the probe that has not been priced in?\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvidia-reinstatement-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T16:48:54.637330Z"
-    },
-    {
       "id": "cf3c308241ec",
       "text": "$4.36 billion left stablecoins last week while Bitcoin bounced off its weekend low.\n\nI read that as redemptions, not new money: perp volume edged up while spot volume fell.\n\nIf next week's supply print does not turn up, the rebound had no new fuel.\n\n$BTC #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/stablecoin-supply-lookonchain-2026-11-24.png",
@@ -3719,6 +3711,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T16:32:19.063902Z"
+    },
+    {
+      "id": "c7bc7dda6509",
+      "text": "The five-year zero is a calendar artifact: a dollar from five years ago is worth about $1.00 today, down from $1.05 a week ago.\n\nI read it as the window talking, not the asset dying: the start date sat in the peak week, and that week rolls out daily.\n\nThe other explanation says the narratives faded and only the Fed is left, and a close above last week's print ends the zero before December tests it.\n\nFaded narratives or peak-window arithmetic, which does the next close settle?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-five-year-zero-dcforecasts-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T16:55:44.465827Z"
     }
   ]
 }
