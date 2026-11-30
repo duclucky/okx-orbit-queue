@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f058e0503d85",
-      "text": "$4.4 million is not a comeback after $197.4 million left in six weeks.\n\nI read it as one Monday doing the work, the rest of the week giving most of it back.\n\nShow me a second straight positive week on Farside's table before anyone calls this a return.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-etf-cryptonews-crop-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T12:45:52.691256Z"
-    },
-    {
       "id": "c5b9a0660087",
       "text": "56 of 62 companies said no to OKXICE, and the venue opens today with the six that stayed.\n\nI read it as crypto tokenizing itself: Coinbase, Robinhood, Circle, Strategy, BitGo and Securitize stayed, while Apple, Nvidia and Tesla opted out.\n\nInstitutional tokenization, or just crypto tokenizing itself on schedule?\n\n#TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/okxice-coinmarketcap-2026-11-23.png",
@@ -3647,6 +3639,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T12:42:06.420737Z"
+    },
+    {
+      "id": "e15407be6677",
+      "text": "A 4.95 bottom signal is not a bottom. It counts blocks, not the capital stacked above today's price.\n\nThat capital wall starts at $63,448, the lower edge of the cost band.\n\nI read the signal as stress, not repair: it proves sellers are exhausted, not that buyers absorbed the wall.\n\nBottom signal or supply wall: does $63,448 hold or fold?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-bottom-signal-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T12:47:45.100264Z"
     }
   ]
 }
