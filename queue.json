@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5fd7020b0caa",
-      "text": "$127 million of XRP left Binance in a week, ending sixteen months of whales sending it in.\n\nI call it a trend break, not proof of accumulation: Darkfost flagged that some of it may be Binance shuffling coins between its own wallets after the hack.\n\nNext CryptoQuant print still negative and XRP holding $1, or this was housekeeping?\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-whale-netflow-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T19:47:25.864785Z"
-    },
-    {
       "id": "95c76f7ca604",
       "text": "Shares ran about 12% today, the same day JPMorgan called FSD v15 another illustration of Tesla's head start in consumer autonomy.\n\nI read the praise against the rating it kept: neutral, while FSD still needs a supervising driver and the wider rollout waits until December.\n\nDoes December settle the head start, or the neutral rating?\n\n$TSLAB #Tesla",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tsla-fsd-v15-sawyer-2026-11-24.png",
@@ -3791,6 +3783,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T19:38:23.061453Z"
+    },
+    {
+      "id": "1441def9a432",
+      "text": "$334.1 million of leverage died in 24 hours, split evenly between longs and shorts, and that even split is the tell.\n\nA one-sided cascade leaves one side standing. This one took both, which is what a range does to leverage stacked on both sides of it.\n\nI read the wipe as leverage still intact after last week's OI rebuild, not broken by it: the full day before took just $49.5 million.\n\nLeverage survived its test or leverage was the fuel, which does the next daily print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-liquidations-even-split-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T19:55:13.527344Z"
     }
   ]
 }
