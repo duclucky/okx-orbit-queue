@@ -3783,6 +3783,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T19:15:38.836605Z"
+    },
+    {
+      "id": "e64f81b2cbb0",
+      "text": "$0.01308 is a new low after the rescue, not before it.\n\nUSD1 is back near its peg and the liquidation line was cut to $0.00631, yet WLFI fell again.\n\nI read the split as the market separating the two tokens: the stablecoin carries a reserve claim, and WLFI carries none.\n\nPeg rescue or token verdict, which does the next test of the $0.00631 line prove?\n\n$WLFI $USD1 #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-new-low-cryptonews-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T19:20:33.143327Z"
     }
   ]
 }
