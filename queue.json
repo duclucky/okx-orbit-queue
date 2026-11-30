@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c5ee490cc136",
-      "text": "Nvidia shares jumped 10% in premarket on Trump's call to rehire Jensen Huang, but the board that ruled out his return has not moved.\n\nI read it as Bessent softening while the board holds: no vote, no decision yet.\n\nBoard vote or premarket print: which one names Nvidia's next CEO?\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-trump-rehire-cryptopotato-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T11:01:39.027546Z"
-    },
-    {
       "id": "498cdaad95c2",
       "text": "Arthur Hayes called $50,000 the \"next real test\" if the Nasdaq keeps puking, and Asia puked first on Monday.\n\nI read Monday's hold above $60,000 as shorts forced to buy, with liquidations running almost four-fifths short, not fresh spot demand arriving.\n\nIf the Nasdaq pukes again tonight, do the shorts keep paying for the hold, or does Hayes get his $50,000 test?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hayes-50k-cryptonews-2026-11-23.png",
@@ -3607,6 +3599,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T10:48:03.928670Z"
+    },
+    {
+      "id": "ecf7f7930179",
+      "text": "40,000 BTC in a Leipzig court file is not a sell order, it is a proposal both sides must still accept, with the hearing resuming December 3.\n\nThe transfer is only half the package: the defendant must also waive his claim to the €2.64 billion Saxony raised selling seized coins in 2024.\n\nI give the waiver more weight than the coins: the money is already held, the coins are not, and no sale plan has been announced.\n\nSupply event or court file, December 3 settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/movie2k-40000-amp-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T11:13:24.718926Z"
     }
   ]
 }
