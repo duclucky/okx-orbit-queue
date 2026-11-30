@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6aaf2045fc99",
-      "text": "Nvidia lost more than 20% in a week, yet the SEC inquiry behind Friday's fall is still in its early stages, the New York Times reported Saturday.\n\nI read that as a verdict priced before the question was named.\n\nWho wins Monday: Trump's second chance for Huang, or the board that ruled out his return?\n\n$NVDAB #NVIDIA #SEC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-sec-early-stage-nie-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T05:00:03.768402Z"
-    },
-    {
       "id": "d4ae985eb656",
       "text": "$3.47 billion left US spot Bitcoin ETFs through November 19, and about 85% of it came out of one fund, IBIT.\n\nI read that as concentration, not consensus.\n\nBroad exit or one fund's unwind: which does the next complete Farside session show?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibit-record-outflow-cointelegraph-2026-11-23.png",
@@ -3471,6 +3463,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T04:55:19.048521Z"
+    },
+    {
+      "id": "08e084934518",
+      "text": "Bitcoin borrowing a stock rally to retake $60,400 is not strength, it is a rental.\n\nAfter dipping to about $58,300 on Sunday, Asia's AI bounce did the heavy lifting.\n\nI weight that rebound higher than any BTC bid: ETF money was still walking out at a record pace.\n\nReal reclaim or rented strength: does Bitcoin hold the line if stocks fade tonight?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-reclaim-60k-coingecko-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T05:18:59.183492Z"
     }
   ]
 }
