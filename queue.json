@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cf3c308241ec",
-      "text": "$4.36 billion left stablecoins last week while Bitcoin bounced off its weekend low.\n\nI read that as redemptions, not new money: perp volume edged up while spot volume fell.\n\nIf next week's supply print does not turn up, the rebound had no new fuel.\n\n$BTC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/stablecoin-supply-lookonchain-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T18:09:52.950253Z"
-    },
-    {
       "id": "978f957376e5",
       "text": "A $31.8 million ask wall at $62,200 looks like a ceiling built before the bounce, not demand arriving after it.\n\nI read the coins still landing on Coinbase the same way: supply stacking where the price has to go, not bids arriving to defend it.\n\nIf the close clears $62,200 and eats the wall, the ceiling read dies; if it fails, the bounce was just a pause under pre-loaded supply.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinglass-ask-wall-2026-11-24.png",
@@ -3767,6 +3759,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T18:08:55.781180Z"
+    },
+    {
+      "id": "4b7e916e6936",
+      "text": "1,195 Bitcoin bought mostly with cash is a bridge over the index exit, not the stock-sale engine working.\n\n$48.7 million of the buy came from USD Cash, while share sales covered less than a third, in MSCI-exit week.\n\nI think the next filing settles it: if cash funds the next buy again, the ATM pipe is already the smaller one.\n\nCash bridge or stock-sale engine, does the next buy still need the cash pile?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-cash-bridge-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T18:20:00.437655Z"
     }
   ]
 }
