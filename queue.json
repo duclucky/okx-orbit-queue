@@ -3735,6 +3735,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T17:11:21.563089Z"
+    },
+    {
+      "id": "b57b5a6538b5",
+      "text": "$265.8 million was lost to exploits and phishing in November, and about $133 million of it was one French bank, not a crypto protocol.\n\nIts losses moved as fraudulent transfers through exchanges as stablecoins, and wallet compromises overtook code exploits as the top way in.\n\nI read this as a transfer-controls failure, not a code failure: audits do not stop a fraudulent transfer.\n\nBank fraud wearing crypto's losses, or crypto's security failure, the Arkéa recovery print decides?\n\n#CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/certik-november-losses-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T17:23:41.941459Z"
     }
   ]
 }
