@@ -3775,6 +3775,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T18:40:10.879456Z"
+    },
+    {
+      "id": "bdc8c756bc53",
+      "text": "48,700 BTC of open interest returned in five days while spot ETFs kept bleeding.\n\nI think leverage held the price up after spot walked away. A break below last week's low should hit this new OI first.\n\nThe catch: CME open interest fell to 85,800 BTC, lowest in three years, so the institutional venue did not join the rebuild.\n\nLeverage rebuild or institutional exit, which side does the next low prove right?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-oi-rebuild-bitfinex-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T18:56:40.352971Z"
     }
   ]
 }
