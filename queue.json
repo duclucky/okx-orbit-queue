@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8016b5989d8e",
-      "text": "85,500 ETH landed on Binance while shorts paid longs to stay short.\n\nI read that as coins arriving into a squeeze that had already cost shorts $110 million in liquidations: the supply, not the demand, is what showed up.\n\nIf those coins were absorbed, the next print clears the day's high; if they were not, the squeeze was just a cover for inventory already sitting on the exchange.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-alert-eth-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T22:52:42.483487Z"
-    },
-    {
       "id": "2494389bfe50",
       "text": "$11.19 billion in whale sells beat $9.51 billion in buys over 7 days, while Bitcoin bounced off its weekend low.\n\nI give the tape more weight than the bounce: executed trades, not transfers.\n\nShow me the next 7-day print buy-led, or stop calling this bounce accumulation.\n\n$BTC #Whales",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinlobster-whales-weekly-2026-11-24.png",
@@ -3847,6 +3839,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T22:32:51.734037Z"
+    },
+    {
+      "id": "ebb3c70d0ed5",
+      "text": "WatcherGuru: \"JUST IN: Robinhood $HOOD to launch stock and ETF trading on weekends starting Jan 2027.\"\n\nBruce Markets' weekend system is not due until December 9, Robinhood will test it with employees first, and January is a target, not a launch.\n\nI read the weekend as rationed, not open: only some stocks and ETFs, limit orders only, and the list decides who actually trades.\n\nFull weekend or curated weekend, which side are you on before the January list lands?\n\n#Robinhood #WeekendTrading",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/robinhood-weekend-marketflux-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T22:59:08.235442Z"
     }
   ]
 }
