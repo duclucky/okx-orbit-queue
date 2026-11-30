@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d4ae985eb656",
-      "text": "$3.47 billion left US spot Bitcoin ETFs through November 19, and about 85% of it came out of one fund, IBIT.\n\nI read that as concentration, not consensus.\n\nBroad exit or one fund's unwind: which does the next complete Farside session show?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibit-record-outflow-cointelegraph-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T06:00:52.086991Z"
-    },
-    {
       "id": "199761e4b6d1",
       "text": "$669 million left US spot Bitcoin ETFs on Friday, and about 81% of it came out of one fund, IBIT.\n\nI read that as concentration, not consensus.\n\nBroad exit or one fund's unwind: which does Friday actually prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-friday-sosovalue-2026-11-23.png",
@@ -3495,6 +3487,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T05:55:34.336052Z"
+    },
+    {
+      "id": "4a07ed7af3a5",
+      "text": "Cathie Wood's model prices Nvidia compounding at 25% a year, yet ARK sold $106.9 million of Nvidia shares days before Huang's return.\n\nARK bought Nvidia on SpaceX's exclusive chip commitment, then sold it to buy SpaceX on the fear Jensen would leave for Musk.\n\nI give the trade more weight than the forecast: a model that compounds after a share collapse should not sell on one man's next job.\n\nForecast or exit: does ARK's next filing show belief, or just the trade?\n\n$NVDAB $SPCXB #NVIDIA #SpaceX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ark-nvidia-tikr-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T06:15:23.686551Z"
     }
   ]
 }
