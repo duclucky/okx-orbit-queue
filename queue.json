@@ -3727,6 +3727,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T17:00:44.892957Z"
+    },
+    {
+      "id": "843d79032dfa",
+      "text": "BitMine is 21,800 ETH short of 5% of Ethereum, and the bar moved while it bought.\n\nThe supply grew this week, so the 5% mark rose too, and the staked count did not move at all: the new coins were bought, not put to work.\n\nI give the flat staked count more weight than the weekly buy, because a treasury chasing a moving target needs the yield story to be true, not just the buying story.\n\nAlchemy or treadmill, next Monday's print settles it.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitmine-5pct-moving-bar-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T17:11:21.563089Z"
     }
   ]
 }
