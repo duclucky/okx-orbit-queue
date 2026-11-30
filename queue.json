@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a0a38a3ebb5b",
-      "text": "C$24,250 was not Bitcoin crashing but one Canadian order book trading alone, while Kraken's dollar book traded the same coin at $57,650 in the same interval.\n\nI read it as local liquidity, not a global price: Kraken says the trades stand and found no breach.\n\nCrash or empty book: which one explains a coin trading at two prices on one exchange?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kraken-cad-flash-crash-cointelegraph-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T07:42:15.677414Z"
-    },
-    {
       "id": "713d8c719046",
       "text": "7,186 ETH left Binance on the dip, 5,685 ETH came back after the bounce, and that is a round trip, not accumulation.\n\nI read the return as staging, not holding.\n\nShow me a fresh withdrawal bigger than the return leg, or admit the dip buy was staging?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/chun-eth-round-trip-2026-11-23.png",
@@ -3527,6 +3519,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T07:27:50.474817Z"
+    },
+    {
+      "id": "022dd3fc3e65",
+      "text": "In late October, Bitcoin was 7.3% down on the year, at the bottom of Bilello's table next to gold.\n\nBy late November the pair is still last, with Bitcoin down about 32% on the year.\n\nI read a last-place finish for both hedges as the label failing, not the year: a store of value with nothing beneath it stored nothing.\n\nDead hedge or cheap hedge, December 31 settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-gold-worst-assets-coinotag-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T07:45:15.058218Z"
     }
   ]
 }
