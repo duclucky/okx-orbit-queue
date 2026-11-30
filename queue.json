@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c5b9a0660087",
-      "text": "56 of 62 companies said no to OKXICE, and the venue opens today with the six that stayed.\n\nI read it as crypto tokenizing itself: Coinbase, Robinhood, Circle, Strategy, BitGo and Securitize stayed, while Apple, Nvidia and Tesla opted out.\n\nInstitutional tokenization, or just crypto tokenizing itself on schedule?\n\n#TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/okxice-coinmarketcap-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T13:42:48.227161Z"
-    },
-    {
       "id": "efb0b32e9fb1",
       "text": "American Bitcoin borrowing up to $150 million against bitcoin it will not sell is leverage, not non-dilutive capital.\n\nI read the 143% starting collateral as the tell: pledged bitcoin can be liquidated, topped up, or repaid on short notice if it falls.\n\nShow me the drawn amount and the exact coins pledged, or stop calling borrowed cash a treasury strategy.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/american-bitcoin-falconx-tall-2026-11-23.png",
@@ -3671,6 +3663,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T13:35:27.445873Z"
+    },
+    {
+      "id": "3291b708cb82",
+      "text": "AguilaTrades flipped again: a 498 BTC long now sits where this morning's short stood.\n\nIts liquidation sits at $55,625, and I read that wider clock as the point: he stopped defending a ceiling and started buying room underneath it.\n\nI give the smaller size more weight than the flip: if he re-shorts within a day, the flip was noise; if the long holds the dip, it was cover.\n\nCover or conviction: does the next session reward the flip or rewind it?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-long-flip-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T13:47:03.051862Z"
     }
   ]
 }
