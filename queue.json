@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "76abc0bba4c0",
-      "text": "$1.75 billion in ETH leaving BlackRock wallets since October 1 is an exit, not a bad day.\n\nI read it as a steady bleed, not a single sell order: a net outflow counted over seven weeks is holders redeeming, not one fund dumping in a day.\n\nShow me a week of net inflows into those same wallets, or this is still an exit, not a pause.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/blackrock-eth-lookonchain-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T15:17:16.883563Z"
-    },
-    {
       "id": "30028aee242b",
       "text": "$61.42 million left Grayscale's ZEC fund in November, and the coin still tested its $876 line the same day.\n\nI give the outflow tape more weight than one afternoon's push: three straight weeks of redemptions is a holder base leaving, not demand arriving late.\n\nStill calling this ETF demand returning?\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-etf-outflows-cointurk-2026-11-23.png",
@@ -3703,6 +3695,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T15:07:22.362229Z"
+    },
+    {
+      "id": "0807d43698b3",
+      "text": "The drawdown sorted itself by coin age: Coinbase took 3,200 BTC a day in coins held six months or more, Binance took 130.\n\nOld supply went where a sale settles in dollars in one step, while Binance kept the fast money and the leverage. I read that as sorting, not flight: the same coins split by age, not by venue strength.\n\nA deposit is not a sale, and custody explains part of the Coinbase pile. Sorting or distribution, the next old-coin print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/old-coins-coinbase-coindoo-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T15:20:43.241146Z"
     }
   ]
 }
