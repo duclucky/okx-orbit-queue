@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "30028aee242b",
-      "text": "$61.42 million left Grayscale's ZEC fund in November, and the coin still tested its $876 line the same day.\n\nI give the outflow tape more weight than one afternoon's push: three straight weeks of redemptions is a holder base leaving, not demand arriving late.\n\nStill calling this ETF demand returning?\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-etf-outflows-cointurk-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T15:43:58.452760Z"
-    },
-    {
       "id": "684722550038",
       "text": "457 BTC and 7,819 ETH look small next to a week of ETF redemptions, not like the buying that sets a floor.\n\nI give the ETF tape more weight than the treasury filings: Strategy sold its own shares in the same week, and both adds are fractions of piles already held.\n\nShow me a treasury week that outsizes an ETF outflow week, and I will call it the floor.\n\n$BTC $ETH #Bitcoin #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-457btc-bitcoinmagazine-2026-11-23.png",
@@ -3711,6 +3703,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T15:42:53.474344Z"
+    },
+    {
+      "id": "13cd3c63f1d8",
+      "text": "Strategy sold stock all November and sent 74% of the proceeds to buy back its own preferred shares, not to buy bitcoin.\n\nHoldings still rose, yet bitcoin per share fell 1.1%: the share count grew faster than the stack, so each share now claims less coin than it did a month ago.\n\nI read that as dilution wearing an accumulation headline, and the next weekly filing is the receipt either way.\n\nAccumulation or dilution, the next 8-K settles it.\n\n$MSTRB #Strategy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-strc-month-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T15:50:25.532468Z"
     }
   ]
 }
