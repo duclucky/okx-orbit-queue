@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9d480c2707b6",
-      "text": "Twenty One paid $58,054 for its Bitcoin on Friday, cash, filed and done.\n\nStrategy's last filed buy paid $68,887, and Saylor's weekend contribution was a chart with dots.\n\nI read that as the smaller treasury buying the dip while the biggest one tweets about it.\n\nMonday's 8-K settles it: a new buy, or another week of dots?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/twentyone-tradingview-2026-11-23.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-23T00:51:40.519864Z"
-    },
-    {
       "id": "8d1b544fb2d4",
       "text": "$2 billion of USDS was swapped for USDC on November 19, and the peg held all day.\n\nI give the held peg no weight as a verdict: a fixed one-to-one swap is built to hold, while USDS supply fell nearly 40% in the same day.\n\nResilience proved, or holders pricing the dispute while the plumbing worked?\n\n$USDS #Sky",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sky-usds-2b-2026-11-23.png",
@@ -3367,6 +3359,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T00:40:52.471764Z"
+    },
+    {
+      "id": "b40c620a43fa",
+      "text": "Saylor posted his dots chart for 851,305 BTC on Sunday, and Cole copying him with a 43,404 BTC chart the same day is the real signal.\n\nNeither man confirmed a purchase, and both posted while underwater, so I read the pair as theatre until a filing proves otherwise.\n\nTwo filings or two teases, Monday's disclosures settle it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strive-saylor-teases-2026-11-30.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-11-30T00:59:22.704481Z"
     }
   ]
 }
