@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cbeffa907228",
-      "text": "A 16% fall after a beat and a raised outlook is the market pricing the margin, not the demand.\n\nI think more AI servers at a 14% margin guide means costs rising faster than pricing, and the assembler pays for the boom instead of winning it.\n\nShow me a quarter where AI volume rises and the margin guide rises with it, and I will call demand the whole story.\n\n#HPE",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hpe-margin-crash-2026-11-25-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T20:05:15.906276Z"
-    },
-    {
       "id": "228db70ee9dd",
       "text": "$844 million in liquidations bought nothing: Bitcoin handed back all of Monday's Nvidia rally and fell back below $60,000.\n\nI think this was not a flush, because the liquidations split evenly between longs and shorts while open interest barely moved.\n\nShow me open interest falling hard on the next liquidation print and I will call it a flush instead.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-liquidations-844m-2026-11-25-crop.png",
@@ -4319,6 +4311,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T19:52:46.145261Z"
+    },
+    {
+      "id": "21206fefa76d",
+      "text": "Calling a 0.0281 ETH/BTC ratio an Ethereum rebound names the wrong asset's move.\n\nBitcoin rose with it, so the ratio barely moved, on thin spot turnover with leverage removed.\n\nI read ETH as Bitcoin's shadow, not a network repricing: the deepest DeFi liquidity still could not lift the pair.\n\nA ratio close rising while Bitcoin stalls proves the shadow read wrong.\n\nIf ETH clears 0.03, the shadow lifts; if it stalls below it, December belongs to Bitcoin alone.\n\n$ETH $BTC #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ethbtc-ratio-2026-12-02-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T20:06:03.209548Z"
     }
   ]
 }
