@@ -4039,6 +4039,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T06:19:24.360392Z"
+    },
+    {
+      "id": "9cd5d6563421",
+      "text": "December 1 was opening day for Hong Kong tokens.\n\nTENCENTB, MINIMAXB and ZHIPUB became margin collateral at 05:00 UTC, and the largest spot volume among them ran to $466,000.\n\nA token barely traded on spot is now collateral: plumbing, not demand.\n\nI read this as collateral before a market, and I will drop it if spot depth or borrowing proves otherwise.\n\nPlumbing or market: the next spot print names their side.\n\n$TENCENTB $MINIMAXB $ZHIPUB #HongKong",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hk-bstocks-collateral-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T06:35:51.321015Z"
     }
   ]
 }
