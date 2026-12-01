@@ -4119,6 +4119,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T09:47:05.751000Z"
+    },
+    {
+      "id": "3f9dd3e38102",
+      "text": "The Dolomite pool was down to almost nothing to withdraw when World Liberty started selling.\n\nI read $10.66 million of ETH and SOL sold today as a loan repayment, not a treasury exit.\n\nI give the cleared read no weight because the loan was in USD1, its own stablecoin, and a WLFI-backed loan still stands at the next address.\n\nCleared loan or moved loan: does the next address repay, or pledge more WLFI?\n\n$ETH $SOL #Dolomite",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-sales-globaleye-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T10:05:57.970108Z"
     }
   ]
 }
