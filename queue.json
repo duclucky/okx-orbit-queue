@@ -4127,6 +4127,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T10:05:57.970108Z"
+    },
+    {
+      "id": "e1a3c31b1f31",
+      "text": "The exit queue is a rate limit, not a sell button: 194,464 ETH stood in it this morning.\n\nAt November 30's close it held 17,967 ETH, a wait of under a day.\n\nThe entry queue still waited days, so the limit, not demand, sets the pace on both sides.\n\nI read the overnight fill as stakers choosing the queue over the market; I want the next close before calling it a wave.\n\nIf tomorrow's close keeps the exit line growing, rotation turned to exit; if it drains, one holder moved house.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-exit-queue-poster-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T10:22:22.406294Z"
     }
   ]
 }
