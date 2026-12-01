@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "243e2ef0c58d",
-      "text": "Bitcoin counts toward a 12-month operating reserve now, but only after a 20% haircut in a staff letter, and that discount is the story.\n\nI read it as probation: the same letter still bars it from the cash-like liquidity portion.\n\nRecognition or probation: which will the first exchange filing prove?\n\n$BTC $ETH #CFTC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cftc-x-post-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T05:49:40.016190Z"
-    },
-    {
       "id": "de3d29edae8e",
       "text": "A 31% bounce bought back a CEO, not a verdict on the probe facing December hearings.\n\nI read the new short as a fade of relief: the seat changed, the overhang did not.\n\nTouch $187.58 and the short dies, and the bounce was a repricing. Until then, the fade is the side to beat.\n\n$NVDAB #NVIDIA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-short-lookonchain-2026-11-24.png",
@@ -4031,6 +4023,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T05:47:41.960124Z"
+    },
+    {
+      "id": "811ca9310b7f",
+      "text": "Bitcoin back above $60,000 this morning is a reclaim, not a recovery.\n\nSunday's weekly close, the first below the level since June, followed a 23% November.\n\nShort liquidations did part of it: a range low defended, or a relief bounce.\n\nI read it as a defended level until the close holds; the last verified fund print was still selling.\n\nIf the close slips back under, the reclaim read fails.\n\nDefended level or relief bounce: does the December 1 close confirm it, or undo it?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-chart-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T06:03:38.724279Z"
     }
   ]
 }
