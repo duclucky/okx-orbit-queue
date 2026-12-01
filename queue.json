@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b1bc0871a3a1",
-      "text": "Nvidia shares traded as low as $150.50 on Tuesday, under Monday's low, a day after closing at $165.05.\n\nI think Monday priced Jensen Huang's return and Tuesday is pricing the probe behind his exit, with December hearings still ahead.\n\nA close above $165.05 makes Monday a re-rating, and a close below $150.50 makes it relief.\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-tuesday-low-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T18:34:34.692095Z"
-    },
-    {
       "id": "6bbc879fb57e",
       "text": "47.3% of Bitcoin supply in profit means most holders are underwater now, down from 54.2% a week earlier.\n\nI think bounces from here meet sellers trying to get back to cost, not fresh demand, while realized losses already outweigh profits.\n\nShow me supply in profit rising for a week while ETF holders stay underwater, and I will call it accumulation instead of an exit queue.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-supply-profit-2026-11-25.png",
@@ -4295,6 +4287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T18:21:04.694681Z"
+    },
+    {
+      "id": "ff718b4e8205",
+      "text": "September paid Solana apps $180 million, November paid $85.59 million, and the crown did not move.\n\nThe ranking still puts Solana first.\n\nI read the fall as trading cooling, not apps dying, because launchpads and terminals earn when speculation runs.\n\nLeader or thermometer, December's revenue print settles it, and a rebound without a frenzy is the only proof that counts.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-revenue-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T18:38:58.269382Z"
     }
   ]
 }
