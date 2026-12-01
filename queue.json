@@ -4351,6 +4351,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T21:46:43.029824Z"
+    },
+    {
+      "id": "e199801b53a5",
+      "text": "December 9 for the vault, December 11 for lending: that countdown is now gone.\n\nOn December 1, validators pulled the votes after formal verification found issues in the code.\n\nI read that as a countdown on unproven code: the code predates formal verification as a standard step.\n\nOver 80% support for two straight weeks is the bar, so losing the majority resets the clock, with no new date.\n\nCaught in time or rushed code, which does the detailed report prove?\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-lending-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T22:03:53.352949Z"
     }
   ]
 }
