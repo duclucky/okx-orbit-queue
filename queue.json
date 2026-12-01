@@ -4031,6 +4031,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T06:03:38.724279Z"
+    },
+    {
+      "id": "01726e7fd987",
+      "text": "A reversal inside three minutes is not a thesis, it is impatience priced at a $12.45 million liquidation.\n\nThe same wallet banked a profit on a SOXL long on Hyperliquid, then shorted the same name and was left holding no SOXL.\n\nI read this as a clock failure, not a chip call: the rebound that paid the long was still running when the short went on.\n\nCall it impatience if the wallet stays flat, and a wrong chip read if it shorts SOXL again.\n\n$SOXL #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/soxl-whale-crop-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T06:19:24.360392Z"
     }
   ]
 }
