@@ -4135,6 +4135,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T10:22:22.406294Z"
+    },
+    {
+      "id": "a944cc1ae658",
+      "text": "288.5 BTC of the Liquid hack balance entered CoinJoin mixes: hiding, not a bounty kept.\n\n3,562 BTC left Liquid for Bitfinex today, in the open, for anyone to watch.\n\nCoinJoin pools many users' coins, so the mixed half gets harder to trace each round.\n\nI read the earlier test as the tell: about half the remainder followed it in.\n\nIf the traceable remainder is returned, I drop the laundering read.\n\nBounty kept or balance laundered: the next tracker print names the mixer's half.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/liquid-defiant-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T10:35:37.894514Z"
     }
   ]
 }
