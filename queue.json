@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4b06d07b3f57",
-      "text": "Cutting Micron's target from $1,700 to $775 in one note is not trimming a forecast, it is withdrawing the shortage thesis.\n\nI think BNP just called the shortage trade's bluff: hyperscaler capacity and less HBM in Nvidia's Vera Rubin Ultra, against Micron's own tight-through-2028 claim.\n\nTight supply through 2028, or oversupply by 2028: which side are you pricing?\n\n$MUB #Micron",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/micron-downgrade-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T16:41:24.207863Z"
-    },
-    {
       "id": "faa9769fbfa8",
       "text": "The $83 line was never a floor for Anthropic, it was the price sellers were waiting to get back to.\n\nIt opened at $111.50, held $83 on Friday and Monday, and broke it on Tuesday, and I read the third test as the queue clearing, not a one-day panic.\n\nShow me a close back above $83 and I will call it a floor.\n\n#Anthropic",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/anthropic-below-ipo-2026-11-25.png",
@@ -4271,6 +4263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T16:37:10.144461Z"
+    },
+    {
+      "id": "f5de51bc93e7",
+      "text": "$287 million is not RLUSD winning, it is USD1 holders leaving.\n\nBoth fell since November 23; USD1 fell faster.\n\nRipple calls it utility, pointing to payments use.\n\nI read it as flight: Treasury-backed USD1 still lost holders during the WLFI collateral fight.\n\nThe biggest redemptions came the day USD1 slipped below peg and Dolomite ran dry.\n\nDecember 11 is the test: RLUSD supply rising after the lending launch means demand, USD1 falling again means contagion.\n\n$RLUSD $USD1 #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/rlusd-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T16:53:43.536648Z"
     }
   ]
 }
