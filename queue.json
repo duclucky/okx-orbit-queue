@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "352f292c0bf8",
-      "text": "The 18.8% yield BitMart sold two weeks before its wind-down was not a product, it was cover for a $319.5 million hole valued at 2021 prices.\n\nI think a platform with almost nothing liquid against that hole sold yield to stay open, and the revised plan, not the pitch, decides what creditors get.\n\nShow me a creditor paid at today's prices and I will call the hole an old story.\n\n#BitMart #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitmart-shortfall-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T23:36:42.463400Z"
-    },
-    {
       "id": "81648f832557",
       "text": "11.6 million Bitcoin underwater is a record that proves nothing about capitulation.\n\nIt was set at last weekend's low, with only 8.5 million left in profit, below the FTX-collapse level.\n\nI read it as arithmetic, not behavior: the count tracks last-moved prices, and one mid-sized band bought while smaller holders sold since September.\n\nShow me supply in profit back above its FTX-collapse low and I will call the selling exhausted.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-underwater-2026-11-25.png",
@@ -4391,6 +4383,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T23:20:18.856169Z"
+    },
+    {
+      "id": "3b3ba4bc0394",
+      "text": "Tesla's $424.46 close is not a merger price, it is a premium SpaceX never offered.\n\nSpaceX fell the same day, while Tesla kept paying for a deal with no ratio and no filing.\n\nI read it as Tesla pricing the 20% premium advisers say a deal needs, with nothing signed behind it.\n\nIf Thursday's meeting names a ratio, the premium wins; if it stays silent, Gerber's wash wins.\n\n$TSLAB $SPCXB #Tesla",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tesla-spacex-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T23:41:07.554220Z"
     }
   ]
 }
