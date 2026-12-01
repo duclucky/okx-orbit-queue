@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4953489ce35a",
-      "text": "276.7 BTC from a miner to Galaxy Digital is not the same trade as 172.25 BTC into a treasury from Anchorage.\n\nI give the miner's send more weight: a transfer to Galaxy puts coins where selling happens.\n\nWhich repeats first: another MARA send to Galaxy, or another Twenty One receipt from Anchorage?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mara-twentyone-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T04:48:54.873567Z"
-    },
-    {
       "id": "243e2ef0c58d",
       "text": "Bitcoin counts toward a 12-month operating reserve now, but only after a 20% haircut in a staff letter, and that discount is the story.\n\nI read it as probation: the same letter still bars it from the cash-like liquidity portion.\n\nRecognition or probation: which will the first exchange filing prove?\n\n$BTC $ETH #CFTC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cftc-x-post-2026-11-24.png",
@@ -4007,6 +3999,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T04:47:37.142598Z"
+    },
+    {
+      "id": "b4ab07ebf343",
+      "text": "A $29 billion loan ask from Alphabet-backed Crux is borrowed demand, not a chip order.\n\nCrux wants banks to raise its Google TPU loan, secured by the chips themselves, with no funded capacity online.\n\nShares closed at $295.16 as the report landed, with Morgan Stanley and Gemini talk crowding the same print.\n\nI read this as a loan request priced as a sale, and I will drop it if the banks sign on published terms.\n\nChip demand or circular debt: do the banks sign, or walk away?\n\n$GOOGLB #Alphabet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crux-googl-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T05:09:07.422219Z"
     }
   ]
 }
