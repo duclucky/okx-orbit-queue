@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1b977e3575b5",
-      "text": "The bounce toward $64,600 ran straight into long-term holders selling at about a 33% average loss.\n\nI give that print no bottom weight: it covers spent coins only, and June's cluster lasted about a week, not a day.\n\nShow me the daily print back above breakeven and I will call the exit supply exhausted.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/lth-sopr-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T22:45:08.749000Z"
-    },
-    {
       "id": "352f292c0bf8",
       "text": "The 18.8% yield BitMart sold two weeks before its wind-down was not a product, it was cover for a $319.5 million hole valued at 2021 prices.\n\nI think a platform with almost nothing liquid against that hole sold yield to stay open, and the revised plan, not the pitch, decides what creditors get.\n\nShow me a creditor paid at today's prices and I will call the hole an old story.\n\n#BitMart #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitmart-shortfall-2026-11-25.png",
@@ -4375,6 +4367,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T22:43:29.418768Z"
+    },
+    {
+      "id": "44ccc5ca80fd",
+      "text": "941 contracts net short is hedge funds at their least short on the COT index, still not a long.\n\nThat is standard CME futures only, not micro contracts, spot, or the ETF leg the short hedges.\n\nI read it as funds leaving the basis trade, not flipping long, with the premium near its range.\n\nAsset managers cut 1,080 contracts from their long the same week, so the book shrank on both sides.\n\nIf Friday's print shrinks the short again as open interest falls, exit beats rotation.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cme-cot-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T22:50:05.932221Z"
     }
   ]
 }
