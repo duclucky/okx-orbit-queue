@@ -4255,6 +4255,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T15:48:04.845249Z"
+    },
+    {
+      "id": "10d59ce15c96",
+      "text": "More than 9% of Bitcoin open interest in long liquidations is not a bottom call, it is the receipt for crowded longs.\n\n$3.4 billion in longs were forcibly closed, the largest purge since 2023.\n\nForced closes sell into the fall: the purge cleared leverage, it bought nothing.\n\nI read the reset as cleared, not cured: open interest rose into the rebound and rebuilds the same exposure.\n\nBottom purge or fresh froth, Friday's payrolls settle which one this reset was.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-purge-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T16:05:59.074157Z"
     }
   ]
 }
