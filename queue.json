@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d78f3b623e01",
-      "text": "An advertised 1% house edge that ran up to 38.89% on HiLo is compounding, not a rounding error.\n\nI give the November 10 cutoff more weight than the promise: ProvablyFair.org says YEET compounded the 1% on every tile and every call until then.\n\nShow me one player refunded for the extra edge, or stop calling those games provably fair.\n\n#Yeet",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/yeet-clavicular-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T02:50:15.392212Z"
-    },
-    {
       "id": "394ef453d6dc",
       "text": "I read 726 BTC pulled off Binance at $63,116 as the old seller buying his own dip: a year quiet, then nine days of accumulation, is a return with a memory, not a discovery.\n\nShow me those coins back on an exchange, and I will drop the return read.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-1k1mij-2026-11-24.png",
@@ -3959,6 +3951,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T02:50:09.857288Z"
+    },
+    {
+      "id": "1a4e1bc52a32",
+      "text": "The November 30 update had Ethereum funds losing coins again.\n\nLookonchain counted 37,094 ETH leaving the funds in a day, while wallets received or withdrew 18,600 ETH from Galaxy, BitGo, Binance and Kraken in eight hours.\n\nI take the wallets that woke after months idle as the tell, because coins sitting in a private wallet cannot be sold on a venue until they return.\n\nDoes the next transfer show accumulation, or rotation back to a venue?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whales-18600-panews-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T03:10:18.803059Z"
     }
   ]
 }
