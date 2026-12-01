@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "96d8976e870c",
-      "text": "Nasdaq futures down 2.5% on a tariff report tells me Monday's 4.7% S&P rally was priced on one headline, not on breadth.\n\nI give the report the deciding weight: no rate is final and no announcement has landed, yet futures moved before either.\n\nShow me a final tariff rate that leaves Monday's close standing, and I will call Monday real.\n\n#Tariffs #Nasdaq",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kobeissi-tariff-futures-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T15:17:38.609588Z"
-    },
-    {
       "id": "aced9437efa9",
       "text": "Bitcoin's 30-day average hash rate is 8% below last year's level, the first annual decline since the 2021 China ban, and no government ordered this one.\n\nI read that as price forcing rigs off: hashprice at a record low is a margin call on the weakest miners, not a policy shock.\n\nShow me the 30-day average turning back up before the next difficulty retarget, and I will drop the shutdown read.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hashrate-glassnode-2026-11-24.png",
@@ -4247,6 +4239,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T15:12:19.591078Z"
+    },
+    {
+      "id": "3d5653ed1548",
+      "text": "Openings hit 7.74 million in October; hires held at 5.4 million. Postings grew, hiring did not.\n\nQuits and layoffs barely moved, so nobody is churning either.\n\nAn open vacancy is a listing, not a job.\n\nThe Fed gets no cooling signal, only a frozen market.\n\nI read it as tight on paper and frozen in practice; Friday's payrolls settle it.\n\nA strong payrolls print, and it is a tight market; a miss, and it is a billboard.\n\n#Economy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/jolts-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T15:22:42.659020Z"
     }
   ]
 }
