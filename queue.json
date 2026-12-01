@@ -4183,6 +4183,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T12:20:03.197536Z"
+    },
+    {
+      "id": "8432b416b9db",
+      "text": "November did not deleverage Bitcoin: dollar open interest fell 24.1%, the coin count only 0.8%.\n\nThe dollar print shrank with the price, not with closings.\n\nThe coin count barely moved from October 31 to November 28.\n\nI treat that count as leverage that survived November, repriced on December 1.\n\nIf the next CryptoQuant print drops it hard, this read is wrong.\n\nDeleveraged or repriced: the next drop settles which November was.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-oi-divergence-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T12:34:19.720826Z"
     }
   ]
 }
