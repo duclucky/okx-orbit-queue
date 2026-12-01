@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9b1d514a3c48",
-      "text": "2,555 BTC landed on Kraken overnight, and one wallet does not make a distribution.\n\nI read it as supply arriving, not a dump already done: sent to Kraken is not sold on Kraken, and I want the wallet's next move before I give the deposit a motive.\n\nShow me a second wallet doing the same this week, or this stays one deposit whose motive is still unproven.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-alert-kraken-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T07:50:23.866099Z"
-    },
-    {
       "id": "ecc004669181",
       "text": "$12.21 million now sits in one PEPE wallet after another 466.53 billion left Binance.\n\nI read six days of withdrawals as a plan being worked: each one takes coins off the book, and the next withdrawal matters more than the last.\n\nShow me a sale out of that wallet, and the conviction read dies with it.\n\n$PEPE #PEPE",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/lookonchain-pepe-0x5011-2026-11-24.png",
@@ -4079,6 +4071,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T07:47:18.323649Z"
+    },
+    {
+      "id": "29f0d6b8aace",
+      "text": "A record $0.03818 average burn says TRON got cheaper, while TRX broke below $0.30 after holding near it all November.\n\nStakers now supply the energy burning used to buy, so the network uses fewer burned tokens per transaction.\n\nI read the record low as staking replacing burning, not demand dying: falling transfers with a climbing burn print would prove me wrong.\n\nStaking shift or demand dying: does the next close reclaim the November floor, or break lower?\n\n$TRX #TRON",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tron-burn-lookonchain-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T08:03:30.451876Z"
     }
   ]
 }
