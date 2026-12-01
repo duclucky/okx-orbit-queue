@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ecc004669181",
-      "text": "$12.21 million now sits in one PEPE wallet after another 466.53 billion left Binance.\n\nI read six days of withdrawals as a plan being worked: each one takes coins off the book, and the next withdrawal matters more than the last.\n\nShow me a sale out of that wallet, and the conviction read dies with it.\n\n$PEPE #PEPE",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/lookonchain-pepe-0x5011-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T08:43:40.042501Z"
-    },
-    {
       "id": "725624fd4c4e",
       "text": "$661 million left US spot crypto ETFs on Monday, and BlackRock funds supplied most of it.\n\nI read that as one issuer's clients walking, not a broad market exit: IBIT alone shed $509.3 million while Fidelity took money in on both Bitcoin and Ether.\n\nShow me tomorrow's fund split with IBIT taking money in, or this stays a concentrated exit wearing a broad label.\n\n$BTC $ETH #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-flows-nov23-cryptooindia-2026-11-24.png",
@@ -4095,6 +4087,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T08:40:30.537205Z"
+    },
+    {
+      "id": "6d7c6128b090",
+      "text": "The band that marked the last lows already cried bottom once this year, and the price left it before returning.\n\nSupply in loss counts coins last moved above today's price, and Glassnode puts that share back at 55%, inside the 50% to 60% zone.\n\nI read the repeat entry as territory, not timing: a fast snap back proves the zone, months inside the band prove it was only the address.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-supply-loss-crop-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T08:48:45.375295Z"
     }
   ]
 }
