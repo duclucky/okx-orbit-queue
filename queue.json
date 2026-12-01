@@ -3943,6 +3943,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T02:20:57.355267Z"
+    },
+    {
+      "id": "bc432e04cc33",
+      "text": "$14.52 million of short liquidations is too small a fuse for the Zcash move on its own.\n\nI read the rest as fresh longs hiding behind forced buying, with futures volume dwarfing spot in the same 24 hours.\n\nForced buying or fresh demand, the next liquidation print settles which side paid for the move.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-squeeze-coinglass-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T02:38:08.040056Z"
     }
   ]
 }
