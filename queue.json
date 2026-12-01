@@ -4327,6 +4327,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T20:38:49.645397Z"
+    },
+    {
+      "id": "c8c34ed2534e",
+      "text": "Uphold bought 9 MiFID licences instead of applying for them, and called crypto the proof of concept.\n\nI count the permission as the purchase: one integration lets banks offer tokenized assets without rebuilding their own rails.\n\nPermission or product, the first bank live on the single integration settles it: licences alone do not move a client asset.\n\n#TokenizedSecurities",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/uphold-dlt-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T20:48:23.929711Z"
     }
   ]
 }
