@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2494389bfe50",
-      "text": "$11.19 billion in whale sells beat $9.51 billion in buys over 7 days, while Bitcoin bounced off its weekend low.\n\nI give the tape more weight than the bounce: executed trades, not transfers.\n\nShow me the next 7-day print buy-led, or stop calling this bounce accumulation.\n\n$BTC #Whales",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinlobster-whales-weekly-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T00:00:32.688457Z"
-    },
-    {
       "id": "4ff950b0f955",
       "text": "A 16% fall on split day was real trading, not split arithmetic: SanDisk shares closed at $79.24.\n\nI read Monday as a fade, not a recovery: above the reference intraday, below it at the close.\n\nShow me a close back above that reference, or admit the rebound never reclaimed the split price.\n\n$SNDKB #SanDisk",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndk-coinotag-2026-11-24.png",
@@ -3879,6 +3871,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-11-30T23:56:37.677693Z"
+    },
+    {
+      "id": "5f89dc0211e6",
+      "text": "Monday paid both sides of a merger with no price: Tesla closed at $413.73 and SpaceX at $137.92.\n\nAn all-stock deal is one company split by a ratio, and the ratio is still unnamed, so the close paid the headline, not the terms.\n\nI give Monday's close no terms weight: until the ratio is named, neither side knows what it owns.\n\nBoth paid or both fooled: does Thursday's meeting pay both sides again?\n\n$TSLAB $SPCXB #Tesla #SpaceX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tesla-spacex-merger-electrek-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T00:10:24.764093Z"
     }
   ]
 }
