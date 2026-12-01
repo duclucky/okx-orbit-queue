@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ca95fabb0d94",
-      "text": "A 16.7% fall after a beat is not the optics business failing, it is the market repricing how long 45% optics growth lasts.\n\nI think Morgan Stanley keeping its rating while cutting its target says demand is real and the multiple is not, and Tuesday priced durability, not demand.\n\nShow me January optics growing as Morgan Stanley expects, and I will call Tuesday a valuation reset instead of a peak.\n\n#Semtech",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/semtech-valuation-reset-2026-11-25-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T21:13:04.517231Z"
-    },
-    {
       "id": "56aeab84316d",
       "text": "Dell doubled its revenue to $54.9 billion, and Tuesday's tape had already priced HPE's margin warning into the whole AI hardware group.\n\nI think the print splits the two: Dell's infrastructure margins widened to 17% while HPE guided its own down, so the fear was HPE's, not the group's.\n\nShow me Wednesday closing above where Tuesday left it, and I will call the margin fear HPE's alone.\n\n$DELLB #Dell",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dell-q3-2026-11-25.png",
@@ -4335,6 +4327,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T20:48:23.929711Z"
+    },
+    {
+      "id": "9d53e440fd5f",
+      "text": "Hashi went live on November 19, and Sui says Bitcoin answered within a week.\n\nMore than 1,000 BTC arrived, minted 1:1 as hBTC, with over 90% supplied to Sui lending markets.\n\nSupplied is not borrowed: the placed share says nothing about what was drawn, or redemption.\n\nI give the first redemption more weight than deposits: arrival is proved, the exit is not.\n\nIf the first redemptions clear, call it working Bitcoin; if exits queue, call it supplied, not lent.\n\n$SUI #Sui #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hashi-sui-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T21:17:13.425539Z"
     }
   ]
 }
