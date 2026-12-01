@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4ff950b0f955",
-      "text": "A 16% fall on split day was real trading, not split arithmetic: SanDisk shares closed at $79.24.\n\nI read Monday as a fade, not a recovery: above the reference intraday, below it at the close.\n\nShow me a close back above that reference, or admit the rebound never reclaimed the split price.\n\n$SNDKB #SanDisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndk-coinotag-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T01:04:19.581953Z"
-    },
-    {
       "id": "d78f3b623e01",
       "text": "An advertised 1% house edge that ran up to 38.89% on HiLo is compounding, not a rounding error.\n\nI give the November 10 cutoff more weight than the promise: ProvablyFair.org says YEET compounded the 1% on every tile and every call until then.\n\nShow me one player refunded for the extra edge, or stop calling those games provably fair.\n\n#Yeet",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/yeet-clavicular-2026-11-24.png",
@@ -3903,6 +3895,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T00:57:03.603426Z"
+    },
+    {
+      "id": "8d88ef373225",
+      "text": "More than 100,000 GPUs already sat under Fleet Intelligence, so Monday's mandate is not new coverage.\n\nNvidia shares closed at $152.55 after requiring non-US neoclouds to run the location check for export audits.\n\nI read a mandate timed a day before Huang's closed-door interview as a concession written for Congress, not proof diversion stopped.\n\nCompliance or concession, Thursday's public hearing settles it.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvidia-fleet-intelligence-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T01:18:08.833184Z"
     }
   ]
 }
