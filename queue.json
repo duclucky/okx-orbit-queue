@@ -3935,6 +3935,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T02:19:37.193350Z"
+    },
+    {
+      "id": "e903a1efba8d",
+      "text": "At $40.74, the token tracking a 3x chip ETF sat 0.15% below its reference price, with the leverage reset doing the compounding underneath.\n\nI take that gap as traders pricing the wrapper, not the chips: no premium for triple leverage, no discount for the reset.\n\nThe same wrapper tracked the fund through the month's fall.\n\nIt followed the fund down instead of cushioning it.\n\nIf the next premium print widens, it was reset arithmetic; if it holds at par, it was pricing.\n\n$SOXLB #Semiconductors",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/soxlb-premium-table-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T02:20:57.355267Z"
     }
   ]
 }
