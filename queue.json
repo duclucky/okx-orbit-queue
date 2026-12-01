@@ -4071,6 +4071,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T07:38:57.264906Z"
+    },
+    {
+      "id": "acf4ef7e0dd0",
+      "text": "The warning said nobody could stop the vote once it was queued.\n\nThe timelock emptied this morning, with 26.6 million UP moved out.\n\nI read the empty timelock as a takeover, not a theft: the same address now holds the keys that can rewrite the locks on Base.\n\nIf the first upgrade touches a lock, the vote bought the members too; if the factory stays untouched, the treasury was the whole prize.\n\n$UP #Unlock",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/unlock-caper-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T07:47:18.323649Z"
     }
   ]
 }
