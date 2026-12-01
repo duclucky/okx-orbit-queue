@@ -4279,6 +4279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T18:05:22.134983Z"
+    },
+    {
+      "id": "4503bcac73c5",
+      "text": "Coinalyze open interest rose 5.4% on a 2.9% Bitcoin gain; I read that gap as leverage arriving before buyers.\n\nIt could be fresh longs on borrowed size, or shorts reopening after the put wall thinned, adding contracts without buying spot.\n\nI side with the borrowed bounce: funding turned positive while ETF money kept leaving.\n\nIf the next print shows open interest falling while price holds, this read fails.\n\nBorrowed bounce or real demand, the next print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-oi-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T18:12:39.886290Z"
     }
   ]
 }
