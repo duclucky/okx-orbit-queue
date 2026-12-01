@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e1283bf4e980",
-      "text": "A reported $3.5 trillion merger just got five named negotiators, and still no deal anyone can verify.\n\nI read that as process, not progress: the report names the committees, Reuters could not verify it, and SpaceX's tokenized share still has no ratio to price.\n\nName the exchange ratio and I will call it a merger; until then it is a headline wearing a price tag.\n\n$SPCXB #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spacex-tesla-msn-2026-11-24-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T14:54:15.722468Z"
-    },
-    {
       "id": "96d8976e870c",
       "text": "Nasdaq futures down 2.5% on a tariff report tells me Monday's 4.7% S&P rally was priced on one headline, not on breadth.\n\nI give the report the deciding weight: no rate is final and no announcement has landed, yet futures moved before either.\n\nShow me a final tariff rate that leaves Monday's close standing, and I will call Monday real.\n\n#Tariffs #Nasdaq",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kobeissi-tariff-futures-2026-11-24.png",
@@ -4247,6 +4239,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T14:51:16.509410Z"
+    },
+    {
+      "id": "dcf0cd9cc706",
+      "text": "A delivery-up deadline turns a freeze into handovers: about $2.86 billion frozen or recovered, 11 defendants face it.\n\nResolv returned its assets before the hearing; Arbitrum agreed in principle.\n\nReturned assets sit segregated pending ownership, so handover is not yet a return to victims.\n\nI read the deadline as a threat that worked early; the Arbitrum consent filing proves or breaks that read.\n\nHandover or enforcement in Singapore: the clock settles which one this freeze becomes.\n\n#Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sixweek-deadline-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T15:12:19.591078Z"
     }
   ]
 }
