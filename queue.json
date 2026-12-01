@@ -3911,6 +3911,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T01:29:07.826710Z"
+    },
+    {
+      "id": "4736d48d32b5",
+      "text": "The first print of the scheduled 1 billion XRP unlock was 300 million XRP at 00:00:10 UTC, sent from a Ripple address back to itself, which is availability rather than supply.\n\nI want the re-lock aggregate before I give this print any supply weight, because re-locks land hours after midnight rather than with it.\n\nRoutine relock or a thinner one: the aggregate due later today settles it.\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-escrow-newsbtc-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T01:37:26.446405Z"
     }
   ]
 }
