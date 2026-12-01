@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9b36f3bafb1c",
-      "text": "Coin Bureau calls it a nearly $2 billion founder cash-out on Anthropic's IPO day.\n\nI read the same filing differently: the seven sold 1.4% of their stock to underwriters in the offering, not shares dumped after listing.\n\nCash-out or housekeeping: which read survives the next founder filing?\n\n$ANTB #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/anthropic-founders-coinbureau-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T10:52:30.442590Z"
-    },
-    {
       "id": "27718ffa306a",
       "text": "Binance's market share held steady after the hack, except open interest, which slipped from 44.9% to 43.8%.\n\nI read that as traders trimming exposure without leaving the venue: order-book depth and derivatives volume barely moved in the same print.\n\nShow me the next share print with open interest back above 44.9%, and I will drop the leak read.\n\n#Derivatives",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinglass-binance-share-2026-11-24.png",
@@ -4151,6 +4143,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T10:50:00.369308Z"
+    },
+    {
+      "id": "7f43fcf06f02",
+      "text": "A 23-0 vote ends a year with Selig alone atop the CFTC, and I refuse to call that power.\n\nTwo new seats restore a quorum, but the spot-market gap stays: the Clarity Act failed, and the prediction-market fight is headed for the courts.\n\nI give the headcount no weight as a market signal until the agency wins the authority fight where it has already taken court setbacks.\n\nRestored regulator or fuller waiting room: does confirmation change what the CFTC can police, or only who sits there?\n\n#CFTC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cftc-nominees-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T11:05:57.393600Z"
     }
   ]
 }
