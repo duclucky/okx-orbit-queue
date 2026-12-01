@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6bbc879fb57e",
-      "text": "47.3% of Bitcoin supply in profit means most holders are underwater now, down from 54.2% a week earlier.\n\nI think bounces from here meet sellers trying to get back to cost, not fresh demand, while realized losses already outweigh profits.\n\nShow me supply in profit rising for a week while ETF holders stay underwater, and I will call it accumulation instead of an exit queue.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-supply-profit-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T19:08:54.939859Z"
-    },
-    {
       "id": "c8cbbea70971",
       "text": "SanDisk is roughly 74% below its June peak, and Tuesday still found new air underneath the split-day close.\n\nI think the market is pricing TrendForce's 2027 NAND turn, not the 8-for-1 split: supply up, Chinese cloud orders cut.\n\nShow me a close back above $79.24 and I will call Tuesday a shakeout instead of the cycle turning.\n\n$SNDKB #SanDisk",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndk-trendforce-2026-11-25-crop.png",
@@ -4303,6 +4295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T18:46:09.569338Z"
+    },
+    {
+      "id": "acb3790b25f4",
+      "text": "Cerebras shares climbing as much as 26.7% intraday is not a partnership premium, it is a rival plugging into Nvidia's rack.\n\nNvidia handles prompt processing, Cerebras only generates tokens.\n\nI call it a decode plug-in, not an equal partnership, and the next close settles it.\n\nShares still sit below the $185 IPO price, so the market bought the headline, not a vindication.\n\nIf the joint system ships this year, the rival story dies; if it slips, today was a headline trade.\n\n$CBRSB #Cerebras",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cerebras-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T19:15:26.957091Z"
     }
   ]
 }
