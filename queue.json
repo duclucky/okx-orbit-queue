@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "725624fd4c4e",
-      "text": "$661 million left US spot crypto ETFs on Monday, and BlackRock funds supplied most of it.\n\nI read that as one issuer's clients walking, not a broad market exit: IBIT alone shed $509.3 million while Fidelity took money in on both Bitcoin and Ether.\n\nShow me tomorrow's fund split with IBIT taking money in, or this stays a concentrated exit wearing a broad label.\n\n$BTC $ETH #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-flows-nov23-cryptooindia-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T09:41:02.569988Z"
-    },
-    {
       "id": "9b36f3bafb1c",
       "text": "Coin Bureau calls it a nearly $2 billion founder cash-out on Anthropic's IPO day.\n\nI read the same filing differently: the seven sold 1.4% of their stock to underwriters in the offering, not shares dumped after listing.\n\nCash-out or housekeeping: which read survives the next founder filing?\n\n$ANTB #Anthropic",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/anthropic-founders-coinbureau-2026-11-24.png",
@@ -4119,6 +4111,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T09:35:44.818396Z"
+    },
+    {
+      "id": "b01f2b1705ee",
+      "text": "98.5% of voting ZEC backed faster blocks, and I read that as a holder sample, not network consent.\n\n8,548 miner blocks voted against while most carried no ballot, and I trust the timing objection over the landslide because a discarded block leaves its miner unpaid.\n\nHolders win the vote or miners win the wait: NU7.1 names the sample that counted.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zcash-cryptonews-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T09:47:05.751000Z"
     }
   ]
 }
