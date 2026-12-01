@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "27718ffa306a",
-      "text": "Binance's market share held steady after the hack, except open interest, which slipped from 44.9% to 43.8%.\n\nI read that as traders trimming exposure without leaving the venue: order-book depth and derivatives volume barely moved in the same print.\n\nShow me the next share print with open interest back above 44.9%, and I will drop the leak read.\n\n#Derivatives",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinglass-binance-share-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T11:47:33.951178Z"
-    },
-    {
       "id": "a70f2e4f49b8",
       "text": "In seven weeks, Ethereum's share of tokenized assets dropped from 53.2% to 50%.\n\nI read that as money leaving Ethereum faster than the rest: the total shrank, and Ethereum's slice shrank faster.\n\nIf the next Token Terminal print does not climb back above 53.2%, the rails story is runoff, not dominance.\n\n$ETH #TokenizedAssets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-tokenized-assets-2026-11-24.png",
@@ -4167,6 +4159,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T11:39:35.562368Z"
+    },
+    {
+      "id": "55beec551646",
+      "text": "Nvidia rose 2.81% premarket on a SpaceX platform for orbit, and on a White House stake idea with no talks behind it.\n\nI trust the orbit platform over the stake talk: hardware goes up in 2027, while the stake story names no size, no price, and no meeting.\n\nOrbit platform or stake talk: holding the gain into the close proves the platform carried it, fading it proves the talk did.\n\n$NVDAB $SPCXB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-premarket-coinpedia-crop-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T11:54:11.686115Z"
     }
   ]
 }
