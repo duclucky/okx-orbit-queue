@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "faa9769fbfa8",
-      "text": "The $83 line was never a floor for Anthropic, it was the price sellers were waiting to get back to.\n\nIt opened at $111.50, held $83 on Friday and Monday, and broke it on Tuesday, and I read the third test as the queue clearing, not a one-day panic.\n\nShow me a close back above $83 and I will call it a floor.\n\n#Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/anthropic-below-ipo-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T17:17:40.997276Z"
-    },
-    {
       "id": "a77b6e15dd1c",
       "text": "$4.6 million flowed into the Zcash ETF on Monday, its first inflow since November 6, and ZEC still never closed above $876.\n\nI read Tuesday's fall as the answer: one inflow day against a month of redemptions is a pause, not demand, and Monday's run was the whole market borrowing ZEC's chart.\n\nShow me a second inflow day and a close above $876, and I will call it demand.\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-etf-inflow-2026-11-25.png",
@@ -4279,6 +4271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T17:11:09.917887Z"
+    },
+    {
+      "id": "d978a98522c6",
+      "text": "WatcherGuru: \"... $TRUMP surges 30% in the past 24 hours.\"\n\nCoinGlass tracked $900.1 million in futures volume against $108.1 million in spot over the same 24 hours.\n\nI read that as leverage wearing a surge headline, and I want the spot print before I give it a buyer's name.\n\nSqueeze or demand, which does the next spot-volume print prove?\n\n$TRUMP #TRUMP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/trump-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T17:30:45.927082Z"
     }
   ]
 }
