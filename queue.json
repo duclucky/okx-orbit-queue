@@ -4215,6 +4215,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T13:45:40.056287Z"
+    },
+    {
+      "id": "a28d37372067",
+      "text": "Even 2^1000 quantum operations would fall short, CIRG said: the panic priced the wrong layer of math.\n\nClaude's algorithm hits module lattices behind ML-KEM and ML-DSA, not the elliptic curves Bitcoin and Ethereum use.\n\nI read it as a layer error: the panic sold the deployed stack for a flaw in the replacement stack.\n\nIf an improvement reaches real key sizes, this read fails.\n\nGalactic theory or live threat: the next CIRG update settles it, not the next rumor.\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cirg-galactic-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T14:06:00.012280Z"
     }
   ]
 }
