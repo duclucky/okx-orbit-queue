@@ -4175,6 +4175,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T12:14:56.382147Z"
+    },
+    {
+      "id": "f9cfdd083763",
+      "text": "Calling the $58,000 put wall a hedge misreads the halving: protection closed itself, not a hedge paying out.\n\nThe Dec. 4 put fell to 3,216 BTC after price dipped through the strike, while leverage rose faster than price.\n\nI count the unwind as the print that matters: puts held for a jobs-report Friday closed before the test arrived.\n\nIf Friday settles above the strike, the wall was unused insurance; if it settles back at the strike, the half that stayed was the hedge.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-put-halves-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T12:20:03.197536Z"
     }
   ]
 }
