@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a77b6e15dd1c",
-      "text": "$4.6 million flowed into the Zcash ETF on Monday, its first inflow since November 6, and ZEC still never closed above $876.\n\nI read Tuesday's fall as the answer: one inflow day against a month of redemptions is a pause, not demand, and Monday's run was the whole market borrowing ZEC's chart.\n\nShow me a second inflow day and a close above $876, and I will call it demand.\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-etf-inflow-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T17:36:48.200436Z"
-    },
-    {
       "id": "4c0ddebd6df4",
       "text": "9,990 supposedly lost wallets moving about 245,000 BTC is not resurrection, it is silence failing as evidence.\n\nI give the abandonment lawsuit no weight until it explains those 9,990, because the chain proves a signature, never who signed.\n\nShow me a moved wallet a court still calls abandoned, and I will call silence evidence.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dormant-btc-lost-wallets-2026-11-25.png",
@@ -4279,6 +4271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T17:30:45.927082Z"
+    },
+    {
+      "id": "eaa36681ba14",
+      "text": "72 Blackwell chips in a Shanghai data center say one thing; Huang's denial says another.\n\nReuters put Megaspeed's contracts for restricted Nvidia hardware at about $13.3 billion, and the firm sits on a US trade blacklist.\n\nI call the qualifier the only honest sentence: \"to the best of my knowledge\" holds only until one serial number contradicts it.\n\nIf Thursday's public hearing produces that document, the qualifier was the tell; if it produces nothing, the denial stands.\n\n$NVDAB #NVIDIA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-98-wion.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T17:42:20.345401Z"
     }
   ]
 }
