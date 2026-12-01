@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "de3d29edae8e",
-      "text": "A 31% bounce bought back a CEO, not a verdict on the probe facing December hearings.\n\nI read the new short as a fade of relief: the seat changed, the overhang did not.\n\nTouch $187.58 and the short dies, and the bounce was a repricing. Until then, the fade is the side to beat.\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-short-lookonchain-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T06:46:58.986104Z"
-    },
-    {
       "id": "9b1d514a3c48",
       "text": "2,555 BTC landed on Kraken overnight, and one wallet does not make a distribution.\n\nI read it as supply arriving, not a dump already done: sent to Kraken is not sold on Kraken, and I want the wallet's next move before I give the deposit a motive.\n\nShow me a second wallet doing the same this week, or this stays one deposit whose motive is still unproven.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-alert-kraken-2026-11-24.png",
@@ -4047,6 +4039,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T06:35:51.321015Z"
+    },
+    {
+      "id": "93ec69cc27b8",
+      "text": "Galaxy's group paid $103 million at a 36% discount for the founder's SKY, the stake whose borrowing left the stUSDS pool with nothing to withdraw.\n\nI count the withdrawals as the real verdict, not the repayment headline, because the pool stayed lent at its maximum rate, and that read fails if its free balance holds through the week.\n\nIf Galaxy's delegate wins the first vote, the discount bought governance; if Rune's remaining stake wins it, the discount bought only debt relief.\n\n$SKY #Sky",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sky-galaxy-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T06:50:10.739835Z"
     }
   ]
 }
