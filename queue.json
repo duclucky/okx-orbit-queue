@@ -4079,6 +4079,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T08:03:30.451876Z"
+    },
+    {
+      "id": "cafc2ce19c77",
+      "text": "A 64% bigger cap lends nothing alone: cap is permission, pool is credit.\n\nAave raised EtherFi's WETH cap, but the shared pool held only part of the new room.\n\nThe largest borrowers owe most of the debt already.\n\nI call it permission, not credit, until the next pool print shows funds following.\n\nFlat borrowings would prove the pool was the constraint.\n\nPermission or credit: rising borrowings name the pool, sitting ones name the cap.\n\n$AAVE #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aave-etherfi-crop-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T08:25:18.740720Z"
     }
   ]
 }
