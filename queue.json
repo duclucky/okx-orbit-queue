@@ -4383,6 +4383,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T23:13:07.649964Z"
+    },
+    {
+      "id": "3e16c186b710",
+      "text": "Nonstandard for relay, the protection Fireblocks shipped costs about $3 of GPU time, down from about $59.\n\nIt builds on StarkWare's scheme, roughly halves the locking script, and needs no rule change.\n\nI read the $3 figure as a cost print, not a readiness signal: the spend must still go straight to a miner.\n\nA wallet that relays one without a miner deal would prove the gate is gone.\n\nCheap protection or a miner-only tool, the first wallet that uses it settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fireblocks-pqb-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T23:20:18.856169Z"
     }
   ]
 }
