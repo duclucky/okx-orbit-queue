@@ -4151,6 +4151,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T11:05:57.393600Z"
+    },
+    {
+      "id": "fcee6b689322",
+      "text": "A 49.3% rent cut does not buy SOL, it frees SOL parked in accounts.\n\nAnza says existing accounts can withdraw the excess after each step, shrinking the deposit.\n\nThe schedule ends at 696 lamports, with activation targeted from December 14 and no fixed date.\n\nI read this as supply returning, not demand arriving, until new accounts beat the excess coming out.\n\nUnlock or onboarding: if December 14 passes with no activation, the cut was a promise; if it lands, withdrawals name it.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-rent-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T11:15:13.499907Z"
     }
   ]
 }
