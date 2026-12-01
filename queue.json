@@ -4207,6 +4207,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T13:17:15.833998Z"
+    },
+    {
+      "id": "70da73ade93c",
+      "text": "23,500 small Bitcoin transfers cannot freeze a coin, yet they are the reported December 1 leg of a $6.5 billion order.\n\nGibson Dunn confirmed the Abu Dhabi freeze on November 23.\n\nThird parties who help move the coins risk penalties or referral.\n\nI read it as a warning to the next holder, not a recovery.\n\nDelivery is unconfirmed, so the December 1 hearing settles whether it happened.\n\nIf the next transfer draws a referral, it is a freeze; if it moves freely, it is theater.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-freeze-service-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T13:32:57.595792Z"
     }
   ]
 }
