@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "aced9437efa9",
-      "text": "Bitcoin's 30-day average hash rate is 8% below last year's level, the first annual decline since the 2021 China ban, and no government ordered this one.\n\nI read that as price forcing rigs off: hashprice at a record low is a margin call on the weakest miners, not a policy shock.\n\nShow me the 30-day average turning back up before the next difficulty retarget, and I will drop the shutdown read.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hashrate-glassnode-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T15:42:45.702789Z"
-    },
-    {
       "id": "004c8be150c5",
       "text": "About 70,000 BTC left through ETFs in November, while wallets that rarely move took in a net 10,000 from exchanges over the past month, and that gap is selling without a buyer yet.\n\nI give the rarely-moving wallets more weight than the ETF headline, because they are the buyers who would have to absorb this selling and they barely moved.\n\nShow me their intake catching up with the ETF selling, and I will drop the no-buyer read.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nansen-absorption-2026-11-24.png",
@@ -4255,6 +4247,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T15:40:57.539295Z"
+    },
+    {
+      "id": "f445480fc23a",
+      "text": "$313.8 billion in November is a venue receipt, not proof anyone wanted HYPE.\n\nThe November 23 to 29 week faded, while HIP-3 took 40.7% of the flow.\n\nBuilder-run volume still pays the venue, and it does not buy the token.\n\nI give the split more weight than the total; tomorrow's HYPE perp share backs the churn read or breaks it.\n\nIf the core venue drives the next week, my migration read fails.\n\nChurn or demand, the December print settles which one HYPE was trading.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-volume-2026-12-01-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T15:48:04.845249Z"
     }
   ]
 }
