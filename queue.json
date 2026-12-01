@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "004c8be150c5",
-      "text": "About 70,000 BTC left through ETFs in November, while wallets that rarely move took in a net 10,000 from exchanges over the past month, and that gap is selling without a buyer yet.\n\nI give the rarely-moving wallets more weight than the ETF headline, because they are the buyers who would have to absorb this selling and they barely moved.\n\nShow me their intake catching up with the ETF selling, and I will drop the no-buyer read.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nansen-absorption-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T16:13:45.251836Z"
-    },
-    {
       "id": "4b06d07b3f57",
       "text": "Cutting Micron's target from $1,700 to $775 in one note is not trimming a forecast, it is withdrawing the shortage thesis.\n\nI think BNP just called the shortage trade's bluff: hyperscaler capacity and less HBM in Nvidia's Vera Rubin Ultra, against Micron's own tight-through-2028 claim.\n\nTight supply through 2028, or oversupply by 2028: which side are you pricing?\n\n$MUB #Micron",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/micron-downgrade-2026-11-24.png",
@@ -4263,6 +4255,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T16:05:59.074157Z"
+    },
+    {
+      "id": "6a5cf5ffcf20",
+      "text": "JPMorgan estimated $2.8 billion of forced selling on Strategy's MSCI exit; Strategy's count puts about $1.03 billion in index funds' hands.\n\nMonday closed lower on double average volume, then bounced after hours: not how a forced sale prints.\n\nI want sale filings before I treat the forecast as fact: a removal announced November 11 does not wait until November 30 to trade.\n\nIf Tuesday's close holds above Monday's, the exit was priced in; if it falls back, the forced sale was real.\n\n#Strategy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/msci-strategy-exit-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T16:19:24.565730Z"
     }
   ]
 }
