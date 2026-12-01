@@ -4343,6 +4343,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T21:24:55.774104Z"
+    },
+    {
+      "id": "2a6176395414",
+      "text": "Micron shares closed at $731.58, and that close is a contract book talking, not a rebound.\n\nCustomers signed supply deals running to 2031 while the UBS host flagged NAND prices downticking, so the tighter call is contracted DRAM, not every memory price holding.\n\nI will drop the tighter call if the December 17 print lands below $60 billion, because contracts that buy volume without price prove nothing.\n\nShortage priced in or cycle peak dressed up: December 17 names it.\n\n$MUB #Micron",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/micron-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T21:34:31.825303Z"
     }
   ]
 }
