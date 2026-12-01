@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c8cbbea70971",
-      "text": "SanDisk is roughly 74% below its June peak, and Tuesday still found new air underneath the split-day close.\n\nI think the market is pricing TrendForce's 2027 NAND turn, not the 8-for-1 split: supply up, Chinese cloud orders cut.\n\nShow me a close back above $79.24 and I will call Tuesday a shakeout instead of the cycle turning.\n\n$SNDKB #SanDisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndk-trendforce-2026-11-25-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T19:34:33.511647Z"
-    },
-    {
       "id": "cbeffa907228",
       "text": "A 16% fall after a beat and a raised outlook is the market pricing the margin, not the demand.\n\nI think more AI servers at a 14% margin guide means costs rising faster than pricing, and the assembler pays for the boom instead of winning it.\n\nShow me a quarter where AI volume rises and the margin guide rises with it, and I will call demand the whole story.\n\n#HPE",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hpe-margin-crash-2026-11-25-crop.png",
@@ -4311,6 +4303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T19:22:55.862537Z"
+    },
+    {
+      "id": "3fa8f17d26cb",
+      "text": "Employers posted 7.739 million openings, yet traders left the 94% hike odds untouched.\n\nPostings rose while hiring fell, so I read the print as jobs advertised, not jobs filled.\n\nBitcoin still bounced into the same tape, so risk read the hiring line, not the headline.\n\nPosted demand or real demand, Friday's payrolls settle it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/jolts-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T19:46:14.020665Z"
     }
   ]
 }
