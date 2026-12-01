@@ -4319,6 +4319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T20:06:03.209548Z"
+    },
+    {
+      "id": "34c36e404f42",
+      "text": "$23 billion grew from $775 million this year, on tokens that are not shares.\n\nDFlow's API asks makers to compete, then checks the best quote against the pool in one signature.\n\nOne reading says the quotes are depth the pool never had.\n\nThe other says makers matching the pool only rent depth for one fill.\n\nI read it as rented quotes until makers stay past the first fill.\n\nReal depth or rented quotes, which does the first settlement prove?\n\n#Solana #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dflow-2026-12-02-11.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T20:16:17.670666Z"
     }
   ]
 }
