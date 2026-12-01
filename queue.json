@@ -4375,6 +4375,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T22:50:05.932221Z"
+    },
+    {
+      "id": "7fbb458912b6",
+      "text": "A 1.12 MVRV is two holders, not one: the average holder is in profit, while recent buyers' MVRV sits at 0.83.\n\nI read the cushion as old money carrying the tape, because the median holder is already below cost and spent coins went out at a loss.\n\nOld money carrying the tape, or recent buyers setting it: which does a close below the realized price prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-mvrv-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T23:13:07.649964Z"
     }
   ]
 }
