@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "394ef453d6dc",
-      "text": "I read 726 BTC pulled off Binance at $63,116 as the old seller buying his own dip: a year quiet, then nine days of accumulation, is a return with a memory, not a discovery.\n\nShow me those coins back on an exchange, and I will drop the return read.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-1k1mij-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T04:07:03.844237Z"
-    },
-    {
       "id": "4953489ce35a",
       "text": "276.7 BTC from a miner to Galaxy Digital is not the same trade as 172.25 BTC into a treasury from Anchorage.\n\nI give the miner's send more weight: a transfer to Galaxy puts coins where selling happens.\n\nWhich repeats first: another MARA send to Galaxy, or another Twenty One receipt from Anchorage?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mara-twentyone-2026-11-24.png",
@@ -3983,6 +3975,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T03:49:41.633347Z"
+    },
+    {
+      "id": "5bf34343d0ad",
+      "text": "The reported $121.4 million of short closes from November 30 to December 1 buys back a contract, not Bitcoin.\n\nBetween the two closes, just over five hours apart, the same wallet rebuilt about $64.8 million in reported notional in under an hour.\n\nI read one wallet's round trip as churn, not a market flip: it closed, rebuilt, and closed again while other large shorts stayed visible.\n\nChurn or covering: does the next move from this wallet rebuild the short, or stay flat?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/blockmetric-0488-moves-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T04:07:16.276059Z"
     }
   ]
 }
