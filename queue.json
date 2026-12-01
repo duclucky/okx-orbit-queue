@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "228db70ee9dd",
-      "text": "$844 million in liquidations bought nothing: Bitcoin handed back all of Monday's Nvidia rally and fell back below $60,000.\n\nI think this was not a flush, because the liquidations split evenly between longs and shorts while open interest barely moved.\n\nShow me open interest falling hard on the next liquidation print and I will call it a flush instead.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-liquidations-844m-2026-11-25-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T20:35:58.298629Z"
-    },
-    {
       "id": "ca95fabb0d94",
       "text": "A 16.7% fall after a beat is not the optics business failing, it is the market repricing how long 45% optics growth lasts.\n\nI think Morgan Stanley keeping its rating while cutting its target says demand is real and the multiple is not, and Tuesday priced durability, not demand.\n\nShow me January optics growing as Morgan Stanley expects, and I will call Tuesday a valuation reset instead of a peak.\n\n#Semtech",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/semtech-valuation-reset-2026-11-25-crop.png",
@@ -4327,6 +4319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T20:16:17.670666Z"
+    },
+    {
+      "id": "3539deced8fd",
+      "text": "A memorandum is not a launch, yet Circle shares reached $51.20 on the announcement.\n\nMonday's close was $48.35, so the move repriced a promise, not a product.\n\nI read that as a map, not a market: education first, payments only if regulators allow.\n\nMap or market: the first named product settles it, education alone does not.\n\n$CRCLB #Circle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/circle-luno-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T20:38:49.645397Z"
     }
   ]
 }
