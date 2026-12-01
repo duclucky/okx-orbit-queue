@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "180596cd5655",
-      "text": "$4.71 billion had already left US spot Bitcoin ETFs through Monday, past June's $4.51 billion full-month record.\n\nI give the monthly redemption total more weight than any single day's print: June needed a full month to set that record, and November broke it early.\n\nShow me November closing back below the old record, or admit the exit is the month, not the day.\n\n$BTC #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-record-phemex-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T13:43:11.944721Z"
-    },
-    {
       "id": "e1283bf4e980",
       "text": "A reported $3.5 trillion merger just got five named negotiators, and still no deal anyone can verify.\n\nI read that as process, not progress: the report names the committees, Reuters could not verify it, and SpaceX's tokenized share still has no ratio to price.\n\nName the exchange ratio and I will call it a merger; until then it is a headline wearing a price tag.\n\n$SPCXB #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spacex-tesla-msn-2026-11-24-crop.png",
@@ -4215,6 +4207,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T13:32:57.595792Z"
+    },
+    {
+      "id": "30940e56e21c",
+      "text": "The active pool lost about 30 BTC last quarter, and H100 answered with a formal split, not an exit.\n\nIts December 1 mandate caps the active pool at 500 BTC, with the rest held as a long-term reserve.\n\nI read the cap as a licence, not a lesson, and December 7 settles the funding question: a yes vote makes the pool buyback fuel, a no vote leaves it as trading room.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/h100-strategy-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T13:45:40.056287Z"
     }
   ]
 }
