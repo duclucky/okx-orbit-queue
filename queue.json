@@ -4199,6 +4199,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T13:11:33.864856Z"
+    },
+    {
+      "id": "0c43ac711d09",
+      "text": "Validators holding 67% of the vote restarted Cosmos Hub on a patch shipped as a binary only, with the flaw still undisclosed.\n\nNobody could inspect the changed code before running it: a checksum proves the file arrived, not what is inside it.\n\nI want the source drop before I call this fixed: until the flaw is named, the halt reads as trust, not proof.\n\nDiscipline or blind trust: which does a binary-only restart deserve?\n\n$ATOM #Cosmos",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cosmos-binary-patch-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T13:17:15.833998Z"
     }
   ]
 }
