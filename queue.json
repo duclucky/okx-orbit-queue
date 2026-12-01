@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a70f2e4f49b8",
-      "text": "In seven weeks, Ethereum's share of tokenized assets dropped from 53.2% to 50%.\n\nI read that as money leaving Ethereum faster than the rest: the total shrank, and Ethereum's slice shrank faster.\n\nIf the next Token Terminal print does not climb back above 53.2%, the rails story is runoff, not dominance.\n\n$ETH #TokenizedAssets",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-tokenized-assets-2026-11-24.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-24T12:40:46.234728Z"
-    },
-    {
       "id": "180596cd5655",
       "text": "$4.71 billion had already left US spot Bitcoin ETFs through Monday, past June's $4.51 billion full-month record.\n\nI give the monthly redemption total more weight than any single day's print: June needed a full month to set that record, and November broke it early.\n\nShow me November closing back below the old record, or admit the exit is the month, not the day.\n\n$BTC #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-record-phemex-2026-11-24.png",
@@ -4191,6 +4183,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T12:34:19.720826Z"
+    },
+    {
+      "id": "66f26343581a",
+      "text": "Public-company Bitcoin fell 1.9% in November while Strategy still bought 1,195 BTC.\n\nI call that a stalled engine, not a pause: selling stock at a discount shrinks Bitcoin per share, so issuance stops funding buys.\n\nStall or pause, the cost is set: a rising aggregate print kills the stall call, another fall buries the pause.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/corp-treasury-stall-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-01T12:50:45.680928Z"
     }
   ]
 }
