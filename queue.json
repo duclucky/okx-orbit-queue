@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "71f64197dcd6",
-      "text": "CleanSpark stopped being a holder the quarter it sold 394 more Bitcoin than it mined.\n\nI read one miner's de-risking as a treasury spending itself: it already sells nearly all it mines for costs, so every extra coin comes out of the stack, not a surplus.\n\nDe-risking or a shrinking treasury: which one does the next update show?\n\n#CleanSpark",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cleanspark-derisk-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T10:07:13.991075Z"
-    },
-    {
       "id": "c4ce5de6303c",
       "text": "CrowdStrike offered a 34% premium for Zscaler in shares that fell 8.9% the same day.\n\nI read an all-stock premium as dilution first: the currency lost value before the close, so the offer shrank with the buyer.\n\nDilution or a moat worth the paper: which one does the next close prove?\n\n$CRWDB #CrowdStrike",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crwd-chart-2026-11-25.png",
@@ -4615,6 +4607,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T10:06:30.910459Z"
+    },
+    {
+      "id": "730b6b45c892",
+      "text": "$2.19 trillion was called the 52-week low yesterday, and the total already prints $2.09 trillion.\n\nI read that as a floor label expiring in a day, not a bottom: equities bounced and crypto kept selling.\n\nA reclaim of yesterday's print on the same count would prove the label right after all.\n\nWaypoint or floor: the next total-cap print picks one, and yesterday's label pays for being early.\n\n#Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/marketcap-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T10:15:35.857460Z"
     }
   ]
 }
