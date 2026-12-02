@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e89973d3d17d",
-      "text": "$78.29 was never Solana demand, it was Monday's market rebound wearing SOL's chart.\n\nIt ran from Saturday's low to that high in two days, broke through $75 where the last rally had stalled, and fell back near where it started, and I read that round trip as borrowed momentum, not buyers stepping in.\n\nBorrowed momentum or a demand turn: which side does a close above $75 settle?\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-rebound-fades-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T15:07:14.910324Z"
-    },
-    {
       "id": "0098d4f15815",
       "text": "42,000 BTC left exchanges while Bitcoin fell 26%, and that is not a supply squeeze working.\n\nI read the month as selling from coins already parked on exchanges, with the busiest deposit week since February doing the damage from inside the venue.\n\nAccumulation or parked coins doing the selling, the next reserve print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-reserves-2026-11-25.png",
@@ -4679,6 +4671,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T14:54:43.611092Z"
+    },
+    {
+      "id": "add97867c3b3",
+      "text": "$3.58 billion in perp volume, and one point still guarantees no VAR.\n\n32% is offered fully unlocked at launch, yet points carry no guaranteed allocation.\n\nSign-up runs to February in two waves; the US, Canada, China, Taiwan are blocked.\n\nI read the queue as the float: the screen picks claimants before tokens move.\n\nThe first cutoff and tokenomics sheet will show what survives the screen.\n\nCommunity launch or screened claim queue: which does the cutoff settle?\n\n#Variational",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/variational-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T15:13:13.902660Z"
     }
   ]
 }
