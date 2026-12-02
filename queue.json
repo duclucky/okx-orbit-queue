@@ -4511,6 +4511,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T04:38:17.522042Z"
+    },
+    {
+      "id": "efc078dc4b35",
+      "text": "18,510 ETH left GMO Coin for a fresh wallet, and calling that accumulation skips the only move that matters.\n\nThe coins were gathered on an exchange, then moved to an address with no history and no staking or DeFi step shown.\n\nI read the exit as custody staging, not a holding verdict: a fresh wallet forces a second visible move before any sale.\n\nIf the wallet sends ETH back to an exchange, it was staging for a sale; if it sits, it was custody.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-gmo-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T04:47:50.397399Z"
     }
   ]
 }
