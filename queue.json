@@ -4439,6 +4439,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T01:44:29.907357Z"
+    },
+    {
+      "id": "1d4addc2082e",
+      "text": "A $684 million net short does not stay a position when $245 million of it sits within 5% of liquidation.\n\nThe biggest whale moves in the last 24 hours were closes and flips, not fresh shorts.\n\nI read the short as trapped, not patient, and the next net-short print is the test.\n\nIf the net short shrinks, the closes did the work; if it grows, the trapped read fails and the shorts reloaded.\n\n#Hyperliquid #Whales",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/blockmetric-whales-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T01:50:05.305332Z"
     }
   ]
 }
