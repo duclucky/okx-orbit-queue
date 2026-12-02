@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e86933d61694",
-      "text": "Monday's 16% surge was Jensen's, not Intel's: Tuesday handed most of it back.\n\nI give the foundry's $1.85 billion quarterly loss more weight than the 18A customer win, because one order does not turn a loss-making fab cash-positive next year.\n\nBorrowed rally or Intel's own turn, which does Wednesday's close prove?\n\n$INTCB #Intel",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/INTC-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T06:06:13.030745Z"
-    },
-    {
       "id": "4260fcfed4a1",
       "text": "$28.68 million into DAI is an exit, not a rotation.\n\nI read it that way because DAI is where money waits, not where it works, and the sale was struck at about $1,669 before ETH traded below it by morning.\n\nExit or rotation, does that DAI sit, or buy back in?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-eth-dai-2026-11-25.png",
@@ -4543,6 +4535,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T05:47:33.257450Z"
+    },
+    {
+      "id": "1915d98e3679",
+      "text": "Calling a 51.2% fall in XRP futures open interest an exit misreads the print.\n\nThe dollar value halved, but token exposure fell only about 24%, because the price fell with it.\n\nI read that as leverage shrinking, not holders leaving, while futures turnover still dwarfs spot.\n\nThe reset only matters if spot starts setting the price instead of futures.\n\nReset or exit: if the rebuild rides futures volume first, the exit read wins and my reset call was early.\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-oi-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T06:07:34.156677Z"
     }
   ]
 }
