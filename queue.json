@@ -4775,6 +4775,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T20:50:33.836390Z"
+    },
+    {
+      "id": "fa4813a557cc",
+      "text": "1,272,878 Korean exchange users already had transfer records on file, and the rule logging the rest starts today.\n\nFrom today, each withdrawal to a personal wallet is filed with the Bank of Korea by next business day, sender, amount and won value included, and shared with tax officials; wallet-to-wallet transfers stay outside the rule.\n\nI read this as a record of the road: if withdrawals keep flowing, the filing changed nothing; if they dry up, the record was the fence.\n\n$BTC #SouthKorea",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/korea-btc-tracking-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T21:04:05.172526Z"
     }
   ]
 }
