@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c4ce5de6303c",
-      "text": "CrowdStrike offered a 34% premium for Zscaler in shares that fell 8.9% the same day.\n\nI read an all-stock premium as dilution first: the currency lost value before the close, so the offer shrank with the buyer.\n\nDilution or a moat worth the paper: which one does the next close prove?\n\n$CRWDB #CrowdStrike",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crwd-chart-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T10:41:44.653358Z"
-    },
-    {
       "id": "9617873808df",
       "text": "A chatbot calendar is no bottom, and November 25 opened with Bitcoin under $60,000.\n\nScaramucci asked ChatGPT for the halving date, counted back 500 days, and treated the result as a candidate low.\n\nI read the date as arithmetic, not evidence: no flow has to respect a countdown, and Tuesday's ETF money still left.\n\nBottom or coincidence, a close above or below $60,000 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/scaramucci-bottom-call-2026-11-25.png",
@@ -4623,6 +4615,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T10:38:41.421200Z"
+    },
+    {
+      "id": "53eb6608856b",
+      "text": "Putin's tax deadline meters the 3.7 trillion rubles Russians hold, and the meter runs on swaps, not sales.\n\nA swap counts as a sale for tax, losses cannot carry forward, so churn pays per leg and banks nothing.\n\nI read it as a toll on movement, not a tax on profit.\n\nThe other read is orderly: 20 million users finally learn the legal market's cost.\n\nIf the Duma restores carryforward, my toll read fails.\n\nToll booth or on-ramp: which does the vote prove?\n\n$BTC $ETH $USDT #Russia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/putin-tax-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T10:47:13.289244Z"
     }
   ]
 }
