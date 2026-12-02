@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6277e1ceaa63",
-      "text": "Monday's $4.6 million was ZEC's first ETF inflow since November 6, and Tuesday brought zero flows and a $738 close.\n\nI read the answer as settled for now: one inflow day against a month of redemptions was a pause, not demand, and the coin closed at its lowest since August 21.\n\nPause or demand, the next flow print settles it.\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-zero-flows-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T09:37:16.992370Z"
-    },
-    {
       "id": "71f64197dcd6",
       "text": "CleanSpark stopped being a holder the quarter it sold 394 more Bitcoin than it mined.\n\nI read one miner's de-risking as a treasury spending itself: it already sells nearly all it mines for costs, so every extra coin comes out of the stack, not a surplus.\n\nDe-risking or a shrinking treasury: which one does the next update show?\n\n#CleanSpark",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cleanspark-derisk-2026-11-25.png",
@@ -4599,6 +4591,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T09:16:40.210510Z"
+    },
+    {
+      "id": "382d14d2a675",
+      "text": "308,800 ETH flowed onto exchanges in a week, the largest inflow in over six months, while ether funds nearly stopped selling.\n\nI read that as the sellers changing address, not the selling stopping: coins do not move to an exchange to be held.\n\nWallets or funds, the next weekly inflow print settles who is selling the ether.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-inflow-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T09:38:40.001730Z"
     }
   ]
 }
