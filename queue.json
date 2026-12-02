@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "431f0d143b4d",
-      "text": "$17.2 billion left stablecoins in the 30 days to November 24, the largest monthly drain since the month Terra lost its peg.\n\nI give the exit read more weight than the pause read: holders handed the tokens back to issuers for bank dollars, and supply fell on Ethereum and Tron alike, so no chain absorbed it.\n\nShow me the total turning back up and I will call it fuel again.\n\n#Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/stablecoin-supply-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T02:36:03.348423Z"
-    },
-    {
       "id": "26f013d4c469",
       "text": "$176 million from Ceffu custody to a Binance deposit in 2 minutes is staging, not storage.\n\nCustody does not rush coins through an unlabeled wallet to a deposit address to leave them idle.\n\nI think the dry-powder read invents a buyer the chain never shows, and the deposit's next move settles it.\n\nDry powder or a staged sale, which does the next transfer prove?\n\n$USDT #USDT",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ceffu-usdt-176m-2026-11-25-crop.png",
@@ -4463,6 +4455,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T02:21:16.355694Z"
+    },
+    {
+      "id": "0bca2cdd5313",
+      "text": "The promise was cash and credit, no coin sale, until holders could demand the notes on Monday.\n\n$450 million borrowed against its bitcoin retired $883.5 million of notes.\n\nI call that a loan coming due, not a treasury holding its nerve.\n\nThe merger vote settles it: a smaller stack means the loan won, the same stack means the treasury story survives.\n\n$BTC #TrumpMedia #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/trump-media-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T02:41:01.868525Z"
     }
   ]
 }
