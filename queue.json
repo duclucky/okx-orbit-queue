@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c2d92649a30a",
-      "text": "$1.17 billion of \"recovered\" USDC is already frozen: Circle blocked it, and the DOJ filing only asks a court for title to it.\n\nI read it against the $2.35 billion Elliptic still counts in wallets tied to the theft: the filing covers the coins that cannot move, not the ones that can.\n\nShow me the forfeiture order and the substitute issuance, and I will call this tranche recovered.\n\n$USDC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/doj-usdc-forfeiture-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T04:36:43.588784Z"
-    },
-    {
       "id": "0ae927fc68d7",
       "text": "A count of 18 to 19 accounts kills the exit-sale story around Ansem's $2.57 million drain.\n\nThe first read said a trader sold his own coins and blamed hackers, then Bullpen admitted unauthorized transfers across its early beta accounts.\n\nI give the platform's count more weight than the accusations, because an imported private key turns an account takeover into wallet control.\n\nHack or staged exit, the next Bullpen update settles it.\n\n#Bullpen",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bullpen-ansem-2026-11-25.png",
@@ -4511,6 +4503,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T04:18:49.450943Z"
+    },
+    {
+      "id": "f98e56e8b638",
+      "text": "Yesterday the Nasdaq crypto index widened, and Bitcoin's weight fell without Bitcoin being dropped.\n\nBitcoin held 76.32% of the index, and now holds 71.79%.\n\nNo asset left, so new names diluted the weight, not Bitcoin's slot.\n\nI think the cut shows the index mirroring the market, not Bitcoin losing grip.\n\nIf fund flows show net outflows, the plumbing read fails.\n\nPlumbing or weakness, the March rebalance settles which story this weight cut told.\n\n$BTC #Bitcoin #Nasdaq",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nci-rebalance-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T04:38:17.522042Z"
     }
   ]
 }
