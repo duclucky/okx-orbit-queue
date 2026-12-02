@@ -4535,6 +4535,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T05:33:40.392764Z"
+    },
+    {
+      "id": "a50ebbc37240",
+      "text": "Ethereum traded above $1,710 twice on Tuesday and closed below it both times.\n\nBuyers won the wicks; sellers won the closes, and a close is the print that keeps a level.\n\nI read the higher try's close, not its $1,724.84 high, as the sellers holding the level.\n\nA close that holds the level, or a third rejection: which print comes first?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-1710-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T05:47:33.257450Z"
     }
   ]
 }
