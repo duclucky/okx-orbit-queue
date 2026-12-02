@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6d5bccc841bb",
-      "text": "A $13.25 million HYPE sale is not what moved Hyperliquid, the exit behind it is.\n\nAbraxas closed every Hyperliquid position after almost two years, then bought $7.09 million of ETH, and I read that as risk management after the Lighter breach, not a verdict on HYPE.\n\nRisk management or a verdict on the venue: which side is HYPE on?\n\n$HYPE $ETH #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/abraxas-decrypt-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T12:11:13.112696Z"
-    },
-    {
       "id": "f368ee2626e1",
       "text": "$1.9 billion of open interest came off in a day, and this was no capitulation: traders walked away instead of being carried out.\n\nI give the liquidation share more weight than the red candles: forced closes explain under a fifth of the drop, while volume fell with it.\n\nForced washout or a walk-away, the next liquidation print settles it.\n\n#Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/oi-voluntary-unwind-2026-11-25.png",
@@ -4647,6 +4639,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T12:08:46.501875Z"
+    },
+    {
+      "id": "24cd775d04d3",
+      "text": "A 25% fee cut is the OCC selling supervision cheap, and stablecoin reserves get their own 35% discount on top of it.\n\nThe discount cuts only the fee on the reserves, not the reserves themselves, and weak issuers pay a surcharge instead. I read that as discipline priced by condition, not a backing haircut.\n\nIf the first weak issuer's bill carries the surcharge, call it discipline; if the OCC raises the discount, call it recruitment.\n\n#Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/occ-fees-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T12:19:53.564545Z"
     }
   ]
 }
