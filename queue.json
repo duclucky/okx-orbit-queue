@@ -4711,6 +4711,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T16:47:34.029484Z"
+    },
+    {
+      "id": "f7f4db8fa732",
+      "text": "1 billion unbacked USD1 is not a stablecoin breaking, it is one chain minting air.\n\nOnly about $33,000 reached Ethereum, because the bridges stopped and the rest stayed trapped on CTC Chain.\n\nThe attacker took control of the USD1 contract on CTC Chain, so the mint needed no backing at all.\n\nI read the $33,000 as the pool running dry, not the attacker showing restraint.\n\nContained or broken, which does the issuer's next decision prove?\n\n$USD1 $CTC #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ctc-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T17:09:05.177129Z"
     }
   ]
 }
