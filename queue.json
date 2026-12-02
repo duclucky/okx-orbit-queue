@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "af8e2ba44a8e",
-      "text": "The wick read is under pressure: the poke stretched to $71.07 on Binance, and SOL was still holding above the level at $70.68 two hours later.\n\nI read that as the test flipping: buyers no longer have to prove the level, sellers have to take it back before the close.\n\nReclaim holding, or ceiling rejecting again: which side are you on?\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-7107-hold-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T21:08:38.944368Z"
-    },
-    {
       "id": "1867ef46cd03",
       "text": "Core PCE rising to 3.3% from 3.1% is the print that matters from Wednesday, because the headline merely matched its forecast.\n\nI give the core number more weight than the headline: it is the gauge the Fed watches, and December 9 comes before the next PCE release.\n\nHot core or in-line headline, the December 9 decision settles it.\n\n#PCE",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/pce-fed-hike-2026-11-26.png",
@@ -4783,6 +4775,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T21:04:05.172526Z"
+    },
+    {
+      "id": "438ab87fd96b",
+      "text": "$129 million paid USDC holders to sit still; Coinbase calls it loyalty points, not interest.\n\nBankers wrote the Fed the same day and called it evasion of the interest ban.\n\nAbout 30% of USDC sits on Coinbase, where the yield cut is larger.\n\nThe comptroller dropped the partner-reward presumption; the Fed kept it.\n\nI read it as a fight over the pile, not the points.\n\nFed follows the comptroller, the pile holds; Fed keeps it, the reward was the rent.\n\n$USDC #Coinbase",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-fed-rewards-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T21:21:56.078876Z"
     }
   ]
 }
