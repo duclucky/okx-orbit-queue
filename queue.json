@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1f6eba6450c2",
-      "text": "The $70.37 low did not stick: Strategy shares closed Wednesday at $79.96, back above Tuesday's close.\n\nI read the round trip as dated index selling meeting a buyer at the low, on the same day Saylor posted the preferred stock's return: the equity broke down while the credit story was being sold as the win.\n\nBuyer at the low, or one session of relief before the November 30 removal: which side are you on?\n\n$MSTRB #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mstr-7037-low-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T22:10:23.659588Z"
-    },
-    {
       "id": "6bbe447bf72a",
       "text": "The $57,300 low did not hold as a breakdown: Bitcoin traded back to $60,004 in the same session.\n\nI read the round trip as longs being flushed out at the low, not spot sellers stepping in, because the day's liquidations were dominated by longs.\n\nFlush cleared, or capitulation only paused: a close under $57,300 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-57300-flush-2026-11-26.png",
@@ -4791,6 +4783,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T21:46:43.955670Z"
+    },
+    {
+      "id": "63fbb1a68d22",
+      "text": "Deribit's Christmas book centers at $70,000, where the most contracts would die worthless, yet its biggest single bet is an $80,000 call.\n\nI treat that call as the book's lottery ticket, not its verdict, while the December 11 book still leans puts.\n\nIf the next print adds to $80,000, the ticket is the book; if it adds to $70,000, the center held.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/deribit-options-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T22:10:36.219873Z"
     }
   ]
 }
