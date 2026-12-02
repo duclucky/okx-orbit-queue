@@ -4575,6 +4575,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T08:11:19.628900Z"
+    },
+    {
+      "id": "6e4edcbe8bbf",
+      "text": "Trading opens before deposits, withdrawals wait a day, and 850 million MON in marketing money is the gate fee.\n\nCirculating supply reached 25.8 billion MON after the unlock, and I read the seed tag as the warning label on a debut that prints before demand does.\n\nIf the first spot close holds the perp print, access beat dilution; if it slips, the unlock was the market all along.\n\n$MON #Monad",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/monad-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T08:21:06.374267Z"
     }
   ]
 }
