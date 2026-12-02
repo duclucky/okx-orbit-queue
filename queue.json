@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9aa7ec575676",
-      "text": "Galaxy Digital is where ETH goes to leave: $63.53 million from a five-year trader reached Binance and Coinbase, and Bit Digital sold $50 million to repay Galaxy itself.\n\nI give the routing more weight than the labels: an OTC deal that ends on two exchanges is a staged exit, and a loan repayment is a forced seller, whatever either calls it.\n\nDiscipline or distress: which seller is ETH's tape following?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-otc-whale-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T11:34:36.336205Z"
-    },
-    {
       "id": "6d5bccc841bb",
       "text": "A $13.25 million HYPE sale is not what moved Hyperliquid, the exit behind it is.\n\nAbraxas closed every Hyperliquid position after almost two years, then bought $7.09 million of ETH, and I read that as risk management after the Lighter breach, not a verdict on HYPE.\n\nRisk management or a verdict on the venue: which side is HYPE on?\n\n$HYPE $ETH #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/abraxas-decrypt-2026-11-25.png",
@@ -4631,6 +4623,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T11:15:20.279977Z"
+    },
+    {
+      "id": "bee40db4ed1f",
+      "text": "The drop forces $270.8 million of longs closed against $206.6 million of shorts on the same rise, and the gap is the tell.\n\nLongs built closer to the price, so a fall feeds on forced selling and a rise climbs for fuel.\n\nI give the asymmetry more weight than either cluster: the model reads Binance open interest only.\n\nIf the next rebuild shrinks the long side first, my read fails.\n\nLoaded longs or loaded shorts, the next leg settles which side was the fuel.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-liq-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T11:46:19.278676Z"
     }
   ]
 }
