@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0098d4f15815",
-      "text": "42,000 BTC left exchanges while Bitcoin fell 26%, and that is not a supply squeeze working.\n\nI read the month as selling from coins already parked on exchanges, with the busiest deposit week since February doing the damage from inside the venue.\n\nAccumulation or parked coins doing the selling, the next reserve print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-reserves-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T15:36:35.615845Z"
-    },
-    {
       "id": "85b37d4655f4",
       "text": "SOXL hit $25 on Wednesday after closing at $32.60 on Tuesday, and I read that as the daily 3x reset doing the damage, not one chip selloff.\n\nA fund that resets its exposure every day turns a second down day into compounding, not addition, and Monday's rebound was already borrowed momentum.\n\nDip to buy, or a reset trap: which side does Wednesday's close settle?\n\n$SOXLB #SOXL",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/soxl-token-2026-11-25.png",
@@ -4687,6 +4679,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T15:24:09.838247Z"
+    },
+    {
+      "id": "b176abad055a",
+      "text": "Malaysia's first spot bitcoin ETF listed on Bursa this morning, inside market hours and broker accounts only.\n\n22,300 units traded by midday against a 1-billion-unit offering, and I doubt that counts as demand arriving.\n\nThin debut or slow start, the full-day total and tomorrow's tape settle whether Malaysia took the listing or just watched it.\n\n$BTC #Bitcoin #Malaysia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/halogen-bursa-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T15:38:37.146551Z"
     }
   ]
 }
