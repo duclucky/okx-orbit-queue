@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "da7ff9d41d1d",
-      "text": "Nvidia shares closed Wednesday at $147.87, under the $148.80 low from the day Jensen Huang resigned.\n\nThe comeback rally is now priced below the floor it started from. I read the intraday poke above that line, closed back under it, as the old floor acting as a ceiling.\n\nFriday's close back above the line would undo this read; a close under it keeps the ceiling in place.\n\nCeiling holding, or floor reclaiming: which side are you on?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-14787-close-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T20:10:23.581450Z"
-    },
-    {
       "id": "c56f6a1a3286",
       "text": "9.92 million HYPE is scheduled to unlock on December 6, five days after a Franklin Templeton index fund starts holding the token.\n\nI give the unlock more weight than the listing: the listing brings one new buyer at an undisclosed weight, while the unlock releases about 40 weeks of buybacks, at last week's pace, in a single day.\n\nListing absorbs it or unlock overwhelms it, December 6 settles it.\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-unlock-2026-11-26.png",
@@ -4767,6 +4759,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T20:08:16.632427Z"
+    },
+    {
+      "id": "7dac362ccaf0",
+      "text": "3,047 ETH left Binance a day after 3,000, and the repeat is the story.\n\nOne withdrawal is a rebalance; two from one wallet is a pattern.\n\nThe day-one crowd took ETH too, yet only this wallet came back.\n\nI trust the repeat over the crowd: moving twice says more than moving once.\n\nA withdrawal parks coins off the order book; it does not lock them there.\n\nBack to Binance, the accumulation read fails; out again, the schedule holds.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-3047-panews-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T20:19:24.538806Z"
     }
   ]
 }
