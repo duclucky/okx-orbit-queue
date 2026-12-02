@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b8e8a15d28ae",
-      "text": "411 days is Grayscale's longest Bitcoin bear market on record, and a 56% fall from its peak is its shallowest. Both cannot describe the same capitulation.\n\nI read that pair as time doing the damage price never did: a slow bleed, not a flush, which is why Grayscale can call it oversold while warning AI headlines, not blockchains, set the next move.\n\nShow me a fresh cycle low and I will drop the shallowest read.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/grayscale-oversold-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T01:31:24.564684Z"
-    },
-    {
       "id": "431f0d143b4d",
       "text": "$17.2 billion left stablecoins in the 30 days to November 24, the largest monthly drain since the month Terra lost its peg.\n\nI give the exit read more weight than the pause read: holders handed the tokens back to issuers for bank dollars, and supply fell on Ethereum and Tron alike, so no chain absorbed it.\n\nShow me the total turning back up and I will call it fuel again.\n\n#Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/stablecoin-supply-2026-11-25.png",
@@ -4439,6 +4431,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T01:23:04.354975Z"
+    },
+    {
+      "id": "74a1237c2815",
+      "text": "South Korea's $63 billion chip-export record does not erase SK hynix's 2028 problem.\n\nThe export record is one clock; Goldman's 19% DRAM fall in 2028 is the other, and the price must answer both.\n\nI read the November print as spent: the stock fell that month as the exports piled up.\n\nMicron reports mid-December; SK hynix's spending plan lands in late January, and either can break this read.\n\nNovember's record or 2028's cliff, the next earnings print picks the year priced in.\n\n$SKHYB #SKHynix",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/skhynix-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T01:44:29.907357Z"
     }
   ]
 }
