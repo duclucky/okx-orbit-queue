@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4254d8613239",
-      "text": "Glassnode: \"Bitcoin is trading in a short gamma zone... Between $58K & $64K, they now sell as it falls and buy as it rises.\"\n\nI give the $57,989.73 print more weight than the zone: Bitcoin already traded below the $58K floor in today's session.\n\nDealers speeding the fall, or a zone that already broke: which side explains the next move?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-gamma-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T14:43:44.466228Z"
-    },
-    {
       "id": "e89973d3d17d",
       "text": "$78.29 was never Solana demand, it was Monday's market rebound wearing SOL's chart.\n\nIt ran from Saturday's low to that high in two days, broke through $75 where the last rally had stalled, and fell back near where it started, and I read that round trip as borrowed momentum, not buyers stepping in.\n\nBorrowed momentum or a demand turn: which side does a close above $75 settle?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-rebound-fades-2026-11-25.png",
@@ -4679,6 +4671,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T14:38:42.822667Z"
+    },
+    {
+      "id": "4e4ca9a76938",
+      "text": "Superplanet takes 2,155 bitcoin to Nasdaq, and not one of them is new.\n\nMetaplanet moved its own coins into the wrapper and kept 92.2% of it, locked up.\n\nI read it as a funding wrapper, not a buyer: outside money arrives only through the preferred stock it still has to sell.\n\nWrapper or buyer, Thursday's close and the first preferred issue settle which one SUPA is.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/superplanet-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T14:54:43.611092Z"
     }
   ]
 }
