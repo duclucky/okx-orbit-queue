@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a9d0a58ee472",
-      "text": "A whale bought wrapped Bitcoin at $59,610, then borrowed $8.8 million against it on Aave the same day.\n\nI give the borrow more weight than the buy: a spot buyer does not pledge the coins the same day.\n\nConviction buy or leveraged long, the wallet's next move settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wbtc-aave-whale-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T19:35:23.386284Z"
-    },
-    {
       "id": "da7ff9d41d1d",
       "text": "Nvidia shares closed Wednesday at $147.87, under the $148.80 low from the day Jensen Huang resigned.\n\nThe comeback rally is now priced below the floor it started from. I read the intraday poke above that line, closed back under it, as the old floor acting as a ceiling.\n\nFriday's close back above the line would undo this read; a close under it keeps the ceiling in place.\n\nCeiling holding, or floor reclaiming: which side are you on?\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-14787-close-2026-11-26.png",
@@ -4759,6 +4751,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T19:33:29.525876Z"
+    },
+    {
+      "id": "b2a9a7b2e825",
+      "text": "A 22% crypto tax put off to 2029 is not relief, it is a clock split in two.\n\nSouth Korea's parliament passed the delay on December 2, moving the start from 2027 to 2029.\n\nI read the split as the point: exchanges must still file transaction data from January 1, 2027, while the tax itself waits.\n\nThat hands Seoul a full transaction file before any gain is taxed, so the delay builds the audit trail, not breathing room.\n\nRelief or a paper trail, which does the first 2027 filing prove?\n\n#CryptoTax",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/korea-tax-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T19:48:11.901071Z"
     }
   ]
 }
