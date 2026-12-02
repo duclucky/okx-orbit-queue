@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "65f2f9cef90f",
-      "text": "UniCredit selling Bitcoin with 100% capital protection is not safety, it is a six-year capped claim on the bank itself.\n\nI give the 65% cap more weight than the guarantee, and the December 23 trading debut will show which one buyers actually paid for.\n\nBank promise or Bitcoin upside: which side is your money on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/unicredit-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T13:13:21.903016Z"
-    },
-    {
       "id": "10f9c7ca0f34",
       "text": "WatcherGuru: \"JUST IN: 60% chance Bitcoin falls below $55,000 before the end of this year.\"\n\nI give the $55,300 print more weight than the 60%: odds move on bets, prints move on sales.\n\nDip below $55,000 by year-end, or a betting-market number doing the talking: which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/watcherguru-55k-2026-11-25.png",
@@ -4655,6 +4647,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T13:08:54.247273Z"
+    },
+    {
+      "id": "ec33eaa4fedd",
+      "text": "A wallet label moved 42,880 ETH, and the label is doing the buying story's work.\n\nThe alert is a Coinbase movement to an unidentified wallet, not an executed trade.\n\nI give that sample zero weight as demand: a label proves where coins sat, not who owns them.\n\nCoinbase has moved customer coins between its own wallets before, so this reads as storage until proven otherwise.\n\nIf the destination is Coinbase's own wallet, call it a reshuffle; if not, a withdrawal, not a buy.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-eth-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T13:16:42.703261Z"
     }
   ]
 }
