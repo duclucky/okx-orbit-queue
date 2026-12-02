@@ -4503,6 +4503,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T04:13:36.649862Z"
+    },
+    {
+      "id": "3e0f29566cda",
+      "text": "4,000 BTC into BitGo is not a sale; it is half a tape, read the wrong way.\n\n2,000 BTC left BitGo the same day, through the same custodian door.\n\nI want the next print before I call it a sale: exchange means staging, a fresh wallet means custody traffic.\n\n$BTC #Bitcoin #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitgo-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T04:18:49.450943Z"
     }
   ]
 }
