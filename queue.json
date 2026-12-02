@@ -4767,6 +4767,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T20:41:19.336478Z"
+    },
+    {
+      "id": "dd75700acee9",
+      "text": "1 APE became about 268 million, and the bridge paid out as if the loop were a deposit.\n\nThe CREATE2 loop inflated the ApeChain balance, then the official LayerZero route released real APE on Ethereum.\n\nI blame the adapter, not APE holders: the mint was the theft, and the sale is only the exit.\n\nIf the next trace shows the attacker still holding, the dump story fails.\n\nBridge flaw or bridge design: which one does a loop that mints money prove?\n\n$APE #ApeCoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/apecoin-exploit-crop-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T20:50:33.836390Z"
     }
   ]
 }
