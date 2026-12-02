@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2c8342cdcec0",
-      "text": "At least 15 reviews missed the flaw behind 1,778.84 stolen BTC, because they checked that the safe code existed, not that seed generation ever reached it.\n\nThe swap was silent, the seeds looked normal, and I think a review count proves nothing when the live path went untraced.\n\nNext audit or dice rolls, which one do you trust with your seed?\n\n#Coldcard",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coldcard-postmortem-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T07:35:29.239447Z"
-    },
-    {
       "id": "9414392bf569",
       "text": "The 320 million shares scaring AMD holders do not exist yet: they are $0.01 warrants OpenAI and Meta earn only by buying GPUs.\n\nI read Tuesday's fall as pricing a future share count, and a close back above Tuesday's open before any warrant vests would prove the filing was only the excuse.\n\nOverhang or paperwork, the first gigawatt delivery settles it.\n\n$AMDB #AMD",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/amd-warrants-2026-11-25.png",
@@ -4567,6 +4559,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T07:18:30.498797Z"
+    },
+    {
+      "id": "f2d3ca6918f6",
+      "text": "Monday's $0.06 wick closed below the level, and the whale print since Sunday says distribution, not bad luck.\n\n160 million DOGE left whale wallets since Sunday, across the whale band, not one wallet moving.\n\nDerivatives read it the other way, with longs outnumbering shorts near a month high, funding still positive.\n\nI read that split as paper longs renting a bounce the spot whales are selling into.\n\nLongs or whales, the next daily close names the side that owns this bounce.\n\n$DOGE #Dogecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/doge-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T07:41:40.536670Z"
     }
   ]
 }
