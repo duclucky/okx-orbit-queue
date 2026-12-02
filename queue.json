@@ -4567,6 +4567,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T07:41:40.536670Z"
+    },
+    {
+      "id": "910f661d5813",
+      "text": "01:00 UTC decides who gets Nvidia's dividend, not the trade after it.\n\nBinance froze eligibility there, then reinvested the net dividend into more NVDAB.\n\nDeposits, withdrawals and conversions paused at 23:00 UTC; spot trading never stopped.\n\nI put the timestamp ahead of the tape: the frozen balance owns the claim.\n\nA buyer after the snapshot gets the token without the dividend; a seller keeps the claim.\n\nSnapshot holder or spot buyer: who owns the dividend once the credit lands?\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-dividend-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T07:46:57.181050Z"
     }
   ]
 }
