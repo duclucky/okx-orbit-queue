@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d210021f8e98",
-      "text": "South Korea's Kospi fell 5.8% on a tariff report with no rate in it yet: 16 economies named, no rate announced.\n\nI read Wednesday as Tuesday's report repriced in Asia, not new information: Greer's findings were still unseen, and chip stocks led the fall.\n\nWhen Greer names a real rate, does Asia bounce or fall further?\n\n#Tariffs",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tariff-asia-fall-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T09:14:20.334566Z"
-    },
-    {
       "id": "6277e1ceaa63",
       "text": "Monday's $4.6 million was ZEC's first ETF inflow since November 6, and Tuesday brought zero flows and a $738 close.\n\nI read the answer as settled for now: one inflow day against a month of redemptions was a pause, not demand, and the coin closed at its lowest since August 21.\n\nPause or demand, the next flow print settles it.\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-zero-flows-2026-11-25.png",
@@ -4599,6 +4591,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T09:04:23.350459Z"
+    },
+    {
+      "id": "dbca8f2d906e",
+      "text": "Calling Dec 1 an ether outflow day misreads a $0.5 million net.\n\nBitcoin funds lost $314.4 million the same day, while ether's largest sale was nearly matched by its largest buy.\n\nI read that split as a Bitcoin-led exit, not a market-wide one: ether's desk stopped selling first.\n\nIf the next filled print turns ether green while Bitcoin stays red, the split holds; if both stay red, call it a market-wide exit.\n\n$BTC $ETH #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-divergence-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T09:16:40.210510Z"
     }
   ]
 }
