@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "caad95f9e26a",
-      "text": "Ripple approaching $900 million in annualized revenue cannot get XRP back above $1, and that split is the story.\n\nI give the sellers more weight: large holders cut exposure through November while an escrow release waits days away.\n\nGarlinghouse's explanation is the tell: money that left for IPOs does not return because a payments business grows.\n\nRecord business or a market that stopped paying: which side are you on?\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-under-1-dollar-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T23:11:23.195311Z"
-    },
-    {
       "id": "e136d6070d50",
       "text": "Foreigners sold ₩1.95 trillion of Kospi shares in a day while local retail bought into the fall, and the index gave back all of Tuesday's rally.\n\nI give the estimated $68 billion of trend-following selling still ahead more weight than one day of retail buying: mechanical funds sell because the trend broke, not because the chips stopped working.\n\nMechanical flush or AI verdict, the next five sessions settle it.\n\n#KOSPI #Tariffs",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kospi-616-yonhap-2026-11-26.png",
@@ -4807,6 +4799,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T22:54:05.820002Z"
+    },
+    {
+      "id": "b446b842293b",
+      "text": "CoinShares draws Bitcoin's floor at $60,000, yet Bitcoin already trades below it.\n\nThe $90,000 top and the idle whales are a next-year story: CoinShares ties the range to inflation clearly falling and halving anticipation building late next year.\n\nI side with the wait: if whales return early or rates ease early, the range breaks; if neither moves, Bitcoin waits inside it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinshares-cointelegraph-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T23:11:50.693387Z"
     }
   ]
 }
