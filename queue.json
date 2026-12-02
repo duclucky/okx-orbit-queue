@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "882814de409d",
-      "text": "The $70.17 high is Wednesday's first print above the round level since SOL lost it on Tuesday, after the $65.84 low held above Saturday's low.\n\nI think a wick through the level is not a reclaim: only a close above it breaks a ceiling sellers have defended since Tuesday.\n\nLow defended or ceiling broken: which side are you on?\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-7017-ceiling-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T19:13:06.511125Z"
-    },
-    {
       "id": "a9d0a58ee472",
       "text": "A whale bought wrapped Bitcoin at $59,610, then borrowed $8.8 million against it on Aave the same day.\n\nI give the borrow more weight than the buy: a spot buyer does not pledge the coins the same day.\n\nConviction buy or leveraged long, the wallet's next move settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wbtc-aave-whale-2026-11-26.png",
@@ -4743,6 +4735,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T18:46:44.494382Z"
+    },
+    {
+      "id": "d700388ef069",
+      "text": "29 licensed tokens show little or no observable market, yet one dollar token holds more than 95% of what can be seen.\n\nI call them licences, not demand: euro tokens were issued for the framework, the dollar token already had the users, and delistings handed it the regulated shelf.\n\nIf the next count still leaves the dormant tokens dark, Europe built a licence shelf; if a euro token breaks through, it built a market.\n\n$USDC #MiCA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eba-press-release-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T19:13:11.593509Z"
     }
   ]
 }
