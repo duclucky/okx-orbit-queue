@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c56f6a1a3286",
-      "text": "9.92 million HYPE is scheduled to unlock on December 6, five days after a Franklin Templeton index fund starts holding the token.\n\nI give the unlock more weight than the listing: the listing brings one new buyer at an undisclosed weight, while the unlock releases about 40 weeks of buybacks, at last week's pace, in a single day.\n\nListing absorbs it or unlock overwhelms it, December 6 settles it.\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-unlock-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T20:34:58.943474Z"
-    },
-    {
       "id": "af8e2ba44a8e",
       "text": "The wick read is under pressure: the poke stretched to $71.07 on Binance, and SOL was still holding above the level at $70.68 two hours later.\n\nI read that as the test flipping: buyers no longer have to prove the level, sellers have to take it back before the close.\n\nReclaim holding, or ceiling rejecting again: which side are you on?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-7107-hold-2026-11-26.png",
@@ -4767,6 +4759,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T20:19:24.538806Z"
+    },
+    {
+      "id": "c025b9bf7f2c",
+      "text": "Tom Lee bought 6,944 shares at $14.24, and he did not buy a single ETH.\n\nBitMine's treasury is already near its stated cap, so the company needed no help accumulating.\n\nI want the next filing before I call this confidence, not the headline.\n\nIf he buys again, the chairman backed his treasury; if he stops here, it was pocket change.\n\n$ETH #BitMine",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tomlee-bmnr-crop-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T20:41:19.336478Z"
     }
   ]
 }
