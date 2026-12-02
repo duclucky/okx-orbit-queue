@@ -4399,6 +4399,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-01T23:49:48.164104Z"
+    },
+    {
+      "id": "6c7e637d27a3",
+      "text": "83% of long accounts on Hyperliquid are losing money, while the short side mostly is not.\n\nBoth sides entered near the same price.\n\nI read it as leverage, not conviction: a flat tape still bleeds the loaded side.\n\nThe modelled short cluster sits at $1,871, with a similar-sized long cluster waiting below.\n\nReach it and the comfortable side gets forced; turn first and the losing side pays again.\n\nBreak the cluster above, or flush the wall below: which side proves it?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-liquidation-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T00:05:33.938694Z"
     }
   ]
 }
