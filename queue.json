@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9617873808df",
-      "text": "A chatbot calendar is no bottom, and November 25 opened with Bitcoin under $60,000.\n\nScaramucci asked ChatGPT for the halving date, counted back 500 days, and treated the result as a candidate low.\n\nI read the date as arithmetic, not evidence: no flow has to respect a countdown, and Tuesday's ETF money still left.\n\nBottom or coincidence, a close above or below $60,000 settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/scaramucci-bottom-call-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T11:05:20.255527Z"
-    },
-    {
       "id": "9aa7ec575676",
       "text": "Galaxy Digital is where ETH goes to leave: $63.53 million from a five-year trader reached Binance and Coinbase, and Bit Digital sold $50 million to repay Galaxy itself.\n\nI give the routing more weight than the labels: an OTC deal that ends on two exchanges is a staged exit, and a loan repayment is a forced seller, whatever either calls it.\n\nDiscipline or distress: which seller is ETH's tape following?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-otc-whale-2026-11-25.png",
@@ -4631,6 +4623,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T11:04:25.347798Z"
+    },
+    {
+      "id": "acbfbe2824ba",
+      "text": "Amazon's 1.1 trillion-parameter Ergo is pitched as open, and the pitch stops at the license.\n\nA provider past the $20 million revenue line needs a separate written agreement to offer Ergo as a service.\n\nI read the model as the demo and the chip as the sale: Ergo runs on Amazon's own silicon, and the gate keeps serving inside its orbit.\n\nIf the first large provider signs a side agreement, the gate was the product; if one serves Ergo without asking, the open label holds.\n\n#AI #Amazon",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ergo-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T11:15:20.279977Z"
     }
   ]
 }
