@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5257ace4c3fc",
-      "text": "The $24.61 low in SOXL shares did not hold as a break: the shares traded back to $29.07 in the same session.\n\nI read the round trip as the daily reset overshooting, not the chip selloff deepening, because the fund resets its exposure off the close.\n\nWednesday's close decides whether the break was real.\n\nWick that recovered, or a break that only paused: which side are you on?\n\n$SOXLB #SOXL",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/soxl-2461-wick-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T18:03:46.353231Z"
-    },
-    {
       "id": "88e8fc90ad46",
       "text": "Galaxy withdrew its call that the bear market ended in June, and $58,525 is the close that tests the June low.\n\nThe reclaim of the fifty-week average failed after seven weekly closes above it, and price undercut the summer low instead.\n\nI think a firm taking back its own call carries more weight than a fresh one, and holding above that line leaves the $48,500 math with nothing to stand on.\n\nGalaxy's lower bottom or a 21Shares rebound, Wednesday's close settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/galaxy-58525-2026-11-26.png",
@@ -4727,6 +4719,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T17:49:07.091115Z"
+    },
+    {
+      "id": "eeb4ae18fe1e",
+      "text": "A 1,392-millisecond order is not slow trading, it is a queue someone else jumps.\n\nPolymarket says the old book could not be patched since August, and random spikes decided who got filled first.\n\nI read Nex as an engine for the makers who stress-tested it, not for the headline bettor, because the new print is 6.8 milliseconds.\n\nMakers' edge or everyone's speed, which does the December 14 window prove?\n\n#Polymarket",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/polymarket-nex-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T18:08:20.206524Z"
     }
   ]
 }
