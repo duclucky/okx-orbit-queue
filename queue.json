@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "10f9c7ca0f34",
-      "text": "WatcherGuru: \"JUST IN: 60% chance Bitcoin falls below $55,000 before the end of this year.\"\n\nI give the $55,300 print more weight than the 60%: odds move on bets, prints move on sales.\n\nDip below $55,000 by year-end, or a betting-market number doing the talking: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/watcherguru-55k-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T13:35:30.796086Z"
-    },
-    {
       "id": "16c54d5c6bcc",
       "text": "Monday's Jensen rally is already gone: the Nvidia token sits at $145.71 and the SanDisk token at $71.38 before the US open.\n\nI read both prints as one rate repricing after a hotter core PCE print, not two separate stock breaks.\n\nTwo stock breaks or one rate repricing, Wednesday's close settles it.\n\n$NVDAB $SNDKB #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tokenized-stocks-2026-11-25.png",
@@ -4663,6 +4655,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T13:35:11.185061Z"
+    },
+    {
+      "id": "a6b7243d93d4",
+      "text": "BNB fell 37% in a year, and that loss sits a whisker from a record lead over the altcoins.\n\nThe Binance altcoin basket fell 63% over the same year, so falling slower is being read as winning.\n\nI read that lead as basket arithmetic, not BNB demand: thin coins drag an equal-weight average down, and BNB still moves with Bitcoin.\n\nStrength or shadow: call it strength only if the lead survives an altcoin bounce, not just another Bitcoin leg down.\n\n$BNB #BNB",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bnb-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T13:47:07.638591Z"
     }
   ]
 }
