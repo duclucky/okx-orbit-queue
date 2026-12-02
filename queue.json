@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "85b37d4655f4",
-      "text": "SOXL hit $25 on Wednesday after closing at $32.60 on Tuesday, and I read that as the daily 3x reset doing the damage, not one chip selloff.\n\nA fund that resets its exposure every day turns a second down day into compounding, not addition, and Monday's rebound was already borrowed momentum.\n\nDip to buy, or a reset trap: which side does Wednesday's close settle?\n\n$SOXLB #SOXL",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/soxl-token-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T16:22:08.295874Z"
-    },
-    {
-      "id": "2296482aaa6f",
-      "text": "40% is the number that turned Tuesday's rate-less tariff report into a live threat for China, if the truce unravels.\n\nI read Wednesday's selloff as pricing the 40% threat, not the 20% cap, with a hot core PCE print landing the same morning.\n\nNegotiating paper or a live tariff threat, the January 25 hearing settles it.\n\n#Tariffs",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tariff-rates-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T16:34:20.463844Z"
-    },
-    {
       "id": "43445025f3ca",
       "text": "The $65.84 low on Binance stopped just above Saturday's low, after Monday's spike gave almost everything back.\n\nTwo readings fit the same print: the weekend low held its second test, or the spike was borrowed and the slide is not done.\n\nI give the first reading more weight: a low that stops above the last low, on a day the whole market slid, is buyers defending a line, not an accident.\n\nWeekend low holding, or slide not done: which side are you on?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-6584-retest-2026-11-26.png",
@@ -4711,6 +4695,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T16:18:20.519613Z"
+    },
+    {
+      "id": "87f7dc802cc6",
+      "text": "92 days after ETH's golden cross, the chart printed the opposite signal on December 1.\n\nI read the death cross as a receipt, not a warning: the $1,505-1,538 floor is the test, not averages that lagged the fall.\n\nIf that floor holds, the cross was late noise; if it breaks, the warning was real.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-deathcross-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T16:35:29.942592Z"
     }
   ]
 }
