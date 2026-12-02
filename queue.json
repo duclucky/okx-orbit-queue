@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1ea5edabc42e",
-      "text": "Tuesday's $231.4 million Bitcoin ETF outflow was the smallest of a six-day streak, while November's total reached a record $4.94 billion.\n\nI give Tuesday's size more weight than the record label: a streak that shrinks on day six is an exit losing force, not one gathering it.\n\nFading outflow or a record still growing, the next Farside print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-231m-sixth-day-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T17:34:49.619046Z"
-    },
-    {
       "id": "5257ace4c3fc",
       "text": "The $24.61 low in SOXL shares did not hold as a break: the shares traded back to $29.07 in the same session.\n\nI read the round trip as the daily reset overshooting, not the chip selloff deepening, because the fund resets its exposure off the close.\n\nWednesday's close decides whether the break was real.\n\nWick that recovered, or a break that only paused: which side are you on?\n\n$SOXLB #SOXL",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/soxl-2461-wick-2026-11-26.png",
@@ -4719,6 +4711,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T17:19:48.104456Z"
+    },
+    {
+      "id": "12fb3020591b",
+      "text": "Binance ZEC open interest sat above 94% of days since 2021 on December 1, and one falling day took 9% off the tracked dollar book without flipping funding, so the pile repriced, it did not capitulate.\n\nI give that day zero weight as a flush while longs still pay shorts to hold, because the forced closes stayed a rounding error against the open book.\n\nFlush or stubborn pile, the next funding print settles it.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-oi-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T17:38:17.448671Z"
     }
   ]
 }
