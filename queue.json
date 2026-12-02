@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "54f663605d88",
-      "text": "Hyperliquid takes 89% of perp DEX fees, and HYPE still closed below $60.\n\nI read it as two buyers stalling at once: the fee-funded buyback shrinks when volume falls, and the treasury stops buying when its shares trade below book.\n\nStructural bid or stalled bid, the next close above $60 settles it.\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-below-60-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T07:06:10.038486Z"
-    },
-    {
       "id": "2c8342cdcec0",
       "text": "At least 15 reviews missed the flaw behind 1,778.84 stolen BTC, because they checked that the safe code existed, not that seed generation ever reached it.\n\nThe swap was silent, the seeds looked normal, and I think a review count proves nothing when the live path went untraced.\n\nNext audit or dice rolls, which one do you trust with your seed?\n\n#Coldcard",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coldcard-postmortem-2026-11-25.png",
@@ -4567,6 +4559,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T07:04:58.254984Z"
+    },
+    {
+      "id": "42666c3bda27",
+      "text": "Crypto already trades around the clock, and on December 15 the CFTC puts Coinbase and Circle in a room with Goldman Sachs and CME to ask whether derivatives can.\n\nI read the guest list as the regulator asking crypto how to run a market crypto already runs: the test is weekend clearing and margin, not the trading hours.\n\nIf December 15 ends with a clearing plan, crypto taught the room; if it ends with a list of what is not ready, the weekend stays a crypto-only market.\n\n#CFTC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cftc-roundtable-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T07:18:30.498797Z"
     }
   ]
 }
