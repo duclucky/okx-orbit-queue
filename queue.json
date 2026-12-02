@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f368ee2626e1",
-      "text": "$1.9 billion of open interest came off in a day, and this was no capitulation: traders walked away instead of being carried out.\n\nI give the liquidation share more weight than the red candles: forced closes explain under a fifth of the drop, while volume fell with it.\n\nForced washout or a walk-away, the next liquidation print settles it.\n\n#Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/oi-voluntary-unwind-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T12:32:45.847027Z"
-    },
-    {
       "id": "65f2f9cef90f",
       "text": "UniCredit selling Bitcoin with 100% capital protection is not safety, it is a six-year capped claim on the bank itself.\n\nI give the 65% cap more weight than the guarantee, and the December 23 trading debut will show which one buyers actually paid for.\n\nBank promise or Bitcoin upside: which side is your money on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/unicredit-2026-11-25.png",
@@ -4647,6 +4639,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T12:19:53.564545Z"
+    },
+    {
+      "id": "3804c4950d12",
+      "text": "Hedge-fund shorts fell 96% from their record, and calling that bullish mistakes a hedge closing for a bear surrendering.\n\nThe short was the second leg of the basis trade: buy the ETF, short the future, pocket the gap.\n\nI give the unwind more weight than the outflow headline: up to 40% of the coins the ETFs lost match the shorts closed since October.\n\nUnwind or exodus, the next CFTC print names the winner.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/basis-unwind-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T12:34:16.117450Z"
     }
   ]
 }
