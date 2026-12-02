@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "26f013d4c469",
-      "text": "$176 million from Ceffu custody to a Binance deposit in 2 minutes is staging, not storage.\n\nCustody does not rush coins through an unlabeled wallet to a deposit address to leave them idle.\n\nI think the dry-powder read invents a buyer the chain never shows, and the deposit's next move settles it.\n\nDry powder or a staged sale, which does the next transfer prove?\n\n$USDT #USDT",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ceffu-usdt-176m-2026-11-25-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T03:43:22.467473Z"
-    },
-    {
       "id": "c2d92649a30a",
       "text": "$1.17 billion of \"recovered\" USDC is already frozen: Circle blocked it, and the DOJ filing only asks a court for title to it.\n\nI read it against the $2.35 billion Elliptic still counts in wallets tied to the theft: the filing covers the coins that cannot move, not the ones that can.\n\nShow me the forfeiture order and the substitute issuance, and I will call this tranche recovered.\n\n$USDC #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/doj-usdc-forfeiture-2026-11-25.png",
@@ -4495,6 +4487,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T03:40:08.651833Z"
+    },
+    {
+      "id": "92ea098e5e16",
+      "text": "A +$84 million green day is not a turn when its biggest fund is blank.\n\nTurn or stub, I call it a stub: an unfinished table is not a reversal.\n\nFarside prints a dash for IBIT, not a zero, while the fund behind $410 million of Monday's exit stays blank.\n\nIf IBIT fills in red, the green day was a stub; if it fills in green, the turn is real.\n\n$BTC #BitcoinETF #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-stub-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T03:48:49.143014Z"
     }
   ]
 }
