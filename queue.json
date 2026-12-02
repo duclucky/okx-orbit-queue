@@ -4703,6 +4703,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T16:11:04.929992Z"
+    },
+    {
+      "id": "736ebc101ee3",
+      "text": "One custodian held shares behind 90% of tokenized U.S. stocks, yet could not hold the tokens.\n\nShares lived in one system, tokens in another, and every trade paid for both.\n\nI read FINRA's fix as plumbing, not distribution; a token drifting from its share proves me wrong.\n\nRobinhood's in-kind channel shows the limit: market makers only, retail outside.\n\nIf the next launch opens to retail, distribution; if not, plumbing all along.\n\n#TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/alpaca-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T16:18:20.519613Z"
     }
   ]
 }
