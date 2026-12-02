@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "43445025f3ca",
-      "text": "The $65.84 low on Binance stopped just above Saturday's low, after Monday's spike gave almost everything back.\n\nTwo readings fit the same print: the weekend low held its second test, or the spike was borrowed and the slide is not done.\n\nI give the first reading more weight: a low that stops above the last low, on a day the whole market slid, is buyers defending a line, not an accident.\n\nWeekend low holding, or slide not done: which side are you on?\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-6584-retest-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T17:10:48.709080Z"
-    },
-    {
       "id": "1ea5edabc42e",
       "text": "Tuesday's $231.4 million Bitcoin ETF outflow was the smallest of a six-day streak, while November's total reached a record $4.94 billion.\n\nI give Tuesday's size more weight than the record label: a streak that shrinks on day six is an exit losing force, not one gathering it.\n\nFading outflow or a record still growing, the next Farside print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-231m-sixth-day-2026-11-26.png",
@@ -4719,6 +4711,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T17:09:05.177129Z"
+    },
+    {
+      "id": "a5b7279be88e",
+      "text": "9 assets, one 15-minute window, two indexes grading the same Bitcoin bet.\n\nCoinbase uses its Settlement Index.\n\nKalshi, in the same app, uses CF Benchmarks.\n\nI read the index, not the price, as the bet: divergent benchmarks pay one book and zero the other.\n\nIt starts December 10, with no app date yet; the first split settlement is the test.\n\nIf that split lands, the index was the trade; if the books agree, the duplicate was noise.\n\n$BTC #PredictionMarkets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-15min-econotimes-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T17:19:48.104456Z"
     }
   ]
 }
