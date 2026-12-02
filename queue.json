@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1867ef46cd03",
-      "text": "Core PCE rising to 3.3% from 3.1% is the print that matters from Wednesday, because the headline merely matched its forecast.\n\nI give the core number more weight than the headline: it is the gauge the Fed watches, and December 9 comes before the next PCE release.\n\nHot core or in-line headline, the December 9 decision settles it.\n\n#PCE",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/pce-fed-hike-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T21:39:35.182702Z"
-    },
-    {
       "id": "1f6eba6450c2",
       "text": "The $70.37 low did not stick: Strategy shares closed Wednesday at $79.96, back above Tuesday's close.\n\nI read the round trip as dated index selling meeting a buyer at the low, on the same day Saylor posted the preferred stock's return: the equity broke down while the credit story was being sold as the win.\n\nBuyer at the low, or one session of relief before the November 30 removal: which side are you on?\n\n$MSTRB #Strategy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mstr-7037-low-2026-11-26.png",
@@ -4791,6 +4783,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T21:37:01.659105Z"
+    },
+    {
+      "id": "3d826b6e1616",
+      "text": "Good news sank Intel shares close to 6% intraday: Tesla reportedly asked Intel to build its chips.\n\nTerafab is behind schedule, so Tesla reached for Intel's spare foundry capacity.\n\nI blame the delay, not the deal: no definitive agreement, volumes or revenue disclosed.\n\nIntel already licenses the process; manufacturing it is the bigger revenue.\n\nDelay priced in or deal doubted, which does the next disclosure prove?\n\n$INTCB $TSLAB #Intel",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/intel-tesla-foundry-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T21:46:43.955670Z"
     }
   ]
 }
