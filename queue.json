@@ -4671,6 +4671,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T14:18:30.123686Z"
+    },
+    {
+      "id": "c740825f44da",
+      "text": "Moscow Exchange sold day one as a pilot, a test of settlement before a market.\n\nI read just over 50 trades, with USDT untraded, as an access receipt, not a demand verdict, while a 22% VAT sat on the stablecoin and the big brokers stayed dark.\n\nIf day two brings broker volume and a first USDT trade, it was a slow open; if it brings the same pilot, it is a walled garden.\n\n#Russia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/moscow-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T14:38:42.822667Z"
     }
   ]
 }
