@@ -4663,6 +4663,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T13:47:07.638591Z"
+    },
+    {
+      "id": "6a329b94e4de",
+      "text": "A court order to 23,444 wallets is a victory lap over empty addresses.\n\nCoinDesk found 94% held no bitcoin before the dust arrived.\n\nDust cannot freeze a coin; only the keyholder can move it.\n\nI read the run as a record for intermediaries, not a warning to thieves.\n\nThe big wallets still held their coins unspent on Wednesday.\n\nEmpty shells or a holdout: which side does the return window expose?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-court-dust-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T14:08:47.195421Z"
     }
   ]
 }
