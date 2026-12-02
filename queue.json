@@ -4807,6 +4807,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T23:38:10.618498Z"
+    },
+    {
+      "id": "01bf77ef07e2",
+      "text": "Binance resets how the Nvidia and Alphabet tokens count as collateral on December 4, after Nvidia fell 3.16% and Alphabet 2.78%.\n\nIt covers cross-margin borrowing and portfolio margin, where a token's counted value decides a margin call.\n\nI read the timing as collateral, not contagion: repricing the dip, not pulling the tokens from margin.\n\nIf Dec 4 keeps both tokens working as collateral, holders win the reset; if either is cut back, the venue warned first.\n\n$NVDAB $GOOGLB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/collateral-googlb-nvdab-2026-12-02-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T23:48:54.888328Z"
     }
   ]
 }
