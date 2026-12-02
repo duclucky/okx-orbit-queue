@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9414392bf569",
-      "text": "The 320 million shares scaring AMD holders do not exist yet: they are $0.01 warrants OpenAI and Meta earn only by buying GPUs.\n\nI read Tuesday's fall as pricing a future share count, and a close back above Tuesday's open before any warrant vests would prove the filing was only the excuse.\n\nOverhang or paperwork, the first gigawatt delivery settles it.\n\n$AMDB #AMD",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/amd-warrants-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T08:03:18.857032Z"
-    },
-    {
       "id": "3e5e7c292306",
       "text": "SpaceX fell 5.65% on Tesla merger talks that Tesla barely noticed, and the possible $3.2 trillion combination now has negotiating teams.\n\nI think SpaceX holders priced the premium Tesla will demand in an all-stock swap first, because no exchange ratio exists yet.\n\nTesla premium or SpaceX discount, the deal announcement settles it.\n\n$SPCXB $TSLAB #Tesla #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tesla-spacex-merger-2026-11-25.png",
@@ -4575,6 +4567,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T07:46:57.181050Z"
+    },
+    {
+      "id": "811cd469cfd7",
+      "text": "90% offline is not Jordan opening its banks to crypto, it is Jordan opening a vault that banks may not use.\n\nThe floor is per client and per asset, the keys stay in Jordan, and the coins stay off the balance sheet: no lending, even with consent.\n\nI read that as custody without use: the 2014 ban is the tell, the same central bank that barred Bitcoin now holds it only as the client's.\n\nVault or balance sheet, the first bank approval prices which one Jordan's banks actually want.\n\n#Jordan",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/jordan-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T08:11:19.628900Z"
     }
   ]
 }
