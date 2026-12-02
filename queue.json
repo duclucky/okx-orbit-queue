@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3e5e7c292306",
-      "text": "SpaceX fell 5.65% on Tesla merger talks that Tesla barely noticed, and the possible $3.2 trillion combination now has negotiating teams.\n\nI think SpaceX holders priced the premium Tesla will demand in an all-stock swap first, because no exchange ratio exists yet.\n\nTesla premium or SpaceX discount, the deal announcement settles it.\n\n$SPCXB $TSLAB #Tesla #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tesla-spacex-merger-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T08:36:42.720045Z"
-    },
-    {
       "id": "d210021f8e98",
       "text": "South Korea's Kospi fell 5.8% on a tariff report with no rate in it yet: 16 economies named, no rate announced.\n\nI read Wednesday as Tuesday's report repriced in Asia, not new information: Greer's findings were still unseen, and chip stocks led the fall.\n\nWhen Greer names a real rate, does Asia bounce or fall further?\n\n#Tariffs",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tariff-asia-fall-2026-11-25.png",
@@ -4591,6 +4583,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T08:35:20.568206Z"
+    },
+    {
+      "id": "6c40326d6c5e",
+      "text": "30% is not XRP joining Bitcoin and Ether, it is XRP joining at a discount.\n\nFintertech advances 30% on XRP, 50% on Bitcoin or Ether, to business borrowers only.\n\nBilled as a first for a registered Japanese lender, it discloses no loan volumes.\n\nDaiwa branches refer borrowers to these loans; XRP referral is unannounced.\n\nI read the gap as a price tag, not proof of demand: no reason is given for it.\n\nAcceptance or discount: which does the first disclosed loan prove the 30% was?\n\n$XRP #Japan",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fintertech-xrp-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T08:54:23.169235Z"
     }
   ]
 }
