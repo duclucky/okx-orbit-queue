@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "88e8fc90ad46",
-      "text": "Galaxy withdrew its call that the bear market ended in June, and $58,525 is the close that tests the June low.\n\nThe reclaim of the fifty-week average failed after seven weekly closes above it, and price undercut the summer low instead.\n\nI think a firm taking back its own call carries more weight than a fresh one, and holding above that line leaves the $48,500 math with nothing to stand on.\n\nGalaxy's lower bottom or a 21Shares rebound, Wednesday's close settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/galaxy-58525-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T18:36:26.209106Z"
-    },
-    {
       "id": "882814de409d",
       "text": "The $70.17 high is Wednesday's first print above the round level since SOL lost it on Tuesday, after the $65.84 low held above Saturday's low.\n\nI think a wick through the level is not a reclaim: only a close above it breaks a ceiling sellers have defended since Tuesday.\n\nLow defended or ceiling broken: which side are you on?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-7017-ceiling-2026-11-26.png",
@@ -4735,6 +4727,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T18:18:29.165825Z"
+    },
+    {
+      "id": "3f61e657b53a",
+      "text": "11 hours of closed-door questions ended in the admission Nvidia spent a year denying.\n\nHuang admitted under oath that some Nvidia chips were diverted to China, reversing his no-evidence stance.\n\nI read Thursday's public hearing as a legal-risk repricing, not an earnings event: the forecast already assumes zero China data-center revenue.\n\nSubpoena signal or shrug, the hearing settles which risk the 9% swing options are pricing.\n\n$NVDAB #NVIDIA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/huang-admission-engadget-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T18:39:11.726411Z"
     }
   ]
 }
