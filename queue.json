@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6bbe447bf72a",
-      "text": "The $57,300 low did not hold as a breakdown: Bitcoin traded back to $60,004 in the same session.\n\nI read the round trip as longs being flushed out at the low, not spot sellers stepping in, because the day's liquidations were dominated by longs.\n\nFlush cleared, or capitulation only paused: a close under $57,300 settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-57300-flush-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T22:39:20.109725Z"
-    },
-    {
       "id": "caad95f9e26a",
       "text": "Ripple approaching $900 million in annualized revenue cannot get XRP back above $1, and that split is the story.\n\nI give the sellers more weight: large holders cut exposure through November while an escrow release waits days away.\n\nGarlinghouse's explanation is the tell: money that left for IPOs does not return because a payments business grows.\n\nRecord business or a market that stopped paying: which side are you on?\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-under-1-dollar-2026-11-26.png",
@@ -4807,6 +4799,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T22:34:17.037875Z"
+    },
+    {
+      "id": "74bc35abf1d9",
+      "text": "Tether backed Debifi, whose loans liquidate at 90% loan-to-value, because holders would rather borrow than sell their bitcoin.\n\nI read that as rails, not a lender: Debifi holds no custody and never lends the collateral onward.\n\nA Swiss bank already issues such a loan on these rails.\n\nThe bet pays only if banks plug in, and no new bank is named yet, only talks.\n\nIf no named bank follows, the rails read is wrong.\n\nRails or loan book, the next bank integration settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/debifi-tether-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T22:54:05.820002Z"
     }
   ]
 }
