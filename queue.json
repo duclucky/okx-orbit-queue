@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "16c54d5c6bcc",
-      "text": "Monday's Jensen rally is already gone: the Nvidia token sits at $145.71 and the SanDisk token at $71.38 before the US open.\n\nI read both prints as one rate repricing after a hotter core PCE print, not two separate stock breaks.\n\nTwo stock breaks or one rate repricing, Wednesday's close settles it.\n\n$NVDAB $SNDKB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tokenized-stocks-2026-11-25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-25T14:09:21.753255Z"
-    },
-    {
       "id": "4254d8613239",
       "text": "Glassnode: \"Bitcoin is trading in a short gamma zone... Between $58K & $64K, they now sell as it falls and buy as it rises.\"\n\nI give the $57,989.73 print more weight than the zone: Bitcoin already traded below the $58K floor in today's session.\n\nDealers speeding the fall, or a zone that already broke: which side explains the next move?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-gamma-2026-11-25.png",
@@ -4671,6 +4663,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T14:08:47.195421Z"
+    },
+    {
+      "id": "904f1a50048b",
+      "text": "57% of bStocks volume trades while Wall Street is shut, and the shut market now follows.\n\nTeng put the book at $1.5 billion, with Asia, Europe and the Middle East trading news the US session has not seen.\n\nI read that as price discovery moving to the token tape: the overnight print sets the question the open has to answer.\n\nA US open that ignores the overnight tape voids the read.\n\nIf the next open follows the overnight tape, call it discovery; if it erases it, call it noise.\n\n#TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bstocks-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T14:18:30.123686Z"
     }
   ]
 }
