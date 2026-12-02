@@ -4583,6 +4583,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-02T08:21:06.374267Z"
+    },
+    {
+      "id": "e538ab496d0f",
+      "text": "NYSE and Nasdaq are racing to tokenize stocks, and 67 companies said no to the first venue.\n\nOKXICE launched anyway with 113 assets, mostly ETFs and crypto-linked names.\n\nThe SEC rule lets each issuer object before a token lists, so no venue can list over an objection.\n\nI think the veto decides this race, not the launch date: Nasdaq is building the issuer-led platform instead.\n\nIssuers or exchanges, the first big name that joins OKXICE settles who owns tokenization.\n\n#TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nyse-nasdaq-2026-12-02.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-02T08:35:20.568206Z"
     }
   ]
 }
