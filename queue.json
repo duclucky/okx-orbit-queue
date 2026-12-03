@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ac2fff660991",
-      "text": "WatcherGuru: \"JUST IN: $2 trillion erased from the US stock market at open after the Trump administration proposes new tariffs...\"\n\nI give the close more weight than the open: the S&P 500 finished down only 0.25%, and the Dow closed up, on a proposal, not a tariff in force.\n\nErased at the open, or given back by the close: which side are you on?\n\n#Tariffs #StockMarket",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/watcherguru-2t-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T11:56:10.938315Z"
-    },
-    {
       "id": "28b7a36fda01",
       "text": "Yesterday's $71.07 poke is now a floor test Solana is passing: today's high reached $71.95 and the session never slipped under the round level.\n\nI give the session's low more weight than the high: holding the level all day, with the daily averages still above price, is buyers defending a line inside a downtrend, not a wick borrowing it.\n\nFloor holding, or high that fades by the close: which side are you on?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-7195-floor-2026-11-26.png",
@@ -5007,6 +4999,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T11:40:54.965993Z"
+    },
+    {
+      "id": "df94a61c74d0",
+      "text": "Shares closed at $90.07 after the CEO dismissed spot prices; the token did not follow.\n\nData centers are 50% of NAND sales, and exabyte buyers skip the spot market.\n\nTrendForce sees contract prices falling by late next year; the floors are unpublished.\n\nI read the token as the contract clock, the close as the subpoena clock.\n\nThe token held above the close while Bitcoin crashed.\n\nAbove $90.07 at Thursday's open, contracts win; below it, spot panic owns SanDisk.\n\n$SNDKB #SanDisk",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndkb-financefeeds-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T11:56:52.772496Z"
     }
   ]
 }
