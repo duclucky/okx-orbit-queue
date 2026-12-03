@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f2b95839803f",
-      "text": "A $453 million outflow made it seven straight days of Bitcoin ETF selling, and the streak got bigger instead of fading.\n\nI called Tuesday's smaller print a fading exit, and Wednesday proves me wrong: redemptions force the funds to sell, so the bigger print is forced supply, not a mood.\n\nFading exit or a streak still growing: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-453m-seven-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T06:36:15.853695Z"
-    },
-    {
       "id": "de1cc02dbcf7",
       "text": "The $61,622 spike is not a reclaim, it is a timestamp: it printed minutes after the UTC close, before any report explained it.\n\nI read it as a derivatives-led spike in a thin book, not spot demand arriving, because the price was already slipping back below the high with nothing new to hold it up.\n\nThin-minute spike or real buying, the next UTC close settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-61622-spike-2026-11-26.png",
@@ -4927,6 +4919,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T06:33:17.309283Z"
+    },
+    {
+      "id": "fefb8c1e8dab",
+      "text": "A near-10% chance of a half-point hike should not move Bitcoin, yet the tape priced it like a decision already made.\n\nThe repricing ran through the whole rate path and the long bond, so the most liquid asset sold first while the decision is still six days away.\n\nI read the slide below $56,500 as macro selling, not a crypto event: a calm bond market before December 9 proves me wrong.\n\nQuarter-point or half-point, December 9 settles whether the talk was noise or the warning.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fed50-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T06:56:37.153859Z"
     }
   ]
 }
