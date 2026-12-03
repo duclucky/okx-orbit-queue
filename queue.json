@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6dd799a86013",
-      "text": "An ICO wallet selling its last 45,000 ETH is not panic, it is an exit finished on its own terms at $1,674.\n\nI read it as the overhang clearing, not a believer giving up: a wallet that sold everything cannot sell again.\n\nCleared overhang or an early believer walking away: which side are you on?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-ico-whale-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T16:07:04.171324Z"
-    },
-    {
       "id": "c86e44c27d54",
       "text": "Bitcoin perpetuals traded 8 times spot volume on Binance in October, the highest ratio since the contracts launched in 2019.\n\nI read that as leverage setting the price, not spot demand: CME open interest fell 12,200 BTC between November 16 and 25 while aggregate open interest rose, so the leverage building is not happening on the institutional venue.\n\nLeverage-led or spot-led, the next forced unwind settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-perps-8x-2026-11-26.png",
@@ -5063,6 +5055,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T15:51:33.252521Z"
+    },
+    {
+      "id": "8c5a2a0b119d",
+      "text": "The $17 billion Georgia campus is not demand: it is a bill shares could not carry past $300.\n\nThe spend follows negative free cash flow, and the backlog gain leans on Crux, a venture Alphabet backs.\n\nMost TPU revenue lands next year, and Oracle offers no TPU on its cloud until then.\n\nI read the sell-off as pricing the bill, not the backlog: cash goes out before revenue comes in.\n\nBacklog demand or self-funded spend, the next close above or below $300 settles it.\n\n$GOOGLB #Alphabet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/googlb-chart-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T16:14:44.629885Z"
     }
   ]
 }
