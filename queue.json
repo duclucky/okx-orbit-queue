@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "de1cc02dbcf7",
-      "text": "The $61,622 spike is not a reclaim, it is a timestamp: it printed minutes after the UTC close, before any report explained it.\n\nI read it as a derivatives-led spike in a thin book, not spot demand arriving, because the price was already slipping back below the high with nothing new to hold it up.\n\nThin-minute spike or real buying, the next UTC close settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-61622-spike-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T07:01:18.034803Z"
-    },
-    {
       "id": "577d2e390c8a",
       "text": "Open interest rose 13,200 BTC as Bitcoin fell, and that is leverage buying the dip, not spot demand returning.\n\nShort-term holders sold below cost, while the new positions paid positive funding to stay long.\n\nI read the bounce as borrowed, and only a close above $61,300 backed by spot demand proves me wrong.\n\nBorrowed bounce or spot return: which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitfinex-13200-oi-2026-11-26.png",
@@ -4927,6 +4919,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T06:56:37.153859Z"
+    },
+    {
+      "id": "0d5f6c9064c3",
+      "text": "700 million XRP went back into escrow after the December release, and the countdown still did not move.\n\n30.8 billion XRP remains locked, because every relock joins the back of the queue instead of closing it.\n\nI read that as a rolling schedule, not a countdown: unlock headlines count coins leaving one door while the same coins re-enter another.\n\nNone of it reached exchanges yet; one exchange arrival breaks that read.\n\nIs the January release a supply flood or a rolling queue?\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-escrow-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T07:08:45.525232Z"
     }
   ]
 }
