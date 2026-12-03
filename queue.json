@@ -5047,6 +5047,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T15:10:22.844366Z"
+    },
+    {
+      "id": "e481ca67a6af",
+      "text": "Bitcoin funds took in $190.2 million in one session, and ether funds lost $8.2 million in the same session: one desk turned, the other never stopped.\n\nI read the turn as one fund carrying the Bitcoin print while the others bled, and ether's largest inflow cancelled inside BlackRock itself: a single buyer is not a market, and a cancellation is not a stop.\n\nBitcoin-only turn or market-wide thaw, the next filled print settles it.\n\n$BTC $ETH #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-divergence-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T15:25:39.218293Z"
     }
   ]
 }
