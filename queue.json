@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "18a88c37a971",
-      "text": "$114.1 million into Morgan Stanley's Bitcoin fund is not a demand turn, it is the exception in a $5.39 billion net exit.\n\nThe rest of the complex kept redeeming, and a redemption is a sell order the fund has to fill, not a mood.\n\nI read the exception as dated: Morgan Stanley's fund took in nothing on Wednesday, the day the record month was set.\n\nOne fund's buyers or the complex's sellers, Friday's print settles it.\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/msbt-etf-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T14:37:23.366481Z"
-    },
-    {
       "id": "8961e9ca5daf",
       "text": "The credit watch, not the chip cycle, is Nvidia's new test: S&P put its AA rating on CreditWatch Negative while shares closed Wednesday at $149.30.\n\nI read the watch as a board judgment, not a chip judgment: S&P cited board independence and succession planning, and said it knows of no remedial action yet.\n\nMoody's held steady the same day, so the question is the board's answer, not chip demand.\n\nBoard fix or a cut to AA-: which side are you on?\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-creditwatch-2026-11-26.png",
@@ -5047,6 +5039,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T14:36:34.887358Z"
+    },
+    {
+      "id": "190e09a75c05",
+      "text": "Circle closed at $50.39, and Seaport cut it to Neutral before the open: the close, not the premarket, is the outlier.\n\n$44.46 in premarket is not the crypto panic pricing Circle: it is the growth Seaport says just hasn't been there.\n\nCompass kept its Buy and still cut its target on the same USDC supply question, so I read the split as the verdict: the bull agrees on the reason.\n\nGrowth returns or the low breaks: the next USDC print settles which side $44.46 was.\n\n$CRCLB #Circle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crclb-seaport-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T14:50:51.841033Z"
     }
   ]
 }
