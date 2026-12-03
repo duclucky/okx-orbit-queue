@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8961e9ca5daf",
-      "text": "The credit watch, not the chip cycle, is Nvidia's new test: S&P put its AA rating on CreditWatch Negative while shares closed Wednesday at $149.30.\n\nI read the watch as a board judgment, not a chip judgment: S&P cited board independence and succession planning, and said it knows of no remedial action yet.\n\nMoody's held steady the same day, so the question is the board's answer, not chip demand.\n\nBoard fix or a cut to AA-: which side are you on?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-creditwatch-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T15:06:23.672117Z"
-    },
-    {
       "id": "dea6dfc84a6f",
       "text": "150,000 BTC shed by the shark-and-whale wallets since November 2, yet Bitcoin bounced to $60,400 today.\n\nI read that bounce as borrowed, not bought back: Santiment's own test is those holdings stabilizing and climbing again, and that test is still open.\n\nWhale return or short-cover bounce, the next holdings print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-whales-santiment-2026-11-26.png",
@@ -5047,6 +5039,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T14:50:51.841033Z"
+    },
+    {
+      "id": "65bbf29e779d",
+      "text": "December's scare did not cause this sale: $76.58 million was authorized in October.\n\nThe filing says 1,300 BTC went out in anonymous market orders, with no floor for what stays.\n\nOne reading is an AI pivot: proceeds earmarked for AI research and corporate spending.\n\nThe other is a quiet exit: management no longer expects to add more Bitcoin.\n\nI favour the pivot read: panic does not authorize itself a month early.\n\nAI pivot or treasury exit: which does the next filing prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/next-tech-bitcoinist-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T15:10:22.844366Z"
     }
   ]
 }
