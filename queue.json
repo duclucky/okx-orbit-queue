@@ -5031,6 +5031,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T14:12:49.651622Z"
+    },
+    {
+      "id": "9b673437bdc0",
+      "text": "March 31, 2027 is Solana's answer to a threat nobody has named: a date, not a disclosure.\n\nThe mechanism is recovery keys holders pre-register under several post-quantum schemes, tested in clusters since October, so a broken scheme swaps instead of stranding funds.\n\nI read a registration path as the only answer that survives a break: if that date arrives and no wallet has migrated a key, it was marketing, not a fix.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/solana-quantum-newsbtc-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T14:21:00.843072Z"
     }
   ]
 }
