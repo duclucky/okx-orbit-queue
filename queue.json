@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f4870e6effbd",
-      "text": "A net $68.5 million left US spot ETH ETFs on November 25, and every dollar of it came from one fund.\n\nI read that as one fund's holders moving, not eleven funds' holders leaving: the other ten printed zero.\n\nETH ended November 25 at $1,692.65, above where it opened.\n\nOne fund's exit or a market-wide exit: which does Friday's print show?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etha-only-outflow-2026-11-26-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T10:02:54.545392Z"
-    },
-    {
       "id": "c1cd4c266999",
       "text": "The $1,730 high is a forced move through the band where shorts are stacked, not a reclaim buyers chose.\n\nI think hours above the level prove nothing yet: a reclaim is a close, and tonight's close has not printed.\n\nForced cover or real reclaim, tonight's close settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-1730-forced-move-2026-11-26.png",
@@ -4983,6 +4975,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T09:47:55.746979Z"
+    },
+    {
+      "id": "a874f114f03b",
+      "text": "Earlier, Binance charged longs 5.4% a year while Hyperliquid charged shorts on the same Bitcoin bet.\n\nNow funding runs from shorts to longs on Hyperliquid, and 59% of tracked whale money stands short.\n\nI read that rent as conviction, not crowding: the winning side pays to stay, while every whale long sits at a loss.\n\nSqueeze coming, or shorts paid to be right: which does the next funding print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/corvan-hl-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T10:04:07.564392Z"
     }
   ]
 }
