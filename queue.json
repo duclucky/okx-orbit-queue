@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "577d2e390c8a",
-      "text": "Open interest rose 13,200 BTC as Bitcoin fell, and that is leverage buying the dip, not spot demand returning.\n\nShort-term holders sold below cost, while the new positions paid positive funding to stay long.\n\nI read the bounce as borrowed, and only a close above $61,300 backed by spot demand proves me wrong.\n\nBorrowed bounce or spot return: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitfinex-13200-oi-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T07:36:52.010795Z"
-    },
-    {
       "id": "36da6d8b6a42",
       "text": "A record cost to insure Alphabet's debt did not hold its shares down: they printed $262.73 and refused to stay there.\n\nI read Wednesday as credit charging for the AI buildout while equity buyers stepped in at the new low, closing Alphabet shares at $273.10, above the open.\n\nFunding warning or distress verdict, Friday's open settles it.\n\n$GOOGLB #Alphabet",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/googl-cds-record-2026-11-26.png",
@@ -4935,6 +4927,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T07:19:52.103381Z"
+    },
+    {
+      "id": "3f1243f521fd",
+      "text": "40,000 BTC left whale wallets in seven days, yet only 20,505 BTC reached exchanges.\n\nCoins that never reach an exchange cannot hit the order book.\n\nThe ETF inflow does not outweigh a week of shrinking whale wallets.\n\nSpot demand has stayed negative since October, so the bid was already thin.\n\nI read this as quiet redistribution, not a proven exchange dump.\n\nExchange dump or quiet redistribution, the next balance print settles it.\n\n$BTC #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-gap-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T07:41:50.189981Z"
     }
   ]
 }
