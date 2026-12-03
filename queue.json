@@ -5215,6 +5215,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T23:42:51.862213Z"
+    },
+    {
+      "id": "8efe031ee8bc",
+      "text": "Exiting staking means joining a queue, and that queue held 327,721 ETH on December 2 while a record 36.5% stayed staked.\n\nThe queue more than quadrupled in a week, with net flow negative and exits waiting days.\n\nI call that locked supply unlocking in plain sight, not a floor holding.\n\nLocked floor vs slow exit: the next queue print picks the loser.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-queue-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T23:55:51.696582Z"
     }
   ]
 }
