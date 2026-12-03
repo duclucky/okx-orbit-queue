@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "218a4588acf0",
-      "text": "$7 billion in Bitcoin options expire Friday, and the puts dominating them were bought as insurance, not as a bet.\n\nI read the 0.89 put-call ratio as hedgers who already won: the bulk of November's puts were struck above where Bitcoin trades now.\n\nWhen that insurance lapses, holders either re-hedge or carry the exposure naked.\n\nHedge expiring harmlessly, or a fall already priced in: Friday's settlement decides it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-options-7b-expiry-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T12:38:01.674192Z"
-    },
-    {
       "id": "eb2dd39720ad",
       "text": "A report Nvidia stopped server shipments to 4 countries is still unconfirmed, and I read it as a compliance pause, not lost demand.\n\nThe report says Dell and Supermicro told buyers the orders will not ship while Nvidia works out the new export controls, after Nvidia shares fell to $141.17 on Wednesday and closed back above that low.\n\nCompliance pause or demand lost: which side are you on?\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-halt-st-2026-11-26.png",
@@ -5015,6 +5007,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T12:17:18.575293Z"
+    },
+    {
+      "id": "b66ead9ef738",
+      "text": "This was no flush: bitcoin and ether open interest rose $395 million as prices fell.\n\nLongs were forced out within minutes; the book refilled by evening, leaning short by count.\n\nI read it as rotation, not deleveraging: the emptied book restocked itself within the hour.\n\nOn ether, money stayed two-sided as short accounts multiplied; the crowd bet down, the size stayed split.\n\nHolding near 41,139 contracts proves the rotation; a drain from here proves the flush was real.\n\n$BTC $ETH #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hyperliquid-oi-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T12:41:42.087811Z"
     }
   ]
 }
