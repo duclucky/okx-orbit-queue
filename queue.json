@@ -4815,6 +4815,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T00:10:34.929064Z"
+    },
+    {
+      "id": "d7aec37aed9d",
+      "text": "A 200M gas limit on December 15 is a test, not a launch, and Ethereum still will not date mainnet.\n\nI read the Hoodi date as diligence, not delay: the state-pricing change was investigated, the spec was kept unchanged, and Hoodi must prove it before mainnet is dated.\n\nIf Hoodi finalizes at 200M on December 15, diligence wins; if it slips again, the warning wins.\n\n$ETH #Ethereum #Glamsterdam",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glamsterdam-hoodi-2026-12-01.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T00:24:04.079574Z"
     }
   ]
 }
