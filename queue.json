@@ -4935,6 +4935,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T07:41:50.189981Z"
+    },
+    {
+      "id": "f08464816899",
+      "text": "The quantum panic priced nearly 6 million BTC as exposed to a machine that does not exist yet.\n\n300 BTC mined in Bitcoin's first weeks left exposed pay-to-public-key outputs for hashed addresses after the longest dormancy on record.\n\nI read that as an upgrade, not an exit: a sale needs a buyer, and this move only changed the address format.\n\nUpgrading locks or fleeing the scare, the next print on these outputs settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kairos-300btc-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T07:48:52.648835Z"
     }
   ]
 }
