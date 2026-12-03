@@ -4943,6 +4943,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T07:48:52.648835Z"
+    },
+    {
+      "id": "5b75b52cc3bc",
+      "text": "BlackRock says IBIT's bleed follows the price, yet its tracked pile fell 37.89% since October 5 while Bitcoin fell 31.04%.\n\nA pile that only repriced would fall with the price, so the extra fall is coins leaving.\n\nMitchnick says in-kind conversions never stopped: the queue ran while the pile shrank.\n\nI read that as a queue story told over an exit print.\n\nIf the next print holds its coins, call it resilient demand; if it shrinks, a quiet exit.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibit-reserves-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T08:04:27.000430Z"
     }
   ]
 }
