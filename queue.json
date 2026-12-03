@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "36da6d8b6a42",
-      "text": "A record cost to insure Alphabet's debt did not hold its shares down: they printed $262.73 and refused to stay there.\n\nI read Wednesday as credit charging for the AI buildout while equity buyers stepped in at the new low, closing Alphabet shares at $273.10, above the open.\n\nFunding warning or distress verdict, Friday's open settles it.\n\n$GOOGLB #Alphabet",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/googl-cds-record-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T08:04:48.231965Z"
-    },
-    {
       "id": "f1739071ed17",
       "text": "Exchange deposits totalling $47.2 million say old ZEC is moving, not resting.\n\nI give the deposits more weight than the price: coins sent to an exchange are staged to trade, and a nine-year holder does not wake up to tidy custody.\n\nSelling or repositioning: which side are you on?\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-deposit-2026-11-26.png",
@@ -4951,6 +4943,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T08:04:27.000430Z"
+    },
+    {
+      "id": "b5b228860d13",
+      "text": "The board says re-elect her, both proxy advisers say vote her out, and the seat at stake runs until 2029.\n\nShe negotiates a $3.5 trillion Tesla-SpaceX combination with no deal term disclosed, and I read that ballot as a blank cheque on who negotiates, not a routine re-election.\n\nKeep her until 2029 or vote her out tonight: which side owns the negotiation?\n\n$TSLAB $SPCXB #Tesla",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/denholm-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T08:19:41.529671Z"
     }
   ]
 }
