@@ -5063,6 +5063,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T16:14:44.629885Z"
+    },
+    {
+      "id": "bdb29ced9a9f",
+      "text": "521,363 ETH sat in the exit queue, and the market read the queue as coins lining up to sell.\n\nThe new cap would let 305,100 ETH a day be scheduled to leave, yet scheduling an exit is not selling it.\n\nI call the queue, not the cap, the tell: if exits still drag after Hoodi, the bottleneck was never the cap.\n\nSupply flood or queue plumbing, which does the first wave after Hoodi prove?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eip8061-cryptoslate-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T16:22:50.083767Z"
     }
   ]
 }
