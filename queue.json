@@ -4855,6 +4855,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T02:38:23.796605Z"
+    },
+    {
+      "id": "459ab42e9015",
+      "text": "Yuga will back 138 million APE from its own treasury, after the attacker sold every token it held.\n\nThe native-yield bug minted 268 million APE from nothing, and the attacker holds none of it now.\n\nI read that as cover, not recovery: the treasury pays for a sale already finished, while ApeChain stays dark until the fix is confirmed.\n\nBacking that makes holders whole, or backing that ratifies the inflation: the restart settles it.\n\n$APE #ApeCoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/yuga-ape-backfill-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T02:46:48.174024Z"
     }
   ]
 }
