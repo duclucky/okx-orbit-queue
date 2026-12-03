@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e2d933d01a7b",
-      "text": "The $2.8 billion that left Ethereum ETFs in eight straight weeks reads as holders choosing cash over staking, not a verdict on Ethereum.\n\nI give the carry gap more weight than the headline drain: staking pays less than cash, so each hike widens the reason to redeem, and the selling spread across issuers, not one fund quitting.\n\nCarry trade unwinding, or ETF demand gone for good: a close above $1,707 settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-etf-28b-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T01:12:27.159848Z"
-    },
-    {
       "id": "ca4aca8ffe2a",
       "text": "Bitcoin closed Wednesday at $60,387, the top of the day's range.\n\nI give the close more weight than the gauge: a session that ends at its high is buyers holding the bid, not sellers lining up the next leg.\n\nThe Fear and Greed gauge printed 11, down from 13, against that close.\n\nSession won, or fear right: tonight's UTC close settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-close-60387-2026-11-26.png",
@@ -4839,6 +4831,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T01:11:04.000052Z"
+    },
+    {
+      "id": "60b6e22ea7f8",
+      "text": "A 1.04% cut by Bitcoin's key-stakeholder wallets is not a whale exit alone, because small retail wallets shed 0.66% too.\n\nI read it as the usual split breaking: big wallets normally track price and small wallets move against it, yet both shed in the same window.\n\nIf big wallets rebuild first, the relief case holds; if small wallets rebuild first, the disbelief signal is gone.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/santiment-whale-retail-2026-12-01-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T01:20:23.532151Z"
     }
   ]
 }
