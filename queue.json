@@ -4991,6 +4991,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T10:48:55.188600Z"
+    },
+    {
+      "id": "d07c7184b56c",
+      "text": "11 of 19 votes reopened THORChain's Ether swaps after the Bybit hack, and two wallets registered them.\n\nSix nodes on one wallet voted within seconds of each other, under rules where three votes could lift a halt that was starving node fees.\n\nI read that as two wallets outvoting the most-decentralized claim; the record of who directed the votes is the disclosure that would prove me wrong.\n\nA decentralized vote or two wallets' call: which does the next node snapshot prove?\n\n$ETH #THORChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/thorchain-ct-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T11:04:49.510037Z"
     }
   ]
 }
