@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c86e44c27d54",
-      "text": "Bitcoin perpetuals traded 8 times spot volume on Binance in October, the highest ratio since the contracts launched in 2019.\n\nI read that as leverage setting the price, not spot demand: CME open interest fell 12,200 BTC between November 16 and 25 while aggregate open interest rose, so the leverage building is not happening on the institutional venue.\n\nLeverage-led or spot-led, the next forced unwind settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-perps-8x-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T16:36:34.827824Z"
-    },
-    {
       "id": "3f2c97c3917f",
       "text": "The credit market, not the stock market, priced Nvidia's governance risk on Wednesday: five-year default insurance cost 147.27 basis points.\n\nI read the split as lenders repricing what shareholders dismissed: S&P put the AA rating on watch, the shares still closed at $149.30, and the insurance print was an intraday record.\n\nCredit priced it or equity dismissed it: which market does Friday's open prove right?\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-cds-147-2026-11-26.png",
@@ -5071,6 +5063,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T16:22:50.083767Z"
+    },
+    {
+      "id": "60cb8cbd2e6c",
+      "text": "ZEC rose 13.1% while Bitcoin fell 6.2% in the same hours: the cryptography scare picked a winner, not just a victim.\n\nI trust a timed prototype over a dated plan because Bonsai, a hash-based signature scheme for the transparent pool, already signs on a hardware wallet and aims at deployment within weeks.\n\nIf a Bonsai signature ships within weeks, it was a prototype; if it does not, it was a promise.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bonsai-zec-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T16:39:34.864662Z"
     }
   ]
 }
