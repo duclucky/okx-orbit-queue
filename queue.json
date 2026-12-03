@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e0e7f70fb7fe",
-      "text": "Yesterday's $28.68 million exit into DAI bought back in: the same whale re-entered higher and ended 199 ETH lighter.\n\nI give the buyback more weight than the sale: a wallet that returns the same day never meant to leave, and the return came at a higher price than the exit.\n\nPanic exit or planned trade: which side are you on?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-eth-buyback-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T05:41:04.093141Z"
-    },
-    {
       "id": "44170c010609",
       "text": "The $112.93 low was fear pricing a merger that eats SpaceX holders, on the day the FCC cleared a million-satellite plan for the standalone company.\n\nI give the close more weight than the low: shares ended at $127.44, above Tuesday's close, after a morning of dilution warnings.\n\nDilution math or Starmind approval, Friday's close settles it.\n\n$SPCXB #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spcx-11293-low-2026-11-26.png",
@@ -4903,6 +4895,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T05:18:18.137482Z"
+    },
+    {
+      "id": "7cd9f42d4c7e",
+      "text": "$9 million entered ZEC's ETF on Tuesday, yet ZEC lost its 200-day average of $818.65.\n\nShielded Labs named Vitalik Buterin, the Winklevosses and Grayscale as donors, with no amounts and no governance rights.\n\nA name without an amount is not a bid.\n\nThe NU7.1 poll gave direction without a date.\n\nI read Tuesday as headlines without new money: the fund bought and the tape sold.\n\nEndorsement or name-drop, the next close above the average settles it.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-donor-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T05:42:26.864428Z"
     }
   ]
 }
