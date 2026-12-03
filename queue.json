@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "765f471b8385",
-      "text": "Bitcoin fell 24.5% while the 10-to-10,000 BTC cohort trimmed just 1.1% of its holdings since November 2.\n\nI read that as distribution, not capitulation: liquidations and ETF redemptions did the falling, while the cohort that supposedly dumped kept nearly everything it held.\n\nDistribution grinding on, or capitulation only paused: the cohort's next balance print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/santiment-150k-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T00:34:05.838337Z"
-    },
-    {
       "id": "e2d933d01a7b",
       "text": "The $2.8 billion that left Ethereum ETFs in eight straight weeks reads as holders choosing cash over staking, not a verdict on Ethereum.\n\nI give the carry gap more weight than the headline drain: staking pays less than cash, so each hike widens the reason to redeem, and the selling spread across issuers, not one fund quitting.\n\nCarry trade unwinding, or ETF demand gone for good: a close above $1,707 settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-etf-28b-2026-11-26.png",
@@ -4823,6 +4815,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T00:24:04.079574Z"
+    },
+    {
+      "id": "c657a1c2427a",
+      "text": "308,800 ETH moved onto exchanges in seven days, and 14,900 BTC followed: both coins ended the week as net deposits.\n\nSeven-day Glassnode netflow, both coins.\n\nLargest wallets led the Bitcoin leg; smaller ones kept withdrawing.\n\nI read it as supply within reach of the order book, not coins sold.\n\nA flip to net withdrawals kills the supply story.\n\nWaiting supply or parked coins, the next print settles it.\n\n$BTC $ETH #ExchangeFlows",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/exchange-netflow-2026-12-02-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T00:46:40.232871Z"
     }
   ]
 }
