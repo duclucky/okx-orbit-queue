@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "44170c010609",
-      "text": "The $112.93 low was fear pricing a merger that eats SpaceX holders, on the day the FCC cleared a million-satellite plan for the standalone company.\n\nI give the close more weight than the low: shares ended at $127.44, above Tuesday's close, after a morning of dilution warnings.\n\nDilution math or Starmind approval, Friday's close settles it.\n\n$SPCXB #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spcx-11293-low-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T06:13:18.146983Z"
-    },
-    {
       "id": "f2b95839803f",
       "text": "A $453 million outflow made it seven straight days of Bitcoin ETF selling, and the streak got bigger instead of fading.\n\nI called Tuesday's smaller print a fading exit, and Wednesday proves me wrong: redemptions force the funds to sell, so the bigger print is forced supply, not a mood.\n\nFading exit or a streak still growing: which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-453m-seven-2026-11-26.png",
@@ -4919,6 +4911,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T06:02:30.734359Z"
+    },
+    {
+      "id": "6805050ee415",
+      "text": "CryptoQuant warned that losing the summer range would spread the forced selling that had not spread yet.\n\nBitcoin printed $57,474 within four hours, with $54.77 million of longs liquidated in one hour and no shorts touched, and I read that one-sided print as the spread starting, not the flush ending.\n\nIf $57,474 holds, call it the flush; if it breaks, call it forced selling, and the next hourly print is the judge.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-range-break-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T06:16:30.358964Z"
     }
   ]
 }
