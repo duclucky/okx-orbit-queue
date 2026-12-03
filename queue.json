@@ -4887,6 +4887,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T04:36:51.274467Z"
+    },
+    {
+      "id": "6b97997ebf66",
+      "text": "Shorts pay 10% a year to hold SOL on Hyperliquid, and the price still fell on new shorts entering.\n\nThe rent buys almost no forced selling there: the day's liquidations were longs, not the shorts paying the rent.\n\nThe first short wall sits at $84.14, and I read that distance as the squeeze story failing: the book pays rent instead of facing a trigger.\n\nI am wrong if $84.14 tags before funding flips; until then, every hour of negative funding is the shorts' rent, not longs' squeeze.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-funding-faro-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T04:53:57.700155Z"
     }
   ]
 }
