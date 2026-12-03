@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dea6dfc84a6f",
-      "text": "150,000 BTC shed by the shark-and-whale wallets since November 2, yet Bitcoin bounced to $60,400 today.\n\nI read that bounce as borrowed, not bought back: Santiment's own test is those holdings stabilizing and climbing again, and that test is still open.\n\nWhale return or short-cover bounce, the next holdings print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-whales-santiment-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T15:38:35.776159Z"
-    },
-    {
       "id": "6dd799a86013",
       "text": "An ICO wallet selling its last 45,000 ETH is not panic, it is an exit finished on its own terms at $1,674.\n\nI read it as the overhang clearing, not a believer giving up: a wallet that sold everything cannot sell again.\n\nCleared overhang or an early believer walking away: which side are you on?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-ico-whale-2026-11-26.png",
@@ -5063,6 +5055,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T15:37:55.000955Z"
+    },
+    {
+      "id": "59d8437fd84a",
+      "text": "15,074 ETH left custody for a Coinbase Prime deposit address, and that transfer was no sale.\n\nThe $23.78 million now sits in tradable form: Coinbase Prime is where a sale could start, not proof one did.\n\nI treat one wallet's status change as no verdict on ETH until its next transfer shows a trade.\n\nStaging a sale or just parking coins in tradable form, the next transfer from that address settles it.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fickel-panews-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T15:51:33.252521Z"
     }
   ]
 }
