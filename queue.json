@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7f6d24fd3ee7",
-      "text": "The share clock stopped at a $43.11 52-week low while the token clock kept trading up to $49.63.\n\nI read the token print as the only live vote while the shares were closed, and I give it no weight until Friday's share session confirms it.\n\nEarnings beats did not stop the slide, so the tape is pricing something the beat never answered.\n\nToken's $49.63 or the share's $43.11: Friday's open settles which clock told the truth.\n\n$CRCLB #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crcl-two-clocks-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T19:13:35.387329Z"
-    },
-    {
       "id": "b2782f3999bf",
       "text": "An estimated 8.1% difficulty rise reverses the 9.13% cut from November 14, and I read it as the cut echoing back, not hashrate returning.\n\nBlocks ran fast because the cut made them cheap, so the protocol is correcting its own pace, not rewarding miners.\n\nHigher difficulty on a lower price squeezes the same rigs twice, so I give the strong-network read no weight until hashprice turns.\n\nHashrate returning or the cut echoing back: which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-difficulty-8pct-2026-11-27.png",
@@ -5119,6 +5111,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T19:07:31.634458Z"
+    },
+    {
+      "id": "0e49617a5268",
+      "text": "Gold climbed to $3,740.63 on the fear that cut Bitcoin to $51,635, and that split kills the haven story.\n\nThe fear was crypto-specific: gold cannot be hacked, while the warning put Bitcoin's signatures in doubt.\n\nI say the haven buyer loses: a haven that falls with the fear it was bought to survive is a risk asset in gold's name.\n\nI stake the haven label on $51,635 by Friday's close: reclaim it and digital gold survives, lose it and the risk-asset label keeps the tape.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/gold-schiff-cryptocompass-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T19:21:58.019373Z"
     }
   ]
 }
