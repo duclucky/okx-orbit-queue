@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c1cd4c266999",
-      "text": "The $1,730 high is a forced move through the band where shorts are stacked, not a reclaim buyers chose.\n\nI think hours above the level prove nothing yet: a reclaim is a close, and tonight's close has not printed.\n\nForced cover or real reclaim, tonight's close settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-1730-forced-move-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T10:06:49.307794Z"
-    },
-    {
       "id": "c543c17c4251",
       "text": "Coin Bureau: \"$VVV plunges more than -15% as explosive privacy allegations rock the billion-dollar company marketed as a private, self-hosted AI platform.\"\n\nI read the deposit as a fraction, not an exit: the wallet possibly linked to Voorhees still holds 675,000 VVV staked, over eight times what it sent to Coinbase.\n\nFounder exit, or a fraction moving while the stake stays put: which side are you on?\n\n$VVV #Venice",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/vvv-coinbureau-quote-2026-11-26.png",
@@ -4983,6 +4975,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T10:04:07.564392Z"
+    },
+    {
+      "id": "67cf2bdc2a01",
+      "text": "A 0.5 multiplier now halves the TradFi premium when the underlying market shuts, while regular hours keep the full print.\n\nI read the split clock as Binance repricing the quiet hours: the off-hours print was a closed-market markup, and the traders who banked it lose that edge first.\n\nCheaper carry or thinner edge, the first weekend settlement settles which side the halving paid.\n\n#TradFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tradfi-funding-gate-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T10:16:56.765754Z"
     }
   ]
 }
