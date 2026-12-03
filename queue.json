@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0b179c1f3879",
-      "text": "The $357.64 low was fear pricing a merger ratio and a driving decision that do not exist yet.\n\nI give the close more weight than the low: Tesla shares ended Wednesday at $380.14, with buyers taking back most of the session's drop instead of letting the fear print stand.\n\nFear priced in, or fear only deferred: Friday's close settles it.\n\n$TSLAB #Tesla",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tsla-35764-low-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T02:10:32.408990Z"
-    },
-    {
       "id": "59abc6cdc4c7",
       "text": "The $53.49 million of ETH a 2015 ICO wallet deposited to Binance and Bybit is a seller exiting in stages, not a holder rebalancing.\n\nI read deposits split across two exchanges in nine hours as staged to sell, and this is the wallet's second tranche in 22 days, at an average of $1,665.29.\n\nStaged sale, or deposits that never sell: which side are you on?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ancient-whale-eth-2026-11-26.png",
@@ -4855,6 +4847,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T02:09:42.328742Z"
+    },
+    {
+      "id": "b1b448bb63bc",
+      "text": "$139.2 million reached the address XRPSCAN labels Gemini in seconds, yet barely a trade followed it.\n\nGemini traded about 20 XRP against RLUSD in the next hour, and I read that as plumbing, not demand, because XRP only earns when the dollar trades on its own ledger.\n\nIf the next deposit fills the XRP book first, it was demand; if the dollar book fills first again, it was just a transfer.\n\n$XRP #RLUSD",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/rlusd-gemini-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T02:21:40.240280Z"
     }
   ]
 }
