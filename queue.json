@@ -4967,6 +4967,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T09:15:55.577818Z"
+    },
+    {
+      "id": "73293c8fc6e1",
+      "text": "1,421 ETH left Hydration in one exploit, and the answer was a 160 ETH bounty.\n\nOperations paused and the rest froze on-chain, so the drain stopped without the coins returning.\n\nI read the bounty as leverage from a freeze, not a recovery: the drained ETH has not come back.\n\nSaturday is the test: frozen funds prove the path closed, not that the haul returned.\n\nReturn it for the bounty or keep it past Saturday: the attacker prices the freeze.\n\n$ETH #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hydration-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T09:35:29.648014Z"
     }
   ]
 }
