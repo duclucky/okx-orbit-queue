@@ -5135,6 +5135,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T20:12:00.606759Z"
+    },
+    {
+      "id": "6914585ef742",
+      "text": "Open interest grew to 760,000 BTC as Bitcoin fell, not dip buyers stepping in.\n\nContracts rose from 714,000 BTC the day before, while longs took almost all Bitcoin liquidations.\n\nI say the new exposure was shorts: funding turned negative on every venue, so shorts pay longs to hold the bet.\n\nA flush that ends with more leverage is not cleaned out, it is reloaded.\n\nNew shorts or dip buyers, which side does Friday's payrolls flush first?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/oi-cmc-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T20:19:20.715088Z"
     }
   ]
 }
