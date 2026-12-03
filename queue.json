@@ -5023,6 +5023,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T13:12:22.187086Z"
+    },
+    {
+      "id": "9621ec190835",
+      "text": "The realized-price warning was a test, and Thursday morning failed it intraday.\n\n$52,860 is the average holder's cost, and Bitcoin printed below it before recovering above it by mid-morning.\n\nI read an intraday breach on a shock headline as a weaker break than a close below it, and the old bear pattern spent months under this line, not hours.\n\nMonths below or a Sunday reclaim above $54,000, the weekly close settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/realized-price-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T13:23:37.109673Z"
     }
   ]
 }
