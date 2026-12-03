@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c543c17c4251",
-      "text": "Coin Bureau: \"$VVV plunges more than -15% as explosive privacy allegations rock the billion-dollar company marketed as a private, self-hosted AI platform.\"\n\nI read the deposit as a fraction, not an exit: the wallet possibly linked to Voorhees still holds 675,000 VVV staked, over eight times what it sent to Coinbase.\n\nFounder exit, or a fraction moving while the stake stays put: which side are you on?\n\n$VVV #Venice",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/vvv-coinbureau-quote-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T10:47:32.662427Z"
-    },
-    {
       "id": "edcd19c16a7c",
       "text": "The $548.13 low was priced on the NAND half of TrendForce's report, not the whole company: Micron shares closed at $601.25.\n\nI give the DRAM half more weight than the selloff, because the same report keeps DRAM undersupplied next year while NAND enters a down cycle, after Chinese cloud buyers cut next year's orders.\n\nIf Friday's close takes out the low, the DRAM half was the wrong half to weight.\n\nDRAM tightness or NAND down cycle: which half does Friday's close price?\n\n$MUB #Micron",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mu-54813-low-2026-11-26.png",
@@ -4991,6 +4983,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T10:34:19.337927Z"
+    },
+    {
+      "id": "505b1356590f",
+      "text": "NVDAB printed $148.37 before the hearing, under the shares' $148.80 low from the day Huang quit.\n\nHis prepared statement says he did not see clearly enough, until recently.\n\nThe token never sleeps; the shares did while the admission was priced.\n\nI take the break as the market answering the statement before the Senate does.\n\nThe hearing-is-the-event read fails: the print already happened.\n\nIf shares open above the floor, the token jumped the gun; below, the hearing confirms it.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-npr-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T10:48:55.188600Z"
     }
   ]
 }
