@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "42aa6ee3100b",
-      "text": "The $26.3 million Anthropic buy on Wednesday is ARK's second day of buying the stock while selling crypto stocks.\n\nI read the repeat as rotation, not exit: Tuesday's buy was $61.6 million, and a fund leaving crypto does not come back the next day to buy more of a falling stock.\n\nRotation or exit, the next disclosure settles it.\n\n#ARK #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ark-rotation-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T03:06:24.279726Z"
-    },
-    {
       "id": "8182997b6553",
       "text": "$31.20 million of shorts were liquidated in the 00:00 UTC hour, ten hours after $41.81 million of longs were liquidated in the 14:00 UTC hour.\n\nI read the flip as one flush building the next: the longs were forced out at the low, and the shorts who faded the bounce were forced out at the reclaim.\n\nFlush hour or squeeze hour, which one told the truth?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/liq-flip-2026-11-26.png",
@@ -4871,6 +4863,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T03:03:04.786408Z"
+    },
+    {
+      "id": "7e827318799d",
+      "text": "The NSA ordered an immediate post-quantum acceleration 30 days before its CNSA 2.0 acquisition gate takes effect.\n\nThe same agencies said the AI discoveries behind it pose no immediate threat, even as adversaries already collect encrypted traffic to decrypt later.\n\nI read the order, not the reassurance, as the position with a date on it: is Bitcoin's cryptography on the calm clock or the rushed one?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nsa-pqc-dec03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T03:29:56.395401Z"
     }
   ]
 }
