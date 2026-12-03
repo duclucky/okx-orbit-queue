@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c46f7d2d47a2",
-      "text": "0.88x on Strategy's own dashboard is a capitulation print, not a bargain.\n\nI give JPMorgan's label no weight until the multiple climbs back above 1x.\n\nBelow parity, issuing shares to buy Bitcoin stops adding Bitcoin per share, so the machine that built the pile jams.\n\nCapitulation washout or a jammed machine: which one does the next print prove?\n\n$BTC #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-mnav-088-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T18:32:26.237271Z"
-    },
-    {
       "id": "7f6d24fd3ee7",
       "text": "The share clock stopped at a $43.11 52-week low while the token clock kept trading up to $49.63.\n\nI read the token print as the only live vote while the shares were closed, and I give it no weight until Friday's share session confirms it.\n\nEarnings beats did not stop the slide, so the tape is pricing something the beat never answered.\n\nToken's $49.63 or the share's $43.11: Friday's open settles which clock told the truth.\n\n$CRCLB #Circle",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crcl-two-clocks-2026-11-27.png",
@@ -5103,6 +5095,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T18:23:01.705905Z"
+    },
+    {
+      "id": "aadbf3b32baa",
+      "text": "$70.37 broke on no news at all, which is the point: nothing about Strategy changed, only Bitcoin did.\n\nStrategy exists to buy Bitcoin, so Bitcoin walked the stock through the floor it set in November and left the stack about $20.8 billion below what it cost.\n\nI read that as a leveraged proxy, not a treasury premium: the dip-buyer holds the loss while the seller who left keeps the cash.\n\nLeveraged proxy or treasury discount, the reclaim of $70.37 settles it.\n\n$MSTRB #Strategy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mstrb-bitcoinmagazine-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T18:36:01.579608Z"
     }
   ]
 }
