@@ -4839,6 +4839,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T01:20:23.532151Z"
+    },
+    {
+      "id": "f35ed5065ed8",
+      "text": "Never-sellers took in 85,000 BTC in 30 days while the whale band shed 1.04%: one word, two whales.\n\nAn accumulation address never sends a coin out.\n\nA balance band counts every wallet inside it, sellers included.\n\nI read it as narrow buying inside broad selling, not a demand recovery.\n\nA positive premium that holds proves the buyers spread; a negative one leaves the band in charge.\n\nNarrow bid or broad exit, which does the next premium print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/accumulation-2026-12-02-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T01:35:44.784888Z"
     }
   ]
 }
