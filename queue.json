@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3f2c97c3917f",
-      "text": "The credit market, not the stock market, priced Nvidia's governance risk on Wednesday: five-year default insurance cost 147.27 basis points.\n\nI read the split as lenders repricing what shareholders dismissed: S&P put the AA rating on watch, the shares still closed at $149.30, and the insurance print was an intraday record.\n\nCredit priced it or equity dismissed it: which market does Friday's open prove right?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-cds-147-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T17:20:49.289575Z"
-    },
-    {
       "id": "b7e83495f294",
       "text": "WatcherGuru: \"Bitcoin Price on Thanksgiving ... 2026: $60,400.\"\n\nI read that $60,400 as a snapshot hiding its own month: Bitcoin is down 22% in November, so the table shows the price the drawdown left behind.\n\nLong-table gains or November's drawdown: which one is the real Bitcoin?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-thanksgiving-drawdown-2026-11-27.png",
@@ -5087,6 +5079,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T17:15:33.613768Z"
+    },
+    {
+      "id": "bba3a424beb7",
+      "text": "Saylor: \"Bitcoin can upgrade its cryptography... No practical AI or quantum attack on Bitcoin's cryptography has been publicly demonstrated.\"\n\nThe same day, Strategy sat on a $20.78 billion unrealized loss on coins bought at $75,424.\n\nI call that a promise about tomorrow, not a defence of today: the upgrade path is still a draft, and Strategy's shareholders hold the gap until it ships.\n\nUpgrade path or paper hole, which does Friday's close price first?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-loss-finbold-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T17:22:35.406357Z"
     }
   ]
 }
