@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "eb2dd39720ad",
-      "text": "A report Nvidia stopped server shipments to 4 countries is still unconfirmed, and I read it as a compliance pause, not lost demand.\n\nThe report says Dell and Supermicro told buyers the orders will not ship while Nvidia works out the new export controls, after Nvidia shares fell to $141.17 on Wednesday and closed back above that low.\n\nCompliance pause or demand lost: which side are you on?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-halt-st-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T13:11:32.004030Z"
-    },
-    {
       "id": "25e4f7b5e36f",
       "text": "Attackers hijacked more than 1,000 mining sites in a second and took under $17,000, and that small haul is the point.\n\nBraiins traced the work to an impostor pool reached by faked internet routes, using an unencrypted protocol that cannot check who the pool really is.\n\nI read the attack as a warning about the protocol, not a theft: the hijacked power grew more than tenfold in two weeks, and the next wave is the test.\n\nOne-off trick or an open protocol, the next wave settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/braiins-hijack-2026-11-26.png",
@@ -5023,6 +5015,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T12:53:09.965444Z"
+    },
+    {
+      "id": "b10516c93624",
+      "text": "11,392 ETH for $17.36 million is one wallet buying, not the market turning.\n\nTrackers call 7 Siblings a bottom-fisher for buying downturns, but a reputation is not a sample and one address is not demand.\n\nI give this buy no weight as an ether signal until the wallet holds through the next leg down; a dip buy that sells the bounce was a trade, not conviction.\n\nConviction or a bounce trade, which does the wallet's next transaction prove?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/seven-siblings-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T13:12:22.187086Z"
     }
   ]
 }
