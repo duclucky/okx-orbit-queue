@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "edcd19c16a7c",
-      "text": "The $548.13 low was priced on the NAND half of TrendForce's report, not the whole company: Micron shares closed at $601.25.\n\nI give the DRAM half more weight than the selloff, because the same report keeps DRAM undersupplied next year while NAND enters a down cycle, after Chinese cloud buyers cut next year's orders.\n\nIf Friday's close takes out the low, the DRAM half was the wrong half to weight.\n\nDRAM tightness or NAND down cycle: which half does Friday's close price?\n\n$MUB #Micron",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mu-54813-low-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T11:07:06.831392Z"
-    },
-    {
       "id": "ac2fff660991",
       "text": "WatcherGuru: \"JUST IN: $2 trillion erased from the US stock market at open after the Trump administration proposes new tariffs...\"\n\nI give the close more weight than the open: the S&P 500 finished down only 0.25%, and the Dow closed up, on a proposal, not a tariff in force.\n\nErased at the open, or given back by the close: which side are you on?\n\n#Tariffs #StockMarket",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/watcherguru-2t-2026-11-26.png",
@@ -4999,6 +4991,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T11:04:49.510037Z"
+    },
+    {
+      "id": "dca48d74b456",
+      "text": "$25 million is Fidelity's tokenized fund, and LINK open interest halved from $730 million since October.\n\nChainlink puts the fund's NAV onchain, Theo supplied most of it, and longs pay to hold a shrinking book.\n\nI read that scale as one allocation, not appetite: open interest back toward October proves the fund mattered, a book still shrinking proves it did not.\n\n$LINK #Chainlink",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/chainlink-fidelity-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T11:15:45.106355Z"
     }
   ]
 }
