@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "112b2544af3f",
-      "text": "This $60,000 reclaim is borrowed buying, not demand: downside volatility hit 46%, more than twice the upside pace.\n\nI give the bounce no weight until short covering turns into spot buying after the desks reopen.\n\nShorts closing have to buy, so the tape rises while the order books still favor sellers.\n\nShort covering or real demand, Friday's ETF print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-talos-short-covering-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T23:23:39.171210Z"
-    },
-    {
-      "id": "8a7120ef993b",
-      "text": "The Sapling scare is housekeeping dressed as a break: 400,000 ZEC is 2% of supply, and Zakura wants it moved while the proof system still works.\n\nI give the break story no weight until someone shows a working attack or a date, because Sapling's pairing proofs are the only part exposed and Ironwood, which does not use pairings, already holds most shielded ZEC.\n\nPrecaution or a priced-in break, the next Sapling balance print settles it.\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-sapling-400k-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T23:26:18.256069Z"
-    },
-    {
-      "id": "bf91b6f13cde",
-      "text": "Glassnode calls this capitulation, but $53,200 decides whether it is one: every past bear market closed below its realized price first.\n\nThat price is the average at which every coin last moved, so below it the whole market sits underwater at once.\n\nI give the bottom read no weight until a daily close tests it: Glassnode's own history puts these loss spikes near lows and early alike.\n\nBottom signal or early spike: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-glassnode-capitulation-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T23:37:48.609521Z"
-    },
-    {
       "id": "0b50ca0500e2",
       "text": "A $49.16 share print with no Intel news behind it is the macro tape, not an Intel warning.\n\nShares recovered to $54.47 by the close, following the Nasdaq's own intraday recovery, not a company headline.\n\nI read the close as the real print, and a Friday close back at the low proves that read wrong.\n\nBorrowed panic or real warning, the $49.16 retest settles it.\n\n$INTCB #Intel",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/intcb-macro-tape-2026-11-27.png",
@@ -5231,6 +5207,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T23:21:55.315960Z"
+    },
+    {
+      "id": "bae05c988c91",
+      "text": "A panic is supposed to push money into Bitcoin, yet this one cut its dominance to 56.2%.\n\nEthereum fell a fraction as far on the same day, and it carries a published post-quantum plan Bitcoin has no comparable formal roadmap.\n\nI call that a Bitcoin-only discount, not an altseason: the market priced which chain can upgrade, not which coin runs next.\n\nRotation, or a Bitcoin-only discount: which does the next dominance print show?\n\n$BTC $ETH #Bitcoin #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dominance-cmc-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T23:42:51.862213Z"
     }
   ]
 }
