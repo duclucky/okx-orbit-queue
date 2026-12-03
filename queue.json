@@ -4879,6 +4879,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T03:49:16.626618Z"
+    },
+    {
+      "id": "b96709b9d05f",
+      "text": "$27.82 million in frozen USD1 moved by the issuer's controls, not the hackers' keys.\n\nA 3-of-6 multisig used the reallocate function hours after an Abu Dhabi hearing, pulling it to a Binance deposit wallet.\n\nI read that as recovery starting, not a reshuffle: frozen stopped meaning untouchable.\n\nThe court kept a six-week window, so the next reallocation settles start or exception.\n\nRecovery begun or custody renamed: which does the next disclosure prove?\n\n$USD1 #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/usd1-reallocate-dec03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T04:11:31.869156Z"
     }
   ]
 }
