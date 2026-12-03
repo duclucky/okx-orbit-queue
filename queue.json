@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8182997b6553",
-      "text": "$31.20 million of shorts were liquidated in the 00:00 UTC hour, ten hours after $41.81 million of longs were liquidated in the 14:00 UTC hour.\n\nI read the flip as one flush building the next: the longs were forced out at the low, and the shorts who faded the bounce were forced out at the reclaim.\n\nFlush hour or squeeze hour, which one told the truth?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/liq-flip-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T03:42:48.221098Z"
-    },
-    {
       "id": "6474167c74a0",
       "text": "Wednesday traded both sides of the $148.80 resignation-day low and settled nothing. The token answered while the shares are closed: $153.77.\n\nI give Friday's open more weight than the token print: Wednesday's share prints never reached it, and the closes cannot even agree whether the level held.\n\nHoliday quote or real reclaim, Friday's open settles it.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-token-15377-2026-11-26.png",
@@ -4879,6 +4871,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T03:38:33.577014Z"
+    },
+    {
+      "id": "daedc024f498",
+      "text": "70.5 million POL moves on December 10 without one signature from the wallets holding it.\n\nAt the fork block, a Sweeper contract lands on five wallets, the keys stop working, and anyone can call the sweep to a fixed address.\n\nI read that as the chain deciding whose coins move, not a thief losing them: governance approval was the proposal's first condition, with no vote result published before it shipped.\n\nRecovery or precedent, the fork settles which story other chains copy.\n\n$POL #Polygon",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/polygon-salvador-dec03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T03:49:16.626618Z"
     }
   ]
 }
