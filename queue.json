@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "25e4f7b5e36f",
-      "text": "Attackers hijacked more than 1,000 mining sites in a second and took under $17,000, and that small haul is the point.\n\nBraiins traced the work to an impostor pool reached by faked internet routes, using an unencrypted protocol that cannot check who the pool really is.\n\nI read the attack as a warning about the protocol, not a theft: the hijacked power grew more than tenfold in two weeks, and the next wave is the test.\n\nOne-off trick or an open protocol, the next wave settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/braiins-hijack-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T13:33:03.370399Z"
-    },
-    {
       "id": "0efb2fe3f27a",
       "text": "Fidelity filed another LINK fund while the funds already trading are on track for their first outflow month since launch, with $1.5 million out so far.\n\nI read the filing as access, not demand: a new wrapper does not create buyers, and the bounce has yet to clear $9.72.\n\nNew wrapper brings demand, or the old funds keep leaking: which side are you on?\n\n$LINK #Chainlink",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/link-fidelity-etf-2026-11-26.png",
@@ -5031,6 +5023,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T13:23:37.109673Z"
+    },
+    {
+      "id": "3a7372abe89c",
+      "text": "SK Hynix shares climbed 29.81% as US chips fell: Seoul is pricing a shortage the oversupply consensus says is ending.\n\nInventory is the mechanism: KB Securities puts hyperscaler AI memory at about 10 days, and record exports put the shortage in contracts, not spot hope.\n\nI call it inventory arithmetic, not hype: days of stock against fabs that take years to build.\n\nUpcycle or hope trade, Micron's December print names the winner and the chasers carry the bill.\n\n$SKHYB #SKHynix",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/skhynix-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T13:46:26.824296Z"
     }
   ]
 }
