@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "62fcaeebc27c",
-      "text": "The top buyers are not the sellers: 68.5% of Bitcoin has sat unmoved for a year.\n\nI give that dormancy no bottom weight until Bitcoin closes a day back above $60,000: coins age past a year by calendar, whether anyone believes or not.\n\nBottoming patience or frozen supply, Friday's close settles which one the market believes.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-dormant-supply-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T18:06:57.501378Z"
-    },
-    {
       "id": "c46f7d2d47a2",
       "text": "0.88x on Strategy's own dashboard is a capitulation print, not a bargain.\n\nI give JPMorgan's label no weight until the multiple climbs back above 1x.\n\nBelow parity, issuing shares to buy Bitcoin stops adding Bitcoin per share, so the machine that built the pile jams.\n\nCapitulation washout or a jammed machine: which one does the next print prove?\n\n$BTC #Strategy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-mnav-088-2026-11-27.png",
@@ -5095,6 +5087,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T17:55:02.752067Z"
+    },
+    {
+      "id": "288e5c8a9542",
+      "text": "$23.08 per petahash is the price that pays miners to slow their own rigs.\n\nThrottling caps speed for more work per watt, so at the same power price the throttled rig earns where the flat-out rig loses.\n\nI say the miners voted with the throttle: they shrank their own hashrate on purpose.\n\nSlower blocks force the coming retarget down, so the cut rewards the throttle, not the price.\n\nThrottle or full power, the retarget names the rig that earns.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hashprice-coinotag-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T18:11:51.124273Z"
     }
   ]
 }
