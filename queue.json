@@ -5055,6 +5055,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T15:25:39.218293Z"
+    },
+    {
+      "id": "2622ad346503",
+      "text": "73% of Cloudflare traffic is already post-quantum, yet its deadline just moved to 2027.\n\nAuthentication is the gap: those links still use classical certificates.\n\nBitcoin's BIP-360 draft adds no post-quantum signature and sets no activation date.\n\nI read it as governance: the Q1 checkpoint outweighs the joint statement's calm, and a signature choice before it falsifies this read.\n\nIf Q1 ships certificates and Bitcoin names no signature, deadline beats draft.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cloudflare-quantum-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T15:37:55.000955Z"
     }
   ]
 }
