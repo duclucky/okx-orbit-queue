@@ -4847,6 +4847,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T01:50:06.769114Z"
+    },
+    {
+      "id": "26b16f650f04",
+      "text": "HYPE's liquidation book leans 86-to-1 downhill.\n\nAlmost all the forced selling stacks below the price, and almost none above it.\n\nThe tripwire is $59.18, where one long's liquidation forces the book's largest single sale.\n\nI read it as whales against whales: the fuel below is mostly whale money, in a book that is net short.\n\nA tag costs that long its position and hands the shorts their cascade; a hold above it leaves the shorts with no trigger at all.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whaleradar-hype-2026-12-03.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T02:09:42.328742Z"
     }
   ]
 }
