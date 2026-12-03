@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f1739071ed17",
-      "text": "Exchange deposits totalling $47.2 million say old ZEC is moving, not resting.\n\nI give the deposits more weight than the price: coins sent to an exchange are staged to trade, and a nine-year holder does not wake up to tidy custody.\n\nSelling or repositioning: which side are you on?\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-deposit-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T08:39:21.901174Z"
-    },
-    {
       "id": "a221bc28f277",
       "text": "Galaxy took back its bear-market-ended call and named $58,525 as the close that starts a move lower, the same day CoinShares called the tail end of the bear market.\n\nI give Galaxy's test more weight: one close below that line settles it, while Butterfill's $60,000 is the bottom of a wide range, not a line to break.\n\nTail end or withdrawal holding, the next daily close settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/butterfill-galaxy-split-2026-11-26.png",
@@ -4959,6 +4951,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T08:36:59.365336Z"
+    },
+    {
+      "id": "20cd61789602",
+      "text": "BlackRock ranks Hyperliquid first on $748 million of revenue, yet HYPE keeps falling while its own fees buy it back.\n\nThe Assistance Fund turns almost all applicable fees into buybacks, so shrinking supply is not the story here.\n\nI read that as revenue without a bid: the fees are gross, before deployer shares, and the US on-ramps still await approval.\n\nHold $55.91 or break it, and the next print tells us whether buybacks or sellers set the price.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-blackrock-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T08:47:06.800172Z"
     }
   ]
 }
