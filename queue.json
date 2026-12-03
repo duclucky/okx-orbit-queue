@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6474167c74a0",
-      "text": "Wednesday traded both sides of the $148.80 resignation-day low and settled nothing. The token answered while the shares are closed: $153.77.\n\nI give Friday's open more weight than the token print: Wednesday's share prints never reached it, and the closes cannot even agree whether the level held.\n\nHoliday quote or real reclaim, Friday's open settles it.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-token-15377-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T04:17:15.592782Z"
-    },
-    {
       "id": "9c32675e8d41",
       "text": "20 years is the lock Congress just wrote into the reserve bill, while Polymarket puts a U.S. bitcoin reserve this year at 4%.\n\nI give the 4% more weight than the calendar listing: the bill reached the Union Calendar on Tuesday with no floor vote scheduled, and this Congress adjourns in weeks.\n\nFloor vote, or a quiet death at adjournment: which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/reserve-bill-2026-11-26.png",
@@ -4887,6 +4879,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T04:11:31.869156Z"
+    },
+    {
+      "id": "303710cfbe98",
+      "text": "December 6 was supposed to drown HYPE in $600 million of unlocks.\n\nI trust the on-chain schedule over the model: Tokenomist lists $4 million due that day, not the monthly vesting assumption.\n\nIf the day passes quiet, the scare was the trade; if supply floods, the model was right.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-unlock-dec03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T04:20:07.677279Z"
     }
   ]
 }
