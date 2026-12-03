@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0efb2fe3f27a",
-      "text": "Fidelity filed another LINK fund while the funds already trading are on track for their first outflow month since launch, with $1.5 million out so far.\n\nI read the filing as access, not demand: a new wrapper does not create buyers, and the bounce has yet to clear $9.72.\n\nNew wrapper brings demand, or the old funds keep leaking: which side are you on?\n\n$LINK #Chainlink",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/link-fidelity-etf-2026-11-26.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T14:07:34.262297Z"
-    },
-    {
       "id": "18a88c37a971",
       "text": "$114.1 million into Morgan Stanley's Bitcoin fund is not a demand turn, it is the exception in a $5.39 billion net exit.\n\nThe rest of the complex kept redeeming, and a redemption is a sell order the fund has to fill, not a mood.\n\nI read the exception as dated: Morgan Stanley's fund took in nothing on Wednesday, the day the record month was set.\n\nOne fund's buyers or the complex's sellers, Friday's print settles it.\n\n$BTC #Bitcoin #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/msbt-etf-2026-11-26.png",
@@ -5031,6 +5023,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T13:46:26.824296Z"
+    },
+    {
+      "id": "86e176c70d98",
+      "text": "Musk: \"Ur btc is safe (for now),\"\n\nBitcoin fell 15% in 24 hours while $2 billion in leveraged positions, mostly longs, were liquidated.\n\nDays earlier, the same voice spread the unsubstantiated rumor that fed the panic.\n\nI read \"for now\" as a countdown, not a floor: the next disclosure names the algorithm or the reassurance fails.\n\nReassurance or a countdown, which does the next disclosure prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/musk-safe-for-now-theblock-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T14:12:49.651622Z"
     }
   ]
 }
