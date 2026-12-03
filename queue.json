@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b2782f3999bf",
-      "text": "An estimated 8.1% difficulty rise reverses the 9.13% cut from November 14, and I read it as the cut echoing back, not hashrate returning.\n\nBlocks ran fast because the cut made them cheap, so the protocol is correcting its own pace, not rewarding miners.\n\nHigher difficulty on a lower price squeezes the same rigs twice, so I give the strong-network read no weight until hashprice turns.\n\nHashrate returning or the cut echoing back: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-difficulty-8pct-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-26T19:45:12.861055Z"
-    },
-    {
       "id": "112b2544af3f",
       "text": "This $60,000 reclaim is borrowed buying, not demand: downside volatility hit 46%, more than twice the upside pace.\n\nI give the bounce no weight until short covering turns into spot buying after the desks reopen.\n\nShorts closing have to buy, so the tape rises while the order books still favor sellers.\n\nShort covering or real demand, Friday's ETF print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-talos-short-covering-2026-11-27.png",
@@ -5127,6 +5119,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-03T19:41:57.601762Z"
+    },
+    {
+      "id": "ce2c3219374f",
+      "text": "$6.2 billion left Bitcoin ETFs in November, and up to 40% of it was never a bet against Bitcoin.\n\nI say the seller who read that outflow as capitulation sold into a trade shutting down: the funds bought the ETF and shorted CME futures for the gap, and closing both legs prints an outflow with no view on price.\n\nIf the next ETF print still bleeds with the short book nearly empty, it was capitulation; if the flow fades, the unwind read holds.\n\n$BTC #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-basis-decrypt-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-03T20:07:52.154253Z"
     }
   ]
 }
