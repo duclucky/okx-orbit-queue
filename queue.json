@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f07f22f72efe",
-      "text": "One demand print reads two ways: buyers vanishing, or 680,884 BTC simply ageing past a birthday.\n\nNothing moved this week: Coinbase's year-old internal transfer crossed the one-year line, and the formula counts ageing as lost demand.\n\nI give the corrected print more weight: still 270,000 BTC short, weak demand, not a collapse.\n\nCalendar ageing or real demand loss, the next CryptoQuant print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-apparent-demand-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T17:19:49.104664Z"
-    },
-    {
       "id": "01f08415f64e",
       "text": "$170 million in shorts across crypto died in 24 hours while Bitcoin printed $62,147.\n\nThe US open answered in one hour: $182 million in longs across crypto liquidated as Bitcoin gave back $3,000 to $59,000.\n\nI read it as leverage clearing both sides, and I expect $59,000 to be retested before $62,147, because the flush leg was faster.\n\nSqueeze back through $62,147 or flush through $59,000: which side pays next?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-both-sides-flush-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T17:17:53.491089Z"
+    },
+    {
+      "id": "ff3531812c90",
+      "text": "384.87 basis points is not an investment-grade price, whatever the BBB- letter still says.\n\nOracle's default insurance hit a record on Friday, and a bond yield hit 8.47% the same day.\n\nThe push came from OpenAI's revenue miss landing on its primary compute provider, not a company disclosure.\n\nI call the backlog a bill in borrowed money, and a downgrade turns holders into forced sellers.\n\nRating letter or market price: which one is lying about Oracle's credit?\n\n#Oracle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance95-oracle-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T17:22:25.850456Z"
     }
   ]
 }
