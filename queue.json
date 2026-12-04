@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "01f08415f64e",
-      "text": "$170 million in shorts across crypto died in 24 hours while Bitcoin printed $62,147.\n\nThe US open answered in one hour: $182 million in longs across crypto liquidated as Bitcoin gave back $3,000 to $59,000.\n\nI read it as leverage clearing both sides, and I expect $59,000 to be retested before $62,147, because the flush leg was faster.\n\nSqueeze back through $62,147 or flush through $59,000: which side pays next?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-both-sides-flush-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T17:40:22.154626Z"
-    },
-    {
       "id": "29deb31e60ff",
       "text": "13,892 BTC still sits in mixed outputs, and I read that as parked coins, not vanished ones.\n\nWasabi kept mixing and took in 535 BTC more than it released in 30 days, while Samourai recorded no rounds in 30 days, dead since April 2024, and its outputs still sit unspent.\n\nI give the parked read more weight, because Arkham counts unspent outputs rather than proven owners, so the coins are visible and still sitting.\n\nParked or hidden, a drain of those outputs settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/arkham-mixers-13892-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T17:37:12.646712Z"
+    },
+    {
+      "id": "2d333181893e",
+      "text": "As much as 15% up in the morning, SoftBank closed down 7.04%, and that is a backer repriced as the bet itself.\n\nThe Wall Street Journal put OpenAI short of its own revenue target.\n\nOpenAI is private, so the verdict lands on its listed backers first.\n\nI call the morning buyers wrong: the swing is a vote on the stake, not the tape, and a Monday close back above the morning high proves me wrong.\n\nMorning buyers or afternoon sellers, Monday's open settles which side owned Friday.\n\n#SoftBank",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance97-forklog-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T17:49:07.195865Z"
     }
   ]
 }
