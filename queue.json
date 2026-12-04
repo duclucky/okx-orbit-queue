@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "39d933aa7a93",
-      "text": "Whales added 121,117 BTC this quarter while their profit cushion hit its lowest of the year, and I read that as averaging down, not conviction buying.\n\nOne print fits two stories: fresh demand, or coins reshuffled across a bracket while large wallets booked losses in the same quarter.\n\nI give the buying label no weight until large-wallet inflows fall back: a balance can grow without a fill.\n\nConviction buying or bracket reshuffle, which story does the next inflow print prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-q4-121117-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T19:50:52.297203Z"
-    },
-    {
-      "id": "2fb9a8d8bade",
-      "text": "HYPE's whales are not one book: Whale Radar counts $120.61 million in shorts, while Liqwall's top 25 positions sit net long.\n\nHYPE still climbed 8.67% to $65.875, with open interest rising alongside it, so the move added positions instead of just closing shorts.\n\nI read it as divided positioning, not a bearish book: the samples disagree on the sign of the book, and a short can hedge spot held elsewhere.\n\nBearish book or divided book, December 1 settles it.\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-divided-book-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T20:07:57.867852Z"
-    },
-    {
       "id": "f1cd1a3f11cb",
       "text": "Tesla closed Friday at $400, and I read that as a filing and a draft agenda priced, not a car sold.\n\nThe EMAG filing surfaced Friday, and the EU draft agenda set a December 15 vote on Tesla's assisted-driving system, while the token tracked the shares at $398.57.\n\nI give the move no car-demand weight: neither catalyst ships a vehicle this quarter, and the merger story is still only committees and banks.\n\nRobotaxi option or car business, the December 15 vote settles it.\n\n$TSLAB #Tesla",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tslab-emag-fsd-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T19:49:37.462064Z"
+    },
+    {
+      "id": "9d8c7cb0dbe0",
+      "text": "$48,394 trades below the $49,500 line Schiff said completes the biggest crash pattern in Bitcoin's history.\n\nThe low stayed under the line into the evening, and the reclaim the wick call needed never came.\n\nThursday's bounce sold off again, and a defended line gives sellers the pattern's target to aim at.\n\nI say the holders defending the line lose this round unless the daily close reclaims it.\n\nPattern complete or fake break, the next daily close settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance106-theblock-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T20:12:13.692652Z"
     }
   ]
 }
