@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "38d50562e174",
-      "text": "$115 million in Bitcoin longs were liquidated in 24 hours, yet open interest barely moved and funding stayed neutral.\n\nA flush that big should shrink the book or push funding up. Neither happened.\n\nI read that as absorption, not capitulation: the $58,750 low was tested on leverage, and the tape still paid nothing extra to stay long.\n\nAbsorbed flush or delayed capitulation, the weekend funding print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-absorbed-flush-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T19:35:32.219069Z"
-    },
-    {
       "id": "39d933aa7a93",
       "text": "Whales added 121,117 BTC this quarter while their profit cushion hit its lowest of the year, and I read that as averaging down, not conviction buying.\n\nOne print fits two stories: fresh demand, or coins reshuffled across a bracket while large wallets booked losses in the same quarter.\n\nI give the buying label no weight until large-wallet inflows fall back: a balance can grow without a fill.\n\nConviction buying or bracket reshuffle, which story does the next inflow print prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-q4-121117-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T19:23:11.291138Z"
+    },
+    {
+      "id": "af1d009a5174",
+      "text": "$3 billion did not buy Bitcoin's dip; it bought a $100 peg that still lost.\n\nThe rescue fund is nearly empty, and the shares closed at their lowest since August.\n\nEvery dollar of defense came from selling common shares and draining the dividend reserve.\n\nI say the preferred holders lose this round: a peg defended with its own dividend money is a funding line, not a floor.\n\nMore buying on December 7 means the peg is still a funding line; silence means it already spent itself.\n\n$MSTRB #Strategy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance104-coinbeat-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T19:44:45.990916Z"
     }
   ]
 }
