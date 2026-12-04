@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e0d4678e1eed",
-      "text": "More than $600 million in stolen Binance crypto passed through THORChain after the FBI asked it to block the wallets, generating up to $1 million in fees.\n\nTHORChain runs no KYC checks and says it does not censor transactions, so its no-censor policy became the laundering route.\n\nI give the cash-out read no weight until Elliptic traces a sale through an OTC broker: moving coins is not selling them.\n\nFinancial freedom or a paid laundering pipe: which one does a traced cash-out prove?\n\n#THORChain",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-thorchain-laundering-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T07:47:44.027467Z"
-    },
-    {
-      "id": "fd507e82306d",
-      "text": "An estimated 97% of the $6.8 billion expiry's payout went to puts: this was a defense book, not a squeeze.\n\nPuts struck above the market paid out while the calls above it paid almost nothing: the book rewarded hedges and starved the run bet.\n\nI read it as hedges doing their job, and I give the squeeze story no weight until a book pays the call side instead.\n\nHedges that paid or a squeeze still loading: which one does the next expiry's payout prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-options-payout-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T08:01:28.332189Z"
-    },
-    {
       "id": "6d2b2edaeca5",
       "text": "A 22% tax notice that Moscow Exchange posted, then removed, is the real price of its December 1 crypto pilot.\n\nInvestors must pass seven of eight questions before buying, yet only USDT, the coin with an issuer, drew the tax notice.\n\nI give the pilot no opening weight until it trades: a uniform gate with a USDT tax bill is a pilot, not a market.\n\nUniform gate or a USDT tax, December 1 settles which one the pilot really is.\n\n$BTC $ETH $USDT #Russia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/moscow-exchange-vat-2026-11-27.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T07:47:16.155131Z"
+    },
+    {
+      "id": "e4e7ec16f613",
+      "text": "18,400 TPS is Anza's lab print, not Solana's mainnet: eight validators ran it on simple transfers only.\n\nAnza warns the figure is no mainnet projection: bigger signatures cost bandwidth, and consensus traffic grows with validator count, so eight validators prove a design runs, not that a network migrates.\n\nI call the readiness read wrong: the public test cluster, not another headline, is the print that settles it.\n\nLab print or shipped fix, the public cluster settles it.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/solana-anza-benchmark-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T08:06:24.969900Z"
     }
   ]
 }
