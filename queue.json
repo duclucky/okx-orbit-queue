@@ -5263,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T09:49:07.417795Z"
+    },
+    {
+      "id": "bc7d1c164a2b",
+      "text": "65,536 validators are slated to vote with quantum-resistant keys on December 8, and mainnet changes nothing that day.\n\nThe test exists to find where voting slows down, because a signature that cannot keep up with the chain cannot protect it.\n\nI call December 8 a bottleneck hunt, not a shield: the no-plan read said Ethereum had no clock, and now it has one.\n\nRoadmap or excuse, Tuesday's numbers settle it.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-pqdevnet-cointelegraph-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T09:54:59.654734Z"
     }
   ]
 }
