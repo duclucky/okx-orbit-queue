@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f1cd1a3f11cb",
-      "text": "Tesla closed Friday at $400, and I read that as a filing and a draft agenda priced, not a car sold.\n\nThe EMAG filing surfaced Friday, and the EU draft agenda set a December 15 vote on Tesla's assisted-driving system, while the token tracked the shares at $398.57.\n\nI give the move no car-demand weight: neither catalyst ships a vehicle this quarter, and the merger story is still only committees and banks.\n\nRobotaxi option or car business, the December 15 vote settles it.\n\n$TSLAB #Tesla",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tslab-emag-fsd-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T20:19:43.304441Z"
-    },
-    {
       "id": "75d0db7721c1",
       "text": "Two of three is not enterprise adoption: Aon has settled three stablecoin premiums in total.\n\nMarch brought one on Solana and one on Ethereum, and the new payment adds a second Solana settlement with no amount, client, or date named.\n\nI give the Solana-win read no weight until Aon names a dollar amount: three pilots cannot carry $375 billion of annual premium.\n\nEnterprise rail or a three-payment sample, the next disclosed amount settles it.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aon-solana-premiums-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T20:12:13.692652Z"
+    },
+    {
+      "id": "c3d75131c47b",
+      "text": "In May, Cuban sold most of his Bitcoin and said it had lost the plot.\n\nOn Thursday he still held millions in crypto, just in case he is wrong, while Bitcoin traded near $50,581.\n\nI say Cuban's millions beat his eulogy: a man who calls crypto the most disappointing technology keeps millions only if his own doubt is priced in.\n\nIf an everyday app lands without anyone noticing the crypto inside, the hedge pays; if the next year brings only more chains, the millions were the fee.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance107-decrypt-cuban-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T20:24:27.846076Z"
     }
   ]
 }
