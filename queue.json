@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d30c8b0504ae",
-      "text": "$73.93 poked through $72.10, and I read the poke as derivatives-led, not a break.\n\nLongs are paying shorts to hold the trade, and a wick through a level is not a close beyond it.\n\nSpot funds kept selling through Thursday, so I give the break no weight until a daily close holds above $72.10 and the ETF print turns.\n\nDerivatives poke or spot break: which one does the daily close prove?\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-7210-poke-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T16:38:27.481557Z"
-    },
-    {
       "id": "61305d9990d0",
       "text": "29,825 ETH sold reads two ways: cutting leverage, or paying the lender with the asset it borrowed against.\n\n69,089 LsETH stays pledged against the remaining loan, so over half of what Bit Digital kept is the lender's security first.\n\nI give the deleveraging read no weight until the pledged pile shrinks or the bridge loan is repaid.\n\nDeleveraged treasury or encumbered treasury, the next filing settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitdigital-pledged-2026-11-27.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T16:37:26.882220Z"
+    },
+    {
+      "id": "18223170ee00",
+      "text": "A bank halving next year's Bitcoin target to $100,000 on a record $4 billion loss day is chasing the tape, not pricing a threat.\n\nThe cut names cryptographic risk to older wallets, yet the selling came almost entirely from recently bought coins.\n\nI read it as the tape writing the research: the same note keeps the long-term view and calls the bottom near.\n\nTape-chasing or threat-pricing, the next Glassnode print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance93-stanchart-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T16:48:10.360542Z"
     }
   ]
 }
