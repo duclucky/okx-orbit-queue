@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "147c093f81ee",
-      "text": "Friday's share took $84.73, past the $81.01 the token voted while the market was shut.\n\nTrendForce and BNP call the balance turning, while SanDisk's chief calls the demand increase structural and Micron says most of next year's output is already committed.\n\nI give the cycle call no weight until a contract-price print turns, and a close back below $81.01 voids today's receipt.\n\nReceipt confirmed or cycle turning: which one does the next contract-price print settle?\n\n$SNDKB #SanDisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndkb-receipt-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T16:07:11.356127Z"
-    },
-    {
       "id": "41eaa0a7ea3a",
       "text": "21,520 BTC in a week is one wallet set, not the market buying the dip.\n\nThe wallets are Arkham's Abraxas Capital (Heka Funds) set, from Kraken and Binance, and the fund runs a market-neutral arbitrage book that has held large shorts alongside spot before.\n\nI give the 'bought' label no weight until the coins sit still: a withdrawal at $59,739 proves the coins left the exchanges, not that a buyer paid for them.\n\nDirectional buy or hedged leg, the next wallet print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/abraxas-21520btc-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T15:51:10.135382Z"
+    },
+    {
+      "id": "601f6c9eef6e",
+      "text": "3 implant variants share common elements, killing the scattered-failure story.\n\nLedger and Trezor traced tampered units to one reseller, CryptoBilis.\n\nThe implant skips the chip and reads the recovery phrase off the screen.\n\nI call that one attacker working the shelf; a direct-bought tampered unit proves me wrong.\n\nTrezor cut 80% of its reseller network, fixing the shelf, not the chip.\n\nNext teardown settles it: matching design, one attacker; new design, scattered failures.\n\n#HardwareWallets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance90-karpeles-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T16:12:22.929508Z"
     }
   ]
 }
