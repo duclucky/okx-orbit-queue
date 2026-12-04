@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3be671e7d025",
-      "text": "A $6.3 billion theft does not end when withdrawals reopen, it ends when the stolen coins stop moving.\n\nBinance lifted every hack suspension on Thursday, yet its own status page still holds USDC back on three networks, two for low hot-wallet balances and one for security issues.\n\nI give the recovery no closed-case weight until the status page clears and the hack wallets sit still for a week.\n\nFully restored, or still restricted where it counts?\n\n#Crypto #Hacks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-recovery-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T03:13:21.239423Z"
-    },
-    {
       "id": "bc734a49b8aa",
       "text": "Switzerland's first spot ETF starts with 350 Bitcoin, and I read that debut as a rounding error, not demand returning.\n\nUS spot funds shed $5.39 billion in net outflows through Wednesday, a day before the Swiss fund opened, so flows point opposite ways.\n\nI give the debut no demand weight until a flow print beats a US exit: a listing opens a door, it does not fill the room.\n\nA Swiss bid or a rounding error, the next flow print settles it.\n\n$BTC #Bitcoin #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bbit-swiss-etf-2026-11-27.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T03:06:52.681988Z"
+    },
+    {
+      "id": "e0b0314325b2",
+      "text": "Under oath, Huang admitted Nvidia chips are being smuggled to China, yet the shares fell 0.8%.\n\nScott did not shrug: he ordered every export record back to 2023 preserved, confirmation due Dec. 10.\n\nIt reaches the licenses, the checks, and the board minutes: the paper trail, not the oath, is the evidence.\n\nI call that shrug-pricers betting the leak stops downstream: the records decide whether they were right.\n\nShrug or paper trail, which does Dec. 10 prove the market priced?\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/huang-cointelegraph-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T03:18:55.968223Z"
     }
   ]
 }
