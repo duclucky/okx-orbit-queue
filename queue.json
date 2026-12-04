@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "21dd6134723f",
-      "text": "Abraxas took $1.285 billion of Bitcoin off exchanges in a week, and I do not read it as the demand that offsets a record $5.39 billion of November ETF selling.\n\nI give the buy label no weight until a fill shows: OnchainLens counted the latest tranche as a Kraken withdrawal, not an exchange fill.\n\nDip buyer or coins pulled home: which one does the next transfer print prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/abraxas-1285b-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T04:33:55.320478Z"
-    },
-    {
       "id": "2921afee2636",
       "text": "A $50,000 touch by December 31 went from 7.5% to 28% in 30 days, and I do not read that as the crowd panicking alone.\n\nI give the move weight because the options book prices the same drop identically: two venues, one shared price for the fall, not two panics.\n\nPriced risk or panic premium, December 31 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/polymarket-50k-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T04:25:13.416871Z"
+    },
+    {
+      "id": "0ae1288b3880",
+      "text": "An April 2009 miner moved 3,700 BTC today, and the wakes are not stopping: a different miner sent 2,500 BTC to fresh hidden-key addresses a day earlier.\n\nOld P2PK outputs print the public key on-chain; the fresh addresses hide it behind a hash until the coins are spent again.\n\nI count a sale only on an exchange deposit: a wake-up with a hidden-key destination is a move, not a market order.\n\nMigration or exit, the first exchange deposit is the print that charges the wrong side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bbx-miner-3700-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T04:40:38.378392Z"
     }
   ]
 }
