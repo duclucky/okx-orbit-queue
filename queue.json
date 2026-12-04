@@ -5263,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T11:52:14.167345Z"
+    },
+    {
+      "id": "a4c50596c4a5",
+      "text": "500,000 ETH of new open interest is not demand returning, it is positions rebuilt on wipeout day.\n\nOne read calls it dip demand; the other, longs paying funding to chase the bounce they lost.\n\nI trust the inflow over the reload: 140,000 ETH hit exchanges that day, supply under a re-levered market.\n\nA net outflow on the next print, with open interest rising, proves the demand read right.\n\nDemand reload or supply trap, which does the next print prove?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance74-eth-oi-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T11:55:43.677261Z"
     }
   ]
 }
