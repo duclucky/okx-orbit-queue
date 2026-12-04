@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6ea5ba7f9e22",
-      "text": "A whale swapped $62.5 million of Bitcoin for Ether in three days, and I read it as a rotation, not an exit.\n\nA THORChain swap leaves no exchange deposit to read, so the market got no warning print. I give that wallet no rotation weight until another whale follows the same route.\n\nIf the Ether lands on an exchange next, the rotation read fails.\n\nRotation or a quiet exit, the wallet's next move settles it.\n\n$BTC $ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/thorchain-whale-swap-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T03:48:42.462265Z"
-    },
-    {
       "id": "054910b41c6c",
       "text": "About $3.22 million in losses is what flipped this whale, not a new bull thesis.\n\nThe short closed to avoid liquidation, and the smaller long it opened dies at $1,649.15.\n\nI give the flip no bull weight until $1,649.15 holds through the next session.\n\nA converted bull or a trapped long: which one does $1,649.15 prove?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-flip-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T03:45:34.867464Z"
+    },
+    {
+      "id": "ace9731801fb",
+      "text": "800 BTC woke after 17 years, and calling it a dump skips the only check that matters: where the coins landed.\n\nEach reward went to a fresh address that hides its key until spent, not to an exchange.\n\nI call that a holder moving house, not a seller heading for the exit.\n\nIf the next hop is an exchange, the dump read wins; if the coins sit, the move read stands.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dormant-800btc-bitcoinmagazine-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T03:49:31.925312Z"
     }
   ]
 }
