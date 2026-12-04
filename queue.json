@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2028d15a17b4",
-      "text": "29 of 35 votes is not lending launching, it is lending living one validator away from starting over.\n\nZangana cast the 29th vote Friday, and one withdrawal drops support to the exact threshold and restarts the clock.\n\nI give December 11 no weight until the count holds: the vault opens December 9 with deposits only, so the first activation proves the box, not the loan.\n\nLending live or clock reset: which one does December 11 prove?\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-lending-29th-vote-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T22:44:18.882491Z"
-    },
-    {
-      "id": "daa6ac3cdd51",
-      "text": "Two funds valued Ripple's private shares at $90 and $300 on the same date, and neither number is a trade.\n\nI give neither mark weight as Ripple's price: with no public quote, both are model marks, and one fund paid more than its own mark in March.\n\nBack the $90 mark or the $300 mark, the next filing settles it.\n\n#Ripple #SEC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ripple-fund-marks-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T22:50:56.019406Z"
-    },
-    {
       "id": "287f1da37d2c",
       "text": "Seoul did not buy a rescue Friday, it bought a meeting about one: the KOSPI rose 4.34% on hopes for a bigger stabilization fund, before any fresh money is injected.\n\nI give the bounce less weight than the meeting: foreigners bought while locals sold, and the Bank of Korea's own downside case still puts memory prices far below its baseline by 2028.\n\nStabilization or sugar rush: which one does Monday's meeting prove?\n\n$EWYB #KOSPI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ewyb-kospi-stabilization-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T22:40:09.597882Z"
+    },
+    {
+      "id": "9dfaad4a31da",
+      "text": "Short-term holders already bought at $69,742, and Friday drove price toward the $47,932 line where long-term holders break even.\n\nThat line is an aggregate cost basis, not support: below it every cohort sits underwater, as at every prior cycle bottom, and I say the last-profit read loses.\n\nFloor holds or bottom pattern repeats, Sunday's close settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance117-cryptoslate-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T22:51:39.998097Z"
     }
   ]
 }
