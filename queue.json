@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f89820fa7939",
-      "text": "The busiest options flipped from all puts yesterday to calls at $62,000 to $64,000, and I read that as hope renting the weekend, not conviction buying it.\n\nThe single busiest contract is still a December put, so the same book pays for crash cover while it rents the upside.\n\nI give the flip no trend weight until fresh calls replace the ones expiring this weekend.\n\nCalls loading or puts still boss, the weekend expiries settle it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-options-flip-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T18:53:17.444642Z"
-    },
-    {
       "id": "51638586fb7b",
       "text": "The deepest bid wall since August is a promise, not a purchase: resting orders fill $50,000 to $58,000.\n\nGlassnode counts orders that can be pulled before they buy, so the wall is an intention until a sell-off hits it.\n\nI give it no floor weight: Friday's flush never reached it, and an unhit bid proves nothing.\n\nBids that fill or bids that vanish: which one does the weekend prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-bid-wall-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T18:49:42.533717Z"
+    },
+    {
+      "id": "354469aa9c7c",
+      "text": "Two years of wallet addresses ended the week Metaplanet gained permission to sell 15%.\n\nThe dashboard showed every address, so anyone could check the totals on the chain; now it shows totals only.\n\nMetaplanet calls public addresses a long-term security risk, and wallet moves not sales.\n\nI say the verifiers lose: the next sale arrives as a filing, not a checkable move.\n\nSecurity fix or verification cut, the next sale disclosure settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance102-cryptonews-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T19:06:24.078772Z"
     }
   ]
 }
