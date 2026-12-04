@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "692a9f1cdcfd",
-      "text": "A 7.6% difficulty rise is the 9.13% cut taking its relief back, not miners returning.\n\nThe cut made blocks cheap, blocks ran fast, and the protocol raised the bar to restore its own pace.\n\nI give the hashrate-return read no weight until the next epoch holds its fast pace at the new difficulty instead of slowing down.\n\nRelief taken back or miners returning: which one does the next retarget prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-difficulty-145t-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T05:40:28.810802Z"
-    },
-    {
-      "id": "7b4e8e675fa2",
-      "text": "A 10.5% fall to $449.98 is regulation pricing Monero out of regulated venues, not holders voting on privacy.\n\nKuCoin closed deposits, MEXC already cut spot trading, and Monday ends the last spot pairs while withdrawals run to the end of the year.\n\nI give the fall no demand weight until a regulated venue keeps Monero listed after Monday instead of cutting it first.\n\nForced out by regulation or sold on privacy, Monday's last pair settles it.\n\n$XMR #Monero",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xmr-kucoin-delist-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T05:48:02.131594Z"
-    },
-    {
       "id": "997fc1e78422",
       "text": "$3,270 left to withdraw from a $158.48 million pool is not a crunch, it is a pool lent dry while its co-founder borrowed from the same pool.\n\nThe pool lent USDS against staked SKY, and the emergency vote moves money already earmarked, so I give it no rescue weight until a withdrawal clears.\n\nRescue or a moved timetable, the first cleared withdrawal settles it.\n\n$SKY #Sky",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sky-emergency-vote-2026-11-27.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T05:35:23.826920Z"
+    },
+    {
+      "id": "2eb5af72c17f",
+      "text": "15% is now sellable, and the firm that promised 100,000 BTC by year-end just dropped the target.\n\nMetaplanet calls the sales staged and as needed, with proceeds earmarked for buybacks and buying Bitcoin back.\n\nI call it a liquidity plan, not an exit, and I give it no exit weight until a sale is disclosed with no repurchase behind it.\n\nLiquidity plan or slow exit, which does the first sale prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/metaplanet-15pct-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T05:48:43.359646Z"
     }
   ]
 }
