@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9a9c89a4c55d",
-      "text": "One wallet holding 1.22% of PEPE's supply is a sample of one, not whale demand returning.\n\nIt kept withdrawing from Binance since November 17, while only 36% of tracked whale transfers were withdrawals, so the crowd sent more to exchanges than it took off.\n\nI give the single wallet no market weight until the tracked crowd's withdrawals beat its deposits: one address is a bet, not a tape.\n\nOne wallet's conviction or the tracked crowd's deposits, the next flow print settles it.\n\n$PEPE #PEPE",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/pepe-whale-secureshift-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T13:48:54.448811Z"
-    },
-    {
-      "id": "f104e025fd08",
-      "text": "$155.52 is a thin-tape print, not a rebound yet.\n\nIt sits 4.2% above Wednesday's close, but pre-market trading is thin, and a small number of trades can set the price of even the biggest stocks.\n\nI give that gain no rebound weight until the 1 p.m. close holds it: pre-market readings missed the size of the move on both Monday and Wednesday.\n\nThin tape or a real rebound: which one does the 1 p.m. close prove?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-premarket-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T14:10:17.356233Z"
-    },
-    {
       "id": "135f8b4e123a",
       "text": "Spain moved the judge back: Sepblac can freeze a crypto account for 5 business days, no court order first.\n\nA transaction in progress can be held for 10 business days, and a court steps in only if prosecutors ask to extend it.\n\nFaster crime-fighting, or a freeze with no outside check, through regulated firms, not self-custody.\n\nI will call it crime-fighting only when a court extends a freeze, not at the first Sepblac order.\n\nSpeed or unchecked power, Congress's vote settles it.\n\n#Spain #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spain-sepblac-2026-11-27.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T13:48:10.026236Z"
+    },
+    {
+      "id": "908c6a7b76d3",
+      "text": "I read the openings print as jobs advertised, not jobs filled, and Friday was supposed to settle it.\n\nPayrolls fell 6,000 while unemployment fell to 4.0%.\n\nThe rate fell because the labor force shrank, not because hiring strengthened.\n\nI call this a shrinking-workforce print, not a cooling print: the Fed gets no reason to blink before Wednesday.\n\nPriced hike or a blink, Wednesday's decision settles which survey the Fed believed.\n\n#Jobs #FederalReserve",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance82-bls-jobs-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T14:10:51.563427Z"
     }
   ]
 }
