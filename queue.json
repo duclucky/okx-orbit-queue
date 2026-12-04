@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2921afee2636",
-      "text": "A $50,000 touch by December 31 went from 7.5% to 28% in 30 days, and I do not read that as the crowd panicking alone.\n\nI give the move weight because the options book prices the same drop identically: two venues, one shared price for the fall, not two panics.\n\nPriced risk or panic premium, December 31 settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/polymarket-50k-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T04:50:31.061915Z"
-    },
-    {
       "id": "f4636d931958",
       "text": "SanDisk's token at $81.01 is a proof of concept priced as demand, not demand itself.\n\nKioxia and Nvidia tested flash drives on one rack, a proof of concept the companies say is still being evaluated, not an order.\n\nI give the token no demand weight until Friday's half session takes the share toward $81.01 instead of back to its $73.61 close.\n\nA demand signal or a test with no orders: which one does Friday's open prove?\n\n$SNDKB #SanDisk",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndkb-kioxia-test-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T04:40:38.378392Z"
+    },
+    {
+      "id": "f09eb4490bdf",
+      "text": "A 7,740-byte signature is Vitalik's fairly simple post-quantum switch, and no wallet that uses it is live yet.\n\nI call that a design, not a defence: EIP-8141 is still a Draft that defines no post-quantum scheme, so a holder waiting on simple alone holds no new protection.\n\nWallet ships first or Draft ships first, the launch order settles whether simple was a plan or a promise.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/vitalik-eip8141-tokenpost-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T04:58:15.420239Z"
     }
   ]
 }
