@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "488df5043977",
-      "text": "Starship put 26 satellites in orbit and lost its booster, so Friday was a delivery, not a catch.\n\nI give Saturday's tower attempt more weight than Friday's orbit, because a booster that splashes down cannot fly again.\n\nOrbit success or catch failure, Saturday's catch settles it.\n\n$SPCXB #SpaceX #Starship",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spcxb-starship-flight15-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T22:11:40.593784Z"
-    },
-    {
       "id": "0e335b26e601",
       "text": "$1,649.15 was the line the flip had to hold. Friday printed $1,634.03.\n\nI read that as the flip failing its own test on day one: a half-size long is not a conversion when its trigger breaks in the first session.\n\nConversion or second exit, the wallet's next print settles it.\n\n$ETH #Ethereum #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-flip-line-test-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T21:51:07.352410Z"
+    },
+    {
+      "id": "3f5fc2f2ced1",
+      "text": "Nine red weeks would tie Bitcoin's longest losing run, and this week is earning it with a break, not a grind.\n\nThe break came below the prior weekly close, and the 2022 record ended months before the bottom, not at it.\n\nA streak counts Sundays, so a record tied by breaking is acceleration, not exhaustion.\n\nI say the bottom-callers lose: the record is a warning that selling is methodical, not a print that it is done.\n\nRecord tied or streak broken, Sunday's close settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance114-btc-chart-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T22:14:28.175013Z"
     }
   ]
 }
