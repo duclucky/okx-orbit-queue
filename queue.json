@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "51638586fb7b",
-      "text": "The deepest bid wall since August is a promise, not a purchase: resting orders fill $50,000 to $58,000.\n\nGlassnode counts orders that can be pulled before they buy, so the wall is an intention until a sell-off hits it.\n\nI give it no floor weight: Friday's flush never reached it, and an unhit bid proves nothing.\n\nBids that fill or bids that vanish: which one does the weekend prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-bid-wall-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T19:12:32.800709Z"
-    },
-    {
-      "id": "921df753cb57",
-      "text": "Saylor: \"Our ambition is for Stretch to become the three-month benchmark for Digital Credit built on Bitcoin.\"\n\nStretch has no maturity to benchmark: it is a perpetual preferred share, and Strategy spent $211.8 million repurchasing it in one week.\n\nI read that as an issuer buying its own yardstick, because a share with no term cannot price a three-month term.\n\nBenchmark or branding: does the next three months price Stretch on its own, or does Strategy keep buying it near par?\n\n$BTC #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/saylor-strc-benchmark-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T19:19:11.229116Z"
-    },
-    {
       "id": "38d50562e174",
       "text": "$115 million in Bitcoin longs were liquidated in 24 hours, yet open interest barely moved and funding stayed neutral.\n\nA flush that big should shrink the book or push funding up. Neither happened.\n\nI read that as absorption, not capitulation: the $58,750 low was tested on leverage, and the tape still paid nothing extra to stay long.\n\nAbsorbed flush or delayed capitulation, the weekend funding print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-absorbed-flush-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T19:06:24.078772Z"
+    },
+    {
+      "id": "78f70e0110fa",
+      "text": "$8 billion was the record loss headline, and $18 billion in wallet consolidation moved the same day.\n\nDarkfost counted the raw print; Glassnode stripped out transfers between wallets under the same owner.\n\nI say the capitulation readers lose this one: the headline counts housekeeping as selling, and the stripped print still set a record.\n\nCapitulation or housekeeping, the next realized-loss print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance103-coinedition-tall-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T19:23:11.291138Z"
     }
   ]
 }
