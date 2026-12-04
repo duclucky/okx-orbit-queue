@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8a4deae5976a",
-      "text": "271 votes did not free crypto in Ukraine, they priced it: an 18% tax on profits, with providers reporting every client transaction to the tax service.\n\nI read it as a tax net wearing a legalization headline: the law still needs the president's signature, takes effect in July 2027, and the tax committee chair admits it will not end illegal trading.\n\nLegalization win or tax net with a flag: which does the first enforcement prove?\n\n#Ukraine #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ukraine-crypto-bill-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T07:06:27.123073Z"
-    },
-    {
       "id": "286e66b1c8f2",
       "text": "$18 billion of SpaceX shares for every American child is not a gift, it is a shareholder base bought before the AI fight.\n\nI read the annual pledge as the tell: a share a year turns 70 million Trump Accounts into holders of the satellite plan, not just an audience for it.\n\nGenerosity or constituency-building, the June lockup transfer settles it.\n\n$SPCXB #SpaceX #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spcxb-musk-giveaway-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T06:50:36.904269Z"
+    },
+    {
+      "id": "eff2f1e11451",
+      "text": "$50,000 is the last bid that matters, with Bitcoin sitting at $51,468 above a wall that grew as the price fell.\n\nThe bids stacked above it filled on Thursday's slide, so those buyers hold coins now, not cash, and Glassnode shows almost no passive bids below it.\n\nI call what is left a queue, not a floor: a bid that fills stops absorbing, and this one can be pulled before it is ever hit.\n\nFloor or next fill, the first touch of $50,000 settles which one the wall was.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-buywalls-cryptobriefing-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T07:12:13.943468Z"
     }
   ]
 }
