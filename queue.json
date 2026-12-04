@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f758bc2deb64",
-      "text": "Peter Schiff: \"But with a 33% YoY loss it may be a sore subject this year.\"\n\nGold lost 12.65% on the same Thanksgiving-to-Thanksgiving clock, so the sore subject sits on both sides of his own table.\n\nI give the Thanksgiving test no weight while gold stays down double digits on that clock: a haven pitch cannot survive its own comparison.\n\nSore subject for Bitcoin holders or for gold's pitch, the next Thanksgiving table settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/schiff-gold-rebuttal-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T15:19:26.086029Z"
-    },
-    {
       "id": "4b3b13564077",
       "text": "28 of 35 votes is not lending starting, it is lending stuck one vote short of its own clock.\n\nVaults already hold 29 votes and target December 9, but vaults alone take deposits and issue shares, nobody borrows until the lending amendment clears its own two weeks.\n\nI give December 9 no lending weight until the 29th vote lands and holds: one two-hour wobble reset a clock on this ledger in October.\n\nDeposit boxes or real lending: which one does December 9 open?\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-lending-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T15:16:16.606821Z"
+    },
+    {
+      "id": "d366a1747692",
+      "text": "Wednesday's print was $190 million of ETF inflows, the first green session after ten straight red ones.\n\nThursday answered with $715.6 million of exits, and I call that the stabilization leg dying: covering shorts closes old bets, it brings no new money in.\n\nShort covering interrupted, or fresh selling resumed: which does the next flow print settle?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance87-theblock-jpmorgan-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T15:21:23.224946Z"
     }
   ]
 }
