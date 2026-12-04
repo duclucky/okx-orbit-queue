@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "431b666a41c1",
-      "text": "100,000 RedCoin users in a month is a distribution print, not proof of everyday use.\n\nIt arrived pre-installed in PayMe, at about 3% of the app's accounts, and its supply jumped when a tokenised fund opened to RedCoin subscriptions.\n\nI give the everyday-use claim no weight until HSBC discloses transaction volume showing coins moving, not wallets opened.\n\nEveryday use or a wallet opened once, the first volume print settles it.\n\n$RCHKD #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/redcoin-hsbc-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T12:18:35.163208Z"
-    },
-    {
       "id": "654e7d01ea53",
       "text": "A 0.6% week does not end a seven-week losing streak, it pauses it on a holiday calendar.\n\nFutures volume fell while open interest rose, and the lift looks like shorts forced to buy, not fresh leverage arriving.\n\nI give the streak-ending print no bottom weight until Sunday's close holds and Monday brings spot volume with it.\n\nStreak broken or a Thanksgiving pause, which side does Sunday's close land on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-streak-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T12:13:53.487357Z"
+    },
+    {
+      "id": "b2f6674964ac",
+      "text": "WatcherGuru relayed Hoskinson: \"Bitcoin cannot handle this attack. It requires Satoshi to move his coins.\"\n\nArkham counted the move: 3,400 BTC from 68 dormant miner addresses went to hash-hidden SegWit addresses, with no exchange deposit seen.\n\nI read that as the remedy working: the owner who could move, moved, and Satoshi's own coins never moved.\n\nStolen stash or moved stash, which does the next Satoshi-era print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cryptobriefing-miners-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T12:21:17.654210Z"
     }
   ]
 }
