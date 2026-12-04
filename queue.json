@@ -5271,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T07:42:06.452908Z"
+    },
+    {
+      "id": "33ee93087f9e",
+      "text": "The turn lasted one session.\n\n$715.6 million left Bitcoin ETFs in the next session, against $190.2 million that came in the session before.\n\nI count breadth over the total: one fund's creations carried the turn read, while Thursday's redemptions spread past BlackRock to Fidelity.\n\nTurn-callers or exit-readers, the next flow print charges the wrong side.\n\n$BTC #BitcoinETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-flows-panews-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T07:47:16.155131Z"
     }
   ]
 }
