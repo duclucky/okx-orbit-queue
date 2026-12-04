@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0a70338d12a8",
-      "text": "4.3% growth handed the Fed its excuse to hike, and Bitcoin still bought the dip.\n\nStrong growth plus sticky inflation leaves the Fed no room to pause, so every risk bid now rents time until the December meeting.\n\nI give the bounce no reversal weight until Friday's close stays clear of Wednesday's $57,500 low.\n\nA hawkish hike or a softer signal: which one does the December meeting settle?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-gdp-fed-hike-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T02:09:58.922786Z"
-    },
-    {
       "id": "daa95367febc",
       "text": "$80 million of shorts liquidated in one burst, and the burst handed Ether back its $1,700 level.\n\nA forced close buys, so the burst is the only buyer the tape can name: spot ETF flows kept leaving while the price rose.\n\nI give the reclaim no demand weight until an ETF inflow print shows up, because covering ends and spot buying has to replace it.\n\nForced buying or real demand, Friday's US session settles it.\n\n$BTC $ETH #Bitcoin #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-burst-80m-2026-11-27.png",
@@ -5255,6 +5247,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T02:00:24.134554Z"
+    },
+    {
+      "id": "fa175e661e8c",
+      "text": "Goldman upgraded Micron to Buy and cut its target to $1,100 in the same note, and shares closed at $761.10.\n\nThe bet is 2028 data-center demand outrunning 2027, with memory supply tight into the December 17 earnings print.\n\nI side with the upgrade over the cut: the sellers who priced a memory bust lose if that tight-supply line holds.\n\nDecember 17 prices the contradiction: the upgrade pays if supply stays tight, the cut pays if NAND breaks first.\n\n$MUB #Micron",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/micron-fxleaders-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T02:11:38.335237Z"
     }
   ]
 }
