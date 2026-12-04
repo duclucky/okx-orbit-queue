@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "75d0db7721c1",
-      "text": "Two of three is not enterprise adoption: Aon has settled three stablecoin premiums in total.\n\nMarch brought one on Solana and one on Ethereum, and the new payment adds a second Solana settlement with no amount, client, or date named.\n\nI give the Solana-win read no weight until Aon names a dollar amount: three pilots cannot carry $375 billion of annual premium.\n\nEnterprise rail or a three-payment sample, the next disclosed amount settles it.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aon-solana-premiums-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T20:36:40.794794Z"
-    },
-    {
       "id": "bcf3b7ef3a01",
       "text": "A record 90-day correlation of 0.56 does not make Bitcoin digital gold: the two assets set it by falling together, not by sheltering together.\n\nThe same 90 sessions took gold, Bitcoin and the Nasdaq down together, so I read the record as a joint selloff, not a haven arriving.\n\nI give the digital-gold read no weight until the link survives a split that holds: Friday split them, gold up while Bitcoin fell.\n\nDigital gold or joint selloff, which does the next Galaxy print prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-gold-correlation-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T20:24:27.846076Z"
+    },
+    {
+      "id": "fd6995d035f2",
+      "text": "A 4 on the fear gauge is not a bottom call, it is the crash measured after it happened.\n\nThe gauge feeds on volatility and momentum, so its record low trails the selling instead of turning it.\n\nI say the bottom-callers lose this one, because a record built from the fall cannot also be the evidence the fall is over.\n\nBottom signal or mirror, Sunday's weekly close settles it: $54,000 reclaimed vindicates the callers, anything below vindicates the mirror.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance108-decrypt-fear-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T20:40:11.910079Z"
     }
   ]
 }
