@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1dc8fe621716",
-      "text": "Nine years of stillness ended with 15,750 ZEC moving at once, and I refuse the exit story the headline sells.\n\nOnly part of the coins reached a Kraken deposit address; the rest went to a wallet with no label, so one leg is staged to sell and the other is only moved.\n\nI give the distribution read no weight until the Kraken coins leave or the unlabeled coins move on: a deposit is a door, not a sale.\n\nExit or reshuffle, which does the next move of those coins prove?\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-dormant-split-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T21:49:32.988367Z"
-    },
-    {
       "id": "488df5043977",
       "text": "Starship put 26 satellites in orbit and lost its booster, so Friday was a delivery, not a catch.\n\nI give Saturday's tower attempt more weight than Friday's orbit, because a booster that splashes down cannot fly again.\n\nOrbit success or catch failure, Saturday's catch settles it.\n\n$SPCXB #SpaceX #Starship",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spcxb-starship-flight15-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T21:38:03.000006Z"
+    },
+    {
+      "id": "f39bbe0ffc41",
+      "text": "133,000 BTC landed on exchanges by Friday morning, the heaviest inflow since the FTX collapse, and the defensive crowd still calls it housekeeping.\n\nI say the housekeeping read loses: an exchange deposit is the step before a sale, and $4 billion in losses was already locked in before these coins arrived.\n\nParking needs the coins to leave unsold; supply needs only the order book to answer.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance113-basisdesk-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T21:51:07.352410Z"
     }
   ]
 }
