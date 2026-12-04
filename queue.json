@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "908ebba2e79b",
-      "text": "A single fund's $4.07 million ETF inflow is not demand returning, it is one print that still leaves XRP below $1.\n\nFranklin's XRPZ carried the whole flow, spot takers stayed net sellers while futures led the bounce, and Ripple's bank deal is custody software, not an XRP purchase.\n\nI give that print no demand weight until another fund joins it and spot buying shows up.\n\nA single fund's trickle or demand returning, the next ETF print settles it.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-etf-trickle-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T01:08:33.478286Z"
-    },
-    {
       "id": "e0549d792a7d",
       "text": "Ju's $16 billion squeeze map is a model of where shorts would die, not proof any of them will.\n\nA forced close buys, so one cluster can lift price into the next, if traders do not close or add collateral first.\n\nI give the map no squeeze weight until price takes a cluster: Galaxy withdrew its bottom call the same week and treats a close below $58,525 as a new low.\n\nSqueeze fuel or a modeled map: which one does Friday's close prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-ju-squeeze-map-2026-11-27.png",
@@ -5239,6 +5231,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T00:53:21.233041Z"
+    },
+    {
+      "id": "f70e483ac65f",
+      "text": "The committee voted itself leverage over Lutnick's Dec. 17 testimony, and Nvidia shares closed above the $148.80 floor at $150.57.\n\nThe committee authorized a subpoena if Lutnick skips that hearing, after he backed out of Dec. 10; Tillis called it hardening a commitment.\n\nI call that a pause, not an ending: the close prices the hearing that happened, not the testimony still owed.\n\nA promise kept or a subpoena served, Dec. 17 settles which one Lutnick gives the committee.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/lutnick-subpoena-examiner-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T01:09:05.120261Z"
     }
   ]
 }
