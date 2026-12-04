@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5c0a8eee27fd",
-      "text": "$12.6 million left Chainflip, and the loot split down two opposite roads.\n\nThe Ethereum half reached Tornado Cash in 8 minutes 12 seconds, while the Bitcoin half sat untouched as of November 26.\n\nI read the still half as the tell: the same hands cleared the other half in minutes, so stillness is a decision, not a delay.\n\nMixer exit or trapped loot: which half tells the truth about the thief?\n\n#Chainflip #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/chainflip-second-exploit-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T11:41:55.263830Z"
-    },
-    {
-      "id": "d324a0c6abf1",
-      "text": "$253 million in a single day is a chip trade wearing a tokenized-stock label, not broad stock demand.\n\nFive tech and semiconductor names led Bitget's rToken record, Micron's rMU first among them, and rTokens double as margin for the venue's perpetuals.\n\nI give the record no broad-adoption weight until a day is led by a name outside chips.\n\nChip momentum or broad adoption, the next record day's leader settles it.\n\n$rMU #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/rtoken-bitget-253m-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T11:48:47.412571Z"
-    },
-    {
       "id": "2798e130e30d",
       "text": "Only 9% of November's tracked Ethereum whale flow was real trading, so the dumping story is built on custody moves, not sales.\n\nI give the $495 million net leaving exchanges no distribution weight until a DEX sale, not a withdrawal, carries the same size.\n\nCustody shuffle or distribution: which side does December's board land on?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/deepblue-whale-2026-11-27.png",
@@ -5271,6 +5255,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T11:17:26.615728Z"
+    },
+    {
+      "id": "627816355763",
+      "text": "$79.32 million in four liquidations is not panic selling, it is one venue closing its longs for them.\n\nOne address took $41.686 million of it in two closes in the same hour, and I call that leverage clearing, not capitulation: the venue chose the exit, not the longs.\n\nForced selling or chosen selling, the next Hyperliquid print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hyperliquid-blockbeats-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T11:52:14.167345Z"
     }
   ]
 }
