@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bcf3b7ef3a01",
-      "text": "A record 90-day correlation of 0.56 does not make Bitcoin digital gold: the two assets set it by falling together, not by sheltering together.\n\nThe same 90 sessions took gold, Bitcoin and the Nasdaq down together, so I read the record as a joint selloff, not a haven arriving.\n\nI give the digital-gold read no weight until the link survives a split that holds: Friday split them, gold up while Bitcoin fell.\n\nDigital gold or joint selloff, which does the next Galaxy print prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-gold-correlation-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T20:51:29.112996Z"
-    },
-    {
       "id": "86b5d2e68698",
       "text": "The November 30 deadline is dead: GraniteShares moved it to December 31, with no reason given.\n\nThe November 27 filing covers eight leveraged funds, and a registration date is not a trading day: the funds would use swaps, not spot XRP buys, to get their leverage.\n\nI give the new date no catalyst weight until a fund names a first trading day: a deadline that moves the day before it arrives is a calendar, not a catalyst.\n\nCatalyst or calendar, December 31 settles it.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/graniteshares-xrp-delay-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T20:49:39.417289Z"
+    },
+    {
+      "id": "fc6af42af1ff",
+      "text": "$60,000 is the new year-end call from a bank that says the network is fine.\n\nKendrick says the threat is old wallets with exposed keys no one can herd into new ones.\n\nI say the year-end believers lose: a misconception halving targets through 2030 is a governance verdict, not a scare.\n\nDecentralized governance cannot coordinate the migration; Ethereum restated its quantum roadmap this week.\n\nA Bitcoin problem or a market problem, which side does the next ETH/BTC print take?\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance110-decrypt-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T21:05:46.841354Z"
     }
   ]
 }
