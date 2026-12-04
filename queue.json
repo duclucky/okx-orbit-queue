@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3f2e1a74d6ce",
-      "text": "A $575 million trading day shrank to $516,253, so Bluefin's shutdown is a funeral, not a pivot.\n\nSui's team is taking perps in-house, and users must close every position before trading stops, so the exit is forced, not chosen.\n\nI give the tokenized-asset pivot no weight until spot trading prints a day that looks like the old perps book.\n\nDead book or real pivot, which one does the shutdown deadline prove?\n\n#Sui #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bluefin-perps-shutdown-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T13:07:39.470044Z"
-    },
-    {
       "id": "542174d5c13b",
       "text": "Elliptic's $389 million CoinJoin total is swapped loot being washed, not the stolen Bitcoin moving.\n\nElliptic says the 18,270 BTC taken straight from Binance has sat unmoved, while the mixed coins came mainly from swapping other stolen crypto.\n\nI read the untouched stash as the real tell, and one move from it proves me wrong.\n\nSwapped loot or the stolen stash, the untouched addresses settle it.\n\n$BTC #CoinJoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/elliptic-coinjoin-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T12:58:40.407415Z"
+    },
+    {
+      "id": "466dff8a134b",
+      "text": "Ark sold $21.7 million of Cloudflare shares into a 13.2% rally, and Gemini started reviewing a move away from Cloudflare the next morning.\n\nI call that institutions pricing the warning, not the shares: Ark's own disclosures say it rebalances as prices move, so the next filing decides whether this was conviction or arithmetic.\n\nIf Friday's close keeps the gain, the warning was the trade; if Gemini leaves, the vendor was the trade.\n\n#Cloudflare #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tradingview-ark-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T13:16:58.520167Z"
     }
   ]
 }
