@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "92b8ce63664f",
-      "text": "Zodia exposed client names and emails, and Standard Chartered rose 2.6% on the day: the market read a data leak, not a coin theft.\n\nI read the same print the other way: contact data is phishing setup, and impersonation scams surged 1,400% in 2025.\n\nNo coins moved, and no exact count was disclosed, so the exposure stays unmeasured until Zodia names how many clients were hit.\n\nContained leak or phishing setup, the first impersonation report settles it.\n\n#Custody",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zodia-custody-breach-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T10:21:56.973780Z"
-    },
-    {
       "id": "96c5d4a00ad1",
       "text": "Bitcoin wicked to roughly $57,242 and still closed above $58,559, so the June floor held on the only print that counts.\n\nA wick is a visit, a close is a verdict: price slipped below the floor twice and could not stay there.\n\nI think the floor is a close, not a line in the sand, and a daily close below $58,559 ends that read.\n\nWick break or floor holding: which one does the next daily close prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-june-floor-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T10:19:51.221874Z"
+    },
+    {
+      "id": "67ca5b4fa0b0",
+      "text": "December 1: BitGo moved $27.82 million of frozen USD1 without the holder's keys, and called it recovery.\n\nA two-day print took $331 million out of the same stablecoin.\n\nI read the exit as holders pricing the issuer's key, not the peg: the freeze worked as designed, and the design is the story.\n\nThe peg recovered, so the next supply print says whether holders fled the freeze or the scare.\n\nIf supply steadies, the freeze was a footnote; if it falls, the freeze was the flight.\n\n$USD1 #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/usd1-cryptonews-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T10:27:11.404924Z"
     }
   ]
 }
