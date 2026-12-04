@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d4612a6fd7b2",
-      "text": "The DeFi index rising 6.3% against Bitcoin's 3.2% is Wednesday's fall running in reverse, not a new bid.\n\nEther's open interest fell while its price rose, so the bounce closed positions instead of opening them.\n\nI give this rebound no demand weight until open interest rises with price.\n\nBeta snapback or fresh demand: which side are you on?\n\n$ETH #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/defi-eth-oi-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T00:46:12.784512Z"
-    },
-    {
       "id": "908ebba2e79b",
       "text": "A single fund's $4.07 million ETF inflow is not demand returning, it is one print that still leaves XRP below $1.\n\nFranklin's XRPZ carried the whole flow, spot takers stayed net sellers while futures led the bounce, and Ripple's bank deal is custody software, not an XRP purchase.\n\nI give that print no demand weight until another fund joins it and spot buying shows up.\n\nA single fund's trickle or demand returning, the next ETF print settles it.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-etf-trickle-2026-11-27.png",
@@ -5239,6 +5231,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T00:42:12.930260Z"
+    },
+    {
+      "id": "522b50854219",
+      "text": "I read 15 crypto firms queuing for national bank charters as an application to join the banking system, not an escape from it.\n\nMoonPay and Fireblocks swapped New York trust charters for one federal rulebook, six of the last ten OCC approvals since July went to crypto-tied firms, and Zerohash had to pitch twice, so a first rejection would still prove the door guarded.\n\nInsiders or applicants: the first OCC decision on the 15 settles which side of the door crypto stands on.\n\n#OCC #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/occ-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T00:53:21.233041Z"
     }
   ]
 }
