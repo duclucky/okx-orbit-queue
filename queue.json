@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "654e7d01ea53",
-      "text": "A 0.6% week does not end a seven-week losing streak, it pauses it on a holiday calendar.\n\nFutures volume fell while open interest rose, and the lift looks like shorts forced to buy, not fresh leverage arriving.\n\nI give the streak-ending print no bottom weight until Sunday's close holds and Monday brings spot volume with it.\n\nStreak broken or a Thanksgiving pause, which side does Sunday's close land on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-streak-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T12:37:02.112034Z"
-    },
-    {
       "id": "2fc81463702c",
       "text": "A $1.37 billion judgment is not money recovered. It is an order against founders who fled and never answered.\n\nThe state has explained no way to collect it from people whose whereabouts are unknown, while more than 11,000 New Yorkers lost tens of millions across NovaTech and an earlier scheme.\n\nI give the judgment no recovery weight until a first payment reaches victims, not a press release.\n\nPaper judgment or recovered money, the first victim payment settles it.\n\n#NovaTech #CryptoFraud",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/novatech-judgment-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T12:21:17.654210Z"
+    },
+    {
+      "id": "fdee0be166a3",
+      "text": "Goldman's shortage call lifted the chip index 3.9%; Nvidia still closed at $150.57.\n\nAMD rode the shortage call while Nvidia answered senators on chips reaching China.\n\nI call that a hearing discount, not a chip verdict: one name priced an inquiry, its sector priced supply.\n\nIf the next close tracks the index, the discount was one session; lag a second rally and the inquiry is the price.\n\nOne-session discount or a lasting inquiry price, the next session settles it.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bt-sox-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T12:38:22.157374Z"
     }
   ]
 }
