@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ecc2b4d67cea",
-      "text": "Only a daily close above $76,034 reclaims the active market's cost basis.\n\nExchange reserves fell 5,500 BTC in a week, and Adler reads that as coins moving, not buyers arriving.\n\nYi reads the same tape as a rebound, but last week's bounce never reached that cost basis.\n\nI give the rebound no bottom weight until a daily close takes $76,034: below it, the active supply is underwater.\n\nNo bottom signal or Yi's rebound: which one does the next daily close prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-tmm-76034-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T14:34:11.108642Z"
-    },
-    {
       "id": "0eb5115f81b4",
       "text": "A 0.825 seven-day supply ratio is an 11-year low, not a bottom call.\n\nLoss-making supply now outweighs profitable supply while realized selling contracts, so the pain is holding, not flushing out.\n\nI give exhaustion no bottom weight until the averages stabilize and recover above parity, CryptoZeno's own condition.\n\nSeller exhaustion or a confirmed bottom, a recovery above parity settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cryptoquant-ratio-0825-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T14:20:36.833416Z"
+    },
+    {
+      "id": "1deb93a178c2",
+      "text": "$40.47 billion looks like a flush, until the same book counts 779,370 BTC.\n\nThe dollar figure fell with the price; the coin count rose through the forced closes.\n\nI call that a book that never shrank, not a capitulation: the flush readers called it clean, and the exposure stayed to meet the next leg.\n\nReloaded book or flushed book, the next leg pays whichever side Thursday left standing.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance84-cryptoslate-oi-2026-12-04-tall.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T14:44:47.576430Z"
     }
   ]
 }
