@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "86b5d2e68698",
-      "text": "The November 30 deadline is dead: GraniteShares moved it to December 31, with no reason given.\n\nThe November 27 filing covers eight leveraged funds, and a registration date is not a trading day: the funds would use swaps, not spot XRP buys, to get their leverage.\n\nI give the new date no catalyst weight until a fund names a first trading day: a deadline that moves the day before it arrives is a calendar, not a catalyst.\n\nCatalyst or calendar, December 31 settles it.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/graniteshares-xrp-delay-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T21:07:27.164980Z"
-    },
-    {
       "id": "4f9c03b2a8fa",
       "text": "A market maker that once handled 4% of exchange volume is reportedly winding down, and I read that as margin dying, not a blowup.\n\nAuros has not confirmed it, two sources told CoinDesk no reason or timetable is known, and Grachev says a few makers are gone because almost no margin is left.\n\nI give the crisis read no weight until spreads widen where Auros quoted: one firm is a sample, not the book.\n\nMargin shakeout or one firm's math, which does the next spread print prove?\n\n#Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/auros-winddown-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T21:05:46.841354Z"
+    },
+    {
+      "id": "25d299afb664",
+      "text": "A loan that seizes itself needs no margin call: $101 million in wrapped Bitcoin was liquidated on Morpho on Thursday.\n\nThe typical wallet lost about $480, because most of the seized wallets were Coinbase smart wallets, the app crowd, not whales.\n\nI say the borrow-don't-sell pitch loses this week: over-collateralized did not protect borrowers when the protocol, not the borrower, chose the sale.\n\nSafe borrowing or forced selling at app scale, the next leg down settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance111-cointelegraph-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T21:20:43.006516Z"
     }
   ]
 }
