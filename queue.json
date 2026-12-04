@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2b9cfe4ea2b5",
-      "text": "The $155.52 premarket print is already underwater: Nvidia shares trade at $146.32 in the session.\n\nThin tape set the preview, and the regular session moved further, in the other direction. That is TECHi's own Monday and Wednesday record, now with a third case that reverses the sign.\n\nI read the session, not the preview, as November's settlement: a 1 p.m. close below Wednesday's close proves the preview was the trap.\n\nPreview or session: which one does the 1 p.m. close settle?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-preview-reversal-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T15:08:30.683507Z"
-    },
-    {
       "id": "f758bc2deb64",
       "text": "Peter Schiff: \"But with a 33% YoY loss it may be a sore subject this year.\"\n\nGold lost 12.65% on the same Thanksgiving-to-Thanksgiving clock, so the sore subject sits on both sides of his own table.\n\nI give the Thanksgiving test no weight while gold stays down double digits on that clock: a haven pitch cannot survive its own comparison.\n\nSore subject for Bitcoin holders or for gold's pitch, the next Thanksgiving table settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/schiff-gold-rebuttal-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T14:55:36.851463Z"
+    },
+    {
+      "id": "4a75963c3afe",
+      "text": "53% of stablecoins sit on Ethereum and its Layer 2s, yet BlackRock says the crown pays ETH nothing.\n\n21 blobs a block let Layer 2s post cheaply, so activity climbs and the burn stays low.\n\nBlackRock wants Layer 2 fees shared back, by burning or staking.\n\nI read it as activity without a paycheck: usage bulls lost their best chart.\n\nVitalik proposed it first; BlackRock is still asking.\n\nIf blobs grow with no fee sharing, Layer 2 growth wins; if fees flow back, holders win.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance86-blackrock-eth-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T15:16:16.606821Z"
     }
   ]
 }
