@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f13fcc2f6fbc",
-      "text": "$17 million was the entire EZPZ fund at September 30, yet HYPE is trading like a real institutional bid arrived.\n\nI read the $2.77 billion in open interest as traders front-running the December 1 index weight, not the fund buying it: the filing discloses no weight, and the fund is barely a week of buybacks.\n\nFront-run or real bid: which does the December 1 weight print prove?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-ezpz-oi-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T11:09:06.295008Z"
-    },
-    {
-      "id": "73a7d1e35966",
-      "text": "Tether can freeze stolen USDT in minutes, and more than $7 billion linked to illicit activity sits frozen, yet victims wait years to get theirs back.\n\nI read that gap as a toll, not protection: Tether sought fees of up to 20% from some hack victims before returning frozen USDT, and no victim is confirmed to have paid the full rate.\n\nProtection or a toll booth, the first hack-victim return at a published fee settles it.\n\n$USDT #Tether",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tether-freeze-fee-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T11:16:01.526365Z"
-    },
-    {
       "id": "5c0a8eee27fd",
       "text": "$12.6 million left Chainflip, and the loot split down two opposite roads.\n\nThe Ethereum half reached Tornado Cash in 8 minutes 12 seconds, while the Bitcoin half sat untouched as of November 26.\n\nI read the still half as the tell: the same hands cleared the other half in minutes, so stillness is a decision, not a delay.\n\nMixer exit or trapped loot: which half tells the truth about the thief?\n\n#Chainflip #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/chainflip-second-exploit-2026-11-27.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T11:09:03.813835Z"
+    },
+    {
+      "id": "9eba1dd51547",
+      "text": "One session ago, BlackRock's ETHA took in $13.6 million while the rest of the Ether ETF complex bled.\n\nThe next session flipped it: ETHA alone lost $101.2 million, the largest outflow of the day.\n\nI put the wash read to rest: the flagship did not hold the line, it led the exit, and net totals hid which fund moved.\n\nIf the next print shows ETHA buying, the wash read lives; if it sells again, the flagship led the exit.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/etf-blockbeats-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T11:17:26.615728Z"
     }
   ]
 }
