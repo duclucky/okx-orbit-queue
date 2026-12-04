@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "054910b41c6c",
-      "text": "About $3.22 million in losses is what flipped this whale, not a new bull thesis.\n\nThe short closed to avoid liquidation, and the smaller long it opened dies at $1,649.15.\n\nI give the flip no bull weight until $1,649.15 holds through the next session.\n\nA converted bull or a trapped long: which one does $1,649.15 prove?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-flip-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T04:07:38.705926Z"
-    },
-    {
       "id": "8f9a36b987d3",
       "text": "USDT supply shrank $8.1 billion in 60 days, and I do not read it as holders fleeing.\n\nBitfinex and Binance sent back 89% of what reached Tether's treasury, and Tether burned it in two moves.\n\nI give the drain no broad-exit weight until a print shows redemptions spreading past those two venues.\n\nRedemption wave or a pause before rebuilding, the next 60-day print settles it.\n\n$USDT #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/usdt-supply-drain-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T03:49:31.925312Z"
+    },
+    {
+      "id": "509132bb71af",
+      "text": "36.4% of ETH sat staked on Dec. 3, near a record, while Binance's pile grew 420,000 ETH between Nov. 19 and Dec. 1.\n\nStaked coins are not on the book, and returned coins need not sell: a deposit is reach, not a sale.\n\nI read it as two supplies, not one shortage: the lock counts conviction, the pile counts coins within reach.\n\nDec. 8 is the check CryptoOnchain named: a pile still growing then settles which supply ruled.\n\nLocked or liquid, which does Dec. 8 prove ETH was?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-coinpedia-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T04:13:54.765384Z"
     }
   ]
 }
