@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1a5e2e957f38",
-      "text": "Trump's \"absolutely fine\" is a belief, not a clearance: NVDAB traded at $156.77 while Nvidia shares last closed at $149.30.\n\nThe token is the only live vote while the shares sit closed for Thanksgiving, so it prices the clearance first.\n\nI give that print no clearance weight until Friday's session and the December hearings test it: S&P said it knows of no remedial board action yet.\n\nClearance settled or questions still open: which one does Friday's open prove?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-trump-clearance-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T06:39:48.132257Z"
-    },
-    {
-      "id": "f6d2c16252e2",
-      "text": "October's test was called off because this fee could break live contracts. On Thursday developers kept it anyway, with up to 15,000 contracts exposed.\n\nI give the upgrade no clean bill until the December 15 Hoodi test runs: 24 flagged programs need an upgrade or a move, and the rest need only a setting change.\n\nClean test or broken contracts, December 15 settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-glamsterdam-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T06:49:56.464731Z"
-    },
-    {
       "id": "8a4deae5976a",
       "text": "271 votes did not free crypto in Ukraine, they priced it: an 18% tax on profits, with providers reporting every client transaction to the tax service.\n\nI read it as a tax net wearing a legalization headline: the law still needs the president's signature, takes effect in July 2027, and the tax committee chair admits it will not end illegal trading.\n\nLegalization win or tax net with a flag: which does the first enforcement prove?\n\n#Ukraine #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ukraine-crypto-bill-2026-11-27.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T06:35:10.671109Z"
+    },
+    {
+      "id": "e314b2043c90",
+      "text": "Ripple pulled its quantum deadline forward, but 80% of validators still hold the key to the switch.\n\nA new signature needs that share of trusted validators to hold for two weeks before it takes effect.\n\nThe panic read loses: I say the acceleration is pace, not proof, and Garlinghouse's engineer says no practical break has been shown.\n\nTable stakes or panic timetable, which does the validator vote settle?\n\n$XRP #XRPL",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ripple-xrpl-cryptobriefing-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T06:50:36.904269Z"
     }
   ]
 }
