@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0eb5115f81b4",
-      "text": "A 0.825 seven-day supply ratio is an 11-year low, not a bottom call.\n\nLoss-making supply now outweighs profitable supply while realized selling contracts, so the pain is holding, not flushing out.\n\nI give exhaustion no bottom weight until the averages stabilize and recover above parity, CryptoZeno's own condition.\n\nSeller exhaustion or a confirmed bottom, a recovery above parity settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cryptoquant-ratio-0825-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T14:50:36.251013Z"
-    },
-    {
       "id": "2b9cfe4ea2b5",
       "text": "The $155.52 premarket print is already underwater: Nvidia shares trade at $146.32 in the session.\n\nThin tape set the preview, and the regular session moved further, in the other direction. That is TECHi's own Monday and Wednesday record, now with a third case that reverses the sign.\n\nI read the session, not the preview, as November's settlement: a 1 p.m. close below Wednesday's close proves the preview was the trap.\n\nPreview or session: which one does the 1 p.m. close settle?\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-preview-reversal-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T14:44:47.576430Z"
+    },
+    {
+      "id": "b24d9ece9d2a",
+      "text": "Shares at $139.32 call Thursday's 0.8% dip a waiting room, not a verdict.\n\nOpenAI's stalled revenue weighed on the premarket, and the reported filing delay landed before the open.\n\nI call this a disclosure price, not a chip price: the shares fell on paperwork the hearing never produced.\n\nIf the filing lands by the deadline, the disclosure read fails on its own clock.\n\nHearing discount or disclosure discount, the filing deadline settles it.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance85-ibd-nvda-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T14:55:36.851463Z"
     }
   ]
 }
