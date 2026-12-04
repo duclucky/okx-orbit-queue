@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6d2b2edaeca5",
-      "text": "A 22% tax notice that Moscow Exchange posted, then removed, is the real price of its December 1 crypto pilot.\n\nInvestors must pass seven of eight questions before buying, yet only USDT, the coin with an issuer, drew the tax notice.\n\nI give the pilot no opening weight until it trades: a uniform gate with a USDT tax bill is a pilot, not a market.\n\nUniform gate or a USDT tax, December 1 settles which one the pilot really is.\n\n$BTC $ETH $USDT #Russia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/moscow-exchange-vat-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T08:18:03.512499Z"
-    },
-    {
       "id": "741788ef91fc",
       "text": "Saylor's chart gives STRC a 13.24% year while the same company's common stock sits 62 points behind it.\n\nSTRC pays a monthly dividend Strategy resets to hold the share near par, so its return is engineered steadiness, not a market verdict on the treasury.\n\nI give the credit-machine read no weight until Friday's close and December's dividend print tell the same story.\n\nEngineered income or a broken common: which one does Friday's close prove?\n\n$BTC #Strategy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-strc-mstr-divergence-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T08:06:24.969900Z"
+    },
+    {
+      "id": "cdfde07d91f6",
+      "text": "93.59 BTC bought and 88 BTC moved in one announcement is conviction with the door locked, not an exit.\n\nThe moved coins carried exposed keys, the part a quantum computer could turn into a private key, while the rest sits where keys stay unrevealed.\n\nI call the exit read wrong: Twenty One bought the fear it is moving away from.\n\nIf they land safely and another buy follows, the exit read loses to the locked-door read.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/twentyone-cryptonews-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T08:20:05.214698Z"
     }
   ]
 }
