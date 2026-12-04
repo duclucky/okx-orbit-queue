@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "997fc1e78422",
-      "text": "$3,270 left to withdraw from a $158.48 million pool is not a crunch, it is a pool lent dry while its co-founder borrowed from the same pool.\n\nThe pool lent USDS against staked SKY, and the emergency vote moves money already earmarked, so I give it no rescue weight until a withdrawal clears.\n\nRescue or a moved timetable, the first cleared withdrawal settles it.\n\n$SKY #Sky",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sky-emergency-vote-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T06:06:25.293238Z"
-    },
-    {
-      "id": "dc083f3c43cc",
-      "text": "A 20-year lockup that authorizes zero new purchases is not demand arriving, it is coins the government already holds being put where no one can sell them.\n\nSection 9 orders a study of budget-neutral ways to buy more, and the same text bars borrowing, new taxes and deficit spending to do it.\n\nI give the reserve bill no demand weight until a funded purchase, not a calendar listing, puts a new coin in the vault.\n\nVault or demand, the first funded purchase settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/reserve-bill-nobudget-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T06:17:59.494132Z"
-    },
-    {
       "id": "1a5e2e957f38",
       "text": "Trump's \"absolutely fine\" is a belief, not a clearance: NVDAB traded at $156.77 while Nvidia shares last closed at $149.30.\n\nThe token is the only live vote while the shares sit closed for Thanksgiving, so it prices the clearance first.\n\nI give that print no clearance weight until Friday's session and the December hearings test it: S&P said it knows of no remedial board action yet.\n\nClearance settled or questions still open: which one does Friday's open prove?\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-trump-clearance-2026-11-27.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T06:06:22.101345Z"
+    },
+    {
+      "id": "0847ef79352b",
+      "text": "Lookonchain labelled 36,274 stETH a dump.\n\nThe Arkham screenshots show only $16.32 million reaching Wintermute.\n\nUnwrapping wstETH into stETH is the same stake in a new form, not a second sale.\n\nI call the dump label the loser: a deposit is liquidity access, not a cashed-out exit.\n\nWintermute takes stETH as collateral, so the deposit shows dealer access, not a sale.\n\nIf the rest is collateral, the alert overcalled it; if it sells, the label earns its name.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/lido-steth-newsbtc-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T06:18:23.137403Z"
     }
   ]
 }
