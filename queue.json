@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "287f1da37d2c",
-      "text": "Seoul did not buy a rescue Friday, it bought a meeting about one: the KOSPI rose 4.34% on hopes for a bigger stabilization fund, before any fresh money is injected.\n\nI give the bounce less weight than the meeting: foreigners bought while locals sold, and the Bank of Korea's own downside case still puts memory prices far below its baseline by 2028.\n\nStabilization or sugar rush: which one does Monday's meeting prove?\n\n$EWYB #KOSPI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ewyb-kospi-stabilization-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T23:09:39.456241Z"
-    },
-    {
       "id": "69b9dfebb3d8",
       "text": "17.5 is not a bottom call, it is an exhaustion print, and CoinShares still answers it with a slow grind, not a V.\n\nI read it as sellers running out of room: the last two prints this deep were followed by sharp rebounds, not grinds.\n\nSlow grind or sharp rebound, the weekly close against $68,000 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-rsi-175-poster-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T23:07:11.159529Z"
+    },
+    {
+      "id": "27d367a23d64",
+      "text": "$603.69 million in ETF redemptions is coins released into the market, not a sentiment poll, and both funds bled again on Friday.\n\nThat print fits a capitulation flush ending the exit, or an exit that never snapped once and stopped, with Ether's day running almost as large as the day before.\n\nI call the flush story dead after back-to-back snap-sized days.\n\nWas Friday a capitulation flush, or the exit accelerating?\n\n$BTC $ETH #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance119-econotimes-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T23:20:06.591459Z"
     }
   ]
 }
