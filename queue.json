@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2798e130e30d",
-      "text": "Only 9% of November's tracked Ethereum whale flow was real trading, so the dumping story is built on custody moves, not sales.\n\nI give the $495 million net leaving exchanges no distribution weight until a DEX sale, not a withdrawal, carries the same size.\n\nCustody shuffle or distribution: which side does December's board land on?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/deepblue-whale-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T12:10:20.292075Z"
-    },
-    {
       "id": "431b666a41c1",
       "text": "100,000 RedCoin users in a month is a distribution print, not proof of everyday use.\n\nIt arrived pre-installed in PayMe, at about 3% of the app's accounts, and its supply jumped when a tokenised fund opened to RedCoin subscriptions.\n\nI give the everyday-use claim no weight until HSBC discloses transaction volume showing coins moving, not wallets opened.\n\nEveryday use or a wallet opened once, the first volume print settles it.\n\n$RCHKD #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/redcoin-hsbc-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T11:55:43.677261Z"
+    },
+    {
+      "id": "d60efef647e3",
+      "text": "The bounce bought Bitcoin back, and whales answered it: nearly 20,000 BTC of net inflows hit exchanges at $52,583.\n\nAnother Glassnode wave landed after the rebound, and Bitcoin turned lower again instead of holding the bounce.\n\nI call that staged supply, not dip demand: the bounce handed whales the exit, and dip buyers paid for it.\n\nStaged supply or returning demand, the next rebound settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cointurk-whale-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T12:13:53.487357Z"
     }
   ]
 }
