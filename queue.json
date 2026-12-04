@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4287c3440f4a",
-      "text": "The $70,000 max-pain book settled at 08:00, and the tape did not ask it for direction.\n\nEighteen minutes later the day's largest forced order was a $9.40 million short on Binance, liquidated as price pushed higher.\n\nI read the 08:18 order as hedges coming off, and I give the squeeze read no weight until a book pays the call side instead.\n\nHedges unwound or squeeze still loading: which one does Monday's open prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-post-expiry-short-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T09:35:16.607988Z"
-    },
-    {
-      "id": "ab9445237e1b",
-      "text": "$8.9 million in three days did not make OKXICE a market, it made it a venue with two wallets doing the trading.\n\nDune counts 99.85% of that volume from two wallets tied to the pools, so the headline measures plumbing, not demand.\n\nI give the launch no demand weight until a week prints where volume no two wallets can explain.\n\nLiquidity plumbing or real demand, the next Dune update settles it.\n\n#TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/okxice-panews-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T09:48:33.247651Z"
-    },
-    {
       "id": "fc43da8bae22",
       "text": "Tudor's 98% doubling is a September print in a November headline, against a record $5.39 billion exit from spot Bitcoin ETFs.\n\nThe filing is a September 30 snapshot, filed November 16; the options book kept puts beside the new calls.\n\nI give it no November weight until February's filing shows it surviving the exit: Tudor cut this position to a stub from its 2024 peak.\n\nRebuilding conviction or a hedged stub: which one does the February filing prove?\n\n$BTC #Bitcoin #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tudor-ibit-doubling-2026-11-27.png",
@@ -5271,6 +5255,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T09:19:18.441869Z"
+    },
+    {
+      "id": "1f57f2d55385",
+      "text": "About $4 billion in realized losses is Glassnode's Thursday print, not proof the market surrendered.\n\nNearly all of it came from recently bought coins, while Bitcoin's snapshot sat at $50,276.\n\nGlassnode's warning cuts both ways: capitulation marked bottoms and preceded deeper falls.\n\nI call this recent buyers quitting, not a bottom: one relayed print is a lead until the next print splits the cohorts.\n\nExhaustion or deeper decline, which does the next realized-loss print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-kriptofoni-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T09:49:07.417795Z"
     }
   ]
 }
