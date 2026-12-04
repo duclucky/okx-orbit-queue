@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "41eaa0a7ea3a",
-      "text": "21,520 BTC in a week is one wallet set, not the market buying the dip.\n\nThe wallets are Arkham's Abraxas Capital (Heka Funds) set, from Kraken and Binance, and the fund runs a market-neutral arbitrage book that has held large shorts alongside spot before.\n\nI give the 'bought' label no weight until the coins sit still: a withdrawal at $59,739 proves the coins left the exchanges, not that a buyer paid for them.\n\nDirectional buy or hedged leg, the next wallet print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/abraxas-21520btc-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T16:22:40.314082Z"
-    },
-    {
       "id": "d30c8b0504ae",
       "text": "$73.93 poked through $72.10, and I read the poke as derivatives-led, not a break.\n\nLongs are paying shorts to hold the trade, and a wick through a level is not a close beyond it.\n\nSpot funds kept selling through Thursday, so I give the break no weight until a daily close holds above $72.10 and the ETF print turns.\n\nDerivatives poke or spot break: which one does the daily close prove?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-7210-poke-2026-11-27.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T16:19:56.146112Z"
+    },
+    {
+      "id": "9ebbeb5f132a",
+      "text": "NEAR was the quantum-safe winner in the morning, up nearly 10%, and the day's loser by evening, down 7.6%.\n\nThe roadmap protects only accounts that switch keys, and consensus waits until the end of next year.\n\nNEAR's own team says the new scheme is too large and costly for consensus today.\n\nI call the label premature: the protection is opt-in, the chain itself is not.\n\nSafe haven today or a roadmap priced a year early, the consensus design settles it.\n\n$NEAR #NEARProtocol",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance92-reuters-near-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T16:37:26.882220Z"
     }
   ]
 }
