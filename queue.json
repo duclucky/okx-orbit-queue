@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f4636d931958",
-      "text": "SanDisk's token at $81.01 is a proof of concept priced as demand, not demand itself.\n\nKioxia and Nvidia tested flash drives on one rack, a proof of concept the companies say is still being evaluated, not an order.\n\nI give the token no demand weight until Friday's half session takes the share toward $81.01 instead of back to its $73.61 close.\n\nA demand signal or a test with no orders: which one does Friday's open prove?\n\n$SNDKB #SanDisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndkb-kioxia-test-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T05:09:18.069585Z"
-    },
-    {
       "id": "8beb808ce0e6",
       "text": "5 billion XRP left exchanges in 30 days, and I do not read it as holders buying the dip.\n\nOctober took 5.7 billion at a faster pace, and the analyst who counted both prints says neither proves growing confidence.\n\nI give the outflow no accumulation weight until the next print ties the coins to fresh buyers instead of wallet reshuffles.\n\nAccumulation or redistribution, the next 30-day print settles it.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-outflows-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T04:58:15.420239Z"
+    },
+    {
+      "id": "621b05629536",
+      "text": "500 BTC went back to Binance, and the $14M loss headline counts a sale that never happened.\n\nLookonchain calls it a realized loss on coins bought far higher, yet no sale is confirmed in the wallet records.\n\nA deposit credits an exchange account; the trade inside it is a separate event the chain cannot see.\n\nI give one wallet's deposit no capitulation weight until its coins sell or the rest follows it.\n\nCapitulation or staging, which does the wallet's next transfer prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-500-btc-bitcoinist-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T05:16:09.194711Z"
     }
   ]
 }
