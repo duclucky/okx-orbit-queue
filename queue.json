@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4b3b13564077",
-      "text": "28 of 35 votes is not lending starting, it is lending stuck one vote short of its own clock.\n\nVaults already hold 29 votes and target December 9, but vaults alone take deposits and issue shares, nobody borrows until the lending amendment clears its own two weeks.\n\nI give December 9 no lending weight until the 29th vote lands and holds: one two-hour wobble reset a clock on this ledger in October.\n\nDeposit boxes or real lending: which one does December 9 open?\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-lending-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T15:35:23.719107Z"
-    },
-    {
       "id": "38237e84196e",
       "text": "2,957 shares is not an IPO pipeline, it is the receipt for why Binance says it needs one.\n\nA $500 million Anthropic cap met an allocation the underwriters, not Binance, controlled, so the wallet refunded commitments and gave the shares away free.\n\nI give Bangkok no launch weight until an approval letter names a regulator and a first issuer: hiring a desk is not holding the shares.\n\nProfessional IPO pipeline or a listing pitch in a suit, the approval letter settles it.\n\n#IPO #Tokenization",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-ipo-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T15:21:23.224946Z"
+    },
+    {
+      "id": "98091c15830a",
+      "text": "$3.5 billion of stablecoin inflows cut 3-month bill yields nearly 4 basis points, BIS estimates.\n\nForeign money buying Treasuries: most dollar stablecoins sit abroad, bought in pesos and lira.\n\nIssuers park proceeds in bills, so a token purchase abroad becomes US debt demand.\n\nI read that as a dollar pipeline, not a threat: the authors call the dollar leg less precise, so I trust the yield leg.\n\nNext inflow window settles it: bill yield, not headlines, pipeline or rounding error.\n\n#Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bis-stablecoin-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T15:43:16.941360Z"
     }
   ]
 }
