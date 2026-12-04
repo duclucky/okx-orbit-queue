@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8f9a36b987d3",
-      "text": "USDT supply shrank $8.1 billion in 60 days, and I do not read it as holders fleeing.\n\nBitfinex and Binance sent back 89% of what reached Tether's treasury, and Tether burned it in two moves.\n\nI give the drain no broad-exit weight until a print shows redemptions spreading past those two venues.\n\nRedemption wave or a pause before rebuilding, the next 60-day print settles it.\n\n$USDT #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/usdt-supply-drain-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T04:22:01.727271Z"
-    },
-    {
       "id": "21dd6134723f",
       "text": "Abraxas took $1.285 billion of Bitcoin off exchanges in a week, and I do not read it as the demand that offsets a record $5.39 billion of November ETF selling.\n\nI give the buy label no weight until a fill shows: OnchainLens counted the latest tranche as a Kraken withdrawal, not an exchange fill.\n\nDip buyer or coins pulled home: which one does the next transfer print prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/abraxas-1285b-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T04:13:54.765384Z"
+    },
+    {
+      "id": "4344cd2abc60",
+      "text": "$25 million was solicited for a ballroom fund while Nvidia's China sales were under review, and H200 approval followed within months.\n\nThe approval carried a 25% surcharge on the China sales, and Huang says the gift had nothing to do with it.\n\nI think unrelated is the claim on trial here, not the gift.\n\nNo lawmaker has publicly established that the gift moved the decision, which is exactly what a probe is for.\n\nUnrelated gift or priced approval, the January 3 probe settles it.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-ballroom-firstpost-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T04:25:13.416871Z"
     }
   ]
 }
