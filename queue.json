@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "286e66b1c8f2",
-      "text": "$18 billion of SpaceX shares for every American child is not a gift, it is a shareholder base bought before the AI fight.\n\nI read the annual pledge as the tell: a share a year turns 70 million Trump Accounts into holders of the satellite plan, not just an audience for it.\n\nGenerosity or constituency-building, the June lockup transfer settles it.\n\n$SPCXB #SpaceX #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spcxb-musk-giveaway-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T07:15:57.941943Z"
-    },
-    {
       "id": "7e14d39e8fa5",
       "text": "The death-cross headline runs on the fast clock: Bitcoin's 50-day EMA sits at $71,478, already below its 200-day average.\n\nAverages follow price, so the cross only confirms damage already done, and I give it no doom weight until the classic cross confirms it too.\n\nFive of the last nine classic crosses were higher 90 days later, so the signal reads as a coin flip, not a verdict.\n\nDeath cross or dead signal: which one does the classic cross prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-death-cross-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T07:12:13.943468Z"
+    },
+    {
+      "id": "c9e576dc1150",
+      "text": "82.2% of Binance Bitcoin accounts are long after $1.41 billion in longs were liquidated in 24 hours, and the side that just got flushed is still the side paying funding.\n\nFunding stayed positive through the flush, so longs paid shorts to hold the same lean into Friday's jobs print, and I call that renting an exit, not finding a bottom.\n\nIf Friday's jobs print keeps funding positive, the crowd holds; if it flips, the flush takes the rest.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-lean-funding-liqwall-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T07:21:27.525476Z"
     }
   ]
 }
