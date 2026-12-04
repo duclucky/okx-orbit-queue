@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "741788ef91fc",
-      "text": "Saylor's chart gives STRC a 13.24% year while the same company's common stock sits 62 points behind it.\n\nSTRC pays a monthly dividend Strategy resets to hold the share near par, so its return is engineered steadiness, not a market verdict on the treasury.\n\nI give the credit-machine read no weight until Friday's close and December's dividend print tell the same story.\n\nEngineered income or a broken common: which one does Friday's close prove?\n\n$BTC #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-strc-mstr-divergence-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T08:37:30.397244Z"
-    },
-    {
       "id": "8bbe46f17d39",
       "text": "Upbit gave HAEDAL a 47.87% day with a new won pair while extending INIT's caution on the same day.\n\nThat is sorting, not a Korean bid: one token got won access and the other stayed under review while its price rose anyway.\n\nI give the relief read no weight until December's review lifts the caution instead of extending it again.\n\nKorean access or Korean caution: December's review settles it.\n\n$HAEDAL $INIT #Korea",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/haedal-init-korea-split-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T08:20:05.214698Z"
+    },
+    {
+      "id": "922bbaf03205",
+      "text": "The record 5,307 BTC move is not a panic exit, it is a migration wearing an exit's headline.\n\nDecade-old P2PK coins carry exposed public keys, and a hashed address is where that exposure ends.\n\nI give the destination more weight than the size: exchange transfers ran lower than the day before, not higher, while the old 3,500 BTC record fell in three hours.\n\nMigration or exit, which address do the next coins land in, a hashed wallet or an exchange deposit?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tokenpost-5307-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T08:41:21.894409Z"
     }
   ]
 }
