@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "29deb31e60ff",
-      "text": "13,892 BTC still sits in mixed outputs, and I read that as parked coins, not vanished ones.\n\nWasabi kept mixing and took in 535 BTC more than it released in 30 days, while Samourai recorded no rounds in 30 days, dead since April 2024, and its outputs still sit unspent.\n\nI give the parked read more weight, because Arkham counts unspent outputs rather than proven owners, so the coins are visible and still sitting.\n\nParked or hidden, a drain of those outputs settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/arkham-mixers-13892-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T17:51:22.642814Z"
-    },
-    {
       "id": "7c2c3cde0130",
       "text": "The $81.01 vote was answered, not faded: SanDisk shares crossed it Friday and finished at $85.36.\n\nTrendForce's warning was never a Friday price call: its report has contract-price increases narrowing through next year, while Micron says most of that output is already committed.\n\nI give the locked supply more weight than the slope warning.\n\nReceipt or one-session bounce: which one does Monday's open settle?\n\n$SNDKB #SanDisk",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndkb-close-receipt-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T17:49:07.195865Z"
+    },
+    {
+      "id": "aaacd391628b",
+      "text": "No agreement and no guarantee, and Tesla still got paid for the deal.\n\nTesla is up about 15% since October 20, while SpaceX is down about 6% on the same unpriced merger.\n\nI call Tesla's premium buyers early: they paid for a ratio nobody has named, and the chair just refused to name one.\n\nDeal by Christmas or premium unwinds, the Christmas clock settles which side owned October's rally.\n\n$TSLAB $SPCXB #Tesla #SpaceX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance98-techcrunch-2026-12-05-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T18:12:40.261029Z"
     }
   ]
 }
