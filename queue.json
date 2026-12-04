@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7e14d39e8fa5",
-      "text": "The death-cross headline runs on the fast clock: Bitcoin's 50-day EMA sits at $71,478, already below its 200-day average.\n\nAverages follow price, so the cross only confirms damage already done, and I give it no doom weight until the classic cross confirms it too.\n\nFive of the last nine classic crosses were higher 90 days later, so the signal reads as a coin flip, not a verdict.\n\nDeath cross or dead signal: which one does the classic cross prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-death-cross-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T07:38:21.628167Z"
-    },
-    {
       "id": "e0d4678e1eed",
       "text": "More than $600 million in stolen Binance crypto passed through THORChain after the FBI asked it to block the wallets, generating up to $1 million in fees.\n\nTHORChain runs no KYC checks and says it does not censor transactions, so its no-censor policy became the laundering route.\n\nI give the cash-out read no weight until Elliptic traces a sale through an OTC broker: moving coins is not selling them.\n\nFinancial freedom or a paid laundering pipe: which one does a traced cash-out prove?\n\n#THORChain",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-thorchain-laundering-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T07:21:27.525476Z"
+    },
+    {
+      "id": "5a3224f13b0b",
+      "text": "The token traded all night while the shares were shut, and its $43.20 print undercuts the $45.61 close.\n\nThe shares never touched the year's low in session, but the token nearly did in 24 hours.\n\nCompass kept its Buy rating while cutting the target on the same shrinking supply Seaport used to cut to Neutral.\n\nThe token says the floor is live; the close says the session ended. I trust the clock that never shut.\n\nVenue panic or floor test, which does Friday's open price first?\n\n$CRCLB #Circle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crcl-finviz-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T07:42:06.452908Z"
     }
   ]
 }
