@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0b50ca0500e2",
-      "text": "A $49.16 share print with no Intel news behind it is the macro tape, not an Intel warning.\n\nShares recovered to $54.47 by the close, following the Nasdaq's own intraday recovery, not a company headline.\n\nI read the close as the real print, and a Friday close back at the low proves that read wrong.\n\nBorrowed panic or real warning, the $49.16 retest settles it.\n\n$INTCB #Intel",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/intcb-macro-tape-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T00:13:31.970602Z"
-    },
-    {
       "id": "d4612a6fd7b2",
       "text": "The DeFi index rising 6.3% against Bitcoin's 3.2% is Wednesday's fall running in reverse, not a new bid.\n\nEther's open interest fell while its price rose, so the bounce closed positions instead of opening them.\n\nI give this rebound no demand weight until open interest rises with price.\n\nBeta snapback or fresh demand: which side are you on?\n\n$ETH #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/defi-eth-oi-2026-11-27.png",
@@ -5231,6 +5223,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T00:06:05.755901Z"
+    },
+    {
+      "id": "97aa67d97684",
+      "text": "The freeze was supposed to be the hard part: the Council locked the exploiter's ETH and ARB in October, and Binance asked the DAO for them back.\n\n174.58 million ARB voted yes, and 56 voted no, as the vote neared its December 4 close.\n\nI call that a win that moves nothing yet: quorum cleared, but delivery waits on a governance delay and a court order still in force.\n\nIf the funds move after the delay, call it recovery. If the court holds them, call it a freeze with a vote.\n\n$ARB $ETH #Arbitrum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/arbitrum-cmc-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T00:20:27.767890Z"
     }
   ]
 }
