@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2fc81463702c",
-      "text": "A $1.37 billion judgment is not money recovered. It is an order against founders who fled and never answered.\n\nThe state has explained no way to collect it from people whose whereabouts are unknown, while more than 11,000 New Yorkers lost tens of millions across NovaTech and an earlier scheme.\n\nI give the judgment no recovery weight until a first payment reaches victims, not a press release.\n\nPaper judgment or recovered money, the first victim payment settles it.\n\n#NovaTech #CryptoFraud",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/novatech-judgment-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T12:48:25.368560Z"
-    },
-    {
       "id": "3f2e1a74d6ce",
       "text": "A $575 million trading day shrank to $516,253, so Bluefin's shutdown is a funeral, not a pivot.\n\nSui's team is taking perps in-house, and users must close every position before trading stops, so the exit is forced, not chosen.\n\nI give the tokenized-asset pivot no weight until spot trading prints a day that looks like the old perps book.\n\nDead book or real pivot, which one does the shutdown deadline prove?\n\n#Sui #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bluefin-perps-shutdown-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T12:38:22.157374Z"
+    },
+    {
+      "id": "3af78a51c869",
+      "text": "$66,000 is still the Christmas max pain, and spot sits far below the strike that pays the book least.\n\nThe prediction crowd prices a $50,000 touch before the year ends as the likely outcome, not the tail.\n\nI call that anchor a leftover for the call holders, not a magnet: more puts than calls traded in the last day, while the open book still leans the other way.\n\nThe $66,000 magnet or the $50,000 touch, the Christmas expiry settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/poster77-two-books-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T12:58:40.407415Z"
     }
   ]
 }
