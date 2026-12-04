@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "38237e84196e",
-      "text": "2,957 shares is not an IPO pipeline, it is the receipt for why Binance says it needs one.\n\nA $500 million Anthropic cap met an allocation the underwriters, not Binance, controlled, so the wallet refunded commitments and gave the shares away free.\n\nI give Bangkok no launch weight until an approval letter names a regulator and a first issuer: hiring a desk is not holding the shares.\n\nProfessional IPO pipeline or a listing pitch in a suit, the approval letter settles it.\n\n#IPO #Tokenization",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-ipo-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T15:48:47.944676Z"
-    },
-    {
       "id": "147c093f81ee",
       "text": "Friday's share took $84.73, past the $81.01 the token voted while the market was shut.\n\nTrendForce and BNP call the balance turning, while SanDisk's chief calls the demand increase structural and Micron says most of next year's output is already committed.\n\nI give the cycle call no weight until a contract-price print turns, and a close back below $81.01 voids today's receipt.\n\nReceipt confirmed or cycle turning: which one does the next contract-price print settle?\n\n$SNDKB #SanDisk",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndkb-receipt-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T15:43:16.941360Z"
+    },
+    {
+      "id": "d9b1dcd7d5d4",
+      "text": "39,069 addresses were claimed as abandoned because their owners stayed silent.\n\nThursday, 19 addresses named in that suit spent coins, the most in a single day in Galaxy's count.\n\nI count those spends as a courtroom answer, not a market sale: the oldest rewards sat at fresh addresses, and if those addresses stay claimed, the answer read fails.\n\nAbandoned property or answered claim, the next court update settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance89-decrypt-satoshi-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T15:51:10.135382Z"
     }
   ]
 }
