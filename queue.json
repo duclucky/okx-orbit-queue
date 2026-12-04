@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7c2c3cde0130",
-      "text": "The $81.01 vote was answered, not faded: SanDisk shares crossed it Friday and finished at $85.36.\n\nTrendForce's warning was never a Friday price call: its report has contract-price increases narrowing through next year, while Micron says most of that output is already committed.\n\nI give the locked supply more weight than the slope warning.\n\nReceipt or one-session bounce: which one does Monday's open settle?\n\n$SNDKB #SanDisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sndkb-close-receipt-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T18:13:10.613168Z"
-    },
-    {
-      "id": "c1e3407d8ae4",
-      "text": "15 AI math papers landed this week and none of them breaks a Bitcoin key: the panic is priced on papers nobody has seen.\n\nA factoring result attacks RSA, not the elliptic curves Bitcoin signs with, so it opens no wallet.\n\nI give the published pile no weight as a break: only a published elliptic-curve result earns it.\n\nPublished break or unpublished rumor, the next lab disclosure settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/k33-bitcoin-crypto-fears-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T18:20:40.318859Z"
-    },
-    {
       "id": "d787a1656805",
       "text": "The funds lost $30.23 billion of assets in three weeks, and I read that as price doing the damage, not an exodus.\n\nNovember redemptions were $5.39 billion, the record month, and still the smaller share of that shrinkage.\n\nI give the flow tape no demand weight until share counts fall with it: Balchunas reads flows as following price, not driving it.\n\nExodus or arithmetic: which one does the month-end final print prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-etf-first-losing-year-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T18:12:40.261029Z"
+    },
+    {
+      "id": "3f2032604d0a",
+      "text": "$49,369 was a wick through Schiff's line, not the break his crash call needs.\n\nThe line is $49,500, and the pattern completes on a close, not an intraday print.\n\nI call it a wick until tonight's UTC close settles below the line.\n\nPattern completed or wick rejected: which side does tonight's close take?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance99-bitcoinmag-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T18:23:23.269548Z"
     }
   ]
 }
