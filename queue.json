@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e0549d792a7d",
-      "text": "Ju's $16 billion squeeze map is a model of where shorts would die, not proof any of them will.\n\nA forced close buys, so one cluster can lift price into the next, if traders do not close or add collateral first.\n\nI give the map no squeeze weight until price takes a cluster: Galaxy withdrew its bottom call the same week and treats a close below $58,525 as a new low.\n\nSqueeze fuel or a modeled map: which one does Friday's close prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-ju-squeeze-map-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T01:40:17.056569Z"
-    },
-    {
       "id": "0a70338d12a8",
       "text": "4.3% growth handed the Fed its excuse to hike, and Bitcoin still bought the dip.\n\nStrong growth plus sticky inflation leaves the Fed no room to pause, so every risk bid now rents time until the December meeting.\n\nI give the bounce no reversal weight until Friday's close stays clear of Wednesday's $57,500 low.\n\nA hawkish hike or a softer signal: which one does the December meeting settle?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-gdp-fed-hike-2026-11-27.png",
@@ -5247,6 +5239,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T01:25:32.888181Z"
+    },
+    {
+      "id": "f9e539995d7d",
+      "text": "Breaking Bitcoin takes more than 1,200 fully error-corrected qubits, and the market priced it as if that machine already exists.\n\nToday's hardware has demonstrated only tens of logical qubits, and the warning itself said there is no immediate and widespread threat.\n\nI side with the qubit count over the tape: a migration problem is not a broken signature scheme.\n\nIf a machine closes that gap, the panic was early; until then, sellers owe the tape a machine, not a warning.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/newspim-qubits-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T01:46:12.656636Z"
     }
   ]
 }
