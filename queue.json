@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fc43da8bae22",
-      "text": "Tudor's 98% doubling is a September print in a November headline, against a record $5.39 billion exit from spot Bitcoin ETFs.\n\nThe filing is a September 30 snapshot, filed November 16; the options book kept puts beside the new calls.\n\nI give it no November weight until February's filing shows it surviving the exit: Tudor cut this position to a stub from its 2024 peak.\n\nRebuilding conviction or a hedged stub: which one does the February filing prove?\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tudor-ibit-doubling-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T10:10:07.081665Z"
-    },
-    {
       "id": "92b8ce63664f",
       "text": "Zodia exposed client names and emails, and Standard Chartered rose 2.6% on the day: the market read a data leak, not a coin theft.\n\nI read the same print the other way: contact data is phishing setup, and impersonation scams surged 1,400% in 2025.\n\nNo coins moved, and no exact count was disclosed, so the exposure stays unmeasured until Zodia names how many clients were hit.\n\nContained leak or phishing setup, the first impersonation report settles it.\n\n#Custody",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zodia-custody-breach-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T09:54:59.654734Z"
+    },
+    {
+      "id": "bab68cd54b8c",
+      "text": "The warning wiped about $200 billion off crypto, yet never said encryption was broken.\n\nBitcoin paid anyway, though the agencies saw no immediate threat.\n\nPalo Alto, CrowdStrike and Zscaler each jumped about 14% overnight, while Chinese firms on the same rally disclosed no earnings from the fix yet.\n\nI call that buying a multiyear upgrade cycle on day one, not earnings; buyers hold the gap until revenue shows.\n\nUpgrade cycle or overnight spike, the next earnings prints settle it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cyber-reuters-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T10:19:51.221874Z"
     }
   ]
 }
