@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4f9c03b2a8fa",
-      "text": "A market maker that once handled 4% of exchange volume is reportedly winding down, and I read that as margin dying, not a blowup.\n\nAuros has not confirmed it, two sources told CoinDesk no reason or timetable is known, and Grachev says a few makers are gone because almost no margin is left.\n\nI give the crisis read no weight until spreads widen where Auros quoted: one firm is a sample, not the book.\n\nMargin shakeout or one firm's math, which does the next spread print prove?\n\n#Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/auros-winddown-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T21:20:51.313451Z"
-    },
-    {
-      "id": "875f72363c87",
-      "text": "$228 million liquidated in one hour does not prove sellers took control: the holiday tape could not hold the open.\n\nBitcoin fell to $58,700 as US sellers returned while the Nasdaq rose and silver jumped: forced selling in a thin session, not a new verdict on demand.\n\nI give the capitulation read no weight until a full session closes below $58,700: one hour at the open is a calendar, not a collapse.\n\nHoliday shakeout or the next leg down, Monday's open settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-228m-hour-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T21:36:43.201306Z"
-    },
-    {
       "id": "1dc8fe621716",
       "text": "Nine years of stillness ended with 15,750 ZEC moving at once, and I refuse the exit story the headline sells.\n\nOnly part of the coins reached a Kraken deposit address; the rest went to a wallet with no label, so one leg is staged to sell and the other is only moved.\n\nI give the distribution read no weight until the Kraken coins leave or the unlabeled coins move on: a deposit is a door, not a sale.\n\nExit or reshuffle, which does the next move of those coins prove?\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-dormant-split-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T21:20:43.006516Z"
+    },
+    {
+      "id": "6578c4090b96",
+      "text": "Nvidia shares closed at $138.81, days after the filing was called nearly complete and on track.\n\nNo 10-Q reached EDGAR by the deadline, and Semafor reported the miss was expected.\n\nThe 10-Q carries the risk factors and contingencies the earnings release does not.\n\nI say the on-track believers lose: the market priced the missing disclosures, not the reported quarter.\n\nIf the filing lands as disclosure, it was late paperwork; if it restates a period, it was never on track.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance112-inference-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T21:38:03.000006Z"
     }
   ]
 }
