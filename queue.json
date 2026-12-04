@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a41f1efaee5f",
-      "text": "A payment under $0.35 should not buy anyone's location, yet in the lab it found the node behind the wallet 30 times out of 30.\n\nBitcoin Core resends a stuck payment so it is not lost, and that resend is the tell: the node that speaks up is the node watching the address.\n\nI give the flaw full weight as a mechanism and none as a proven live attack until one replication runs on the real network.\n\nLab curiosity or a live privacy hole, the first live-network replication settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-rebroadcast-flaw-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T10:48:38.177709Z"
-    },
-    {
       "id": "f13fcc2f6fbc",
       "text": "$17 million was the entire EZPZ fund at September 30, yet HYPE is trading like a real institutional bid arrived.\n\nI read the $2.77 billion in open interest as traders front-running the December 1 index weight, not the fund buying it: the filing discloses no weight, and the fund is barely a week of buybacks.\n\nFront-run or real bid: which does the December 1 weight print prove?\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-ezpz-oi-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T10:40:25.023644Z"
+    },
+    {
+      "id": "95fab62822a4",
+      "text": "Institutions cut CME Bitcoin futures to 84,800 BTC, the lowest since October 2023, while total open interest still rose.\n\nOne unnamed offshore exchange added 70% of the rise, roughly doubling its book in eight days.\n\nI call that one venue wearing the market's name: the book Bitfinex leaves unnamed.\n\nThe next open interest print by venue settles it: institutions return, or the offshore book unwinds alone.\n\nBroad demand or one venue's bet, the next print picks a side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cryptoslate-cme-oi-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T10:53:07.263472Z"
     }
   ]
 }
