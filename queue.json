@@ -5263,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T02:51:02.573298Z"
+    },
+    {
+      "id": "0cb53fd2ae0f",
+      "text": "RSA-2048 survived the week, yet Bitcoin traded at $51,800 after a scare about broken math.\n\nBitcoin never used it: its signatures run on elliptic curves.\n\nBritain's cyber chief calls the discovery new and valid, yet the affected algorithms stay unnamed.\n\nI call it selling the wrong math: naming the algorithms is the only proof the scare touched Bitcoin's curves.\n\nCleared RSA or unnamed curves, naming the algorithm settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/rsa-walkback-decrypt-2026-12-04.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T02:55:12.875171Z"
     }
   ]
 }
