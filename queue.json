@@ -5231,6 +5231,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T00:20:27.767890Z"
+    },
+    {
+      "id": "9521eb489e15",
+      "text": "CZ said BNB Chain moves to post-quantum security in 4 to 8 weeks, and the chain's own roadmap says something narrower.\n\nThe January target covers testnet tools that verify post-quantum signatures for smart accounts, with no mainnet activation date announced.\n\nI read that as a testnet delivery, not a migrated chain: accounts, keys and consensus wait for later phases that still need hard forks and research.\n\nTestnet tools or a migrated chain: which does January actually ship?\n\n$BNB #BNBChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bnb-bep713-2026-12-03-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T00:42:12.930260Z"
     }
   ]
 }
