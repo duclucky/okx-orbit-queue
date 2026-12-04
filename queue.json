@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8bbe46f17d39",
-      "text": "Upbit gave HAEDAL a 47.87% day with a new won pair while extending INIT's caution on the same day.\n\nThat is sorting, not a Korean bid: one token got won access and the other stayed under review while its price rose anyway.\n\nI give the relief read no weight until December's review lifts the caution instead of extending it again.\n\nKorean access or Korean caution: December's review settles it.\n\n$HAEDAL $INIT #Korea",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/haedal-init-korea-split-2026-11-27.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T08:48:03.619927Z"
-    },
-    {
       "id": "fb684d7d202f",
       "text": "A 39.43% fall with no catalyst named is the second half of a round trip, not a supply dump.\n\nThe unlock story fails its own calendar: the next unlock lands December 4, and past unlocks showed low volatility.\n\nI give the dump read no weight until the December 4 unlock itself moves the tape: yesterday's rise had no catalyst either.\n\nUnlock dump or empty-calendar churn: which one does December 4 prove?\n\n$MMT #Momentum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mmt-round-trip-2026-11-27.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T08:41:21.894409Z"
+    },
+    {
+      "id": "2c0ebe72e81c",
+      "text": "5,682.55 opened the bull label, 5,241.55 closed it in one session.\n\nThe exchange paused program sell orders for five minutes after one revenue report flipped the index.\n\nA triple-leveraged bull fund multiplies that turn both ways, and two chip names carrying half the index turned first.\n\nI call that high a leveraged fake-out; a close back above it proves me wrong.\n\nLabel buyers or revenue sellers, the next open charges the side that owned the morning.\n\n$KORUB #KOSPI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kospi-close-yonhap-2026-12-04-crop.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-04T08:52:37.593661Z"
     }
   ]
 }
