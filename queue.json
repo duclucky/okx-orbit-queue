@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "baad5be8b6b8",
-      "text": "For 84 straight days, US buyers have bid Bitcoin below the world price. That is not patience, it is absence.\n\nCoinbase Prime still traded 157% more Bitcoin on Nov 27, so the desks moved size while the spot bid stayed under.\n\nI give the spot discount more weight than the volume: size without a premium is flow, not demand.\n\nFlow or demand, the first positive premium print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-premium-84-crop-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T16:37:56.222459Z"
-    },
-    {
       "id": "d13256dca383",
       "text": "$290 million buys the end of a seven-year case without buying the plaintiffs' count.\n\nNvidia counted GeForce sales as gaming revenue by what the card was; the plaintiffs counted $1.1 billion of them as crypto demand by why the buyer bought it.\n\nI give the settlement no concession weight: insurers fund most of it, Nvidia admits nothing, and a judge still has to approve it.\n\nClosure bought or count conceded: which does the February hearing prove?\n\n$NVDAB #Nvidia #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvidia-settlement-290m-crop-2026-11-28.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T16:37:02.229709Z"
+    },
+    {
+      "id": "0bd6b7b8144a",
+      "text": "Bitcoin closed at $45,443 against a $68,462 200-week average it has spent almost its whole history above.\n\nFloor readers call that cheap; broken-trend readers call it the start of a long stay under the line, like the months-long one before.\n\nI call it broken until a weekly close reclaims the average: a floor that keeps rising while price sits still holds nobody up.\n\nIf the next weekly close lands under the average, the floor story is done; if it reclaims it, the cheap story wins.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance189-maketo-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T16:49:30.500396Z"
     }
   ]
 }
