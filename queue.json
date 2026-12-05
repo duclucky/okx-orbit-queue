@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e529d1ce8a18",
-      "text": "Micron closed at $646.95, still below the $775 target from BNP's Tuesday cut.\n\nBNP reads the balance arriving in mid-2027. Goldman reads shortage through 2027, with balance only in 2028. One Friday rebound fits both calendars.\n\nI read the close as a rebound, not a repricing: it followed two down sessions, and neither calendar has been tested by a contract print yet.\n\nBalance in mid-2027 or shortage through 2028: which one does December 17 settle?\n\n$MUB #Micron",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mub-bnp-goldman-calendar-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T06:48:14.352742Z"
-    },
-    {
       "id": "5b7bce88e9c8",
       "text": "31.55% in one hour is not holders selling: it is longs being flushed through the level the reserve sale had just marked.\n\nI read it as a cascade, not a verdict on the token: $11.05 million in forced long closes in that hour, with barely a short touched.\n\nIf spot buyers reclaim the pre-crash print without a new reserve sale, the cascade read fails.\n\nThe next hour of liquidations decides it: cascade, or capitulation.\n\n$WLFI $ETH #WLFI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-crash-31pct-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T06:46:50.516620Z"
+    },
+    {
+      "id": "394000f35511",
+      "text": "Google promised in November to back Anthropic's rent; Friday put a $5 billion price tag on it.\n\nTeraWulf plans the bond sale, and Google covers the rent until Anthropic is investment-grade for three months.\n\nThe leases are worth about $19 billion: a credit line with a building, not a cloud order.\n\nI say the cloud-win readers lose: Google rented its credit rating to a borrower bond buyers expect to rate junk.\n\nCloud provider or credit backstop, the bond sale settles it.\n\n$GOOGLB #Alphabet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance150-gurufocus-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T07:05:26.959092Z"
     }
   ]
 }
