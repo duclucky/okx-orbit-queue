@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "589959989b5f",
-      "text": "516,000 ETH moved onto exchanges in 11 days, and not one of those coins has to be sold.\n\nI read it as supply parked where buyers must prove they want it, not as a sale already done.\n\nThe same print feeds two explanations: deposits as intent to sell, or coins parked as collateral on derivatives exchanges.\n\nParked to sell, or parked as collateral? The next reserve print settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-reserves-516k-bitzo-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T22:39:00.974058Z"
-    },
-    {
-      "id": "09939d40efb6",
-      "text": "$45.2 billion is not a one-off build, it is the price of one quarter of Microsoft's Azure growth.\n\nThe next quarter is guided above $50 billion while costs grow faster than revenue, so the bill arrives before the payoff.\n\nI give the re-buy cycle more weight than the growth print: short-lived chips have to be re-bought, and the efficiency chip does not deploy at scale until next year.\n\nRe-bought growth or a margin that holds, the next cloud print settles it.\n\n$MSFTB #Microsoft",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/msft-capex-zacks-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T22:47:51.651556Z"
-    },
-    {
       "id": "53903fc793bf",
       "text": "Kairos Research counts $203 million in treasury-firm sales, and only two firms told shareholders first.\n\nFirms trading below NAV sold the coins in mid-November to defend loan lines, while the filing clock runs to February for the rest.\n\nI read it as balance-sheet pressure, not a changed view: below NAV, a firm cannot issue its way out.\n\nPressure or conviction: which does the next filing prove?\n\n$BTC $ETH $SOL #Treasury",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kairos-dat-203m-2026-11-29.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T22:36:57.549147Z"
+    },
+    {
+      "id": "55710a8a13b3",
+      "text": "Shorts paid longs at -0.0022% in the 08:00 UTC settlement, then the 16:00 UTC print flipped the bill back.\n\n$30.4 million of shorts were liquidated on one OKX contract as Bitcoin rose off Saturday's low.\n\nI say the late shorts lose: they paid to stay short, and the bounce forced them out.\n\nOne settlement does not prove the crowd is gone: the next print holds positive or flips back.\n\nIf the next settlement stays positive, the shorts are flushed; if it flips negative, they reload.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance212-tradingview-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T22:51:41.350771Z"
     }
   ]
 }
