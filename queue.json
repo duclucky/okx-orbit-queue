@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "08680f4179e0",
-      "text": "The $64,860.1 liquidation line is the whole trade: a leveraged short now worth $59.1 million, opened by a trader with a coin-flip record.\n\nI read it as size, not accuracy, getting paid: he won barely half his trades.\n\nCoin flip or real edge: does the line take him out, or does the short keep paying?\n\n$BTC #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-0488-phemex-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T14:25:58.290429Z"
-    },
-    {
-      "id": "15e1c9bc1163",
-      "text": "81% of the eight-session Bitcoin ETF exit ran through one fund, and Friday barely eased in a shortened session.\n\nIBIT lost $327.2 million on Friday: holders redeeming through the biggest vehicle, not BlackRock selling its own Bitcoin.\n\nI read the smaller Friday total as a shorter clock, not softer selling, and Monday's full session is what proves that read wrong.\n\nShorter clock or softer selling, Monday's full session settles it.\n\n$BTC #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibit-81pct-concentration-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T14:33:44.444831Z"
-    },
-    {
       "id": "b5b38d425fca",
       "text": "94.5% is a crowd that already paid for a 25-basis-point hike, not a forecast.\n\nPolymarket prices the hike as near-certain, and the money behind it is staked on the decision itself.\n\nI think the surprise left in December is not the hike, it is what the jobs print does to these odds first.\n\nPriced in or priced wrong?\n\n#Fed #FOMC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fed-hike-odds-2026-11-28.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T14:20:52.007330Z"
+    },
+    {
+      "id": "5382a64417c4",
+      "text": "Friday bounced to $44,660 on Coinbase, and the bounce looked like the flush was done.\n\nSaturday's Coinbase check printed $41,067, below Friday's low, on a rumor nobody has proved.\n\nI say the bounce buyers lose this one: a lower low after the bounce is a failed bottom, not a discount.\n\nBounce buyers or lower-low sellers, Monday's print settles who read Friday right.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance180-cosanalyst-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T14:35:14.403345Z"
     }
   ]
 }
