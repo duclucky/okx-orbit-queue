@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7104a7dfdf0c",
-      "text": "$70,000 is still the December 25 max pain: the book is betting on a break, not a range.\n\nSpot sits far below it and the second-largest put strike waits at $40,000: upside lottery tickets against disaster insurance.\n\nI give the $40,000 puts more weight than the call wall: nearly half expire on December 25, and the cover is still live.\n\nThe $70,000 reclaim or the $40,000 payout: which side of this book gets paid first?\n\n$BTC #Bitcoin #Options",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dec25-maxpain-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T09:16:12.339907Z"
-    },
-    {
       "id": "bef201b8bb10",
       "text": "The $49.16 low was called macro noise, with no Intel news behind it.\n\nThe Delaware filings say otherwise: Washington pressed Intel for about 10% of the company to release grants it had already won.\n\nI read Friday's rebound as the market pricing the paper trail, not a foundry turnaround.\n\nCoercion or a negotiated deal, the December 10 hearing tests the paper trail.\n\n$INTCB #Intel",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/intel-delaware-filings-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T09:10:12.585627Z"
+    },
+    {
+      "id": "dc5150ce0f05",
+      "text": "A pool mining 17% of Bitcoin's blocks now proposes recycling the coins nobody moves.\n\nWang Chun suggested paying long-dormant coins to miners as rewards, with holders proving ownership on a schedule and the total still capped at 21 million.\n\nI say the silent holders lose: a mining pool is proposing that miners collect the coins nobody proves they own.\n\nSilence is still ownership, or miners collect the dormant coins?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance159-bbx-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T09:17:35.885954Z"
     }
   ]
 }
