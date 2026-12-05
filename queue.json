@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9636b92c84f5",
-      "text": "That $1,755 touch was air, not demand: it printed on the ninth straight day of US spot ETF outflows.\n\nI read the bounce as thin-session noise while the fund clock kept leaving, and Monday's inflow print would prove that read wrong.\n\nAir pocket or demand returning, Monday's flow print settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-etf-9th-day-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T05:04:34.598568Z"
-    },
-    {
       "id": "5b204968564d",
       "text": "A $19.26 million realized loss on a reserve sale is not de-risking: it is the sponsor selling its own cushion at about half what it paid.\n\nI give that sale more weight than market-wide fear, since ETH absorbed it without a matching fall while WLFI liquidations were all longs, and the WLFI print at $0.0317 says holders priced the sale itself.\n\nDe-risking or distress, which does the next reserve-wallet move prove?\n\n$WLFI $ETH #WLFI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-reserve-sale-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T04:50:22.990605Z"
+    },
+    {
+      "id": "1965fa2f1896",
+      "text": "$45 billion of NAND capacity was cancelled, and Sandisk fell nearly 5% before closing green: supply discipline won, not demand collapse.\n\nSK Hynix scrapping its New York plant removes future supply; Sandisk locks half its next-year output into contracts.\n\nI say the morning sellers read it backwards: they sold the headline keeping the shortage alive.\n\nIf Monday hands the pop back, the sellers had demand right.\n\nDemand collapse or supply discipline, Monday's open settles it.\n\n$SNDKB #Sandisk",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance142-fool-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T05:10:38.900045Z"
     }
   ]
 }
