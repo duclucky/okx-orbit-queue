@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8beda2a61461",
-      "text": "Bitcoin ETFs lost $389 million on November 27 while XRP ETFs took in $5.4 million, all of it through one fund.\n\nI read that as a single fund's clients, not a rotation: the other four XRP funds added nothing.\n\nETF creations settle on a lag and the market maker usually hedges first, so a flow print describes yesterday, not tomorrow's bid.\n\nRotation or rounding error, the next session settles it.\n\n$BTC $XRP #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-etf-bitwise-54m-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T07:35:22.959757Z"
-    },
-    {
       "id": "e8675e26fc8f",
       "text": "6 banks sharing one coin is the concession, not the peg: B3 and its rivals will settle on Open BRL, backed by deposits at par.\n\nEach bank already ran its own digital project, and B3's own reason is that a rival's coin gets refused at the door.\n\nI read the shared rail as real, because settlement needs a coin no single bank owns.\n\nShared rail or shared press release: which does the first quarter of operations prove?\n\n#Stablecoin #Brazil",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/open-brl-b3-six-banks-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T07:18:41.603318Z"
+    },
+    {
+      "id": "1b1120829cce",
+      "text": "$18 million flowed into Grayscale's Zcash ETF for a fifth straight day, and Saturday spot still printed a $775 low.\n\nI say the shield buyers lose: Bonsai is a proposal for transparent addresses, not a shield already on the network, and the ETF flow bets on the roadmap while spot prices today.\n\nIf the $775 low breaks again, the roadmap bet was early; if it holds, the spot sellers sold the shield too cheap.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance152-phemex-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T07:37:51.570182Z"
     }
   ]
 }
