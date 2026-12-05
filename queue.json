@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bf160960fa73",
-      "text": "A 5-year exemption covering only liquidity pools judges tokenized stocks by matching engine, not by safeguards.\n\nI think the pools-only wording is a drafting gap, not a safety finding: order books already give the SEC the spreads, depth and fills it compares, and Injective's 22-page letter answers with surveillance, self-trade blocks and halts.\n\nPools or order books: the SEC's answer settles which engine tokenized stocks run on.\n\n#TokenizedStocks #SEC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/injective-sec-order-books-cmc-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-27T23:49:58.117065Z"
-    },
-    {
       "id": "c5e42ed79ab7",
       "text": "After Goldman cut its target, SK hynix filed a ₩100 trillion payout plan, and Friday priced the payout, not the cut.\n\nI read the payout as HBM cash already banked, not a promise on future memory prices, and the cut still leaves the target at ₩2 million.\n\nPayout or target cut: which does the board's remaining call settle?\n\n$SKHYB #SKHynix",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/skhyb-payout-goldman-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-04T23:48:59.249806Z"
+    },
+    {
+      "id": "79a36b0031f1",
+      "text": "$14.71 billion in stablecoins did not wait on the sidelines. It was redeemed and left.\n\nA redemption burns the token for bank dollars, so those dollars exit the rails instead of parking on them.\n\nTether and Circle's coins led the shrinkage, while Ethena's USDe added $515 million.\n\nI say the dry-powder readers lose: money moved to yield while the big two shrank, and a mint print revives their read.\n\nSideline powder or exited dollars, the next panel settles it.\n\n#Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance122-econotimes-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T00:03:40.690523Z"
     }
   ]
 }
