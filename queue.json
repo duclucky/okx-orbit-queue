@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "05e659b24fb8",
-      "text": "$0.93 is not a floor XRP is holding. It is a line XRP is testing from below.\n\nThe nine-year trendline puts its 2026 floor near $0.95, and the moving averages still read sell above the price.\n\nI give a line drawn through old lows no weight as demand: it holds only if buyers defend it at the test, and the test is still running.\n\nFloor holds or floor breaks: which does the next daily close settle?\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-093-trendline-crop-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T20:07:23.235293Z"
-    },
-    {
       "id": "8a7ac893a20f",
       "text": "57 jurisdictions is not 57 data pipes opening. It is an eligible list Switzerland approved for 2028.\n\nEach partner must still pass confidentiality and data-security checks, and the list itself stays unpublished, so no reader can confirm a single name is in.\n\nI read the approval as a waiting list, not a switch: eligibility is granted, exchange is earned partner by partner.\n\nOpen pipes or a waiting list, the first activated exchange settles it.\n\n#Crypto #Tax",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/switzerland-carf-57-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T19:50:53.244179Z"
+    },
+    {
+      "id": "31487b3c5d97",
+      "text": "$44,600 is where Bitcoin bounced from $41,400 after the labs said the flaws were never new.\n\nOpenAI and Anthropic called them no immediate threat, naming no algorithm, publishing no method.\n\nI say the panic sellers lose this round: they sold a breakthrough the authors say always existed.\n\nThe migration clock did not stop, only the panic did: the labs still back post-quantum math.\n\nFootnote or breakthrough: does Monday's open hold the bounce, or retest the low?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance202-bitcoinmag-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T20:13:33.869765Z"
     }
   ]
 }
