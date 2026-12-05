@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0034e9a8f459",
-      "text": "Shorts pay 221% a year to stay short on Hyperliquid while Binance charges longs the 11% baseline: one coin, two opposite carry prices.\n\nI read it as the price of exit, not a price call: KuCoin delists Monero on November 30, deposits already closed, and the perp sits below its index.\n\nCrowded short or venue discount, the delisting settles it.\n\n$XMR #Monero",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xmr-funding-split-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T13:48:46.165605Z"
-    },
-    {
       "id": "f31c61a1ae89",
       "text": "11 departments signed a blockchain identity standard that does not endorse permissionless crypto.\n\nThe identities link back to state verification through a regulator-authorized operator, and holders share only selected credential details.\n\nI read it as state ID in blockchain vocabulary: the control is over disclosure, not over the identity itself.\n\nState infrastructure or Web3 vocabulary, which does March 1 prove?\n\n#China #Blockchain",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/china-identity-rules-2026-11-28.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T13:45:52.068030Z"
+    },
+    {
+      "id": "0012c80d835a",
+      "text": "$126 is the price of forced index buying, not a verdict on the model race.\n\nAnthropic rose all week while the suppliers behind AI fell on a stalled revenue report.\n\nI say Friday's bid was index plumbing: forced buyers do not wait for a cheaper print.\n\nThe bill behind the close is the part the cheerleaders skip: about $900 billion in compute commitments, due whether demand cools or not.\n\nIndex buyers or valuation skeptics, the index entry settles who paid for the record.\n\n$ANTB #Anthropic",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance178-fool-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T14:06:30.320823Z"
     }
   ]
 }
