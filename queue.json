@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a730153ad7a8",
-      "text": "The question is no longer one rack in Shanghai: customs records count more than 136,000 GPUs against roughly 86,000 Nvidia cataloged.\n\nOne ledger counts imports at the border, the other counts machines Nvidia's checks could see, and neither ledger names where the difference went.\n\nI give the ledger gap more weight than the single rack: no audit has proven diversion, and no filing has closed the gap.\n\nUnaccounted chips or unreconciled paperwork, the December 3 hearing settles it.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-ledger-gap-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T02:34:14.143048Z"
-    },
-    {
-      "id": "a7656abbc7e5",
-      "text": "Tether spent $10 million adding to Bitdeer and ended up with a smaller stake: 17.9% of the Class A shares, down from June.\n\nI read that as buying on a treadmill: Bitdeer's share count grew faster than Tether's pile, so more shares bought less of the company.\n\nConviction buy or dilution treadmill, which does the next filing prove?\n\n#Bitdeer #Tether",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tether-bitdeer-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T02:45:44.458218Z"
-    },
-    {
       "id": "3bd268ff0424",
       "text": "That 527,800 SOL unstake is not a rebalance: it is a wallet trackers link to Forward chairman Kyle Samani turning stake into dollars.\n\nIt sent coins to FalconX and $10 million in USDC came back out, while Anza urged every validator to upgrade at once.\n\nI give the upgrade notice no weight against that pipeline: patching the client does not put staked coins back.\n\nActive management or quiet exit, the wallet's next move settles it.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/samani-sol-unstake-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T02:33:27.595747Z"
+    },
+    {
+      "id": "33893645aafe",
+      "text": "Liquidators took 40,287 WETH on Aave, and the borrowers did not walk away clean.\n\nI call the seizure a trim, not an exit: Aave sells collateral automatically when a loan breaks, and $158.2 million was still owed after the sale.\n\nIf the next Aave print shows those loans repaid, the still-exposed read fails.\n\nRepaid or still borrowing, the next print settles whether liquidation ended anything.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance133-defiant-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T02:47:09.239034Z"
     }
   ]
 }
