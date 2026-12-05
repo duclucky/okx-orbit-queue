@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f9ec5a68e783",
-      "text": "Binance swapping 7,500 BTC out of SAFU for $500 million in USDC settles what SAFU is for.\n\nThe fund went all bitcoin in February on conviction, was tapped in October, and now returns to dollars on a regulatory requirement Binance will not name.\n\nI give the stability read more weight: USDC pays a claim at par, while bitcoin pays it only after a sale into the same stressed market.\n\nStability or signal, which one does the unnamed requirement settle when Binance names it?\n\n$BTC $USDC #SAFU",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-safu-usdc-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T12:40:25.232480Z"
-    },
-    {
-      "id": "9165227e59ef",
-      "text": "$20.7 billion left dollar stablecoins in 2026, November taking $14.75 billion of it: an exit through the redemption window, not rotation into the dip.\n\nRedemption burns tokens for bank dollars, and USDT and USDC fell together, which reads as cash leaving, not a swap between issuers.\n\nI think this stays an exit until a monthly print grows again, and a growing December print proves the read wrong.\n\nExit or pause, December's print settles it.\n\n$USDT $USDC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/stablecoin-supply-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T12:48:55.391230Z"
-    },
-    {
       "id": "58f180cf06c9",
       "text": "A containable leak does not need a shipping halt, and Nvidia just told Dell and Super Micro to stop shipping to four countries.\n\nDan Ives calls the China loophole containable at 15% to 20% of revenue, and stays bullish after stress-testing a fifth of earnings away.\n\nI give the halt more weight than the multiple: a halt ordered while compliance is still being worked out is not a capped risk.\n\nContainable leak or a widening rulebook: which does the December 1 interview settle?\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-ives-halt-2026-11-28.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T12:34:27.343673Z"
+    },
+    {
+      "id": "fe872f9acddb",
+      "text": "0.0324 is not proof Ether is safer, it is proof Bitcoin's longs were the crowded trade.\n\nThe ratio fell below its floor first, then jumped on a scare that hit both chains.\n\nEther signs on the same secp256k1 curve, so a safety gap cannot explain a one-week jump.\n\nI read the split, not the roadmap, as the driver: 93% of Bitcoin's liquidations were longs.\n\nIf the ratio holds above 0.03 into next week, call it rotation; if it slips back, the flush was the story.\n\n$ETH $BTC #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance173-coinstats-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T12:50:27.959511Z"
     }
   ]
 }
