@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "02a5026df86e",
-      "text": "$37.90 above spot is not a premium, it is a refusal: December CME futures will not pay even the overnight rate to carry Bitcoin into Monday.\n\nI give that 0.86% gross carry no leverage weight until Monday's funding print pays more than cash does, because a basis trade that loses to cash is a trade nobody takes.\n\nCarry pays or funding bites, which side does Monday's print land on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-futures-3790-premium-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T19:04:33.397151Z"
-    },
-    {
       "id": "d4cdb0f83745",
       "text": "A 99.2% December hike with half-point odds at zero is the market overruling Waller, not following him.\n\nWaller said a half-point should be considered if core inflation hit 0.3%, and it printed exactly that hours later, yet the half-point died anyway.\n\nI give the market's zero more weight than the governor's condition: the Fed went silent on Saturday, so Friday's jobs report speaks alone before the decision.\n\nDecember settled or January live, Friday's print settles it.\n\n#Fed #FOMC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fed-blackout-meridian-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T18:50:20.595993Z"
+    },
+    {
+      "id": "3b700bd065c0",
+      "text": "About $12 billion is the paper loss on BitMine's ETH pile, and the buyer kept buying as it grew.\n\nThe ETF exit repeated every session, and forced closes kept hitting the same tape the treasury kept catching.\n\nI say the conviction buyers lose this round: buying every week built the loss, it did not stop it.\n\nMonday's flow print settles it: a first inflow day breaks the exit streak, another outflow extends it.\n\nTreasury conviction or an orderly exit: which book sets ETH next week?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance198-coinpaper-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T19:08:21.117034Z"
     }
   ]
 }
