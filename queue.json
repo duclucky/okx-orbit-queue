@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8f41002792ac",
-      "text": "$425 is the line a downgrade could not break, and AMD shares closed just under it.\n\nErste cut the stock to Hold on valuation alone, leaving the rising estimates and the $650 consensus target untouched.\n\nI give the estimates more weight than the Hold: a downgrade that questions the price, not the numbers, is a valuation call the tape already answered.\n\nHold or the $650 target, the next close through $425 settles it.\n\n$AMDB #AMD",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/amdb-erste-downgrade-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T18:14:08.072717Z"
-    },
-    {
-      "id": "2a34d004d870",
-      "text": "$553 million moved in a single Bitcoin transfer, and I read it as custody, not a sale: no exchange wallet is named on either side.\n\nExchanges netted $127.1 million of Bitcoin inflows over the same window, and that aggregate, not one wallet, is where selling pressure would show.\n\nShuffle or staging, the receiving wallet's next move settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-9246-btc-blockdeck-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T18:17:12.122485Z"
-    },
-    {
       "id": "1a0b151301a4",
       "text": "9% a year for three years at 40% volatility is the math behind Park's toughest cycle, not the chart.\n\nPark wrote it on Nov 26, and CoinDesk's Nov 28 read calls the fall muted against past plunges, yet he says the exit promise is unbroken.\n\nI give the opportunity-cost read more weight than the broken-Bitcoin read: Park says other assets pump just as fast with less basis risk, and that is the pain.\n\nToughest cycle or shallowest drawdown, which clock wins the next uncorrelated week?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/park-toughest-cycle-gate-2026-11-29.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T18:10:44.425741Z"
+    },
+    {
+      "id": "cea804aaed5f",
+      "text": "The filing counts 44,035 coins, and a $5 million buy moved Twenty One past Metaplanet.\n\nIt was the second cash buy in two days, while Metaplanet dropped its year-end target and gave itself room to sell.\n\nIf no third buy follows, the ranking is a headline, not a bid.\n\nI call the retreat wrong on this pair: one treasury bought the fall while the other opened the door to selling it.\n\nConviction buying or a ranking headline: the next filing settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance195-cryptoreporter-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T18:22:50.760054Z"
     }
   ]
 }
