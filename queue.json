@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a153d37c8661",
-      "text": "A swap about 27% dearer is not progress: BNB Chain's new devnet would bill the gas a trade reserves, not the gas it burns.\n\nOne PancakeSwap swap left 34,560 units unused, and the devnet rule charges for every one of them at the same gas price.\n\nI read that as a tax on the safety margin routers build in, and the testnet's real fee print is what proves the read wrong.\n\nBuffer tax or reserved-capacity pricing: which does the public testnet settle?\n\n$BNB #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bnb-gas-limit-kucoin-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T13:37:57.260882Z"
-    },
-    {
       "id": "0034e9a8f459",
       "text": "Shorts pay 221% a year to stay short on Hyperliquid while Binance charges longs the 11% baseline: one coin, two opposite carry prices.\n\nI read it as the price of exit, not a price call: KuCoin delists Monero on November 30, deposits already closed, and the perp sits below its index.\n\nCrowded short or venue discount, the delisting settles it.\n\n$XMR #Monero",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xmr-funding-split-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T13:18:17.965107Z"
+    },
+    {
+      "id": "76bc324a5319",
+      "text": "Standard Chartered cut Bitcoin's year-end target from $100,000 to $60,000, then said the threat is old wallets, not the blockchain.\n\nKendrick still expects Ether to outrun Bitcoin while migration drags on, turning a wallet problem into a market-share call.\n\nI give the migration clock more weight than the headline, because his note leaves consensus, issuance, and cap untouched.\n\nBitcoin problem or coordination problem, the ratio settles which one holders are paying for.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance176-coinotag-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T13:38:47.945360Z"
     }
   ]
 }
