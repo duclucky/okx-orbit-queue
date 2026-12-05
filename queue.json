@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "69bbcc2f589d",
-      "text": "A $5.57 billion market pausing swaps after a security review whose findings it has not disclosed is not routine maintenance, it is a disclosure gap.\n\nFluid kept lending, borrowing and withdrawals running, so the pause is aimed at the trading code, not the whole protocol.\n\nI read the silence as the review finding something worth fixing before it says so, not as a scheduled check.\n\nPrecaution or a found flaw, Fluid's own disclosure settles it.\n\n#DeFi #Fluid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fluid-mythos-pause-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T10:36:32.112612Z"
-    },
-    {
       "id": "ef05df7a96f3",
       "text": "$567.75 to $628.96 is not a recovery, it is a rally priced on a conversation, not on capacity.\n\nJERA is in talks with Meta about data centers beside its Tokyo power plants, and nothing is signed. The Class C vehicle meant to fund the AI buildout stays frozen while a Delaware suit runs.\n\nI give the freeze more weight than the talks: an unsigned conversation is not a site.\n\nTalks in Tokyo or the Delaware trial, which one prices Meta on Monday?\n\n$METAB #Meta",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/meta-jera-cna-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T10:22:49.397529Z"
+    },
+    {
+      "id": "943c9e0278d7",
+      "text": "Over $55 million in paper gains never moved this wallet, and $42,000 did.\n\nIt bought near the FTX bottom, held for years, and sent every coin to Binance hours after the break.\n\nA withdrawal back out unsold kills the exit read before any sale is proven.\n\nI say the diamond-hands readers lose: patience that breaks only at the low was never a plan, it was a cost basis.\n\nA sale buries the diamond-hands story, a withdrawal buries my read, and the next transfer settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance164-bbx-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T10:42:04.725470Z"
     }
   ]
 }
