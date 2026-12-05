@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "340d98425423",
-      "text": "$49.63 looked like a token premium while the shares were shut. Friday's shares closed at $49.29.\n\nI read that as the token clock telling the truth: it priced the recovery while the share clock was stopped.\n\nAgreed clocks or a split again, Monday's open settles it.\n\n$CRCLB #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crcl-receipt-4929-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T04:38:34.306414Z"
-    },
-    {
-      "id": "9950ca0f9db5",
-      "text": "10 is fear catching up with the tape, not a bottom signal yet.\n\nThe gauge sat at 12 while Bitcoin bounced, and only printed 10 after the move was given back. I read that as sentiment trailing price: if the next print rises while Bitcoin stays flat, that read fails.\n\nLagging panic or a bottom signal: which does the next print prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fear-greed-10-blockdeck-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T04:47:23.922795Z"
-    },
-    {
       "id": "9636b92c84f5",
       "text": "That $1,755 touch was air, not demand: it printed on the ninth straight day of US spot ETF outflows.\n\nI read the bounce as thin-session noise while the fund clock kept leaving, and Monday's inflow print would prove that read wrong.\n\nAir pocket or demand returning, Monday's flow print settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-etf-9th-day-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T04:34:32.023367Z"
+    },
+    {
+      "id": "1dff15b94320",
+      "text": "82% of Binance accounts went long into the slide while top traders' long positions cut to as low as 66%: that is a crowd, not a consensus.\n\nOpen interest climbed as the price fell and longs kept paying funding to stay in, so I say the leveraged dip buyers lose this round: the big accounts stepped back while the crowd added.\n\nIf the crowd is still long after the next leg down, call it conviction; if it thins, the dip buyers lose.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance141-cryptonews-tv-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T04:50:22.990605Z"
     }
   ]
 }
