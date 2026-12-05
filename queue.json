@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f5317c44d322",
-      "text": "Nineteen days oversold is not a buy signal. It is a downtrend refusing to blink.\n\nETH slipped under the oversold line on Nov 10, and in CoinSeekly's history only 38% of such entries sat higher a month later.\n\nI give the streak more weight than the bounce talk: a gauge pinned under its line for nineteen days is sellers winning daily, not buyers waiting.\n\nBounce or bleed, the RSI reclaiming the line settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-rsi-19d-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T17:11:49.497872Z"
-    },
-    {
-      "id": "fce9ee3d2d57",
-      "text": "A $10.64 million deposit to Coinbase is staging, not surrender.\n\nThe wallet sent ETH and wrapped BTC there a month after withdrawing the ETH 34% higher, and a deposit stages a sale without executing one.\n\nI give the deposit no sale weight until a fill prints, so I read this as an exit kept open, not taken.\n\nStaged or sold: which does the wallet's next move prove?\n\n$ETH $WBTC #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-0xd33-coinbase-deposit-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T17:18:13.039260Z"
-    },
-    {
       "id": "2504f9d40b86",
       "text": "0.49% is all Bitcoin kept of the Nasdaq's up days since its October high, against 1.67% for the index, and I call that decoupling, not lagging.\n\nBitfinex reads the gap as holders using equity strength to exit near breakeven, the mechanism behind the missing upside.\n\nCatch-up or decoupling, the next Nasdaq up day settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btfnx-asym-2026-11-29.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T17:09:16.747051Z"
+    },
+    {
+      "id": "62a1b1ae3cc1",
+      "text": "A 73% crowd price for $40,000 Bitcoin is the market admitting the floor moved.\n\nA month ago it was a long shot; the flush rewrote it into the base case.\n\nI say the dip buyers lose: a crowd that priced the next leg down does not buy it first.\n\nSchiff's bear-market math is the same concession louder, and it names who pays if the crowd is right.\n\nIf $40,000 prints first, the crowd called it; if the rebound comes first, the surrender note was the bottom.\n\n$BTC #Bitcoin #Polymarket",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance191-poster-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T17:22:59.814840Z"
     }
   ]
 }
