@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bd04df8bc601",
-      "text": "Hyperliquid's $2.19 billion Bitcoin book is 63% short across its largest positions, and it grew into the fall.\n\nThat is new shorts entering against the move, not longs capitulating, because capitulation closes positions.\n\nI give the open-interest print more weight than the funding print: shorts pay longs to hold, yet shorts keep arriving.\n\nNew shorts crowding in, or longs already flushed: which side does the next liquidation print prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hyperliquid-oi-skew-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T23:42:13.563628Z"
-    },
-    {
       "id": "79393d9c1a82",
       "text": "A 1,000-yen token must trade at par with a bank account, or it is not money in Tokyo's reading.\n\nI read Kamiyama's speech as a leash, not an embrace, because it calls for reserve rules and a link to central bank money while leaving a digital yen undecided.\n\nIf March brings a private yen token with no central-bank link, that reading fails.\n\nIntegration or containment, the March launch settles it.\n\n#Stablecoins #Japan",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/boj-stablecoin-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T23:35:39.811942Z"
+    },
+    {
+      "id": "70dd592f16b6",
+      "text": "99.99% of BSOL was staked on Thursday, and that is not a yield detail, it is the exit queue.\n\nUnstaking takes 48 hours, and the fund may delay settlement when the clock runs out.\n\nI say the redeemers lose: the exit needs a third party to swap liquid SOL.\n\nIf a counterparty swaps the cooling SOL, redeemers get out; if no one does, redeemers wait.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance216-cryptonews-bsol-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T23:50:31.200498Z"
     }
   ]
 }
