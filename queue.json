@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c4acf08f4f64",
-      "text": "700,000 shares a day is SK hynix buying its own floor after a 62.8% fall from its June peak.\n\nThe filing calls the shares undervalued, so the company is now the buyer the sellers have been betting against.\n\nI give Monday's first doubled order more weight than Friday's rebound.\n\nFloor or a signal, Monday's first doubled order settles it.\n\n$SKHYB #SKHynix #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/skhyb-buyback-koreaherald-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T08:35:06.950109Z"
-    },
-    {
       "id": "3af8cce413d7",
       "text": "The HYPE unstaking exodus is a counting error, not a stampede: only 1.56 million HYPE are still pending in the queue.\n\nThe feed stamps each withdrawal with its completion date, so matured rows get counted as live supply waiting to sell.\n\nI give the pending count more weight than the headline total: the assistance fund bought 482,122 HYPE and sold none.\n\nExodus or miscount: which do the maturities prove?\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-assistance-fund-buybacks-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T08:32:22.524552Z"
+    },
+    {
+      "id": "397f92402be5",
+      "text": "$25 million did not save the loan, it only bought time before the 87% line.\n\nTrump Media borrowed against Bitcoin to repay its notes, and the lender took title to the coins and may sell them at that level without a margin call first.\n\nI say the borrowers who called this treasury strength lose: the coins are already the lender's to sell.\n\nThe next leg down decides it: a lender sale, or another Trump Media payment to stay in the loan.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance157-onchainbeat-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T08:48:27.998484Z"
     }
   ]
 }
