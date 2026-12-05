@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "95cf20b88bf0",
-      "text": "106.24 USDC is no holiday rally in Coinbase: 125.49 USDC bought just over one tokenized share while Nasdaq was closed.\n\nAgainst Wednesday's close it reads as a gain; against the after-hours tape it reads as a small loss.\n\nI give this one-token print no weight as price discovery until a trade with size clears there.\n\nHoliday rally or one-token print: which does the next sized trade prove?\n\n#Coinbase #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-thanksgiving-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T03:22:48.563353Z"
-    },
-    {
       "id": "acaadd1300c3",
       "text": "Anthropic's $83 IPO price broke on Tuesday and Friday's $91.88 close does not settle it.\n\nI read the reclaim as a thin-float vote, not a floor yet: coverage this week came from analysts outside the underwriting banks, and the first real supply test is still ahead.\n\nFloor reclaimed or borrowed bounce, December 15 settles it.\n\n$ANTB #Anthropic",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/anthropic-ipo-reclaim-2026-11-28-cb.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T03:17:19.315911Z"
+    },
+    {
+      "id": "d4241165559b",
+      "text": "One trader faded the AI trade twice, and the $26 million it is up on ETH is still paper.\n\nIt banked $5.72 million closing the NVDA short, and the ETH short is the leg still open.\n\nThe same print fits two reads, smart timing or paper waiting for a squeeze, and I say the dip buyers lose.\n\nIf the next print shows the ETH short closed, the smart-money read fails.\n\nFollow the trader or buy the dip it is fading: its next move ends the argument either way.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance136-tradingview-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T03:39:55.415483Z"
     }
   ]
 }
