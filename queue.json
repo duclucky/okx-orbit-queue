@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f254f5b08759",
-      "text": "Yesterday's Deribit read put December 4 max pain at $63,000. Today's puts it at $62,000, and I read that as the book chasing the tape, not anchoring it.\n\nPuts still outnumber calls 1.32 to 1 on that expiry, so the protection did not leave, it just repriced lower with the flush.\n\nI give the mirror read more weight than the magnet read, because the far-dated book held its strike while the weekly one moved.\n\nMagnet or mirror, the December 4 jobs print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/maxpain-dec4-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T15:14:52.136751Z"
-    },
-    {
-      "id": "9011bd081a7c",
-      "text": "A $500 million cap for tokenized Anthropic shares is the receipt: Binance wants primary issuance, not another listing.\n\nYi He called the Bangkok plan a professional IPO process, and the equity capital markets hiring covers issuer vetting and pricing, work a listing venue never does.\n\nI think it stays a pitch until a named regulator approves it, because no timeline, jurisdiction or first issuer exists.\n\nInvestment bank or listing venue with a new name: which does the first approval prove?\n\n#RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-tokenized-ipo-2211-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T15:17:48.569008Z"
-    },
-    {
       "id": "45f6aaa7dc68",
       "text": "A $3 million asking price for a B300 server in China reads two ways: a ban working, or a ban priced in.\n\nThe same eight-chip box costs about $550,000 in the US, and the Douyin pitches behind the asks are ones the New York Post could not verify.\n\nI give the storefront more weight than the crackdown: a ban advertised in the open is a market, not a wall.\n\nWorking ban or priced ban, the next verified sale settles it.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/b300-china-3m-crop-2026-11-28.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T15:14:18.429410Z"
+    },
+    {
+      "id": "38e4c3bfcea8",
+      "text": "Alphractal's $7 billion two-day tally did not clean leverage out; it grew it.\n\nFriday's tally ran 31.7% above Thursday's, and the closes spread from Bitcoin into altcoins.\n\nI say the flush-is-done readers lose: a cascade that grows on day two is still widening, not ending.\n\nClean flush or cascade still growing: which does Monday's first print show?\n\n#Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance183-cryptoslate-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T15:19:59.716537Z"
     }
   ]
 }
