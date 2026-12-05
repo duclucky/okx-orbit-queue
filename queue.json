@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "45f6aaa7dc68",
-      "text": "A $3 million asking price for a B300 server in China reads two ways: a ban working, or a ban priced in.\n\nThe same eight-chip box costs about $550,000 in the US, and the Douyin pitches behind the asks are ones the New York Post could not verify.\n\nI give the storefront more weight than the crackdown: a ban advertised in the open is a market, not a wall.\n\nWorking ban or priced ban, the next verified sale settles it.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/b300-china-3m-crop-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T15:36:29.631428Z"
-    },
-    {
       "id": "2b30dee5b4e0",
       "text": "A 25.8% average unrealized loss on coins bought at $81,900 is the traders' pain, not the market's verdict.\n\nThe one-to-three-month cohort is the sample CryptoQuant's analyst calls the best mirror of active traders, so it measures the likeliest sellers of a bounce, not the holders who set a bottom.\n\nI give the cohort no bottom weight until leverage and long-held supply reset, its analyst's own condition.\n\nExhaustion or exit queue: which does the next bounce prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sth-loss-258-crop-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T15:19:59.716537Z"
+    },
+    {
+      "id": "fecdc1ba5ba5",
+      "text": "USDT passing ETH proves nothing about demand; a coin that cannot move cannot win a race.\n\nBoth sat near $172 billion, and the same flip happened on June 26 at $186 billion before ETH took second back.\n\nI say the flip is arithmetic, not a regime change: ETH falling past a standing-still dollar is not USDT gaining ground.\n\nETH is finished or arithmetic noise: a week at second settles which story was true.\n\n$ETH $USDT #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance184-blockbeats-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T15:39:01.435287Z"
     }
   ]
 }
