@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "53903fc793bf",
-      "text": "Kairos Research counts $203 million in treasury-firm sales, and only two firms told shareholders first.\n\nFirms trading below NAV sold the coins in mid-November to defend loan lines, while the filing clock runs to February for the rest.\n\nI read it as balance-sheet pressure, not a changed view: below NAV, a firm cannot issue its way out.\n\nPressure or conviction: which does the next filing prove?\n\n$BTC $ETH $SOL #Treasury",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kairos-dat-203m-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T23:03:40.687962Z"
-    },
-    {
       "id": "6b2643651e93",
       "text": "655 validators were told to upgrade now, and none of them was told why.\n\nAnza calls Agave v4.4.2 urgent for every mainnet node, staked or not, while insisting all clusters are secure and operating normally.\n\nI read it as trust on a timer: developers can release a fix, but independent operators have to install it without knowing what it fixes.\n\nPrecaution or an undisclosed fault, the adoption print settles it.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-agave-442-2026-11-29.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T22:51:41.350771Z"
+    },
+    {
+      "id": "6cd3e45a74c4",
+      "text": "Whales stayed 58% short on Bitcoin while the rest of Hyperliquid stayed majority long.\n\nA short book growing into a fall waits for the other side to be forced out.\n\nI say the long crowd loses: 94% of the whale liquidations in the fall were longs.\n\nIf the lean flips long at the next daily close, my read is wrong.\n\nShorts added coins through the fall while longs were liquidated out of it.\n\nWhales short or crowd long, the next close that flips the lean settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance213-whaleradar-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T23:05:47.625120Z"
     }
   ]
 }
