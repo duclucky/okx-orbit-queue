@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "330a1c3768f8",
-      "text": "A red November close makes nine losing months, and the year's fall is 43%, not a wipeout: this is grind, not collapse.\n\nThe chain kept its share of trading while SOL fell, yet that activity never became buying pressure for SOL itself.\n\nI give the count more weight than the year's fall: December is the only month left that can turn persistence into a record.\n\nA record count or a reprieve, the December close settles it.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-monthly-returns-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T10:10:26.820288Z"
-    },
-    {
-      "id": "40a1582369ec",
-      "text": "$0.94 is the print that matters: USD1 slipped there while WLFI halved.\n\nJustin Sun called for tokens to be delisted, alleging circular borrowing with no wallet, hash or loan attached. Jump bought the discount and redeemed it at par, pulling 43.26 million USD1 off exchanges in an hour.\n\nI give Jump's trade more weight than Sun's call: a redemption that pays is evidence, an allegation without a transaction is not.\n\nShould exchanges delist USD1, or let redemption settle it?\n\n$WLFI $USD1 #Stablecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/justin-sun-usd1-delist-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T10:19:09.724353Z"
-    },
-    {
       "id": "69bbcc2f589d",
       "text": "A $5.57 billion market pausing swaps after a security review whose findings it has not disclosed is not routine maintenance, it is a disclosure gap.\n\nFluid kept lending, borrowing and withdrawals running, so the pause is aimed at the trading code, not the whole protocol.\n\nI read the silence as the review finding something worth fixing before it says so, not as a scheduled check.\n\nPrecaution or a found flaw, Fluid's own disclosure settles it.\n\n#DeFi #Fluid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fluid-mythos-pause-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T10:05:40.453634Z"
+    },
+    {
+      "id": "e00654a26df0",
+      "text": "Tesla won the China upgrade it waited years for, and the shares still closed at $410.65 on Friday.\n\nThe RMB 64,000 package adds city driving, but the driver keeps supervision and older cars do not qualify.\n\nI say the breakthrough buyers lose so far: the win kept the driver in charge while local rivals were already driving cities.\n\nBreakthrough or supervised label, which side does December prove right?\n\n$TSLAB #Tesla",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance163-cryptobriefing-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T10:22:49.397529Z"
     }
   ]
 }
