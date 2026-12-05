@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ef05df7a96f3",
-      "text": "$567.75 to $628.96 is not a recovery, it is a rally priced on a conversation, not on capacity.\n\nJERA is in talks with Meta about data centers beside its Tokyo power plants, and nothing is signed. The Class C vehicle meant to fund the AI buildout stays frozen while a Delaware suit runs.\n\nI give the freeze more weight than the talks: an unsigned conversation is not a site.\n\nTalks in Tokyo or the Delaware trial, which one prices Meta on Monday?\n\n$METAB #Meta",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/meta-jera-cna-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T10:48:04.055554Z"
-    },
-    {
       "id": "2c185cd88b55",
       "text": "201.05 million tokens for about $60,300 is not a broken contract, it is one stolen key rewriting a bridge.\n\nBlockaid says the key upgraded Atoshi's live router into a drain-only contract. Atoshi says a developer clicked a phishing link on Telegram and lost the bridge key.\n\nI read this as a bridge built to be rewritten by its keyholder, not a contract that failed on its own.\n\nClicked link or rewritable bridge, Atoshi's key-control disclosure settles it.\n\n$ATOS #Security #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/atoshi-bridge-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T10:42:04.725470Z"
+    },
+    {
+      "id": "fcf87d48081e",
+      "text": "A $16 billion laundering order just got a one-month pause, and MEXC calls the pause a positive step.\n\nFinCEN moved the cutoff from December to Jan 9, kept every other provision, and gave no reason for the delay.\n\nI read the reprieve readers as the losers here: the pause is a stay for US banks to unwind, not a reprieve, because every provision except the date still stands.\n\nIf Jan 9 passes with no new order, the pause was negotiation; if the cutoff lands, it was only a stay.\n\n#MEXC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance165-fincen-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T10:50:56.225834Z"
     }
   ]
 }
