@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5b7bce88e9c8",
-      "text": "31.55% in one hour is not holders selling: it is longs being flushed through the level the reserve sale had just marked.\n\nI read it as a cascade, not a verdict on the token: $11.05 million in forced long closes in that hour, with barely a short touched.\n\nIf spot buyers reclaim the pre-crash print without a new reserve sale, the cascade read fails.\n\nThe next hour of liquidations decides it: cascade, or capitulation.\n\n$WLFI $ETH #WLFI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-crash-31pct-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T07:07:01.833869Z"
-    },
-    {
-      "id": "b82bbfa8ef6f",
-      "text": "A 167-year-old draft proof is not a broken key: it argues a prime-number question, not a private key.\n\nK33 noted the proof gives no method for deriving a private key from a public one, and the P versus NP question behind the fear is still unsolved.\n\nI give the scare no weight until someone shows a working key recovery, not another theorem.\n\nTheorem or threat: which one does the first recovered key prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/k33-riemann-btc-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T07:16:57.523617Z"
-    },
-    {
       "id": "8beda2a61461",
       "text": "Bitcoin ETFs lost $389 million on November 27 while XRP ETFs took in $5.4 million, all of it through one fund.\n\nI read that as a single fund's clients, not a rotation: the other four XRP funds added nothing.\n\nETF creations settle on a lag and the market maker usually hedges first, so a flow print describes yesterday, not tomorrow's bid.\n\nRotation or rounding error, the next session settles it.\n\n$BTC $XRP #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-etf-bitwise-54m-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T07:05:26.959092Z"
+    },
+    {
+      "id": "8ed8901fce35",
+      "text": "$528 million was missing from Friday's first ETF print, and the missing fund was the outflow.\n\nThe early row looked near-flat with BlackRock's IBIT still unreported; once IBIT filed, the session printed $535.7 million out.\n\nI say the early-row readers lose: an unreported fund is not a paused exit, and the completed print says the selling was still running.\n\nSelling stopped or selling unreported, which does the next session print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance151-coinpedia-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T07:18:41.603318Z"
     }
   ]
 }
