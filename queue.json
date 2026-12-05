@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "600fae2a55b3",
-      "text": "WLFI fell through $0.021, the print that would have liquidated the loan, after the line had moved.\n\nWorld Liberty sold ETH and added collateral on Friday, dropping the liquidation price to $0.00631 before the overnight crash, while Binance's auto-deleveraging closed winning short positions.\n\nI give the loan defense more weight than holder selling: the sale bought the line, and the exchange mechanism decided who kept a win.\n\nDefense or distortion, Binance's review settles it.\n\n$WLFI #WLFI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-loan-0021-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T22:18:39.698928Z"
-    },
-    {
       "id": "589959989b5f",
       "text": "516,000 ETH moved onto exchanges in 11 days, and not one of those coins has to be sold.\n\nI read it as supply parked where buyers must prove they want it, not as a sale already done.\n\nThe same print feeds two explanations: deposits as intent to sell, or coins parked as collateral on derivatives exchanges.\n\nParked to sell, or parked as collateral? The next reserve print settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-reserves-516k-bitzo-2026-11-29.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T22:09:00.063400Z"
+    },
+    {
+      "id": "093f11d706db",
+      "text": "$1.44 trillion is Damodaran's value for Anthropic, and the IPO crowd still will not hear it.\n\nI say the token buyers lose: the token tracks the share almost to the cent, so it buys the same overvaluation around the clock.\n\nDamodaran's $1.44 trillion or the crowd's $2.2 trillion, which one does the token trade toward?\n\n$ANTB #Anthropic",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance210-justscreener-antb-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T22:20:29.052822Z"
     }
   ]
 }
