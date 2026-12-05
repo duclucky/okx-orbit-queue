@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b000dc97460a",
-      "text": "A 91.4% seven-day deposit share looks like XRP holders rushing to Binance to sell.\n\nI read it as a counting artefact: the share counts transactions, not tokens, and Binance took only 26.5% of the month's exchange inflows by token volume.\n\nA flood of small deposits prints the same headline as a whale exit, while every other exchange sat near balance.\n\nSelling wave or counting artefact, the next CryptoQuant print settles it.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-deposit-share-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T02:02:48.196492Z"
-    },
-    {
       "id": "7b78ba22fbcd",
       "text": "Babylon's tracked stake fell 31% in a day, $735 million, while DefiLlama's implied value per BTC rose: coins left, not price.\n\nI give the sunset proposal more weight than a yield verdict: rewards were proposed to end before any vote, and no vote has authorized it.\n\nThe exit needs a committee co-sign and days of waiting, and the vaults are not open to everyone yet.\n\nAnticipation or abandonment, which does the next stake print prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/babylon-defiant-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T01:52:24.468532Z"
+    },
+    {
+      "id": "431a6a97c089",
+      "text": "Thursday was a tripwire test, not a forced sale.\n\nFriday moved 575.5 BTC, 150 BTC of it to a Binance deposit address.\n\nThe rest went to an unidentified address, the night a margin call was reported.\n\nI say the top-up readers lose: a deposit after a stated plan to sell unpledged coins is staging, not housekeeping.\n\nIf the exchange coins sit untouched and no sale follows, the staging read fails.\n\nIf they move on, staging wins; if they sit, the top-up read wins.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance130-theblock-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T02:09:54.928039Z"
     }
   ]
 }
