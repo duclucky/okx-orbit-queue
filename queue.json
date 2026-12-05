@@ -5271,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T00:50:52.375861Z"
+    },
+    {
+      "id": "6292e58a96ea",
+      "text": "$44.74 million of ETH changed hands in two hours without its owners choosing to sell.\n\nThey borrowed against the collateral, so when the coverage failed Aave closed the positions itself.\n\nI say the next three whales are already lost: their collateral sits just above the same trigger at $1,395.\n\nA hold above that line keeps the collateral on the books; a break hands the protocol the next sale.\n\nHold or cascade, the next candle settles it.\n\n$ETH #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance126-bacoor-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T01:05:56.252085Z"
     }
   ]
 }
