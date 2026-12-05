@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2b30dee5b4e0",
-      "text": "A 25.8% average unrealized loss on coins bought at $81,900 is the traders' pain, not the market's verdict.\n\nThe one-to-three-month cohort is the sample CryptoQuant's analyst calls the best mirror of active traders, so it measures the likeliest sellers of a bounce, not the holders who set a bottom.\n\nI give the cohort no bottom weight until leverage and long-held supply reset, its analyst's own condition.\n\nExhaustion or exit queue: which does the next bounce prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sth-loss-258-crop-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T15:49:25.215004Z"
-    },
-    {
-      "id": "6e1a6205e6a7",
-      "text": "Binance XRP open interest fell 42% in under a month, to $291 million, its lowest in two years.\n\nThe sharpest position selling came weeks ago, and the pace of the fall has since eased close to flat, while the token still trades below a dollar.\n\nI read that as the flush finishing, not demand returning: a book gets clean when nobody is left to close, and a clean book alone puts no bid under the price.\n\nClean book or empty book, the next open-interest rebuild settles it.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-oi-42-crop-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T16:14:05.770341Z"
-    },
-    {
-      "id": "855a7beabbb5",
-      "text": "Withholding the $1.46 billion postmortem is not protecting users, it is protecting the verdict.\n\nThe preliminary reports blame a third-party signing interface and clear Bybit's own systems, yet the full report promised after the theft is the one staying internal.\n\nI read the security reason as cover for an unverifiable rebuild: the file that would document it is the file being withheld.\n\nSecurity or secrecy: which does the first public page prove?\n\n$ETH #Bybit",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bybit-postmortem-2311-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T16:18:38.991154Z"
-    },
-    {
       "id": "baad5be8b6b8",
       "text": "For 84 straight days, US buyers have bid Bitcoin below the world price. That is not patience, it is absence.\n\nCoinbase Prime still traded 157% more Bitcoin on Nov 27, so the desks moved size while the spot bid stayed under.\n\nI give the spot discount more weight than the volume: size without a premium is flow, not demand.\n\nFlow or demand, the first positive premium print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-premium-84-crop-2026-11-28.png",
@@ -5287,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T15:48:48.766926Z"
+    },
+    {
+      "id": "97f43fd3f586",
+      "text": "456,452 ETH moved on Saturday after years silent, and not one coin reached an exchange.\n\nThe coins left Bitfinex at $2,034 on average, so the holder moved at a loss and still did not sell.\n\nI say the dump readers lose: seven wallets from one Bitfinex origin moving together is consolidation, not a crowd waking up.\n\nConsolidation or staging a sale: which does the next move from the new wallets prove?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance186-panews-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T16:18:59.568696Z"
     }
   ]
 }
