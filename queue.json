@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2c185cd88b55",
-      "text": "201.05 million tokens for about $60,300 is not a broken contract, it is one stolen key rewriting a bridge.\n\nBlockaid says the key upgraded Atoshi's live router into a drain-only contract. Atoshi says a developer clicked a phishing link on Telegram and lost the bridge key.\n\nI read this as a bridge built to be rewritten by its keyholder, not a contract that failed on its own.\n\nClicked link or rewritable bridge, Atoshi's key-control disclosure settles it.\n\n$ATOS #Security #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/atoshi-bridge-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T11:16:41.873052Z"
-    },
-    {
       "id": "42e9f14e9f7f",
       "text": "$50 now opens a leveraged position in one transaction: friction removed, not risk removed.\n\nThe old way looped deposits, borrows and swaps by hand, each step a chance to stop; Aave Pro runs that loop behind one signature, on a V3 flash loan and a CoW Swap.\n\nI give the signature more weight than the preview: the multiplier can rise again from the same screen, and the health factor still liquidates below 1.\n\nConvenience or compression, which one does the next liquidation wave prove?\n\n#Aave #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aave-pro-leverage-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T11:06:43.101465Z"
+    },
+    {
+      "id": "35e72920df68",
+      "text": "Bitcoin fell from $48,700 to $42,000 in minutes after Shkreli reported a phone call he admitted he did not understand.\n\nHe cited unnamed sources and no evidence, and OpenAI's Roberts and Chen denied the P=BQP claim.\n\nI say the sellers of that leg lose: they priced a rumor its source never understood and its target denied.\n\nA published proof kills my read before any reclaim of $48,700 does.\n\nPhone call or proof, which one settles the next move to $48,700?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance167-tradingview-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T11:17:15.202447Z"
     }
   ]
 }
