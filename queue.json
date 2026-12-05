@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bef201b8bb10",
-      "text": "The $49.16 low was called macro noise, with no Intel news behind it.\n\nThe Delaware filings say otherwise: Washington pressed Intel for about 10% of the company to release grants it had already won.\n\nI read Friday's rebound as the market pricing the paper trail, not a foundry turnaround.\n\nCoercion or a negotiated deal, the December 10 hearing tests the paper trail.\n\n$INTCB #Intel",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/intel-delaware-filings-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T09:37:25.026486Z"
-    },
-    {
       "id": "875c51c33e9c",
       "text": "638,830 ETH queued to stake against 54,640 ETH queued to leave is not conviction beating fear, it is a jammed door in and an open door out.\n\nI give the mechanical read more weight than the brave one: the yield sits below cash while treasuries and ETFs stake on policy, and the last seven days still ran a net outflow.\n\nConviction or plumbing, which side does the December 9 credit date prove?\n\n$ETH #Ethereum #Staking",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-queues-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T09:17:35.885954Z"
+    },
+    {
+      "id": "4a9ee61a724f",
+      "text": "Trading at 500% of its three-day average put Bitcoin on Upbit's high-risk list, and 42 coins carried the flag by morning.\n\nThe flag fires on deposits and trading, not on the coin itself: the same surge held sellers cutting losses and buyers taking the dip.\n\nI say the label readers lose: they read a volume gauge as a verdict on Bitcoin, Ethereum and Solana.\n\nIf the flags clear on the next snapshot, the label was tape noise; if they stick, the volume was the warning.\n\n$BTC $ETH $SOL #Upbit",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance160-cryptowatchdesk-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T09:37:48.793456Z"
     }
   ]
 }
