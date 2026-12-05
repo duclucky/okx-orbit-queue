@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5cdf687c08fa",
-      "text": "Not spending was this year's winning trade: Apple shares are up 30.8% while Alphabet shares are down 12.7%.\n\nTokens trade at par to both shares: Alphabet raised spending and bled cash, Apple kept its bill thin and returned the cash.\n\nI give the bill more weight than Friday's rebound: if Alphabet outruns Apple by Monday's close, I am wrong.\n\nRestraint rewarded or spending forgiven: which one does Monday's close prove?\n\n$AAPLB $GOOGLB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aapl-googl-capex-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T05:47:22.993800Z"
-    },
-    {
       "id": "6d0a3306962e",
       "text": "Polymarket prices December as tightening into weakness: 95% for a quarter-point hike, 55% for Bitcoin to dip by December 31.\n\nI read the dip price as the hike price in disguise: one crowd pricing the same December decision in two contracts, not two verdicts on Bitcoin.\n\nIf the Fed holds on December 9, the dip price has to be rewritten from scratch.\n\nTightening verdict or Bitcoin verdict, December 9 decides which label survives.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/polymarket-fed-dip-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T05:34:49.698975Z"
+    },
+    {
+      "id": "ad72789139d2",
+      "text": "A $49,316 floor held 5,984 straight daily closes, then Bitcoin closed under it for the first time.\n\nI say the bottom-model readers lose this round: the line rose while the price fell, so a moving floor gave way, not a panic wick.\n\nIf the next daily close retakes the line, the model readers were early; if it stays under, the floor was never a floor.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance145-kriptofoni-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T05:48:28.793297Z"
     }
   ]
 }
