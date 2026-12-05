@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5d2316f07e0d",
-      "text": "Elon Musk: \"If SpaceX succeeds in making life multiplanetary and harnessing even a millionth of the Sun's energy, it will be worth about a million times the current global economy.\"\n\nI read it as a hold plea, not a valuation: no timeframe, no cash flows, and goals he calls absurdly difficult.\n\nShares closed at $133.59, under the $135 IPO price: the tape priced the plea, not the quintillion.\n\nHold for quintillions or exit at the IPO price: which does a close above $135 settle?\n\n$SPCXB #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spcxb-musk-quintillion-dnyuz-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T19:35:43.871309Z"
-    },
-    {
       "id": "c3c5de74dea3",
       "text": "$60,000 is a good price only when the last cycle's top is the yardstick.\n\nCZ said it in Bangkok on Friday, grading the price against past cycles, and added the industry will not disappear.\n\nI give memory no weight over the tape: Bitcoin closed that day at $59,857, under the line he praised.\n\nCycle memory or market verdict, Monday's close settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cz-good-price-gate-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T19:27:43.848271Z"
+    },
+    {
+      "id": "ceeba4888141",
+      "text": "$6.55 is where the triple-leveraged Korea bull token traded while its ETF was shut, below every price the ETF printed in its last session.\n\nSeoul fell 5.01% in one session on a single revenue report, after a winning streak built on foreign buying.\n\nI say the bull buyers lose this round: leverage resets daily, so one bad session is the whole bet, not a dip to buy.\n\nMonday decides it: a reclaim above the ETF close vindicates the bulls, another leg down buries the leverage bet.\n\n$KORUB #KOSPI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance200-yonhap-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T19:42:33.463558Z"
     }
   ]
 }
