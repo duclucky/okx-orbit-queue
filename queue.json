@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d4cdb0f83745",
-      "text": "A 99.2% December hike with half-point odds at zero is the market overruling Waller, not following him.\n\nWaller said a half-point should be considered if core inflation hit 0.3%, and it printed exactly that hours later, yet the half-point died anyway.\n\nI give the market's zero more weight than the governor's condition: the Fed went silent on Saturday, so Friday's jobs report speaks alone before the decision.\n\nDecember settled or January live, Friday's print settles it.\n\n#Fed #FOMC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fed-blackout-meridian-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T19:19:44.019520Z"
-    },
-    {
       "id": "5d2316f07e0d",
       "text": "Elon Musk: \"If SpaceX succeeds in making life multiplanetary and harnessing even a millionth of the Sun's energy, it will be worth about a million times the current global economy.\"\n\nI read it as a hold plea, not a valuation: no timeframe, no cash flows, and goals he calls absurdly difficult.\n\nShares closed at $133.59, under the $135 IPO price: the tape priced the plea, not the quintillion.\n\nHold for quintillions or exit at the IPO price: which does a close above $135 settle?\n\n$SPCXB #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spcxb-musk-quintillion-dnyuz-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T19:08:21.117034Z"
+    },
+    {
+      "id": "601f2083a252",
+      "text": "Sports contracts are at least 70% of notional volume, and the CFTC's war-and-terror rule lands hardest on them.\n\nIt takes effect in 60 days as a review process, not a ban.\n\nKalshi's counsel called it a game-changer for the state lawsuits.\n\nI say the state ban campaign loses: the Ninth Circuit relied on a rule now rescinded.\n\nJanuary's disapproval vote is the first test of the shield.\n\nFederal shield or state ban, the January vote settles it.\n\n#PredictionMarkets #CFTC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance199-igaming-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T19:27:43.848271Z"
     }
   ]
 }
