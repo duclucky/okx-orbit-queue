@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "db8a2467099d",
-      "text": "Jeffrey Tucker: \"Give it up, Bitcoiners. There is no such thing as money that is not used in exchange.\"\n\nI read the test backwards: money is also what people park after spending, and Strategy alone holds 851,305 BTC as savings, not spending money.\n\nSavings asset or exchange money: which one does that pile prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tucker-give-it-up-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T01:08:13.672457Z"
-    },
-    {
-      "id": "4a2308179ce9",
-      "text": "B3 spent July planning a stablecoin of its own; on Friday it announced one shared by six banks and brokerages instead, each token backed by one real.\n\nI read the switch as the acceptance problem solved the only way it could be: no bank settles in a rival's coin, so the exchange stopped setting the terms alone.\n\nShared plumbing or another crowded real stablecoin: which one does the first quarter of 2027 prove?\n\n#Stablecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/open-brl-b3-six-banks-2026-11-28-cmc.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T01:20:11.362895Z"
-    },
-    {
       "id": "b8ad2e727b62",
       "text": "Nvidia shares printed a $145.39 panic low, then closed at $150.49 above Wednesday's finish.\n\nA shortened session let a loan-filing headline do the selling, and the close did the answering.\n\nI give the close more weight than the intraday low: a headline low erased before the bell is a scare, not a verdict.\n\nHoliday scare or real discount, the December 3 hearing settles it.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-close-15049-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T01:05:56.252085Z"
+    },
+    {
+      "id": "a480d55b5750",
+      "text": "$50 billion of annualised revenue stalled, and the leveraged chip bet paid for the stall.\n\nThe fund resets its triple leverage daily, so one bad chip session became a 19.78% fall; I say Thursday's rebound was the same leverage, not a recovery.\n\nTriple-leveraged dip or triple-leveraged trap, which side does Monday's open prove right?\n\n$SOXLB #Semiconductors",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance127-tradingview-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T01:22:32.005355Z"
     }
   ]
 }
