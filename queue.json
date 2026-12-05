@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4470b0854b98",
-      "text": "Strategy sold shares to raise $176.7 million, then spent most of it defending Stretch instead of buying Bitcoin.\n\nStretch slipped below par, so defending the preferred took priority over adding to the pile.\n\nI read that as a treasury company defending its credit, not accumulating: four straight weeks of buys added just 0.3% to the pile.\n\nAccumulation or defense: which does the next 8-K split prove?\n\n$BTC #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-decrypt-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T03:52:33.456836Z"
-    },
-    {
       "id": "536d314042c4",
       "text": "The IPO-drain excuse expired when Anthropic broke below its $83 offer and XRP slid further the same day.\n\nA roughly 25% November is XRP's worst on record, and spot ETFs just printed their first monthly outflow since March.\n\nI read that as redemption flow, not a listing hangover: the return Garlinghouse pointed to already had its event, and it did not arrive.\n\nRecord month or IPO hangover, the next ETF print settles it.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-worst-november-coinotag-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T03:52:02.205388Z"
+    },
+    {
+      "id": "c14a43ad0021",
+      "text": "Nebius closed Thursday at $114.85, priced as demand proving itself.\n\nFriday handed back more than all of it on one report: OpenAI's revenue stalled near $50 billion, and a neocloud rents its future to a handful of such buyers.\n\nI say the concentration bulls lose this round: one customer's stall repriced the landlord, while Rosenblatt still calls it a buy.\n\nMonday's open settles it: demand proved, or rent repriced.\n\n$NBISB #Nebius",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance138-moneyheap-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T04:08:48.582514Z"
     }
   ]
 }
