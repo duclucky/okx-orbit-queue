@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "875c51c33e9c",
-      "text": "638,830 ETH queued to stake against 54,640 ETH queued to leave is not conviction beating fear, it is a jammed door in and an open door out.\n\nI give the mechanical read more weight than the brave one: the yield sits below cash while treasuries and ETFs stake on policy, and the last seven days still ran a net outflow.\n\nConviction or plumbing, which side does the December 9 credit date prove?\n\n$ETH #Ethereum #Staking",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-queues-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T09:47:59.795692Z"
-    },
-    {
       "id": "330a1c3768f8",
       "text": "A red November close makes nine losing months, and the year's fall is 43%, not a wipeout: this is grind, not collapse.\n\nThe chain kept its share of trading while SOL fell, yet that activity never became buying pressure for SOL itself.\n\nI give the count more weight than the year's fall: December is the only month left that can turn persistence into a record.\n\nA record count or a reprieve, the December close settles it.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-monthly-returns-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T09:37:48.793456Z"
+    },
+    {
+      "id": "c8b56163ca16",
+      "text": "Days ago Fidelity had only a Delaware trust for HYPE, with no SEC filing, no ticker, and no shares to buy.\n\nNow it has filed an S-1 for a Nasdaq fund under FHYP staking up to 100% of its holdings, yet HYPE still printed $58.12.\n\nI say the filing-day buyers lose so far: paper bid wins if the first holdings print shows no buy, filing bid wins if it does.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance161-theblock-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T09:49:11.130778Z"
     }
   ]
 }
