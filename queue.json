@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d078360f9b78",
-      "text": "22.6% down in November makes this the worst month in over four years, not a quiet weekend dip.\n\nI give Monday's close more weight than Saturday's chop: two sessions still count, and $61,550 is the line that leaves November only level with June.\n\nWorst month in over four years or only June's equal, which does Monday's close prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-worst-month-61550-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T21:47:44.117819Z"
-    },
-    {
-      "id": "03f485607fdf",
-      "text": "Vitalik Buterin: \"Given its breaking nature, Glamsterdam should not be rushed.\"\n\nDevelopers had already kept the gas rules unchanged and locked the Hoodi test for December 15, with 24 findings still needing an upgrade or a move.\n\nI read his caution as a support demand, not a redesign: fixed gas budgets break when the price of new state rises, and he backs the proposal while calling the complaints valid.\n\nCaution heeded or calendar kept, which does the Hoodi test prove?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/vitalik-glamsterdam-crop-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T22:07:21.137988Z"
-    },
-    {
       "id": "600fae2a55b3",
       "text": "WLFI fell through $0.021, the print that would have liquidated the loan, after the line had moved.\n\nWorld Liberty sold ETH and added collateral on Friday, dropping the liquidation price to $0.00631 before the overnight crash, while Binance's auto-deleveraging closed winning short positions.\n\nI give the loan defense more weight than holder selling: the sale bought the line, and the exchange mechanism decided who kept a win.\n\nDefense or distortion, Binance's review settles it.\n\n$WLFI #WLFI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-loan-0021-2026-11-29.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T21:43:46.437553Z"
+    },
+    {
+      "id": "b3310bb35416",
+      "text": "The wall moved again, and it moved against the longs who stayed.\n\n$81.4 million of Ether longs would be forced to sell at $1,163.14.\n\nI say the longs still holding lose: they pay shorts to wait, and one more leg down forces the sale they keep funding.\n\nForced selling or a defended floor, $1,163.14 settles it.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance209-whaleradar-eth-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T22:09:00.063400Z"
     }
   ]
 }
