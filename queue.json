@@ -5279,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T13:38:47.945360Z"
+    },
+    {
+      "id": "35261676e29b",
+      "text": "$511 million in collateral was force-sold on Aave, and the protocol did not break, the borrowers did.\n\nLiquidators repaid $488 million of debt in the same rout, so the loss stayed with the borrowers, not the lenders.\n\nI say the DeFi-is-fragile readers lose this one: a record liquidation with the debt repaid is a stress test passed, not a failure.\n\nIf the next bad-debt print stays near zero, the cascade readers lose; if it does not, Aave loses the argument.\n\n$ETH #Aave #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance177-kucoin-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T13:45:52.068030Z"
     }
   ]
 }
