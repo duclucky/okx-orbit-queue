@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b8ad2e727b62",
-      "text": "Nvidia shares printed a $145.39 panic low, then closed at $150.49 above Wednesday's finish.\n\nA shortened session let a loan-filing headline do the selling, and the close did the answering.\n\nI give the close more weight than the intraday low: a headline low erased before the bell is a scare, not a verdict.\n\nHoliday scare or real discount, the December 3 hearing settles it.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-close-15049-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T01:36:02.147629Z"
-    },
-    {
-      "id": "5fff3015bb85",
-      "text": "Ten weeks after Washington blacklisted it, VTB switched on Bitcoin sales in its own app.\n\nThe bank deals directly, on Russian rails, behind a 7-of-8 test for qualified buyers.\n\nI give the Bitcoin leg more weight than the Tether leg, because one can be frozen at an address and the other cannot.\n\nSanctions-proof rail or gated pilot: which does December exchange trading prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/vtb-bitcoin-trading-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T01:45:30.131168Z"
-    },
-    {
       "id": "b000dc97460a",
       "text": "A 91.4% seven-day deposit share looks like XRP holders rushing to Binance to sell.\n\nI read it as a counting artefact: the share counts transactions, not tokens, and Binance took only 26.5% of the month's exchange inflows by token volume.\n\nA flood of small deposits prints the same headline as a whale exit, while every other exchange sat near balance.\n\nSelling wave or counting artefact, the next CryptoQuant print settles it.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-deposit-share-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T01:33:23.904602Z"
+    },
+    {
+      "id": "cea4199068c2",
+      "text": "Dogecoin longs paid $11.47 million in a single hour, while the other side barely showed up.\n\nThe token slid 15.24% in four hours, and those were forced closures, not holders choosing to sell.\n\nI say the dip buyers lose: a one-sided wipeout is leverage unwinding, not a bargain being found.\n\nDip buyers or forced sellers, the next hourly print decides which side gets to call this a bargain.\n\n$DOGE #Dogecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance129-econotimes-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T01:52:24.468532Z"
     }
   ]
 }
