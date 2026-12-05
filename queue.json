@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "42e9f14e9f7f",
-      "text": "$50 now opens a leveraged position in one transaction: friction removed, not risk removed.\n\nThe old way looped deposits, borrows and swaps by hand, each step a chance to stop; Aave Pro runs that loop behind one signature, on a V3 flash loan and a CoW Swap.\n\nI give the signature more weight than the preview: the multiplier can rise again from the same screen, and the health factor still liquidates below 1.\n\nConvenience or compression, which one does the next liquidation wave prove?\n\n#Aave #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aave-pro-leverage-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T11:39:28.430005Z"
-    },
-    {
       "id": "b955ca298ec9",
       "text": "Bitcoin broke the $68,600 floor it was never supposed to touch.\n\nThe Power Law line is drawn so history always stayed above it, and the model's fair price sits at $193,400.\n\nI read the breach as the models failing, not the market: they price time and scarcity, none prices demand, and they all miss in the same direction.\n\nBroken model or broken market, the next close above the floor settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-models-decrypt-2026-11-28.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T11:34:22.021652Z"
+    },
+    {
+      "id": "b75ff03b3d60",
+      "text": "124 of 130 moves behaved identically, and the Satoshi story still won the morning.\n\nArkham reads them as one early miner rotating exposed keys into fresh addresses, not Satoshi, with no exchange deposit seen yet.\n\nI say the Satoshi panic loses: a label is not a signature, and identical moves are one hand, not a crowd.\n\nIf the next coins land on an exchange, call it a return; while they land on fresh addresses, rotation wins.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance169-cryptobriefing-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T11:48:39.989057Z"
     }
   ]
 }
