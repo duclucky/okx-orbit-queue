@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e8297debb2d8",
-      "text": "A $59.7 million short opened in under an hour is not a fresh bet. It is a stopped-out long.\n\nCobalt Marlin flipped a $48.2 million long into that short, and wallet 0x8b61…c0c2 flipped the other way, into a long.\n\nI read the short as the weaker flip: it was born from a loss, and the next WhaleRadar print shows whether it adds or folds first.\n\nCobalt's short or the counter-wallet's long: which flip does the next move pay first?\n\n$BTC #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cobalt-marlin-flip-whaleradar-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T04:20:18.945076Z"
-    },
-    {
       "id": "340d98425423",
       "text": "$49.63 looked like a token premium while the shares were shut. Friday's shares closed at $49.29.\n\nI read that as the token clock telling the truth: it priced the recovery while the share clock was stopped.\n\nAgreed clocks or a split again, Monday's open settles it.\n\n$CRCLB #Circle",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/crcl-receipt-4929-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T04:17:47.714769Z"
+    },
+    {
+      "id": "4d7737af5bd4",
+      "text": "Ethereum printed $1,313 on Coinbase, its lowest since January 2023, while Hyperliquid longs kept paying to hold the dip.\n\nThe next forced-close cluster sits at $1,249, so a bounce that never clears it is borrowed time, not a bottom.\n\nI say the bottom-callers lose this round: a market paying to stay long into its own liquidation cluster has not flushed yet.\n\nFlushed or still leveraged, which does the next Hyperliquid liquidation prove?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance140-cryptocompass-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T04:34:32.023367Z"
     }
   ]
 }
