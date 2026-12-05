@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "860ac52a28f3",
-      "text": "A 10% tax window is the real Latvia crypto plan, and the national bitcoin reserve was never discussed at all.\n\nValainis pitched the reserve and tokenized bonds for next year, while Purgaile says the reserve was never discussed and the bonds are not confirmed.\n\nI give the denial more weight than the pitch, because a reserve would need the whole of Europe's decision and no discussion ever started it.\n\nReserve pitch or never-discussed idea, which does the Eurosystem settle?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/latvia-reserve-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T21:16:23.349664Z"
-    },
-    {
       "id": "4d6fe83de055",
       "text": "598.5 BTC moved for the first time since September, and a move is not a sale.\n\nThe coins sat at one address after most of the haul went back and this remainder stayed behind.\n\nI read the split as staging, not spending: a small amount went to a fresh address while the bulk moved as one lump.\n\nStaging a sale or reshuffling custody, the next move from those addresses settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/liquid-hackers-598btc-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T21:09:11.284723Z"
+    },
+    {
+      "id": "f4b7ab117450",
+      "text": "$414 million of Bitcoin's oldest coins moved in 189 rewards, and the dump read is wrong before it starts.\n\nThe coins went from exposed old addresses into fresh multisig-style addresses, leaving the old ones empty.\n\nI call it a custody upgrade, not a sale: no coin has shown any sign of heading to an exchange.\n\nCustody upgrade or staged sale, the first exchange deposit settles it for the Satoshi-scare sellers.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance207-theblock-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T21:17:45.380180Z"
     }
   ]
 }
