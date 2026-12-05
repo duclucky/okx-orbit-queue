@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b955ca298ec9",
-      "text": "Bitcoin broke the $68,600 floor it was never supposed to touch.\n\nThe Power Law line is drawn so history always stayed above it, and the model's fair price sits at $193,400.\n\nI read the breach as the models failing, not the market: they price time and scarcity, none prices demand, and they all miss in the same direction.\n\nBroken model or broken market, the next close above the floor settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-models-decrypt-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T11:58:01.136705Z"
-    },
-    {
-      "id": "00b711ce88bf",
-      "text": "The ECB's nominated next chief is continuity in a new suit: the 1,250% risk weight on bank-held bitcoin is his record.\n\nAt Jackson Hole he said stablecoins cannot carry payments at scale, then offered tokenized deposits instead: the same blockchain, but the liability stays with a bank.\n\nI read that as a choice of issuer, not of technology: the rails are welcome, private money is not.\n\nTokenized deposits or stablecoins, which one carries Europe's payments after confirmation?\n\n#ECB #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ecb-hernandez-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T12:08:02.375045Z"
-    },
-    {
       "id": "f4fe554a6120",
       "text": "122,450 LINK is a receipt, not a bid.\n\nPayment Abstraction turns service revenue into reserve tokens Chainlink says it will not touch for years, so this buying never hits an order book as demand.\n\nI give one weekly deposit no weight as a price signal until a week with no deposit still leaves LINK holding $9.\n\nRevenue signal or rounding error, the next weekly deposit settles it.\n\n$LINK #Chainlink",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/chainlink-reserve-2026-11-28.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T11:48:39.989057Z"
+    },
+    {
+      "id": "9862675d6e96",
+      "text": "Chrome stops trusting P-256 on March 15, 2027, and Bitcoin sold off on a curve it does not use.\n\nOne read says every curve falls together; the other says a P-256 break stays P-256, and I say the panic sellers lose: Bitcoin signs on secp256k1, with different parameters.\n\nWrong curve or right panic, the next demonstrated attack settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance170-cryptobriefing-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T12:08:04.763958Z"
     }
   ]
 }
