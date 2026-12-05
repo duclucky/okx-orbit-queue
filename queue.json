@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1a0b151301a4",
-      "text": "9% a year for three years at 40% volatility is the math behind Park's toughest cycle, not the chart.\n\nPark wrote it on Nov 26, and CoinDesk's Nov 28 read calls the fall muted against past plunges, yet he says the exit promise is unbroken.\n\nI give the opportunity-cost read more weight than the broken-Bitcoin read: Park says other assets pump just as fast with less basis risk, and that is the pain.\n\nToughest cycle or shallowest drawdown, which clock wins the next uncorrelated week?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/park-toughest-cycle-gate-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T18:40:57.374924Z"
-    },
-    {
-      "id": "78b176779200",
-      "text": "$883.5 million of redemption rights against $393 million of cash at September 30 is not routine refinancing.\n\nHolders can demand the cash on Monday, and the company says cash and credit cover it, while its own filing says it may have to sell Bitcoin if other financing falls short.\n\nI give the filing more weight than the call: the plan names the funding, the filing names the sale, and the gap is the story.\n\nCredit line or coin sale, Monday settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/trump-media-883m-gate-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T18:49:41.790990Z"
-    },
-    {
       "id": "02a5026df86e",
       "text": "$37.90 above spot is not a premium, it is a refusal: December CME futures will not pay even the overnight rate to carry Bitcoin into Monday.\n\nI give that 0.86% gross carry no leverage weight until Monday's funding print pays more than cash does, because a basis trade that loses to cash is a trade nobody takes.\n\nCarry pays or funding bites, which side does Monday's print land on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-futures-3790-premium-2026-11-29.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T18:33:52.280312Z"
+    },
+    {
+      "id": "93f67071a1dc",
+      "text": "Payrolls fell by 6,000 in November, and Bitcoin still printed $41,666 hours later.\n\nI say the relief buyers lose: the report bought a bounce, and the selloff took the tape back before the day ended.\n\nIf Monday's open holds the bounce, the jobs print wins; if it breaks the low, the panic already voted.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance197-manhattan-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T18:50:20.595993Z"
     }
   ]
 }
