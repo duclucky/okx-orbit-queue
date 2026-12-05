@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2504f9d40b86",
-      "text": "0.49% is all Bitcoin kept of the Nasdaq's up days since its October high, against 1.67% for the index, and I call that decoupling, not lagging.\n\nBitfinex reads the gap as holders using equity strength to exit near breakeven, the mechanism behind the missing upside.\n\nCatch-up or decoupling, the next Nasdaq up day settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btfnx-asym-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T17:33:29.877188Z"
-    },
-    {
       "id": "1207b92ed4d9",
       "text": "$12.6 million left Chainflip's BTC and ETH vaults without breaking its threshold at all.\n\nThe update names the flaw in libzmq: a use-after-free let the attacker run code on validators and copy enough key shares to sign without the network.\n\nI give that finding more weight than the hack label: registration alone opened the peer connection, so the door was permissionless entry, not a broken scheme.\n\nWhitelist or open entry: which restart term proves it?\n\n$BTC $ETH #Chainflip #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/chainflip-libzmq-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T17:22:59.814840Z"
+    },
+    {
+      "id": "a7bce3cc1c96",
+      "text": "325,141 contracts is CME's biggest day ever, and it roughly doubled the 163,000 November daily average on a day Bitcoin broke down.\n\nVolume counts activity, not direction, and the record landed while the tape fell, not while it held.\n\nMy read is an exit dressed as arrival: the next open-interest print is the receipt that settles it.\n\nHedging that held, or an exit hiding in record volume: Monday's tape names the winner.\n\n$BTC #Bitcoin #CME",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance192-cryptobriefing-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T17:35:54.893510Z"
     }
   ]
 }
