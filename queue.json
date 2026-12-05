@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b5b38d425fca",
-      "text": "94.5% is a crowd that already paid for a 25-basis-point hike, not a forecast.\n\nPolymarket prices the hike as near-certain, and the money behind it is staked on the decision itself.\n\nI think the surprise left in December is not the hike, it is what the jobs print does to these odds first.\n\nPriced in or priced wrong?\n\n#Fed #FOMC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fed-hike-odds-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T14:50:00.346798Z"
-    },
-    {
       "id": "f254f5b08759",
       "text": "Yesterday's Deribit read put December 4 max pain at $63,000. Today's puts it at $62,000, and I read that as the book chasing the tape, not anchoring it.\n\nPuts still outnumber calls 1.32 to 1 on that expiry, so the protection did not leave, it just repriced lower with the flush.\n\nI give the mirror read more weight than the magnet read, because the far-dated book held its strike while the weekly one moved.\n\nMagnet or mirror, the December 4 jobs print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/maxpain-dec4-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T14:35:14.403345Z"
+    },
+    {
+      "id": "ea4c22c8d067",
+      "text": "The same $4.5 billion cash pile gives Neuner a $2.6 billion gap and CoinDesk a bill already covered.\n\nNeuner adds the later puts and holds dividends flat; CoinDesk counts only the nearest put and a year of bills.\n\nI say the gap is a calendar, not a forced sale: the cash covers the nearest test, and Strategy keeps retiring the shares behind the dividend bill.\n\nIf the September put is paid from cash, the forced-sale readers lose; if the dividend bill stays flat, Neuner's gap wins.\n\n#Strategy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance181-koinbulteni-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T14:50:41.009263Z"
     }
   ]
 }
