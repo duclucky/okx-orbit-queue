@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f4fe554a6120",
-      "text": "122,450 LINK is a receipt, not a bid.\n\nPayment Abstraction turns service revenue into reserve tokens Chainlink says it will not touch for years, so this buying never hits an order book as demand.\n\nI give one weekly deposit no weight as a price signal until a week with no deposit still leaves LINK holding $9.\n\nRevenue signal or rounding error, the next weekly deposit settles it.\n\n$LINK #Chainlink",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/chainlink-reserve-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T12:17:28.023798Z"
-    },
-    {
       "id": "f9ec5a68e783",
       "text": "Binance swapping 7,500 BTC out of SAFU for $500 million in USDC settles what SAFU is for.\n\nThe fund went all bitcoin in February on conviction, was tapped in October, and now returns to dollars on a regulatory requirement Binance will not name.\n\nI give the stability read more weight: USDC pays a claim at par, while bitcoin pays it only after a sale into the same stressed market.\n\nStability or signal, which one does the unnamed requirement settle when Binance names it?\n\n$BTC $USDC #SAFU",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-safu-usdc-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T12:08:04.763958Z"
+    },
+    {
+      "id": "60041754018c",
+      "text": "$3.91 billion in forced sales answers CZ's \"bitcoin will stay\" with a fact holding cannot fix.\n\nThe sales were longs closed by exchanges, each closure a sale that forced the next, down to $41,679.\n\nCZ and Musk say the asset stays and holders win by holding; the tape says the asset stayed and the holders were closed out.\n\nI say the leveraged holders lose: the liquidation engine, not a decision, closed them out.\n\nAsset stays or holders stay: which does the next daily close prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance171-tradingview-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T12:17:46.857755Z"
     }
   ]
 }
