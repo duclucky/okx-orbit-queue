@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6b2643651e93",
-      "text": "655 validators were told to upgrade now, and none of them was told why.\n\nAnza calls Agave v4.4.2 urgent for every mainnet node, staked or not, while insisting all clusters are secure and operating normally.\n\nI read it as trust on a timer: developers can release a fix, but independent operators have to install it without knowing what it fixes.\n\nPrecaution or an undisclosed fault, the adoption print settles it.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-agave-442-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T23:21:32.514211Z"
-    },
-    {
       "id": "bd04df8bc601",
       "text": "Hyperliquid's $2.19 billion Bitcoin book is 63% short across its largest positions, and it grew into the fall.\n\nThat is new shorts entering against the move, not longs capitulating, because capitulation closes positions.\n\nI give the open-interest print more weight than the funding print: shorts pay longs to hold, yet shorts keep arriving.\n\nNew shorts crowding in, or longs already flushed: which side does the next liquidation print prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hyperliquid-oi-skew-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T23:20:35.473545Z"
+    },
+    {
+      "id": "81f3ef529ab0",
+      "text": "$4.34 billion is not acceleration, it is the receipt for a flush that already slowed.\n\nI say the acceleration readers lose: one-hour liquidations fell 86.7% while the total was still printing, so the pace spent itself before the headline arrived.\n\nThe next hour settles it: dead pace and the flush is spent, or a fresh low and the $4.34 billion was only the first receipt.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance215-bitcoincom-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T23:35:39.811942Z"
     }
   ]
 }
