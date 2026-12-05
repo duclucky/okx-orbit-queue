@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4d6fe83de055",
-      "text": "598.5 BTC moved for the first time since September, and a move is not a sale.\n\nThe coins sat at one address after most of the haul went back and this remainder stayed behind.\n\nI read the split as staging, not spending: a small amount went to a fresh address while the bulk moved as one lump.\n\nStaging a sale or reshuffling custody, the next move from those addresses settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/liquid-hackers-598btc-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T21:36:44.297251Z"
-    },
-    {
       "id": "d078360f9b78",
       "text": "22.6% down in November makes this the worst month in over four years, not a quiet weekend dip.\n\nI give Monday's close more weight than Saturday's chop: two sessions still count, and $61,550 is the line that leaves November only level with June.\n\nWorst month in over four years or only June's equal, which does Monday's close prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-worst-month-61550-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T21:17:45.380180Z"
+    },
+    {
+      "id": "1ff07d1aa3fe",
+      "text": "Friday's $41,666 Bitstamp low did not survive Saturday's $40,833 Binance print, and the bottom-callers' line broke again.\n\nThe bounce off that low stalled below Saturday's open, so the recovery is a wick, not a reclaim.\n\nI say the sellers win this round: a low that breaks in the next session is a trend, not a flush.\n\nWeekly close above Saturday's open or another print under $40,833: one of them settles whether this was a flush or a trend.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance208-poster-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T21:43:46.437553Z"
     }
   ]
 }
