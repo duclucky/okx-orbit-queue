@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e4110462dde9",
-      "text": "7,186 BTC changed wallets, and a transfer is not a purchase.\n\nI read it as custody plumbing, not a buyer: the sender is a regulated custodian, and no buyer was ever named.\n\nIf Börse Stuttgart names a client behind the receiving wallet, the plumbing read fails.\n\nAccumulation or a custody reshuffle, the wallet's next move settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/borse-stuttgart-7186-panews-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T05:34:37.515499Z"
-    },
-    {
       "id": "5cdf687c08fa",
       "text": "Not spending was this year's winning trade: Apple shares are up 30.8% while Alphabet shares are down 12.7%.\n\nTokens trade at par to both shares: Alphabet raised spending and bled cash, Apple kept its bill thin and returned the cash.\n\nI give the bill more weight than Friday's rebound: if Alphabet outruns Apple by Monday's close, I am wrong.\n\nRestraint rewarded or spending forgiven: which one does Monday's close prove?\n\n$AAPLB $GOOGLB #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aapl-googl-capex-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T05:21:52.044561Z"
+    },
+    {
+      "id": "d65c4878bdce",
+      "text": "Longs died at $42,000 on Binance, and shorts started dying at $45,147: same cascade, new victims.\n\nThe hourly table flipped after the flush, short liquidations ran ahead of longs for hours, and the live feed kept printing shorts at the rebound price.\n\nI think the bottom-callers lose if Bitcoin retests $42,000, and the shorts being liquidated at the rebound say that test comes first.\n\nBottom found, or the cascade just changed sides?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance144-chart-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T05:34:49.698975Z"
     }
   ]
 }
