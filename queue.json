@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3bd268ff0424",
-      "text": "That 527,800 SOL unstake is not a rebalance: it is a wallet trackers link to Forward chairman Kyle Samani turning stake into dollars.\n\nIt sent coins to FalconX and $10 million in USDC came back out, while Anza urged every validator to upgrade at once.\n\nI give the upgrade notice no weight against that pipeline: patching the client does not put staked coins back.\n\nActive management or quiet exit, the wallet's next move settles it.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/samani-sol-unstake-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T03:07:24.146967Z"
-    },
-    {
       "id": "95cf20b88bf0",
       "text": "106.24 USDC is no holiday rally in Coinbase: 125.49 USDC bought just over one tokenized share while Nasdaq was closed.\n\nAgainst Wednesday's close it reads as a gain; against the after-hours tape it reads as a small loss.\n\nI give this one-token print no weight as price discovery until a trade with size clears there.\n\nHoliday rally or one-token print: which does the next sized trade prove?\n\n#Coinbase #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-thanksgiving-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T02:47:09.239034Z"
+    },
+    {
+      "id": "ab270020e9de",
+      "text": "Solana set a post-quantum date, and SOL still fell 18% to $57, the steepest fall among the majors.\n\nThat date is a target, not protection live today.\n\nNothing has shipped to mainnet yet: the prototype only ran on a test cluster.\n\nI say the roadmap believers lose: a dated plan is paper until it ships.\n\nA close above the roadmap-day price would prove that read wrong.\n\nPaper promise or real shield, the March mainnet date settles which side Friday's fall was on.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance134-compass-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T03:10:28.841223Z"
     }
   ]
 }
