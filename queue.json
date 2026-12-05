@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d501f87f08fb",
-      "text": "$24.61 on Wednesday, $36.57 on Friday: SOXL shares did not recover, they reset.\n\nThe fund resets its triple leverage daily, so a strong index day triples by construction, and Friday never traded below Wednesday's close.\n\nI give the bounce no recovery weight until the chip index holds again: a reset day proves the arithmetic, not the demand.\n\nReset or recovery, Monday's index print settles it.\n\n$SOXLB #SOXL #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/soxl-reset-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T21:04:22.758573Z"
-    },
-    {
       "id": "860ac52a28f3",
       "text": "A 10% tax window is the real Latvia crypto plan, and the national bitcoin reserve was never discussed at all.\n\nValainis pitched the reserve and tokenized bonds for next year, while Purgaile says the reserve was never discussed and the bonds are not confirmed.\n\nI give the denial more weight than the pitch, because a reserve would need the whole of Europe's decision and no discussion ever started it.\n\nReserve pitch or never-discussed idea, which does the Eurosystem settle?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/latvia-reserve-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T20:55:57.978395Z"
+    },
+    {
+      "id": "df71ad967cc2",
+      "text": "Oracle fell below $100 for the first time since May 2023, yet backlog believers call it a buy.\n\nIt built data centers on debt for customers it calls highly leveraged, and insuring that debt hit a record.\n\nThe token closed below the share close, and the $664 billion backlog decides nothing until earnings.\n\nI say the backlog believers lose: backlog is not cash, and credit priced it first.\n\nBacklog or balance sheet: does earnings vindicate the backlog, or confirm credit?\n\n$ORCLB #Oracle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance206-fool-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T21:09:11.284723Z"
     }
   ]
 }
