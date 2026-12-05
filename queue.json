@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7b78ba22fbcd",
-      "text": "Babylon's tracked stake fell 31% in a day, $735 million, while DefiLlama's implied value per BTC rose: coins left, not price.\n\nI give the sunset proposal more weight than a yield verdict: rewards were proposed to end before any vote, and no vote has authorized it.\n\nThe exit needs a committee co-sign and days of waiting, and the vaults are not open to everyone yet.\n\nAnticipation or abandonment, which does the next stake print prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/babylon-defiant-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T02:24:12.888952Z"
-    },
-    {
       "id": "a730153ad7a8",
       "text": "The question is no longer one rack in Shanghai: customs records count more than 136,000 GPUs against roughly 86,000 Nvidia cataloged.\n\nOne ledger counts imports at the border, the other counts machines Nvidia's checks could see, and neither ledger names where the difference went.\n\nI give the ledger gap more weight than the single rack: no audit has proven diversion, and no filing has closed the gap.\n\nUnaccounted chips or unreconciled paperwork, the December 3 hearing settles it.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-ledger-gap-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T02:18:21.048117Z"
+    },
+    {
+      "id": "0317370fa065",
+      "text": "$8.3 billion of net futures selling against $349 million in spot is a margin cascade, not holders giving up.\n\nThe story carried no proof, and OpenAI denied it as the price fell.\n\nI say the rumor believers lose: a denial on record plus a futures-dominated tape means no holder exit.\n\nA CoinGlass print with spot overtaking futures would prove this wrong.\n\nFutures cascade or holder capitulation, the next spot print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance132-coindesk-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T02:33:27.595747Z"
     }
   ]
 }
