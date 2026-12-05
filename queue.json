@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a997459f010d",
-      "text": "58% of tracked whale money sits short, the rest of Hyperliquid 66% long: I read that split as a venue mirror, not a market verdict.\n\nThe sample is the largest wallets on one exchange, and a smaller sample reads the same sign at a different size: the sign holds, the size does not.\n\nI give the lean weight only as positioning on that venue: a short can hedge spot the tracker never sees, and one wallet is labeled a hedger outright.\n\nHedge or bet, the next forced close settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whaleradar-whales-vs-rest-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T00:23:13.609698Z"
-    },
-    {
-      "id": "617dc1ca5178",
-      "text": "The Nasdaq closed up 2.31% on Friday while Bitcoin ended at $59,818: one market took the relief, the other did not.\n\nThe chip complex bid again on thin tape in a shortened session, and Bitcoin still closed down after giving back Thursday's ground.\n\nI read that as demand staying out, not as the expiry clearing the book: the morning flush was mechanical, the close was not.\n\nDemand split or thin-tape accident: which one does Monday's full session prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nasdaq-btc-divergence-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T00:36:09.603891Z"
-    },
-    {
       "id": "a1bfa726bfe3",
       "text": "A Shariah-compliant spot Bitcoin ETF listing in Malaysia is not the US ETF story in new clothes: at least 95% of its value must sit in spot Bitcoin.\n\nI give the compliance label weight as a door, not a decoration: it opens a buyer pool the US outflow wave never touched.\n\nThe listing changes no US flow on its own, and the first trading day is the test, not the prospectus.\n\nNew door or symbolic first, December 2 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/halogen-shariah-btc-etf-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T00:21:59.940629Z"
+    },
+    {
+      "id": "2f6892ef3727",
+      "text": "$42,000 is what leveraged dip-buying bought on Friday.\n\nOpen interest rose into the fall: new longs were leverage, not spot demand.\n\nBinance accounts net long climbed to about 81%, the crowd buying each leg down.\n\nThe biggest traders trimmed their long share as the crowd piled in.\n\nI say the dip buyers lose: that print was their own liquidation levels firing.\n\nIf Monday holds the low, the surviving longs bought the floor; if it breaks, the big traders were right.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance124-coinedition-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T00:38:28.304818Z"
     }
   ]
 }
