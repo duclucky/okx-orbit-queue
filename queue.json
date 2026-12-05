@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3af8cce413d7",
-      "text": "The HYPE unstaking exodus is a counting error, not a stampede: only 1.56 million HYPE are still pending in the queue.\n\nThe feed stamps each withdrawal with its completion date, so matured rows get counted as live supply waiting to sell.\n\nI give the pending count more weight than the headline total: the assistance fund bought 482,122 HYPE and sold none.\n\nExodus or miscount: which do the maturities prove?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-assistance-fund-buybacks-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T08:49:25.680694Z"
-    },
-    {
-      "id": "e7790e9f82de",
-      "text": "NEAR is pricing in a supply cut that has not started yet, on $16.2 million of ETF money.\n\nThe cut needs a validator upgrade and a grace quarter first, while NEAR Intents already buys back tokens from swap revenue.\n\nI give the November 25 inflow more weight than the vote: one fund's money arrived before a single token went un-minted.\n\nSupply promise or one fund's day, the $3.29 close settles it.\n\n$NEAR #NEARProtocol",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/near-issuance-cut-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T09:05:39.657708Z"
-    },
-    {
       "id": "7104a7dfdf0c",
       "text": "$70,000 is still the December 25 max pain: the book is betting on a break, not a range.\n\nSpot sits far below it and the second-largest put strike waits at $40,000: upside lottery tickets against disaster insurance.\n\nI give the $40,000 puts more weight than the call wall: nearly half expire on December 25, and the cover is still live.\n\nThe $70,000 reclaim or the $40,000 payout: which side of this book gets paid first?\n\n$BTC #Bitcoin #Options",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/dec25-maxpain-2026-11-28.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T08:48:27.998484Z"
+    },
+    {
+      "id": "d649e32eea07",
+      "text": "An unconfirmed headline bought Intel to $63.06, and Friday sold the same headline back to $58.51.\n\nTesla talked to Intel about making its AI chips as a fallback; neither company confirmed a deal.\n\nIntel supplies little to OpenAI, yet the revenue report sold it with the whole chip group.\n\nI say Thursday's Tesla-talk buyers lose: they paid for a foundry customer Intel has not named.\n\nA named customer or silence, the next Intel or Tesla comment settles it.\n\n$INTCB #Intel",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance158-zentrix-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T09:10:12.585627Z"
     }
   ]
 }
