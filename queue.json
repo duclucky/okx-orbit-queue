@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "58f180cf06c9",
-      "text": "A containable leak does not need a shipping halt, and Nvidia just told Dell and Super Micro to stop shipping to four countries.\n\nDan Ives calls the China loophole containable at 15% to 20% of revenue, and stays bullish after stress-testing a fifth of earnings away.\n\nI give the halt more weight than the multiple: a halt ordered while compliance is still being worked out is not a capped risk.\n\nContainable leak or a widening rulebook: which does the December 1 interview settle?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-ives-halt-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T13:07:25.997242Z"
-    },
-    {
       "id": "449376260eaa",
       "text": "Binance's $6.34 billion theft was not only an outside attack: Yi He now admits permission management was overly loose during its AI push.\n\nIts first report blamed fake recruitment and a compromised AI tool, never saying Binance had widened anyone's access.\n\nI give the Bangkok admission more weight than that first account: a loose permission turns one compromised machine into a springboard across engineers' machines.\n\nOwn fault or outside attack, the audit findings settle it.\n\n#Security",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/yihe-permission-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T12:50:27.959511Z"
+    },
+    {
+      "id": "4c0ff60e31b6",
+      "text": "$98.34 was not SanDisk repriced, it was Friday evening selling into a shut market.\n\nThe token traded all Saturday while the shares sat shut, and it printed $101.31 instead of defending the evening low.\n\nI say the after-hours sellers lose, because the only live market of the weekend voted against their print.\n\nShut-market print or live-market price, Monday's open settles which one the shares answer to.\n\n$SNDKB #SanDisk",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance174-justscreener-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T13:10:48.319723Z"
     }
   ]
 }
