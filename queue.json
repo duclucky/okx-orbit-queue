@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "536d314042c4",
-      "text": "The IPO-drain excuse expired when Anthropic broke below its $83 offer and XRP slid further the same day.\n\nA roughly 25% November is XRP's worst on record, and spot ETFs just printed their first monthly outflow since March.\n\nI read that as redemption flow, not a listing hangover: the return Garlinghouse pointed to already had its event, and it did not arrive.\n\nRecord month or IPO hangover, the next ETF print settles it.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-worst-november-coinotag-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T04:09:26.807514Z"
-    },
-    {
       "id": "e8297debb2d8",
       "text": "A $59.7 million short opened in under an hour is not a fresh bet. It is a stopped-out long.\n\nCobalt Marlin flipped a $48.2 million long into that short, and wallet 0x8b61…c0c2 flipped the other way, into a long.\n\nI read the short as the weaker flip: it was born from a loss, and the next WhaleRadar print shows whether it adds or folds first.\n\nCobalt's short or the counter-wallet's long: which flip does the next move pay first?\n\n$BTC #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cobalt-marlin-flip-whaleradar-2026-11-28.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T04:08:48.582514Z"
+    },
+    {
+      "id": "f170fc1fae85",
+      "text": "$55 million in paper profit evaporated before $15 million reached Binance: waiting too long, not diamond hands.\n\nHe bought three years ago, held through the peak, and sent every coin to Binance only after the crash.\n\nI say the hold-forever crowd loses this round: a deposit into a crash is an exit being staged, not patience.\n\nA print showing those coins leaving Binance unsold proves the exit read wrong.\n\nHold forever or bank it, the whale's next move settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance139-bbx-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T04:17:47.714769Z"
     }
   ]
 }
