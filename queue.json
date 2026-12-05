@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5b204968564d",
-      "text": "A $19.26 million realized loss on a reserve sale is not de-risking: it is the sponsor selling its own cushion at about half what it paid.\n\nI give that sale more weight than market-wide fear, since ETH absorbed it without a matching fall while WLFI liquidations were all longs, and the WLFI print at $0.0317 says holders priced the sale itself.\n\nDe-risking or distress, which does the next reserve-wallet move prove?\n\n$WLFI $ETH #WLFI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-reserve-sale-2026-11-28.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T05:16:21.304267Z"
-    },
-    {
       "id": "e4110462dde9",
       "text": "7,186 BTC changed wallets, and a transfer is not a purchase.\n\nI read it as custody plumbing, not a buyer: the sender is a regulated custodian, and no buyer was ever named.\n\nIf Börse Stuttgart names a client behind the receiving wallet, the plumbing read fails.\n\nAccumulation or a custody reshuffle, the wallet's next move settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/borse-stuttgart-7186-panews-2026-11-28.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T05:10:38.900045Z"
+    },
+    {
+      "id": "d46fcd1652ee",
+      "text": "$10 million sold as an industry fund answers $142.5 billion of exposed ETH: a solo pledge, not a fix.\n\nOKX named Coinbase, Kraken, Binance; only OKX committed.\n\nIt funds Bitcoin Core and Ethereum developers; signatures, not applause, decide.\n\nI say the shared-responsibility readers lose: a pledge prices panic as positioning.\n\nA commitment from any exchange named proves the shared read; silence disproves it.\n\nThe next commitment settles it: press release, or a panic-paid fix.\n\n#PostQuantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance143-chaincatcher-2026-12-05.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-05T05:21:52.044561Z"
     }
   ]
 }
