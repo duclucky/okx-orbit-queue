@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0fa7ca3f0a7e",
-      "text": "60,845 Bitcoin sold by MARA and Riot is not a treasury trim, it is miners quitting the holder business.\n\nRiot sold 4.3 times what it mined, and MARA used its sale to repay loans backed by its own coins.\n\nI read that as price-insensitive supply: the coins leave because power bills and lenders come due, not because miners called a top.\n\nFunding the pivot or spending the treasury, the next miner update settles it.\n\n$BTC #Bitcoin #Mining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/miner-sales-60845-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T01:48:55.210726Z"
-    },
-    {
       "id": "a8ae074fcee4",
       "text": "Robin Brooks says the Fed ends up holding in December. The crowd prices that at 0.5%.\n\nBrooks reads the blackout as the mechanism: from today the Fed cannot talk markets down, while the dollar index at 104.5 keeps tightening conditions for it.\n\nI give the silence more weight than the hike price: Bitcoin absorbs a silent Fed first, and no official can calm the tape in between.\n\nMeltdown forces a hold or the hike lands anyway: which does December 9 settle?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/brooks-fed-blackout-2026-11-29.png",
@@ -5263,6 +5255,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T01:38:05.813755Z"
+    },
+    {
+      "id": "821c2354630c",
+      "text": "HBAR jumped 19% while Bitcoin fell, and no headline explains the bid.\n\nVolume ran 3.2 times its usual pace on a day with no HBAR headline at all.\n\nThe print already slipped from its session top.\n\nI say the momentum buyers lose: a catalyst-free pump pays the next session to invent a reason.\n\nWeekend flow or a real bid, which does the next session prove?\n\n$HBAR #Hedera",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance224-capticker-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T01:53:07.265126Z"
     }
   ]
 }
