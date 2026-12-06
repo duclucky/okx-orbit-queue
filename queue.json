@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "86cd852ed0b8",
-      "text": "1,637 BTC long is not conviction. It is a liquidation line walking up to meet the price.\n\nThe position grew after the flip from short, and the liquidation level climbed with it while the entry barely moved.\n\nI read the adds as the long tightening its own noose: the line now sits at $59,393, closer to the price than the flip left it.\n\nBigger long or forced seller: which does the $59,393 print settle?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-long-1637-2026-11-29-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T15:41:34.238401Z"
-    },
-    {
-      "id": "c9650c464946",
-      "text": "A 0.05 BTC wallet waking after 16.4 years is not proof of a quantum break-in; it is one spend read as a population.\n\nI read the sample the other way: this address kept its public key behind a hash until the owner signed, so there was nothing exposed for a quantum machine to steal.\n\nQuantum break or an owner signing, the next spend from an exposed key settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/quantum-wallet-kucoin-2026-11-29-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T15:49:11.303382Z"
-    },
-    {
       "id": "8015b2c02336",
       "text": "A 7.6% long-term-holder share of exchange inflows is two flows wearing one number, not one capitulation print.\n\nAn exchange deposit is the step that makes a coin sellable, and I give the 9,000 BTC a day into Binance more weight than Coinbase Prime's record: Prime can be custody, a retail venue is the exit door.\n\nExit or custody: which does next week's Binance netflow settle?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/lth-inflow-76-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T15:41:11.958413Z"
+    },
+    {
+      "id": "9b680aa7d90e",
+      "text": "The market never closed, but the ETF did, and a 16% fall priced the gap first.\n\nSpot printed $40,782 while IBIT sat at Friday's close, a stale receipt, not a price.\n\nI say the ETF holders lose the weekend: untradeable exposure is a queue for the gap.\n\nSpot traders repriced all weekend; the fund waited for a bell.\n\nA first overnight print holding Friday's close kills this read.\n\nWaiters pay on a gap down, movers pay on a gap closed: Sunday night's print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance280-economictimes-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T15:49:33.287075Z"
     }
   ]
 }
