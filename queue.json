@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "96b97e7c985c",
-      "text": "65% of the XRP Ledger's order-book trading came from 10 accounts in the third quarter, and I read that growth as plumbing, not demand.\n\nEvernorth itself says one busy desk can churn more volume than thousands of occasional users, and that churn does not mean a large trade moves less.\n\nEveryone else traded less than the quarter before, while the account count roughly halved, so this is one ledger's sample, not the whole XRP market.\n\nProfessional plumbing or hollowed-out demand?\n\n$XRP #XRPL",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-ten-accounts-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T00:47:17.032758Z"
-    },
-    {
       "id": "7c6f1098d96b",
       "text": "The ledger held. The app around it did not.\n\nAn attacker wrote fake refunds into xrp.cafe's launchpad, and the platform's own payout code paid them out. 14,476 NFTs from 598 issuers were released from the minting wallet.\n\nNo key was stolen and no user wallet was touched. The launchpad stays paused until the upload checks are fixed.\n\nI read this as an app-layer break, not a chain break.\n\nApp-layer break, or chain break in disguise? The relaunch settles it.\n\n$XRP #XRPL",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpcafe-exploit-cointurk-2026-11-29.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T00:37:14.248856Z"
+    },
+    {
+      "id": "308e32f9c6a5",
+      "text": "425 days with no capitulation low is a bear market that forgot how bottoms are made.\n\nGlassnode counts the longest bear on record, yet the shallowest: 67% down from the top.\n\nThe clock says overdue; the depth says the selling never finished.\n\nI say the clock readers lose: past bears bottomed by falling further, not lasting longer.\n\nThe grind bleeds holders without forcing them out, so holding the Saturday low proves me wrong.\n\nOverdue bottom, or capitulation still to come?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance220-cryptocompass-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T00:49:13.850079Z"
     }
   ]
 }
