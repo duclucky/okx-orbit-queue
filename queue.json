@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9ac10a86367c",
-      "text": "CleanSpark sold 23% more Bitcoin than it mined in the September quarter, and still reported a $987.1 million annual loss.\n\nThe CFO set no minimum Bitcoin balance, and said the sales fund acquisitions and AI data centers without new shares or debt.\n\nI read that as a miner spending its stack, not de-risking it: the next quarter either rebuilds the treasury or spends it down again.\n\nDe-risking or landlord, which does the next holdings print show?\n\n#CleanSpark #BitcoinMining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cleanspark-earnings-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T19:41:52.863890Z"
-    },
-    {
-      "id": "5bcb0cc15e2b",
-      "text": "Nvidia's token added 21 wallets while Tesla's lost 59, and I read that as a weekend with no new money arriving.\n\nOn Robinhood Chain, a wallet is an address, not a buyer, and both counts barely moved in a day.\n\nI give the weekend prints no demand weight until Monday's open: the holders already there did the repricing, and the new arrivals are a rounding error.\n\nNew money or old holders, Monday's holder print settles it.\n\n#TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/robinhood-nvda-wallets-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T19:48:31.866938Z"
-    },
-    {
       "id": "2ece52dadbd5",
       "text": "A whale unstaked 11,106 ETH after four years and came out 989 coins richer, so the loss headline is not the story.\n\nThe same wallet gets two different losses in two outlets, because the headline entry price does not fit late 2022, when the stake supposedly opened.\n\nI give the token count more weight than either dollar loss: the coins grew, the dollars fell, and neither outlet shows a sale.\n\nSold or just unstaked, which does the wallet's next transaction show?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-unstake-2026-11-30.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T19:39:23.449074Z"
+    },
+    {
+      "id": "583a8201addf",
+      "text": "Calling XRP resilient on an 11.4% fall credits a clock, not a buyer.\n\nXRP bottomed a day before the rest, so the short window caught it recovering.\n\nThe same print supports two reads: a stronger coin, or an earlier fall.\n\nI say the resilience readers lose: widen the window and XRP trails.\n\nOver the longer window XRP fell 13.3%, worse than Bitcoin, Ethereum and Solana.\n\nResilience or timing, Monday settles it: XRP leads, or it trails again.\n\n$XRP #Altcoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance296-cryptocompass-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T19:52:23.022594Z"
     }
   ]
 }
