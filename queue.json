@@ -5287,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T11:05:49.605471Z"
+    },
+    {
+      "id": "87d9bfd59800",
+      "text": "Hashprice below $20 leaves older rigs paying more for power than they earn.\n\nAt 5 cents power, the older rig loses on electricity alone; the newest barely covers its bill.\n\nDifficulty rose before the price fell, squeezing miners from both sides.\n\nThe coming cut still leaves the older rig short, and only higher hashprice closes the gap.\n\nI say the keep-mining crowd loses: the old fleet idles or mines at a loss.\n\nShutdown or reprieve, does the coming difficulty cut settle it?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance262-newsbtc-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T11:19:00.189435Z"
     }
   ]
 }
