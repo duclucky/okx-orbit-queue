@@ -5279,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T05:09:08.010914Z"
+    },
+    {
+      "id": "11dabe043e25",
+      "text": "10,202 BTC moved since the quantum panic, 8,505 of it Satoshi-era, and the sale panic is wrong: the coins shifted to newer wallets.\n\nThe move hides a public key while the coins sit still, but Kairos says the cryptography is the same, so the next move reveals the key again.\n\nI call that a hiding place, not a quantum fix, and the migration-safety readers lose on this evidence.\n\nHiding place or quantum-proof, the first spend from a migrated wallet settles which story survives.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance238-tokenpost-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T05:17:41.745163Z"
     }
   ]
 }
