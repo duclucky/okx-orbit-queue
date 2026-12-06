@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6dfe9386244d",
-      "text": "The options book buys protection into December and still bets on $80,000 by Christmas.\n\nThe December 11 expiry holds more puts than calls, while the year-end book leans the other way.\n\nI give the hedge more weight than the hope: protection costs real money, and an $80,000 call this far out costs almost nothing.\n\nHedge or hope, which expiry tells the truth about December?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/deribit-options-pc-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T23:20:27.434565Z"
-    },
-    {
       "id": "b405ff77696e",
       "text": "Nvidia shares surged 31% in a day on Jensen Huang's return, and a pardon put on the table the next day prices his testimony.\n\nVance then said Huang faces no federal investigation and no evidence of a crime.\n\nI read the pardon against the California subpoena it cannot touch: a shield offered where no federal charge exists, teeth left where it cannot reach.\n\nCover or exposure, Thursday's public hearing settles it.\n\n$NVDAB #NVIDIA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/pardon-huang-nypost-2026-11-30.png",
@@ -5327,6 +5319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T23:19:10.769587Z"
+    },
+    {
+      "id": "07b8cef0c2ba",
+      "text": "Friday Saylor froze lost coins forever; Sunday he endorsed no freeze, holding 852,500 BTC.\n\nKlippsten called it coin confiscation, and the clarification drew his thanks.\n\nI say criticism did the work, not a new design: lost coins still stay out if a threat emerges.\n\nThe token printed $62.22 on Binance while the shares sat shut, below Friday's close.\n\nMonday settles it: a new dot means the words changed, not the buying; no dot means the freeze line cost the buy.\n\n$MSTRB #Strategy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance311-theblock-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T23:43:09.729647Z"
     }
   ]
 }
