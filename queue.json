@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7b637a020673",
-      "text": "Cutting 11 chains while a fund buys 407,300 LINK is not a retreat. It is Chainlink charging for distribution.\n\nCCIP support ends Nov 30 on networks Chainlink judged too costly to serve, and the same protocol now powers Aave's new mobile app.\n\nI give the pruning more weight than the panic: a network that serves only chains that pay their way is concentrating, not shrinking.\n\nPruning or retreat, which does the Nov 30 cutover prove?\n\n$LINK #Chainlink",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/link-ccip-cut-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T06:05:15.995100Z"
-    },
-    {
       "id": "b28bd2ec94e5",
       "text": "Minting 1 billion IBS tokens is not a market dump. It is a governance account printing the supply it was supposed to guard.\n\nBlockaid traced the mint to a privileged governance account, and the sales took $5.71 million in USDT from the PancakeSwap pool.\n\nI give the governance label no weight until Pots Money names who held that key and revokes the mint authority.\n\nStolen key or governance flaw, the next Pots Money statement settles it.\n\n$IBS #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibs-pots-money-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T05:48:43.280384Z"
+    },
+    {
+      "id": "bb4747ea5806",
+      "text": "Back answered the delay charge with decorum: the adults are already working.\n\nThen 9 developers put post-quantum signatures first, with drafts due in January 2027.\n\nToly and Carter read that as a missing timeline, not missing research; I side with the calendar.\n\nQuiet sidechain work did not stop the selloff, so the draft is the test both sides named.\n\nBack's side pays in credibility if January slips; Carter's side pays if the draft lands.\n\n$BTC #Bitcoin #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance241-tradingview-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T06:07:53.440978Z"
     }
   ]
 }
