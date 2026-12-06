@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "438c7f2bbc12",
-      "text": "A 2% weekend premium on Micron against 0.2% on Nvidia splits memory from the AI trade instead of lifting chips together.\n\nThe shares are closed, so the tokens are the only tape, and the tape kept Friday's dispersion running rather than compressing it.\n\nI give the gap less weight than Monday's open, when the share market can erase a thin-book premium in a single print.\n\nDiscovery or churn, Monday's open settles it.\n\n$MUB $NVDAB #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tokenized-weekend-premium-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T13:19:59.378347Z"
-    },
-    {
-      "id": "e567f32c0059",
-      "text": "915 BTC to Coinbase is one transfer, not a whale exodus.\n\nI give one wallet no market weight until a sale prints: the same day logged 363 large transfers, and the biggest were stablecoins, not Bitcoin.\n\nOne wallet staging, or the market selling?\n\n$BTC #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-915-btc-basisdesk-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T13:33:22.053123Z"
-    },
-    {
       "id": "a3d08617ff97",
       "text": "The short is gone, and AguilaTrades opened a 1,250 BTC long instead.\n\nI read that as the forced buyer arriving early: he flipped before the market could flip him.\n\nThe new long carries its own liquidation at $58,910, so the same clock now ticks in the other direction.\n\nRollover or reversal, $58,910 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-flip-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T13:18:57.665883Z"
+    },
+    {
+      "id": "889b7eedf601",
+      "text": "A $66.83 million long is not conviction arriving.\n\nIt is a new wallet pressing into a short book, taking profit and adding again.\n\nIt still holds Hyperliquid's largest Bitcoin long.\n\nShorts hold $480 million in unrealized gains, and I read that book as the price that has to move.\n\nI say the bounce-chasers quoting this long lose: a close below its entry proves leverage, not conviction.\n\nAdds again and the book flips; cuts and the shorts were right all along.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance271-econotimes-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T13:36:04.868031Z"
     }
   ]
 }
