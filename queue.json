@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "85389acf3033",
-      "text": "Revenue up 103% for the quarter just reported, yet Nvidia shares fell 26% in November: that is not growth failing, it is a valuation breaking.\n\nThe buildout is now borrowed money, not cash-rich giants spending their own, so a record quarter cannot answer a financing question.\n\nI give the bad-month history more weight than the earnings print: months like this usually fall further before they recover.\n\nCheap earnings or a cooling buildout, Monday's close settles it.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvidia-26pct-103pct-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T02:49:37.535773Z"
-    },
-    {
       "id": "5383763403bb",
       "text": "Peter Schiff: \"I can't think of any reason to buy right now, but there are plenty of reasons to sell.\"\n\nFriday already delivered the weekend he warns about: $228 million in leveraged bets was liquidated in one hour, while no daily close has broken Galaxy's $58,525 tripwire.\n\nI give the flush more weight than the warning: a market that already forced its longs out has less left to force.\n\nRough weekend ahead or the flush already happened: which does Sunday's close prove?\n\n$BTC $ETH #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/schiff-sell-reasons-full-2026-11-29.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T02:47:57.748506Z"
+    },
+    {
+      "id": "0ae353b74bc8",
+      "text": "7.97% was Friday's close, not its low: TQQQ slid further after the bell.\n\nAfter hours it printed $47.72; the token's weekend low dipped below it, then bounced back above.\n\nThe fund stopped at the bell; the token kept printing all weekend.\n\nI say the weekend buyers lose: the daily triple reset reprices the bet at Monday's open, not the weekend print.\n\nMonday's open settles it: hold above the after-hours print, or a gap hands the bounce straight back.\n\n$TQQQB #Nasdaq100",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance229-clearank-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T03:07:35.388484Z"
     }
   ]
 }
