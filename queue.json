@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1ce7cd076c18",
-      "text": "About $59,000 of electricity alone goes into each bitcoin, and the coin trades below that line.\n\nMore than 45% of hours turned unprofitable for mid-tier rigs in November, and their leases and loans do not pause for a power bill.\n\nI read the cost line as a ceiling, not a floor: it caps the bounce until power prices fall or the price reclaims it.\n\nSwitch off or mine at a loss: which does a Texas miner pick first?\n\n$BTC #Bitcoin #Mining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/bitcoin-mining-cost-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T11:34:28.751891Z"
-    },
-    {
       "id": "9a4e564ab11a",
       "text": "A 3.33x return that was never sold is a mark, not a result.\n\nYZi Labs put $224 million into crypto projects over two years, and Ella Zhang said the multiple is book value, not distributions, because the firm still holds the assets.\n\nI give that multiple less weight than one realized exit: a mark needs no buyer, and November already cut Bitcoin by nearly a quarter.\n\nPaper mark or proven skill, the next realized exit settles it.\n\n#Crypto #VentureCapital",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/yzi-labs-333x-2026-11-29.png",
@@ -5295,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T11:19:00.189435Z"
+    },
+    {
+      "id": "79a6ad950347",
+      "text": "$12.27 million of shorts died in one hour; the buying was a margin call, not a bid.\n\nBitcoin reached $45,050 on covering orders, while long liquidations barely registered.\n\nI read the bounce as a squeeze with no spot bid behind it until a buyer shows up at this price.\n\nThe hour before it printed the same shape, shorts dying while longs stood still.\n\nIf the next hour prints longs dying again, the bounce holds; if shorts keep dying, the squeeze runs out of fuel.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance263-econotimes-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T11:39:23.991668Z"
     }
   ]
 }
