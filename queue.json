@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2ece52dadbd5",
-      "text": "A whale unstaked 11,106 ETH after four years and came out 989 coins richer, so the loss headline is not the story.\n\nThe same wallet gets two different losses in two outlets, because the headline entry price does not fit late 2022, when the stake supposedly opened.\n\nI give the token count more weight than either dollar loss: the coins grew, the dollars fell, and neither outlet shows a sale.\n\nSold or just unstaked, which does the wallet's next transaction show?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-unstake-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T20:17:30.542254Z"
-    },
-    {
-      "id": "7e1c028fd823",
-      "text": "21 cryptographers formed a review group, and the rumor mill read it as a confession.\n\nThe group named no break, no system, and no date: its first statement is still marked forthcoming, and the engineer who shared it said the post was not an announcement.\n\nI give the group's silence more weight than the speculation: a group built to disclose a break has disclosed nothing yet.\n\nBreak confirmed or procedure only: which does the group's first statement deliver?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cirg-review-group-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T20:18:55.692309Z"
-    },
-    {
       "id": "3426e1cc9dbb",
       "text": "$883.5 million can be demanded in cash today, and Trump Media still says it will pay without selling bitcoin.\n\nThe plan was cash and credit, but 11,385 BTC sat pledged to its yield program at September 30, so the coins it promises to preserve were already committed elsewhere.\n\nI give the credit line more weight than the pledge: a pledged coin is not a free coin, and the put decides which one pays.\n\nCredit or coin sale, today's disclosure settles it.\n\n#TrumpMedia #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/trump-media-pledge-bitcoincom-2026-11-30.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T20:11:38.262830Z"
+    },
+    {
+      "id": "7b4a1dc3b99f",
+      "text": "Roughly $444 million sits in pools just called insecure, and the calm advice is the tell.\n\nThe flaw hits today's computers, not a future quantum one, and no vote can swap the curve out.\n\nOne forged proof could drain a pool for far less than it guards, so the waiting holders lose the calm weeks to attackers.\n\nAbout 5,150 ETH left within hours; a refill would prove the calm right.\n\nStay or leave, the first forged proof settles who paid for the calm.\n\n#Ethereum #Privacy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance298-theblock-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T20:20:13.734139Z"
     }
   ]
 }
