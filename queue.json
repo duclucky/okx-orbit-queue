@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7a014d803d81",
-      "text": "Seoul called ₩10.76 trillion into its rescue fund on Sunday, two days after the KOSPI bounced without it.\n\nAt 0.3% of the market's capitalisation, it can signal, not absorb, and President Lee himself said its impact may be limited.\n\nI give the president's doubt more weight than the capital call: the fund's 2020 and 2022 preparations never led to a purchase, so it is an announcement until it buys.\n\nRescue or announcement, Monday's open settles it.\n\n$EWYB #KOSPI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kospi-stabilization-fund-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T23:12:27.463616Z"
-    },
-    {
       "id": "6dfe9386244d",
       "text": "The options book buys protection into December and still bets on $80,000 by Christmas.\n\nThe December 11 expiry holds more puts than calls, while the year-end book leans the other way.\n\nI give the hedge more weight than the hope: protection costs real money, and an $80,000 call this far out costs almost nothing.\n\nHedge or hope, which expiry tells the truth about December?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/deribit-options-pc-2026-11-30.png",
@@ -5327,6 +5319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T23:12:13.513772Z"
+    },
+    {
+      "id": "c09709e64bd6",
+      "text": "Schiff called $49,500 the start of the biggest crash in Bitcoin history, then called the fall normal.\n\nSunday he put a true crisis below $10,000, after Bitcoin had already broken his first line.\n\nI say the call loses on its own rule: the pattern completes on a close, the close happened, and the bounce followed.\n\nBiggest crash or moved goalpost, the next daily close settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance310-tokenpost-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T23:19:10.769587Z"
     }
   ]
 }
