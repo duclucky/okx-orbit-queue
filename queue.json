@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "968eb22928eb",
-      "text": "102% is Crypto.com's newest Bitcoin reserve ratio, and it was measured in December 2022.\n\nI give the stale-paperwork reading more weight than the still-backed one: wallet addresses show assets, never what the exchange owes.\n\nStale paperwork or still backed, which does the next attestation prove?\n\n#ProofOfReserves",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cryptocom-por-decentradge-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T12:41:42.059706Z"
-    },
-    {
-      "id": "83a2ce3e717b",
-      "text": "88.24% support is a clock starting, not lending starting.\n\nThe last count sat one vote short; now it holds above the threshold, and two validators changing their minds restart the whole two-week countdown.\n\nI give the vote less weight than the version it unlocks: fixed-term loans with no collateral and no on-chain liquidation, screened by brokers off the ledger.\n\nMissing piece or a clock that restarts, December 11 settles it.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-lending-8824-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T12:47:31.372543Z"
-    },
-    {
       "id": "a6637c3a6ecf",
       "text": "960 ETH is all that waits to leave Ethereum staking, against 580,068 ETH waiting to enter.\n\nI read the empty exit line two ways: nobody wants out, or everybody who wanted out already left. I give the second more weight, because the line cleared in a week while the entry line barely moved.\n\nThe buyers are queued, or the sellers are just regrouping?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-queues-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T12:30:50.171100Z"
+    },
+    {
+      "id": "054a9cee548b",
+      "text": "105.16 was the dollar's highest print in almost two years, and the runaway-dollar story peaked with it.\n\nPayrolls lost 6,000 jobs on Friday, ending the dollar's winning run on the very day the high printed.\n\nThe crypto slump fed the dollar's safe-haven bid, not the other way round.\n\nI say the hike-certainty readers lose: a dollar that stalls on weak jobs never drove this flush alone.\n\nHike certainty or a stalled dollar, Wednesday's Fed decision settles it.\n\n#Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance268-moneycontrol-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T12:50:46.550298Z"
     }
   ]
 }
