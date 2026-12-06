@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b28bd2ec94e5",
-      "text": "Minting 1 billion IBS tokens is not a market dump. It is a governance account printing the supply it was supposed to guard.\n\nBlockaid traced the mint to a privileged governance account, and the sales took $5.71 million in USDT from the PancakeSwap pool.\n\nI give the governance label no weight until Pots Money names who held that key and revokes the mint authority.\n\nStolen key or governance flaw, the next Pots Money statement settles it.\n\n$IBS #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibs-pots-money-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T06:19:37.864742Z"
-    },
-    {
-      "id": "589bd579c5b6",
-      "text": "47% is all Aave proposes to lend against Strategy's tokenized shares, and the bitcoin pile buys no better rate.\n\nThe proposal prices the token on its own volatility, and its worst falls cluster on weekends, when bitcoin trades and the shares do not.\n\nI give the frozen weekend feed more weight than the pile: the collateral moves while its price sleeps.\n\nBacked pile or frozen feed: which does the first weekend prove?\n\n$MSTRc #Aave",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aave-mstrc-factors-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T06:34:18.482523Z"
-    },
-    {
       "id": "e4694ed06a80",
       "text": "An estimated $1.83 billion is what keeping depositors whole cost the insurance fund. That is the price of a contained failure.\n\nUnited Fidelity closed Friday, the biggest US bank failure since April 2024, and reopened Saturday as First Citizens branches.\n\nI give the Saturday reopening more weight than the failure count: this transfer absorbed the loss overnight instead of queuing depositors.\n\nContained failure or first crack, Monday's reopening settles it.\n\n#Banking #FDIC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/united-fidelity-fdic-2026-11-29.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T06:19:25.083201Z"
+    },
+    {
+      "id": "0fddd506c2a3",
+      "text": "Friday's flush did not end forced selling: $28.3 million in shorts was liquidated in four hours as the bounce was cheered.\n\nLong liquidations were $12.3 million in the same window, and I say the four-hour split is the live tape: forced closes follow price, so the side that shorted the bounce is paying now.\n\nIf the next four hours print shorts again, the switch holds and the bounce-chasers lose; if longs lead, the bounce is clean and I am wrong.\n\n#Crypto #Liquidations",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance243-vylos-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T06:36:40.707724Z"
     }
   ]
 }
