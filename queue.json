@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a8ae074fcee4",
-      "text": "Robin Brooks says the Fed ends up holding in December. The crowd prices that at 0.5%.\n\nBrooks reads the blackout as the mechanism: from today the Fed cannot talk markets down, while the dollar index at 104.5 keeps tightening conditions for it.\n\nI give the silence more weight than the hike price: Bitcoin absorbs a silent Fed first, and no official can calm the tape in between.\n\nMeltdown forces a hold or the hike lands anyway: which does December 9 settle?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/brooks-fed-blackout-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T02:03:35.788758Z"
-    },
-    {
       "id": "de02978d4456",
       "text": "Tether is valued at $200 billion on Forbes's figure, yet a stake bought in 2017 stayed unnamed until now, and I read that gap as deliberate privacy, not paperwork.\n\nFulgur Ventures kept funding deals beside Tether in public while the ownership stayed private, so both clocks ran side by side.\n\nI give that overlap more weight than the Kaspersky past he sold out of long before the sanctions era.\n\nDisclosure owed or a private cap table, Tether answering on the record settles it.\n\n$USDT #Tether",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tether-owner-bezrodnykh-2026-11-29.png",
@@ -5263,6 +5255,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T01:53:07.265126Z"
+    },
+    {
+      "id": "def19bcce11f",
+      "text": "$58.24 is not a recovery. It is SOL back at the ceiling that already sent it to $53.21.\n\nForced selling killed the last bounce too: longs chasing the recovery were closed out as SOL fell.\n\nI say the rebound buyers lose: a ceiling tested twice is not a bottom, it is a warning.\n\nRecovery or a second rejection, the next daily close settles it.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance225-cryptobubbles-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T02:05:02.378529Z"
     }
   ]
 }
