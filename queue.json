@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b405ff77696e",
-      "text": "Nvidia shares surged 31% in a day on Jensen Huang's return, and a pardon put on the table the next day prices his testimony.\n\nVance then said Huang faces no federal investigation and no evidence of a crime.\n\nI read the pardon against the California subpoena it cannot touch: a shield offered where no federal charge exists, teeth left where it cannot reach.\n\nCover or exposure, Thursday's public hearing settles it.\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/pardon-huang-nypost-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T23:47:42.147848Z"
-    },
-    {
-      "id": "03e090c63bf3",
-      "text": "$131.89 million in shorts yesterday is $66.5 million this morning on the wallet tracked as Wintermute's.\n\nI read that halving as management, not conviction: a bet held for Wintermute's own bear-market call does not cut itself in half overnight.\n\nThe short shape survived the cut, with ETH now the largest short ahead of SOL and BTC.\n\nHedge book or directional bet, the next Wintermute update settles it.\n\n$BTC $ETH $SOL #Bitcoin #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wintermute-shorts-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T23:48:31.795623Z"
-    },
-    {
       "id": "8aee33b8368f",
       "text": "A probe opened in 2024 and a no-sell list from June 2025 are why Khanna can ask about Kang Wei instead of the affair.\n\nHis question is whether Huang knew Kang Wei was building data centers for China, with Nvidia chips routed through Singapore.\n\nI read this as a knowledge test, not a conduct trial: the answers are checkable against Nvidia's own records, not Huang's memory.\n\nConduct inquest or chip-diversion probe: which hearing does Huang walk into on Dec 3?\n\n$NVDAB #NVIDIA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/khanna-kangwei-2026-11-30.png",
@@ -5327,6 +5311,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T23:43:09.729647Z"
+    },
+    {
+      "id": "72c54cf32bd5",
+      "text": "A wallet created hours earlier opened a 20x long, and the $6 million it shows is luck wearing timing's clothes.\n\nLookonchain tracked the position: still open, still paper profit, no closed win behind the headline.\n\nI call it a lucky entry, not a bottom signal: a single trade from a single wallet proves nothing about the market.\n\nSkill or luck, which does the wallet's next trade prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance312-tradingview-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T23:48:33.813844Z"
     }
   ]
 }
