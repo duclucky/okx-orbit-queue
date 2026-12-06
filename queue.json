@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "47c0141f0308",
-      "text": "A 10.2-day wait to stake against a 4.1-hour wait to leave is not holders voting with their feet.\n\nConviction says they lock through the drawdown. Plumbing says the same churn limit is clearing old stake slowly, and I give the queue no demand weight until the active stake rises.\n\nLocked conviction or locked plumbing, the next closed-day print settles it.\n\n$ETH #Ethereum #Staking",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-queues-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T09:07:39.649853Z"
-    },
-    {
-      "id": "6926da2f35f0",
-      "text": "A 50.4% long share that was 29.8% this morning is not top traders changing their minds.\n\nI give the re-ranking more weight than the flip: the 7-day group is rebuilt every hour, so the split can move when the names in it change, even while Bitcoin eased.\n\nNew longs or new names: which does the next Satoshi Index edition show?\n\n$BTC #Bitcoin #Derivatives",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/satoshi-index-501-2026-11-29-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T09:16:04.254820Z"
-    },
-    {
       "id": "4905c0ad5ca2",
       "text": "$182 million of Circle's $865 million quarter came from a presale of ARC tokens, not from the USDC business.\n\nReserve income fell in the same quarter, and the workforce shrank with it. That is pressure wearing a beat, not a business accelerating.\n\nI give Monday's share open the deciding vote: if the shares open above Friday's close, the headline won and my split read is wrong.\n\nCore growth or one-off lift: Monday's open settles it.\n\n$CRCLB #Circle #USDC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/circle-q3-presale-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T09:05:54.507995Z"
+    },
+    {
+      "id": "4da61092f229",
+      "text": "32,367 BTC walked into Binance from retail wallets, and a deposit makes coins sellable, not sold.\n\nCryptoQuant prices them at 0.937 of cost.\n\nDeepest arrival loss since the last capitulation, and they kept arriving as the price fell.\n\nI call the bottom-callers losers: handing over losses is capitulation in motion, not cleared.\n\nIf the next print fades and the ratio returns to cost, the clearing read wins.\n\nBottom cleared or selling unfinished: does the next print fade or grow?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance254-cryptonews-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T09:20:56.346920Z"
     }
   ]
 }
