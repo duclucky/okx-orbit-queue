@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3426e1cc9dbb",
-      "text": "$883.5 million can be demanded in cash today, and Trump Media still says it will pay without selling bitcoin.\n\nThe plan was cash and credit, but 11,385 BTC sat pledged to its yield program at September 30, so the coins it promises to preserve were already committed elsewhere.\n\nI give the credit line more weight than the pledge: a pledged coin is not a free coin, and the put decides which one pays.\n\nCredit or coin sale, today's disclosure settles it.\n\n#TrumpMedia #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/trump-media-pledge-bitcoincom-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T20:43:51.277613Z"
-    },
-    {
-      "id": "0eb5ffceb5d4",
-      "text": "$6.5 billion is the freeze, not the recovery: the order stops the hackers moving anything, and the frozen pile still sits with its holders.\n\nAbout $2.85 billion was frozen or intercepted, and converted coins sit where no issuer can freeze them, so the paper reaches only the held slice.\n\nI give the December 1 hearing more weight than the order: the court decides then whether the firms holding them must hand them over.\n\nHand over or hold on, which does December 1 deliver?\n\n#Crypto #ADGM",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/adgm-freezing-order-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T20:52:42.984753Z"
-    },
-    {
       "id": "ca07cb097d3d",
       "text": "$79,100 is a crowd waiting to break even, not a chart line, and it has capped Bitcoin three times in this bear market.\n\nNear it, holders choose: exit with losses still small, or hold for a later gain.\n\nI read the 24.5% gap as the real verdict: this level is being remembered, not tested, and I give the holders' decision more weight than the line.\n\nExit at break-even or hold through it, the first close above $79,100 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-cost-basis-79100-2026-11-30.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T20:39:13.820609Z"
+    },
+    {
+      "id": "d7496dee03ae",
+      "text": "$45,316 closed 13.3% below the average holder's cost, and dip readers still call it a touch.\n\nThursday touched the realized price; Friday closed under it, first since January 2023.\n\nThat cost rises when coins move higher and falls only when coins sell at a loss.\n\nPast bear markets spent months below it, not one weekend.\n\nI say the dip readers lose until a close back above cost proves them right.\n\nDip or underwater average, the next daily close is the vote.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance300-cryptocompass-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T20:53:19.399386Z"
     }
   ]
 }
