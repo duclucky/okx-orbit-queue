@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c9d65f37a85e",
-      "text": "$144.7 million flowed into tokenized stocks in seven days, and I read that as demand for access, not a forecast.\n\nTokens trade all weekend while the exchange is shut, yet the weekend price called Monday's direction only 60.1% of the time.\n\nI give the inflow weight only as access demand: if Monday's opens follow the weekend prints, the forecast read wins and mine fails.\n\nAccess or arbitrage, Monday's open settles it.\n\n#TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tokenized-stocks-flows-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T19:10:54.808112Z"
-    },
-    {
-      "id": "15e0ef92c4ab",
-      "text": "The 145bp French-German gap was already priced Friday morning, before S&P cut the outlook, so Monday has to prove the cut added anything.\n\nFrance yielded 4.74% while its rating stayed A+, with the outlook now negative across the major agencies.\n\nI give the funding test more weight than the headline: a wider gap alone is a French repricing, not a Bitcoin margin call.\n\nLocal repricing or funding spillover, Monday's bond and funding prints settle it.\n\n#Macro",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sp-france-outlook-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T19:20:42.309656Z"
-    },
-    {
       "id": "9ac10a86367c",
       "text": "CleanSpark sold 23% more Bitcoin than it mined in the September quarter, and still reported a $987.1 million annual loss.\n\nThe CFO set no minimum Bitcoin balance, and said the sales fund acquisitions and AI data centers without new shares or debt.\n\nI read that as a miner spending its stack, not de-risking it: the next quarter either rebuilds the treasury or spends it down again.\n\nDe-risking or landlord, which does the next holdings print show?\n\n#CleanSpark #BitcoinMining",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cleanspark-earnings-2026-11-30.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T19:03:33.836919Z"
+    },
+    {
+      "id": "6a0d426cc110",
+      "text": "$399.1 million liquidated is the doom readers' number, and it condemns their read.\n\nAave cleared the record wave overnight, leaving less than $1 of bad debt.\n\nOne unnamed market maker bought nearly every large liquidation.\n\nI say the doom readers lose: the next leg must break the machine, not the borrowers.\n\nA bad-debt print above a dollar breaks my read.\n\nReal bad debt crowns the doom readers; a clean clear bills them for the call.\n\n$AAVE #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance294-aave-llamarisk-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T19:22:02.367749Z"
     }
   ]
 }
