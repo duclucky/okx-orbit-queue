@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "afc1fedfe2e9",
-      "text": "A 5,372x return is not a panic sale, it is a cost basis finally cashing in.\n\nOne ICO wallet sent 32,010 ETH to exchanges, and the chain shows deposits, not a confirmed sale.\n\nI read it as a holder taking a decade-old win, not a market calling a top.\n\nCost-basis win, or the first exit of the ICO cohort? The wallet's next transfer settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ico-whale-eth-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T01:18:26.851921Z"
-    },
-    {
       "id": "ee489859d999",
       "text": "67.9% of Solana's stake moved to Agave v4.4.2 in under a day, and I read that speed as trust in Anza, not proof the fix mattered.\n\nAnza ordered every Agave node to upgrade without naming the fault the QUIC change guards against, while calling clusters safe.\n\nStake moved first, nodes lagged: the build holds most of the stake on a minority of gossip nodes, so the slow tail is the small operators.\n\nTrust answered or disclosure still owed, Anza naming the fault settles it.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/agave-adoption-cwd-2026-11-29.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T01:11:18.539801Z"
+    },
+    {
+      "id": "7f2d3c4c2358",
+      "text": "28,000 BTC moved after 7 years silent, and the market read a migration as a dump.\n\nThe coins shifted to newer addresses that hide the exposed keys, which Kairos reads as migration, not a sale.\n\nI say the panic readers lose: hiding a key is not selling a coin, and the new wallets are still not quantum-proof.\n\nIf the next move lands on an exchange, call it a dump; if the coins sit still, call it a migration.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance222-moneycontrol-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T01:20:16.742514Z"
     }
   ]
 }
