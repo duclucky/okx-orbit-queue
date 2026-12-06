@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fd3bb1be0077",
-      "text": "Nearly $389 million in losses from complaints tied to crypto ATMs is why Massachusetts wants every machine banned.\n\nKiosks turn cash into crypto at the curb, so scammers steer victims to them.\n\nThe bill must pass and be signed by January 5 or restart next session.\n\nI bet the calendar kills it: five weeks is too short for a statewide ban, and it comes back as caps.\n\nBan the machines or cap the deposits: which stops the next scam?\n\n#CryptoATM #Regulation",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/massachusetts-atm-ban-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T14:45:56.158617Z"
-    },
-    {
-      "id": "f0d99a649c1e",
-      "text": "Nearly $800 in one minute is not a seller with a thesis. It is longs selling themselves.\n\nA liquidation is a market sell that hits the next liquidation level, and more than $69 million in longs was liquidated as the drop hit, mostly through Binance and OKX.\n\nI give the cascade more weight than a fresh seller: a quick return above the range proves the longs were the whole story.\n\nForced selling or a real seller, the next test of the range settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-800-minute-liquidations-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T14:48:40.278166Z"
-    },
-    {
       "id": "a67f08fdaf7d",
       "text": "A $1 million bitcoin buy its buyer will not price is a pilot no outsider can check.\n\nThe Czech National Bank booked the bitcoin at cost, parked it with a custodian it will not name, and will not say how much it owns or what it paid.\n\nI give the silence more weight than the size: $1 million against roughly $180 billion in reserves reads as a headline, not a holding, until the bank names a price.\n\nMilestone or mirage: does the next central bank copy the buy, or copy the silence?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/czech-cnb-bitcoin-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T14:37:39.025446Z"
+    },
+    {
+      "id": "8919aed41313",
+      "text": "$1.75 billion moved, and dump callers read a sale before asking where it went.\n\nIt landed in Binance's announced cold address, in a move to 10 new addresses with keys never on chain.\n\nA sale needs a buyer and an exchange deposit; this transfer had neither.\n\nI call the dump read dead: the coins never left Binance custody.\n\nThe promised reserves update settles custody.\n\nIf the next batch hits an announced address, dump callers pay; if an exchange, the migration read pays.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance276-tokenpost-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T14:54:30.318267Z"
     }
   ]
 }
