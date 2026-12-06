@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "38d69a11a35a",
-      "text": "7,004 BTC landing in Kraken's cold wallet is custody, not a sale waiting to happen.\n\nI give the address label more weight than the deposit headline: a cold wallet is storage, not the trading book, and Kraken led tracked net inflow at $683 million while Binance led outflow.\n\nCold custody or a staged sale: which does the cold wallet's next move prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kraken-cold-wallet-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T04:47:34.946290Z"
-    },
-    {
       "id": "a474c843d5ec",
       "text": "ZEC is down 42.5% in November, and the chart reads like the privacy trade dying.\n\nI give the calendar more weight than the chart: futures open interest fell 35% this month, so the leverage left before Monday's Dev Fund vote, not after it.\n\nDead thesis or de-levered book: which does Monday's poll result prove?\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zec-devfund-vote-2026-11-29-crop.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T04:38:08.513380Z"
+    },
+    {
+      "id": "471dcecc1da6",
+      "text": "Targets chase the tape: Needham sliced its Coinbase target from $197 and still stamped the stock a buy.\n\nThe same session printed Coinbase's lowest close in a year, so the rating followed the fall instead of forecasting it.\n\nI call the buy label dead, unless Monday's close back above Friday's print revives it.\n\nBuy label or falling knife, Monday's close settles which side the $143 target was on.\n\n$COINB #Coinbase",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance236-marketbeat-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T04:48:36.311712Z"
     }
   ]
 }
