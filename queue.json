@@ -5287,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T08:48:43.047673Z"
+    },
+    {
+      "id": "592b07289a33",
+      "text": "3,500 BTC left BitGo today, and the dip-buying label arrived before any buy did.\n\nLookonchain read it as whales buying the dip, yet a withdrawal shows custody moving, not a purchase filling.\n\nI read the label as the loser: ETF holders pulled $1.38 billion in December while these wallets only moved custody.\n\nDip-buyers or label sellers: the next transfer decides who pays for the label.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance253-lookonchain-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T09:05:54.507995Z"
     }
   ]
 }
