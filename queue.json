@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "70e09c95515d",
-      "text": "Bitcoin gave back Friday's rally and now sits more than 4% below its $61,271 weekly open.\n\nFriday morning it was on course to end the losing streak. I read the give-back as sellers answering a holiday session, with steady ETF selling supplying the fade.\n\nI give Sunday's midnight close the deciding vote: unless buyers reclaim the open, the streak extends.\n\nStreak snapped or streak extended, Sunday's close settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-weekly-giveback-chart-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T10:12:51.727437Z"
-    },
-    {
-      "id": "cbe955a5376f",
-      "text": "100 million ZRO locked for a launch is not demand, it is supply taken off the table.\n\nThe Foundation already owned the tokens, staked them on the same terms as everyone else, and no liquid token lets holders exit until the March unlock.\n\nI give the launch more weight than the lockup: if Zero produces its first blocks tomorrow, the security story holds, and the price read can wait.\n\nDemand locked in or tokens parked: which do tomorrow's first blocks prove?\n\n$ZRO #LayerZero",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/zro-layerzero-stake-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T10:19:32.924775Z"
-    },
-    {
       "id": "5650a742c969",
       "text": "A 0.8% gain for Nvidia shares against a 4.76% chip ETF jump is not a chip rally, it is Nvidia left behind.\n\nI read Friday as buyers taking the sector while leaving Nvidia's discount in place, with the hearings still ahead.\n\nSector rally or Nvidia discount, Monday's close settles it.\n\n$NVDAB #NVIDIA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-soxx-lag-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T10:06:03.662641Z"
+    },
+    {
+      "id": "5c9d78387762",
+      "text": "Hydration offered 160 ETH for its stolen coins back, with Saturday as the test.\n\nThe deadline passed with 1,421 ETH still gone and the return address empty.\n\nHours after the offer, the wallet sent the ether to Tornado Cash.\n\nGovernance repaid the loans from funds frozen on the attacker's account.\n\nI call the bounty a failure: containment paid, recovery did not.\n\nRecovery or containment, which one does the empty address prove?\n\n#Hydration #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance258-hydration-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T10:25:00.145787Z"
     }
   ]
 }
