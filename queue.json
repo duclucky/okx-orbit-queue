@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3cc8d2ecdbd0",
-      "text": "Wall Street's fear gauge fell 34% in the week to Friday. Crypto's fear gauge reads 11 today, the same as a week ago.\n\nThe VIX collapse is stocks exhaling after their worst week, while crypto's gauge never left extreme fear through the slide.\n\nI read the split as crypto's fear belonging to its own sellers, not the wider market's mood.\n\nWall Street calm or crypto's own fear, which gauge moves first on Monday?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fear-greed-11-tlt-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T09:50:59.114975Z"
-    },
-    {
       "id": "70e09c95515d",
       "text": "Bitcoin gave back Friday's rally and now sits more than 4% below its $61,271 weekly open.\n\nFriday morning it was on course to end the losing streak. I read the give-back as sellers answering a holiday session, with steady ETF selling supplying the fade.\n\nI give Sunday's midnight close the deciding vote: unless buyers reclaim the open, the streak extends.\n\nStreak snapped or streak extended, Sunday's close settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-weekly-giveback-chart-2026-11-29.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T09:41:50.346622Z"
+    },
+    {
+      "id": "60adb31a307c",
+      "text": "Kraken did not become a bank on Friday: $43 billion across 7.1 million accounts waits on a conditional approval.\n\nThe OCC approved the charter with conditions attached, and only final approval proves my read wrong.\n\nI call the charter celebrants losers: final approval or paper, the next OCC print settles it.\n\n#Kraken #Banking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance256-payward-crop-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T09:53:20.818693Z"
     }
   ]
 }
