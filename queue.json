@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "de02978d4456",
-      "text": "Tether is valued at $200 billion on Forbes's figure, yet a stake bought in 2017 stayed unnamed until now, and I read that gap as deliberate privacy, not paperwork.\n\nFulgur Ventures kept funding deals beside Tether in public while the ownership stayed private, so both clocks ran side by side.\n\nI give that overlap more weight than the Kaspersky past he sold out of long before the sanctions era.\n\nDisclosure owed or a private cap table, Tether answering on the record settles it.\n\n$USDT #Tether",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tether-owner-bezrodnykh-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T02:18:56.867814Z"
-    },
-    {
       "id": "d54f07d66cb7",
       "text": "A 100% chance of two Fed hikes by March sounds hawkish until the swap curve is read.\n\nA fortnight ago traders priced an extra hike plus a 35% shot at one more after that. Now the next hike is only likely by mid-year, and easing is priced later next year.\n\nI give the paring more weight than the headline odds: Bitcoin fell on Friday while stocks rallied, so rate fear alone does not explain the tape.\n\nHawkish pause or hiking cycle ending: which does the December meeting prove?\n\n$BTC #Fed",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fed-ois-paring-2026-11-29.png",
@@ -5263,6 +5255,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T02:05:02.378529Z"
+    },
+    {
+      "id": "6374d640eea7",
+      "text": "A KYC gate stands between Falcon USD and its peg, and the print reads $0.9957.\n\nIt has spent 46 days past the watch band while Tether and USDC stayed inside it.\n\nMinting and redemption run through that gate, so arbitrage cannot move at market speed.\n\nI say the discount buyers lose: a gated exit does not re-peg a dollar.\n\nIf the next print still sits on watch, the discount is the peg; if it reclaims the band, call it a wobble.\n\n$USDf #FalconFinance",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance226-stnews-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T02:23:32.432728Z"
     }
   ]
 }
