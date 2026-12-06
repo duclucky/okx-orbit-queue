@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9a4e564ab11a",
-      "text": "A 3.33x return that was never sold is a mark, not a result.\n\nYZi Labs put $224 million into crypto projects over two years, and Ella Zhang said the multiple is book value, not distributions, because the firm still holds the assets.\n\nI give that multiple less weight than one realized exit: a mark needs no buyer, and November already cut Bitcoin by nearly a quarter.\n\nPaper mark or proven skill, the next realized exit settles it.\n\n#Crypto #VentureCapital",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/yzi-labs-333x-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T11:45:40.513105Z"
-    },
-    {
-      "id": "e6c4ba67ec7c",
-      "text": "The staking yield is advertised, the exit fee is not: one ETH fund swung from 76.05% staked to 50.9% at September's end.\n\nWhen redemptions drain the reserve, a trading firm fronts the cash while the ETH waits in the exit queue, for a fixed fee that lands on the seller's price.\n\nI read the yield as the advertised half and the exit fee as the contingent half: it only bites when everyone leaves at once.\n\nYield earned or exit priced in: which does the next redemption week prove?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/staking-eth-etf-exit-fee-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T11:46:08.178628Z"
-    },
-    {
       "id": "cc02252ece5c",
       "text": "TrendForce dated the memory turn to 2028, and Friday's rebound bought the shares anyway.\n\nMicron is down 39.3% since late September, yet its chief says most of next year's supply is already committed.\n\nI give the dated forecast more weight than one short session, because supply keeps growing while buyers slowed their orders.\n\nTurn dated or shortage extended: which does the next contract-price print settle?\n\n$MUB #Micron",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/micron-trendforce-2028-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T11:39:23.991668Z"
+    },
+    {
+      "id": "f5db3a05bf1e",
+      "text": "109,300 BTC reached exchanges in a day, and nearly 99% of it was held at a loss.\n\nI say the bottom-callers lose: coins sent to exchanges at a loss are sale-ready, not patient, and the bottom needs those inflows to slow.\n\nCapitulation or just arrival, the next inflow print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance264-econotimes-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T11:53:38.487258Z"
     }
   ]
 }
