@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a67f08fdaf7d",
-      "text": "A $1 million bitcoin buy its buyer will not price is a pilot no outsider can check.\n\nThe Czech National Bank booked the bitcoin at cost, parked it with a custodian it will not name, and will not say how much it owns or what it paid.\n\nI give the silence more weight than the size: $1 million against roughly $180 billion in reserves reads as a headline, not a holding, until the bank names a price.\n\nMilestone or mirage: does the next central bank copy the buy, or copy the silence?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/czech-cnb-bitcoin-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T15:17:28.582457Z"
-    },
-    {
-      "id": "570b0b61143c",
-      "text": "20 BTC entered CoinJoin mixes while 578.5 BTC stayed put, and that split is the whole story.\n\nA CoinJoin pools coins from many users, so Galaxy could trace the 20 BTC in but not the outputs out.\n\nI give the laundering read more weight than a white-hat return: nobody needs a mixer to hand coins back.\n\nLaundering run or white-hat return, the next move from the 578.5 BTC address settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/liquid-coinjoin-20btc-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T15:21:11.345269Z"
-    },
-    {
       "id": "86cd852ed0b8",
       "text": "1,637 BTC long is not conviction. It is a liquidation line walking up to meet the price.\n\nThe position grew after the flip from short, and the liquidation level climbed with it while the entry barely moved.\n\nI read the adds as the long tightening its own noose: the line now sits at $59,393, closer to the price than the flip left it.\n\nBigger long or forced seller: which does the $59,393 print settle?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-long-1637-2026-11-29-crop.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T15:11:20.905226Z"
+    },
+    {
+      "id": "945a4504d75f",
+      "text": "Nakamoto doubled its cover to 4,000 BTC of puts the day before the break, and Kraken alone decides whether the hedge counts.\n\nI say the hedge buyers lose: the cover is worth about $43 million on paper at the low, before premiums and fees, most of it expires Christmas Day, months before the first principal payment, and Kraken credits only trades that qualify.\n\nHedge saved or paper shield, the Christmas Day expiry settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance278-cryptoslate-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T15:21:57.042197Z"
     }
   ]
 }
