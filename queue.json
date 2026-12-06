@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ee489859d999",
-      "text": "67.9% of Solana's stake moved to Agave v4.4.2 in under a day, and I read that speed as trust in Anza, not proof the fix mattered.\n\nAnza ordered every Agave node to upgrade without naming the fault the QUIC change guards against, while calling clusters safe.\n\nStake moved first, nodes lagged: the build holds most of the stake on a minority of gossip nodes, so the slow tail is the small operators.\n\nTrust answered or disclosure still owed, Anza naming the fault settles it.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/agave-adoption-cwd-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T01:22:48.429202Z"
-    },
-    {
-      "id": "d4ed498ac63d",
-      "text": "About 53 cents is what Trump Media's Bitcoin is worth to its lenders, and that haircut, not the $2.3 billion headline, is the treasury story.\n\nBitcoin must be sold before it repays a dollar debt, and the sale proceeds stay in the collateral account, so the coins cannot pay their own bill.\n\nI read it as a loan dressed as a treasury: the coins back promises that come due in dollars, on a date the holders pick.\n\nTreasury or trapped collateral: which does November 30 prove?\n\n$BTC #TrumpMedia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/trump-media-53c-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T01:36:50.389874Z"
-    },
-    {
       "id": "0fa7ca3f0a7e",
       "text": "60,845 Bitcoin sold by MARA and Riot is not a treasury trim, it is miners quitting the holder business.\n\nRiot sold 4.3 times what it mined, and MARA used its sale to repay loans backed by its own coins.\n\nI read that as price-insensitive supply: the coins leave because power bills and lenders come due, not because miners called a top.\n\nFunding the pivot or spending the treasury, the next miner update settles it.\n\n$BTC #Bitcoin #Mining",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/miner-sales-60845-2026-11-29.png",
@@ -5271,6 +5255,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T01:20:16.742514Z"
+    },
+    {
+      "id": "424b596f68e8",
+      "text": "Nvidia shares closed Friday at $138.81 on a probe of one chief executive.\n\nThe filing then added former sales chief Ajay Puri, over an unreported relationship with a former Super Micro sales leader, and $NVDAB printed $134.17 while Nasdaq slept.\n\nI say the contained-probe readers lose: Puri plus a withdrawn controls sign-off is a system read, not a personnel read.\n\nIf December 9 brings a clean filing, the discount was weekend noise; if it brings delay, $138.81 was not the low.\n\n$NVDAB #NVIDIA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance223-businesstoday-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T01:38:05.813755Z"
     }
   ]
 }
