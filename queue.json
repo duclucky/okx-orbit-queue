@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cc02252ece5c",
-      "text": "TrendForce dated the memory turn to 2028, and Friday's rebound bought the shares anyway.\n\nMicron is down 39.3% since late September, yet its chief says most of next year's supply is already committed.\n\nI give the dated forecast more weight than one short session, because supply keeps growing while buyers slowed their orders.\n\nTurn dated or shortage extended: which does the next contract-price print settle?\n\n$MUB #Micron",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/micron-trendforce-2028-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T12:08:34.909107Z"
-    },
-    {
-      "id": "a3316e0266f6",
-      "text": "989 more ETH is not a loss story, whatever the headline calls it.\n\nThe wallet withdrew a larger balance than it staked, yet the $25 million figure is priced off an entry price the year the stake began never reached.\n\nI give this unstake zero weight as selling until a wallet shows a sale: unstaking moves coins, it does not sell them.\n\nCapitulation or counting error, the wallet's next transfer settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-unstake-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T12:17:05.514460Z"
-    },
-    {
       "id": "968eb22928eb",
       "text": "102% is Crypto.com's newest Bitcoin reserve ratio, and it was measured in December 2022.\n\nI give the stale-paperwork reading more weight than the still-backed one: wallet addresses show assets, never what the exchange owes.\n\nStale paperwork or still backed, which does the next attestation prove?\n\n#ProofOfReserves",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cryptocom-por-decentradge-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T12:04:15.354734Z"
+    },
+    {
+      "id": "b4784ba7ab32",
+      "text": "Liquidations shrank to $677 million overnight, yet fear still prints at 94.\n\nThe forced selling paused, but the price of protection never followed it down.\n\nI call this a pause in the flush, not fear leaving: the market stopped being pushed, it did not start being bought.\n\nIf protection gets cheaper into the weekly close, my pause read is wrong.\n\nCalm or pause, the weekly close settles which side pays for the quiet.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance266-coinlab-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T12:18:44.747344Z"
     }
   ]
 }
