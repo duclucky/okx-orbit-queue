@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dacabf037e15",
-      "text": "The fear is dated, not gone: Christmas calls beat puts at a 0.69 put-call ratio.\n\nEvery expiry through December 4 runs put-heavy, worst 2.95 to 1 on the November 30 book, while traders paid more for near-term volatility than for far-dated cover.\n\nI give the near-term book more weight: puts expiring next week are insurance paid for now, and Christmas calls only pay if the tape breaks higher.\n\nDated fear or Christmas patience: which does the December 4 settle prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/deribit-expiry-contrast-2026-11-29-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T04:12:16.127393Z"
-    },
-    {
-      "id": "0818e67e7108",
-      "text": "Charging customers to stay in an account you are closing is not an orderly exit: from today, balances left in Binance accounts in four EU countries shrink 0.025%/month, min. 10 USDC.\n\nDeposits are blocked, withdrawals still open, and the fee notice came by email, not a public announcement.\n\nI give the fee more weight than the reassurance: a minimum that takes a small balance in full is a deadline, not a courtesy.\n\nOrderly exit or metered push out, the month-end closure settles it.\n\n#MiCA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-eu-fee-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T04:19:48.324708Z"
-    },
-    {
       "id": "4cf8615f62bb",
       "text": "$920 million a month for 110,000 Nvidia GPUs is a landlord's rent roll, not a partnership.\n\nGoogle pays it through June 2029, and Musk says it wants more, while large-block rents rise and small rentals fall.\n\nI give the landlord read more weight: SpaceX sells scarcity, Google rents time, and either side can end it on 90 days' notice after December 31.\n\nLandlord pricing power or renter dependence: which does the next contract print prove?\n\n$GOOGLB $SPCXB #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/google-spacex-compute-2026-11-29-crop.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T04:11:31.780848Z"
+    },
+    {
+      "id": "28afe763e93e",
+      "text": "33 margin calls went out at Maple Finance, and not one loan liquidated.\n\nBorrowers cured 31 of them with collateral and repayments; the rest are still inside their cure window.\n\nI say the lending-collapse readers lose: borrowers topping up this fast are not defaulting yet, unless an open call liquidates.\n\nMargin-call wave or lending break, the open calls settle which story survives.\n\n$SYRUP #Maple",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance234-coinness-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T04:20:58.531460Z"
     }
   ]
 }
