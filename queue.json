@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e4694ed06a80",
-      "text": "An estimated $1.83 billion is what keeping depositors whole cost the insurance fund. That is the price of a contained failure.\n\nUnited Fidelity closed Friday, the biggest US bank failure since April 2024, and reopened Saturday as First Citizens branches.\n\nI give the Saturday reopening more weight than the failure count: this transfer absorbed the loss overnight instead of queuing depositors.\n\nContained failure or first crack, Monday's reopening settles it.\n\n#Banking #FDIC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/united-fidelity-fdic-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T07:10:00.195290Z"
-    },
-    {
-      "id": "6aa5545c32ee",
-      "text": "More than 1,000 Hong Kong stocks and ETFs the Hong Kong public cannot buy rent out the market's name instead of opening the market.\n\nBinance offers them for USDC, tokenized from $5 and trading around the clock, while its own release says Hong Kong-listed stocks are not offered to the Hong Kong public.\n\nI read this as a stablecoin rail in a stock market's clothes.\n\nAll-finance platform or stablecoin checkout: which label survives Dec. 1?\n\n$USDC #Stocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-hk-stocks-2026-11-29-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T07:19:00.920932Z"
-    },
-    {
       "id": "9256673fca67",
       "text": "A rumor says AI labs cracked factoring, and the custodian holding 12% of all bitcoin says the crack hits RSA, a math blockchains do not use.\n\nI give the denial more weight than the rumor until a public paper shows an elliptic-curve break.\n\nThe advance the rumor points to is a mild RSA improvement, and that is not the signature math securing bitcoin.\n\nBreak or bluff, the next public proof settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-ai-crypto-denial-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T07:08:41.419366Z"
+    },
+    {
+      "id": "6e216f5b2848",
+      "text": "No immediate threat, the labs said, and then they moved their own migration to the first half of 2027.\n\nAnthropic and OpenAI found weaknesses in internet cryptography, restricted access to the findings, and will not publish the methods or timelines.\n\nI call the deadline the real statement and the calm the cover note: no finding this calm pulls a migration forward by years.\n\nCalm words or a rushed clock: which one do you trust when the labs act first?\n\n#Quantum #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance246-anthropic-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T07:21:03.579724Z"
     }
   ]
 }
