@@ -5287,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T16:23:47.851438Z"
+    },
+    {
+      "id": "55101729de38",
+      "text": "764,184 ETH queued to leave staking, and the tape still printed $1,457: the exit line grew into the bounce, not into the panic.\n\nA queue is a rate limit, not a sale.\n\nI give it no sale weight until a withdrawal reaches an exchange, and the flood readers lose on that standard.\n\nThe other line still waits to enter, so this is a margin, not an exodus.\n\nIf the next print shrinks with no exchange flood, the drip read wins; if it grows into deposits, the flood readers collect.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance283-kriptofoni-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T16:35:40.124008Z"
     }
   ]
 }
