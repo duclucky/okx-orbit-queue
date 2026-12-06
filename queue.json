@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9256673fca67",
-      "text": "A rumor says AI labs cracked factoring, and the custodian holding 12% of all bitcoin says the crack hits RSA, a math blockchains do not use.\n\nI give the denial more weight than the rumor until a public paper shows an elliptic-curve break.\n\nThe advance the rumor points to is a mild RSA improvement, and that is not the signature math securing bitcoin.\n\nBreak or bluff, the next public proof settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinbase-ai-crypto-denial-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T07:40:16.720963Z"
-    },
-    {
-      "id": "2c0cc82b66db",
-      "text": "75.5% of perpetual accounts are long, and I read that as a crowd already positioned, not a crowd still buying.\n\nThe biggest traders lean the same way by position, yet takers sold more than they bought, at 0.92.\n\nTwo readings fit one print: conviction, or longs trapped above Friday's low, where a drop forces closes together.\n\nI give the trapped read more weight until aggressive buying shows up in the taker print.\n\nConviction or a crowded exit queue: which does Sunday's close prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-longshort-752-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T07:46:46.574796Z"
-    },
-    {
       "id": "4e5671fafe0c",
       "text": "An estimated $25 million loss says the price failed this whale, not the staking.\n\nThe whale staked years ago, redeemed more ETH than it staked, and sold into this week's price.\n\nI give the arithmetic more weight than the staking-failure story: 989 extra ETH is yield working, and the exit price is what erased the money.\n\nYield failed or price failed, the extra coins settle it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-whale-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T07:36:04.070636Z"
+    },
+    {
+      "id": "061c9f98254b",
+      "text": "$881 million net short: the biggest Hyperliquid wallets held it into the bounce, closing Bitcoin longs instead of adding them.\n\nThe largest wallet's biggest bet is a $31.6 million Nvidia short: I call the bounce-chasers the losers, because conviction sits in the stock that started the rout, not the coin that caught it.\n\nWhales stay short or the crowd squeezes them, the next net-short print settles it.\n\n$BTC #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance248-poster-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T07:48:56.843666Z"
     }
   ]
 }
