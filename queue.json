@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7178cf31b63b",
-      "text": "A 0.25% cap is not a market opening. It is a ceiling dressed as one.\n\nI give the cap more weight than the venue count: the names investors most want on always-on rails are the ones it throttles hardest, and one venue may move only about $3.6 million of Coinbase a day.\n\nCeiling or safeguard, the panel's recommendation settles it.\n\n$COINB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sec-cap-025-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T16:17:50.138852Z"
-    },
-    {
       "id": "dc67adb40c87",
       "text": "$21.02 million of shorts was liquidated in one hour, and that buying was forced, not chosen.\n\nOne clock flushed the longs in the morning; the other squeezed the shorts in the afternoon, and the second clock ran on the first one's fuel.\n\nI give the squeeze no trend weight until $60,000 holds into Monday's open: one hour of forced covering is a clock, not a reversal.\n\nForced covering or real buying: which does Monday's open prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-shortsqueeze-2026-11-29.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T16:15:56.474010Z"
+    },
+    {
+      "id": "5138f5143be2",
+      "text": "$17.6 million lost in three days, and the book that lost it is still long: that is not dip-buying, it is pressing into the crash.\n\nLookonchain links one of the four wallets to the UXLINK hacker, and all four share one funding source, so four longs were a single press, not four buyers finding a bottom.\n\nI say the hacker-linked book loses: trapped longs or a real dip buy, the next move on the 68,000 ETH still open settles it.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance282-panews-uxlink-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T16:23:47.851438Z"
     }
   ]
 }
