@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d4e22c0de93e",
-      "text": "The 32% discount counts the coins and forgets the claims ahead of them.\n\nI give the 4% more weight: net of debt and preferred stock, Strategy shares sit 4% under NAV, not 32% under bitcoin.\n\nCheap coins or a broken loop, Monday's close settles it.\n\n$MSTRB #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/mstr-nav-tideline-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T08:39:15.538504Z"
-    },
-    {
-      "id": "c12bb043a1de",
-      "text": "Futures volume runs 10.71 times spot volume on Binance, so leverage is setting Bitcoin's tape, not buyers.\n\nSpot volume fell 28.8% since June 7 while futures fell far less, and I read that split as the cash market leaving while the leveraged market stayed.\n\nI give the derivatives tape more weight than any spot bounce until spot volume comes back: a thin cash market moves on positions, not conviction.\n\nDerivatives lead or spot leads: which tape moves first on Monday?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-futures-spot-107x-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T08:46:03.714692Z"
-    },
-    {
       "id": "47c0141f0308",
       "text": "A 10.2-day wait to stake against a 4.1-hour wait to leave is not holders voting with their feet.\n\nConviction says they lock through the drawdown. Plumbing says the same churn limit is clearing old stake slowly, and I give the queue no demand weight until the active stake rises.\n\nLocked conviction or locked plumbing, the next closed-day print settles it.\n\n$ETH #Ethereum #Staking",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-queues-2026-11-29.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T08:37:00.793164Z"
+    },
+    {
+      "id": "d9527af6ac0d",
+      "text": "Microsoft lost $320 billion in a week while Nvidia lost $290 billion, and Nvidia grabbed the headlines.\n\nI say the market priced the concentration risk: one outage denting the cloud measure, one partner's stalled revenue behind the backlog.\n\nTarget believers or week sellers, Monday's close settles it.\n\n#Microsoft #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance252-fool-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T08:48:43.047673Z"
     }
   ]
 }
