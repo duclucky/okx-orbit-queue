@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5383763403bb",
-      "text": "Peter Schiff: \"I can't think of any reason to buy right now, but there are plenty of reasons to sell.\"\n\nFriday already delivered the weekend he warns about: $228 million in leveraged bets was liquidated in one hour, while no daily close has broken Galaxy's $58,525 tripwire.\n\nI give the flush more weight than the warning: a market that already forced its longs out has less left to force.\n\nRough weekend ahead or the flush already happened: which does Sunday's close prove?\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/schiff-sell-reasons-full-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T03:19:04.202434Z"
-    },
-    {
       "id": "cc845d807a32",
       "text": "7.1 points is all that separates nine majors after a month of selling: that is not rotation, it is everyone leaving together.\n\nBitcoin would need a 30.7% gain by Monday to finish November flat, yet ether and Solana barely lost ground against it all month.\n\nI give the uniformity more weight than any single coin's story: a market that falls together has no leader to follow back up.\n\nDe-risking together or rotation in disguise, Monday's close settles it.\n\n$BTC $ETH $SOL #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nov-majors-spread-2026-11-29.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T03:07:35.388484Z"
+    },
+    {
+      "id": "23d283a9badf",
+      "text": "4,837 BTC left Hut 8 in two days, and the housekeeping excuse died with the first FalconX deposit.\n\nIt sold at an average of $80,658 between July and October, so this reads as a seller returning, not a custodian tidying up.\n\nI say the housekeeping readers lose: the pattern is a seller's, and the venue is where sellers go.\n\nIf the coins leave FalconX unsold, call it housekeeping; if they sell, call it a miner capitulating at half its old exit.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance230-tokenpost-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T03:20:39.243734Z"
     }
   ]
 }
