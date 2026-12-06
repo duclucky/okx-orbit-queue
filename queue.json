@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c6f47c7d1f73",
-      "text": "Roughly 5% of Nvidia's revenue comes from a customer Nvidia itself owns.\n\nSpaceX builds exclusively on Nvidia chips, while Nvidia holds 130.5 million SpaceX shares, its largest disclosed position.\n\nI give the loop more weight than the customer headline: a Rubin pause would cost Nvidia a buyer and a holding at once.\n\nCustomer or captive buyer, the Rubin deliveries settle it.\n\n$NVDAB $SPCXB #AI #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spacex-nvidia-loop-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T14:19:51.540868Z"
-    },
-    {
       "id": "fd3bb1be0077",
       "text": "Nearly $389 million in losses from complaints tied to crypto ATMs is why Massachusetts wants every machine banned.\n\nKiosks turn cash into crypto at the curb, so scammers steer victims to them.\n\nThe bill must pass and be signed by January 5 or restart next session.\n\nI bet the calendar kills it: five weeks is too short for a statewide ban, and it comes back as caps.\n\nBan the machines or cap the deposits: which stops the next scam?\n\n#CryptoATM #Regulation",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/massachusetts-atm-ban-2026-11-29.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T14:16:37.006867Z"
+    },
+    {
+      "id": "f5bb261f52ed",
+      "text": "MARA sold 13,597 Bitcoin, and the dump readers called it capitulation before the filing said what the coins paid for.\n\n$750 million repaid Bitcoin-backed loans, taking a forced seller off the board, and I say the dump readers lose: no loan left means no margin call left on those coins.\n\nThe next miner-reserve print is the cost: reserves hold and the dump readers pay for the call, reserves fall and the repayment read pays instead.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance274-newsbtc-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T14:20:53.367842Z"
     }
   ]
 }
