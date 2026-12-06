@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a3d08617ff97",
-      "text": "The short is gone, and AguilaTrades opened a 1,250 BTC long instead.\n\nI read that as the forced buyer arriving early: he flipped before the market could flip him.\n\nThe new long carries its own liquidation at $58,910, so the same clock now ticks in the other direction.\n\nRollover or reversal, $58,910 settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-flip-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T13:47:43.885644Z"
-    },
-    {
       "id": "ff31cbf3dacb",
       "text": "Twelve solo blocks in November is not a lottery paying out. It is scale wearing a solo label.\n\nThe Thanksgiving winner through Braiins Solo had already won once before, and the tracker puts that address near 286 petahash, far from a garage rig.\n\nI give the repeat win more weight than the jackpot count: solo names how the reward is paid, not how big the miner is.\n\nLottery luck or industrial scale: which does a third win from the same address prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/solo-miners-41-blocks-2026-11-29.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T13:36:04.868031Z"
+    },
+    {
+      "id": "87a6d737f437",
+      "text": "$6.19 billion in stablecoins is not whales buying the dip, it is whales holding dollars instead of coins.\n\nThe same wallets sold $249.9 million on DEXes while buying less, and ETH was their biggest sale.\n\nWithdrawals are custody moves, not purchases, so coins leaving exchanges prove nothing about demand.\n\nI say the accumulation readers lose: they sold into dollars and sat on them.\n\nIf the pile shrinks into buys, accumulation wins; if it keeps growing, waiting was the trade.\n\n$WBTC $ETH #Whales",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance272-deepblue-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T13:48:11.333888Z"
     }
   ]
 }
