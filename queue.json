@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0fff356fc021",
-      "text": "An estimated $578 million of HYPE unlocks on December 6, more than twice the $266.5 million US ETF shelf that holds it.\n\nHYPG is the largest fund on that shelf, and most of its HYPE is staked, locked for rewards rather than ready to trade.\n\nI give the shelf no weight as the unlock's buyer: holdings already bought are not new demand, and staked coins are the least liquid of all.\n\nLocked supply or ready demand: which does December 6 prove?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hypg-largest-fund-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T18:40:00.743569Z"
-    },
-    {
       "id": "94423ed84aa0",
       "text": "Glassnode moved its floor in one day: the $58,559 June low on November 26, then a $50,000 to $58,000 bid cluster on November 27.\n\nThe line was already broken intraday and only saved by the close, so the zone reads as the admission, not the defense.\n\nI give the zone less weight than the line it replaced: bids rest until they are pulled, and Glassnode counts intentions, not fills.\n\nFloor or staircase, a close inside the $50,000 to $58,000 zone settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-bid-cluster-2026-11-30.png",
@@ -5295,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T18:34:48.519847Z"
+    },
+    {
+      "id": "913393bc5757",
+      "text": "ZODL backed all 3 measures, then rejected the vote asking for them.\n\nThe poll closes December 8, but the lab says its work goes on regardless.\n\nI read engineers keeping the brake, and the vote camp loses if Tuesday changes nothing.\n\nA vote cannot certify a signature scheme; only independent review does that.\n\nHolders control funding, not code, under the rule keeping consensus software with engineers.\n\nExpert rule or holder vote, Tuesday's tally settles whose ballot weighs more.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance292-kucoin-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T18:50:16.511565Z"
     }
   ]
 }
