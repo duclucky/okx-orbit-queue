@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b2e47f4749e8",
-      "text": "Seoul's draft caps the penalty for a security lapse at 10% of revenue, and the payout is a separate bill.\n\nThe draft would make exchanges compensate hack victims without proof of fault, then fine them again only when their own security failure caused the incident.\n\nI read that as two triggers doing two jobs: the payout lands regardless, the fine lands where the lapse is.\n\nDeterrent or dead letter, the Assembly timetable settles it.\n\n#SouthKorea #CryptoRegulation",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/korea-fsc-10pct-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T05:20:05.378465Z"
-    },
-    {
       "id": "ec0f1ccb3abe",
       "text": "A 31.5% Monday rally priced the CEO's return, not the export-control question.\n\nI give Tuesday's closed-door session no weight as a print: transcripts take months to surface, so Thursday's public Senate hearing is the only clock that counts.\n\nNvidia shares closed the week at $150.49, below Monday's close, with that hearing still ahead of them.\n\nReturn priced or controls unpriced: which does Thursday settle?\n\n$NVDAB #NVIDIA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-two-clocks-2026-11-29.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T05:17:41.745163Z"
+    },
+    {
+      "id": "76b90b84b2c9",
+      "text": "6,000 jobs shed in November should have eased the Fed trade, yet traders priced the December hike at 94.6% anyway.\n\nBitcoin slid Friday while the relief case promised a bounce.\n\nThe print trimmed the bigger hike, not the hike: sticky inflation sets the meeting.\n\nI call the relief a misread: Wednesday settles whether the jobs readers were early or wrong.\n\nRelief or hike: Wednesday vindicates the payrolls readers or the inflation hawks?\n\n$BTC #Bitcoin #Fed",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance239-cointelegraph-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T05:34:18.415782Z"
     }
   ]
 }
