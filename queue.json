@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "994b14af7d2b",
-      "text": "$12.9 billion of USDT drained from Ethereum and Tron since May, and none of Bitcoin's 39 record closes since 2022 came on a shrinking supply.\n\nTron used to cushion Ethereum's losses, but it sat flat while Tether burned billions, leaving this drain nowhere to hide.\n\nI give the fuel read more weight than the plumbing read, and I will drop it if supply turns positive before the next record.\n\nFuel gone or plumbing only, which does the next supply print prove?\n\n$BTC $USDT #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/usdt-liquidity-drain-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T22:41:01.416260Z"
-    },
-    {
       "id": "7a014d803d81",
       "text": "Seoul called ₩10.76 trillion into its rescue fund on Sunday, two days after the KOSPI bounced without it.\n\nAt 0.3% of the market's capitalisation, it can signal, not absorb, and President Lee himself said its impact may be limited.\n\nI give the president's doubt more weight than the capital call: the fund's 2020 and 2022 preparations never led to a purchase, so it is an announcement until it buys.\n\nRescue or announcement, Monday's open settles it.\n\n$EWYB #KOSPI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kospi-stabilization-fund-2026-11-30.png",
@@ -5311,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T22:18:31.810393Z"
+    },
+    {
+      "id": "b53167cbc6db",
+      "text": "DRAM hit a record $28 while NAND fell 8%, and both wear one shortage label.\n\nWafers chase HBM, so DRAM supply grows slower while NAND supply grows faster, and I say the single-shortage label loses.\n\nIf the next contract print keeps NAND falling while DRAM holds its record, the split was the story; if DRAM rolls over with it, the label wins.\n\n$MUB $SNDKB #Memory",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance307-techtimes-tall-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T22:44:26.906852Z"
     }
   ]
 }
