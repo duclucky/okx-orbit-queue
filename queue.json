@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4e5671fafe0c",
-      "text": "An estimated $25 million loss says the price failed this whale, not the staking.\n\nThe whale staked years ago, redeemed more ETH than it staked, and sold into this week's price.\n\nI give the arithmetic more weight than the staking-failure story: 989 extra ETH is yield working, and the exit price is what erased the money.\n\nYield failed or price failed, the extra coins settle it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-staking-whale-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T08:08:25.289821Z"
-    },
-    {
       "id": "37546f5ede80",
       "text": "A $2 billion hack claim with no wallet, no transaction and no source is not evidence, it is a rumor wearing a hack's clothes.\n\nTwo wallet checks found no drain in the $26 billion of known OKX wallets, and the claim named no wallet to check.\n\nI give the ledger more weight than the login glitch behind it: a real hack last month supplied the fear, and no drain supplied the facts.\n\nReal drain or rumor damage: which does the next DefiLlama print prove?\n\n#OKX #Security",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/okx-hack-rumor-denial-2026-11-29.png",
@@ -5295,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T08:03:25.070363Z"
+    },
+    {
+      "id": "e55f530c3340",
+      "text": "Kiyosaki waited to buy the crash, then sold all on a warning he never named.\n\n100% out, he posted, 16 days after calling the drop his chance to buy.\n\nI say the signal readers lose: no date, size, price, wallet or warner, a headline, not a sale.\n\nThe labs behind the scare said no immediate threat; he named no system AI could break.\n\nA wallet, a date or the warning turns the headline into a sale.\n\nBottom signal or borrowed panic: which side does an unnamed warning earn?\n\n#Bitcoin #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance250-cryptobriefing-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T08:18:29.396376Z"
     }
   ]
 }
