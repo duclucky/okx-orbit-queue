@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "94423ed84aa0",
-      "text": "Glassnode moved its floor in one day: the $58,559 June low on November 26, then a $50,000 to $58,000 bid cluster on November 27.\n\nThe line was already broken intraday and only saved by the close, so the zone reads as the admission, not the defense.\n\nI give the zone less weight than the line it replaced: bids rest until they are pulled, and Glassnode counts intentions, not fills.\n\nFloor or staircase, a close inside the $50,000 to $58,000 zone settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/glassnode-bid-cluster-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T19:00:43.185386Z"
-    },
-    {
       "id": "c9d65f37a85e",
       "text": "$144.7 million flowed into tokenized stocks in seven days, and I read that as demand for access, not a forecast.\n\nTokens trade all weekend while the exchange is shut, yet the weekend price called Monday's direction only 60.1% of the time.\n\nI give the inflow weight only as access demand: if Monday's opens follow the weekend prints, the forecast read wins and mine fails.\n\nAccess or arbitrage, Monday's open settles it.\n\n#TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tokenized-stocks-flows-2026-11-30.png",
@@ -5295,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T18:50:16.511565Z"
+    },
+    {
+      "id": "097fe5fe6ead",
+      "text": "8 tokenized stocks rose together while the share markets they track sat shut.\n\nI say the company-news readers lose: NVDAB, CRCLB and MSTRB led the $70.72 million board, so one weekend driver priced them all at once.\n\nWeekend tape or company news, which print wins when Monday's opens split them apart?\n\n$NVDAB $CRCLB $MSTRB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance293-alertachart-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T19:03:33.836919Z"
     }
   ]
 }
