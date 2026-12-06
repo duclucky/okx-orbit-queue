@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4cf8615f62bb",
-      "text": "$920 million a month for 110,000 Nvidia GPUs is a landlord's rent roll, not a partnership.\n\nGoogle pays it through June 2029, and Musk says it wants more, while large-block rents rise and small rentals fall.\n\nI give the landlord read more weight: SpaceX sells scarcity, Google rents time, and either side can end it on 90 days' notice after December 31.\n\nLandlord pricing power or renter dependence: which does the next contract print prove?\n\n$GOOGLB $SPCXB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/google-spacex-compute-2026-11-29-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T04:37:09.331171Z"
-    },
-    {
       "id": "38d69a11a35a",
       "text": "7,004 BTC landing in Kraken's cold wallet is custody, not a sale waiting to happen.\n\nI give the address label more weight than the deposit headline: a cold wallet is storage, not the trading book, and Kraken led tracked net inflow at $683 million while Binance led outflow.\n\nCold custody or a staged sale: which does the cold wallet's next move prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kraken-cold-wallet-2026-11-29.png",
@@ -5279,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T04:20:58.531460Z"
+    },
+    {
+      "id": "b2acf08f4cc7",
+      "text": "A 12.6 RSI is not a bargain, it is the same print that kept falling last time.\n\nThe last time it printed lower, price fell 28% further before the bottom arrived.\n\nAn RSI this low measures how fast the selling came, not where it stops.\n\nI call the oversold buyers wrong until a daily close proves this print was the floor.\n\nOversold bottom, or the last leg still to come: which side does Monday's close settle?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance235-tradingview-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T04:38:08.513380Z"
     }
   ]
 }
