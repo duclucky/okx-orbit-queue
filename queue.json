@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "79393d9c1a82",
-      "text": "A 1,000-yen token must trade at par with a bank account, or it is not money in Tokyo's reading.\n\nI read Kamiyama's speech as a leash, not an embrace, because it calls for reserve rules and a link to central bank money while leaving a digital yen undecided.\n\nIf March brings a private yen token with no central-bank link, that reading fails.\n\nIntegration or containment, the March launch settles it.\n\n#Stablecoins #Japan",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/boj-stablecoin-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-28T23:50:44.075441Z"
-    },
-    {
-      "id": "dbd9df7c6603",
-      "text": "Monday's close turns Strategy's shrug into a forced sale: index funds tracking MSCI must sell whether the 3.1% figure or the $2.8 billion estimate is right.\n\nStrategy told MSCI its linked funds hold barely a day's volume, while JPMorgan's estimate prices the exit far larger.\n\nI give the forced-selling print more weight than the shrug: deletion removes the passive bid, it does not shrink it.\n\nA 3.1% trim or a $2.8 billion exit: which does Monday's volume prove?\n\n$MSTRB #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/msci-strategy-2026-11-29-crop.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T00:08:59.750658Z"
-    },
-    {
       "id": "dac930cb43a6",
       "text": "Paid token use on OpenRouter rose 44-fold this year, yet the bill stopped growing since October.\n\nI give the lull reading more weight than the break on this one router until the next four-week print: elasticity fell to 1.2, where a price cut buys extra tokens and leaves the bill alone.\n\nEnterprises pocket the savings while AI-native builders keep spending, so one flat bill mixes two buyers.\n\nLull between waves or lasting break, the next model launch settles it.\n\n#AI #OpenRouter",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/openrouter-jevons-2026-11-29.png",
@@ -5279,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-05T23:50:31.200498Z"
+    },
+    {
+      "id": "79a7abbbd6f8",
+      "text": "502 BTC bought at $15,404 went to Binance, and the market read a bottom where I read surrender.\n\nIt held since the last bottom and watched the peak gain shrink, then moved on the flush night.\n\nI say the whale loses twice: the wait cost the peak, and the exit hands the bounce to buyers who stayed.\n\nIf the coins never sell and leave Binance untouched, my read is wrong: the deposit was only custody.\n\nSurrender or patience, the next close settles which holder the whale was.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance217-bitcoincom-whale-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T00:14:03.591180Z"
     }
   ]
 }
