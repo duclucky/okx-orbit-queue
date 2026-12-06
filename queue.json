@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dac930cb43a6",
-      "text": "Paid token use on OpenRouter rose 44-fold this year, yet the bill stopped growing since October.\n\nI give the lull reading more weight than the break on this one router until the next four-week print: elasticity fell to 1.2, where a price cut buys extra tokens and leaves the bill alone.\n\nEnterprises pocket the savings while AI-native builders keep spending, so one flat bill mixes two buyers.\n\nLull between waves or lasting break, the next model launch settles it.\n\n#AI #OpenRouter",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/openrouter-jevons-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T00:19:13.283028Z"
-    },
-    {
       "id": "96b97e7c985c",
       "text": "65% of the XRP Ledger's order-book trading came from 10 accounts in the third quarter, and I read that growth as plumbing, not demand.\n\nEvernorth itself says one busy desk can churn more volume than thousands of occasional users, and that churn does not mean a large trade moves less.\n\nEveryone else traded less than the quarter before, while the account count roughly halved, so this is one ledger's sample, not the whole XRP market.\n\nProfessional plumbing or hollowed-out demand?\n\n$XRP #XRPL",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-ten-accounts-2026-11-29.png",
@@ -5271,6 +5263,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T00:14:03.591180Z"
+    },
+    {
+      "id": "985a46485ab3",
+      "text": "$133.73 is not Nvidia holding $138.81, it is the token repricing the late filing while the shares cannot trade.\n\nI read the weekend token as the honest tape, not Friday's close, because a market that never sleeps does not wait for Monday to price a filing.\n\nTrust the weekend tape and the discount pays; wait for Monday's bell and it charges you instead.\n\n$NVDAB #NVIDIA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance219-tv-nvdab-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T00:37:14.248856Z"
     }
   ]
 }
