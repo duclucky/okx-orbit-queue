@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4905c0ad5ca2",
-      "text": "$182 million of Circle's $865 million quarter came from a presale of ARC tokens, not from the USDC business.\n\nReserve income fell in the same quarter, and the workforce shrank with it. That is pressure wearing a beat, not a business accelerating.\n\nI give Monday's share open the deciding vote: if the shares open above Friday's close, the headline won and my split read is wrong.\n\nCore growth or one-off lift: Monday's open settles it.\n\n$CRCLB #Circle #USDC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/circle-q3-presale-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T09:35:14.740675Z"
-    },
-    {
       "id": "3cc8d2ecdbd0",
       "text": "Wall Street's fear gauge fell 34% in the week to Friday. Crypto's fear gauge reads 11 today, the same as a week ago.\n\nThe VIX collapse is stocks exhaling after their worst week, while crypto's gauge never left extreme fear through the slide.\n\nI read the split as crypto's fear belonging to its own sellers, not the wider market's mood.\n\nWall Street calm or crypto's own fear, which gauge moves first on Monday?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fear-greed-11-tlt-2026-11-29.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T09:20:56.346920Z"
+    },
+    {
+      "id": "c145442bff52",
+      "text": "A $2.42 billion lead put a shrinking dollar token above ether, not a flight to safety.\n\nTether's supply fell $5.05 billion since Nov 7, and a dollar token moves only on issuance or burns.\n\nI call the safety-flight readers losers: No. 2 went to the slowest shrinker, not the most wanted asset.\n\nAn ether recovery that retakes the spot while Tether burns supply proves my read wrong.\n\nIf ether retakes the spot before Tether mints again, slowest shrinker beats safety flight.\n\n$USDT $ETH #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance255-cryptonews-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T09:41:50.346622Z"
     }
   ]
 }
