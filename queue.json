@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ab9fe01983cc",
-      "text": "The options-implied $136 to $163 band prices a hearing, not a verdict, before Jensen Huang faces Congress.\n\nThe House sessions are private, so Monday trades on lawmaker leaks while Thursday is the only hearing on camera.\n\nI give the closed doors more weight than the cameras: if Monday gaps, the leak moved Nvidia, not the testimony.\n\nClear or corner: which verdict does Friday's close deliver?\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-hearing-options-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T17:32:18.946423Z"
-    },
-    {
       "id": "5ec2c1017bdf",
       "text": "$6.3 billion is what complacency cost, and CZ said so himself in Bangkok.\n\nHackers posed as recruiters, targeted more than 1,000 staff, and used AI to read the stolen code. The team, he admitted, had grown complacent because nothing had gone wrong for years.\n\nI give the admission more weight than the alliance pitch: joint audits need rivals to open their systems, and no member has signed up yet.\n\nAlliance or apology, the first member list settles it.\n\n#Security",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cz-alliance-national-2026-11-30.png",
@@ -5287,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T17:23:10.122070Z"
+    },
+    {
+      "id": "c5c7b914ec6c",
+      "text": "Yesterday's awakening had no sale confirmed, yet dump readers counted it as supply.\n\n38,955 coins dormant seven years or more moved this week, and only 2% reached an exchange.\n\nI say the dump readers lose: a wallet move changes the lock, not the owner, and the oldest coins sold least.\n\nA higher exchange share on the next CryptoQuant print proves the migration read wrong.\n\nIf the share holds, migration wins; if it jumps, distribution wins.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance287-cryptonews-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T17:40:21.669700Z"
     }
   ]
 }
