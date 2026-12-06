@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5ec2c1017bdf",
-      "text": "$6.3 billion is what complacency cost, and CZ said so himself in Bangkok.\n\nHackers posed as recruiters, targeted more than 1,000 staff, and used AI to read the stolen code. The team, he admitted, had grown complacent because nothing had gone wrong for years.\n\nI give the admission more weight than the alliance pitch: joint audits need rivals to open their systems, and no member has signed up yet.\n\nAlliance or apology, the first member list settles it.\n\n#Security",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/cz-alliance-national-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T17:49:48.226989Z"
-    },
-    {
       "id": "f1bfda5a9470",
       "text": "Bitcoin Treasury Corporation sold 7.23 BTC and still lifted its bitcoin per adjusted diluted share by 0.33%.\n\nThe share count fell faster than the coin balance, because the buyback was struck below the bitcoin value of each share.\n\nI read that as denominator arithmetic, not accumulation, and the ratio only holds while each buyback stays below bitcoin value per share.\n\nBuyback done right, or a ratio built on pledged coins?\n\n#Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btct-buyback-2026-11-30.png",
@@ -5295,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T17:48:35.522534Z"
+    },
+    {
+      "id": "2cb2740fe079",
+      "text": "Tokenized Nvidia rose more than 6% the weekend its maker told the SEC its controls were materially weak.\n\nThe delayed filing withdrew reliance on earlier control sign-offs, while a token that never closes priced the crypto rebound instead of the filing.\n\nI read the rebound as crypto mood wearing a stock's name, and I say the weekend buyers lose if Monday's open takes the gain back.\n\nRebound or repricing: does Monday's open keep the weekend gain or hand it back to the filing?\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance289-cryptobriefing-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T18:15:55.579277Z"
     }
   ]
 }
