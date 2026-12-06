@@ -5279,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T06:07:53.440978Z"
+    },
+    {
+      "id": "53323f359438",
+      "text": "Two $10 million pledges buy the same fix twice, yet the scare they answer is still standing.\n\nBinance will migrate cold wallets to fresh addresses, and OKX will keep deep cold storage on addresses whose public keys were never exposed.\n\nI count that as a custodial fix, not a Bitcoin fix: Glassnode put 35.4% of supply behind exposed keys.\n\nPledges or protocol: which one shrinks the exposed pile first?\n\n$BTC #Bitcoin #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance242-cointelegraph-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T06:19:25.083201Z"
     }
   ]
 }
