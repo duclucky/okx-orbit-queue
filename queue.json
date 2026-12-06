@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ec0f1ccb3abe",
-      "text": "A 31.5% Monday rally priced the CEO's return, not the export-control question.\n\nI give Tuesday's closed-door session no weight as a print: transcripts take months to surface, so Thursday's public Senate hearing is the only clock that counts.\n\nNvidia shares closed the week at $150.49, below Monday's close, with that hearing still ahead of them.\n\nReturn priced or controls unpriced: which does Thursday settle?\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-two-clocks-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T05:39:20.815410Z"
-    },
-    {
-      "id": "871eab671d11",
-      "text": "Below 46% for days on end is not a chain switch. It is an exit that ran through Ethereum.\n\nStablecoin supply fell $16.6 billion in a month, and Ethereum held most of the stock that got redeemed.\n\nI read the share loss as concentration, not migration: the rival chain lost supply too, it just lost it slower.\n\nExit through Ethereum or a move to other chains, the next supply prints settle it.\n\n$ETH #Ethereum #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-share-below46-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T05:47:35.014464Z"
-    },
-    {
       "id": "7b637a020673",
       "text": "Cutting 11 chains while a fund buys 407,300 LINK is not a retreat. It is Chainlink charging for distribution.\n\nCCIP support ends Nov 30 on networks Chainlink judged too costly to serve, and the same protocol now powers Aave's new mobile app.\n\nI give the pruning more weight than the panic: a network that serves only chains that pay their way is concentrating, not shrinking.\n\nPruning or retreat, which does the Nov 30 cutover prove?\n\n$LINK #Chainlink",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/link-ccip-cut-2026-11-29.png",
@@ -5287,6 +5271,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T05:34:18.415782Z"
+    },
+    {
+      "id": "73f79693e7bf",
+      "text": "Nasdaq stretched its day to 23 hours, and still left the weekend shut, so the catch-up is a half-copy.\n\nTokens trade the weekend with no share price to follow; the night session only adds exchange liquidity to weekday nights.\n\nI say the caught-up crowd loses until the night session pulls the 0.44% gap to the pre-market print; a held gap leaves the token clock owning the weekend.\n\nCatch-up or half-copy, the night session settles which clock traders use.\n\n$QQQB #Nasdaq #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance240-stackfi-2026-12-06.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T05:48:43.280384Z"
     }
   ]
 }
