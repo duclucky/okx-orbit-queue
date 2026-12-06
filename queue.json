@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "737da605033d",
-      "text": "Nearly $7 million into XRP funds ended their losing run. Solana funds lost almost $4 million in the same sessions.\n\nThe same sessions produced both prints, so the calendar cannot explain the split.\n\nI give the split more weight than the green week: buyers chose one ticker and left the other, while Bitcoin and Ether funds kept bleeding.\n\nDemand returning or one green week, Monday's print settles it.\n\n$XRP $SOL #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-sol-etf-split-2026-11-29.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T16:53:03.696162Z"
-    },
-    {
-      "id": "d3d94e3e4f81",
-      "text": "11.1 million BTC underwater is a record that arrived eight days late.\n\nOn Coinglass's own series, the count peaked at 11.42 million and was already easing when the record was posted.\n\nI give the easing series more weight than the record headline: a rebound returns coins to profit without a single sale.\n\nA record already easing, or a record just hit: which does the next print prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-loss-record-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-29T17:08:37.405110Z"
-    },
-    {
       "id": "ed5565536a6c",
       "text": "2.6 million views is what a rumor gets when it blames the fall on a secret breakthrough.\n\nThe first post, dated November 15, said an AI lab had cracked ECDSA. The math then changed with every retelling, and the one scientist quoted crossed his own comment out.\n\nI give the retraction more weight than the views: a real break does not need a new problem every few days.\n\nReal break or retold rumor, a forged signature settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/thorn-rumor-trace-coinotag-2026-11-30.png",
@@ -5295,6 +5279,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T16:51:24.608884Z"
+    },
+    {
+      "id": "bcc630c206c4",
+      "text": "Dump callers counted $471 million sold the moment wallets asleep for years woke, before one coin reached an exchange.\n\nThe 10,800 BTC sits under P2WSH, which holds coins without immediately revealing the spending script, so a new address is not a sale.\n\nI say the sale-panic readers lose: no sale has been confirmed, and the first transfer to a trading venue settles the read.\n\nDump or security move, which print settles it: an exchange deposit, or a balance that stays put?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance285-newsbtc-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T17:16:46.660042Z"
     }
   ]
 }
