@@ -5311,6 +5311,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-06T22:44:26.906852Z"
+    },
+    {
+      "id": "b833fd034165",
+      "text": "BN254 was already down to about 78 bits, and Vitalik says the same reasoning reaches Ethereum's validator curve.\n\nEach lost bit halves the work to break it, so a fall toward 60 bits is no distant quantum story.\n\nSkeptics call the estimate unreviewed, the stacking disputed, no attack cost published.\n\nI say the do-nothing read loses: the chain was called not at risk while its roadmap left these curves.\n\nRegister now for hash-based signatures, or the fork exits you later.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance308-tradingview-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-06T22:52:42.630498Z"
     }
   ]
 }
