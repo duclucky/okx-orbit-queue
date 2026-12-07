@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "05ad6359c0fc",
-      "text": "$300 billion prices in fees Solana has not collected yet.\n\nI give the $229 million fee year more weight than the forecast. A fee year that jumps proves me wrong.\n\nFee machine or multiple dream. The next print decides.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hougan-sol-300b-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T05:28:23.713159Z"
-    },
-    {
       "id": "61d609549d9e",
       "text": "30 of 35 validators just started the countdown that puts $820 million in stablecoins to work through uncollateralized loans.\n\nBorrowers post no collateral, there are no on-chain liquidations, and depositors cannot withdraw while a loan runs.\n\nI trust the cushion, not the count: the cushion decides who gets paid.\n\nYield or default risk: does validator support hold until December 11?\n\n$XRP #XRPL",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrpl-lending-cryptobriefing-2026-11-30.png",
@@ -5311,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T05:24:14.138035Z"
+    },
+    {
+      "id": "50e6f54b38f0",
+      "text": "Starknet kept its 97.6% day for less than a day, and the unlock blamed for it arrives in eight days.\n\nThat unlock is worth $7.42 million, and not one token from it exists yet.\n\nPerpetual turnover dwarfed spot while shorts paid longs to stay short.\n\nI call the giveback a leverage unwind, not unlock supply.\n\nDec 15 is the unlock's test, when insiders can actually sell.\n\nLeverage unwind or unlock fear, a close above the day's high decides it.\n\n$STRK #Starknet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance333-coinglass-strk-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T05:35:31.427395Z"
     }
   ]
 }
