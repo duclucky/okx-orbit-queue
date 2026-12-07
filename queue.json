@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "21120e64cc80",
-      "text": "This is a fee-funded rebound, not a deposit-funded one: Hyperliquid stablecoins fell from $7.45 billion on October 1 to $5.91 billion, and HYPE bounced anyway.\n\nThe buyback fund runs on trading fees and deposit yield, and only the deposit leg is draining.\n\nI give the fee leg more weight than the drain; a rising deposit balance with a falling HYPE would prove me wrong.\n\nFee-funded rebound or deposit-drained stall: which leg decides the next print?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hyperliquid-stablecoins-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T12:23:58.309015Z"
-    },
-    {
       "id": "315b44863f36",
       "text": "A 35% tax credit wrote SK Hynix's Ohio fab plan, not the chip shortage.\n\nMaeil reports a plan to break ground in December at Intel's New Albany site, and SK Hynix says nothing is final and it is not in discussions.\n\nI give the deadline more weight than the denial: the plan reads as new DRAM supply and as a tenant for Intel's delayed campus.\n\nNew supply or a rescued campus, the December filing names the winner.\n\n$SKHYB $INTCB #SKHynix #Intel",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/skhynix-ohio-maeil-2026-11-30.png",
@@ -5311,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T12:20:39.844988Z"
+    },
+    {
+      "id": "c613367b4839",
+      "text": "Fear printed 6 while Bitcoin climbed more than 15% off Saturday's low, and the fear crowd still calls the rebound fake.\n\nThe gauge blends volatility and momentum against long lookback averages, so one green day cannot lift a print built from weeks of red closes.\n\nI say the 6 measures the crash behind us, not the tape in front of us: a lagging average, not a warning.\n\nLagging average or live warning, tomorrow's print against a held rebound settles which side was right.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance360-altme-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T12:34:59.102291Z"
     }
   ]
 }
