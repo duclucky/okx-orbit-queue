@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "956048f8bd98",
-      "text": "$107.6 billion of data center revenue gets a keynote without its presenter on Dec. 1.\n\nJensen Huang answers House committees in Washington while Ian Buck takes his GTC stage in the same city.\n\nI give the empty chair more weight than the hearing: the week's biggest product story is told by an understudy while the verdict stays private until Thursday.\n\nKeynote or committees: which stage does Monday's open reward?\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvdab-gtc-keynote-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T13:35:27.445873Z"
-    },
-    {
       "id": "3291b708cb82",
       "text": "AguilaTrades flipped again: a 498 BTC long now sits where this morning's short stood.\n\nIts liquidation sits at $55,625, and I read that wider clock as the point: he stopped defending a ceiling and started buying room underneath it.\n\nI give the smaller size more weight than the flip: if he re-shorts within a day, the flip was noise; if the long holds the dip, it was cover.\n\nCover or conviction: does the next session reward the flip or rewind it?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-long-flip-2026-11-30.png",
@@ -5303,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T13:22:45.094928Z"
+    },
+    {
+      "id": "dfc8846bec46",
+      "text": "Calling a $56 billion pile an exodus mistakes a price fall for an exit.\n\nOnly $1.8 billion left in redemptions; the rest of the drop is the price of the coins that stayed.\n\nI say the exodus readers lose: the pile shrank because Bitcoin fell, not because holders fled.\n\nExodus or markdown, which does Monday's flow print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance364-cointelegraph-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T13:35:53.658546Z"
     }
   ]
 }
