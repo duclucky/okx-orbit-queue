@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "98d809c71146",
-      "text": "$407.22 already priced the exit before KuCoin's last Monero pair closed today.\n\nTrading, bots and Convert stopped on a deadline ladder, while withdrawals run to December 31 and pledged loans face liquidation now.\n\nI give the deadline more weight than the price: a coin with no market left on one venue still has 31 days to leave it.\n\nWithdraw by December 31 or leave it on KuCoin: which side does the withdrawal deadline prove right?\n\n$XMR #Monero",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kucoin-xmr-delisting-weex-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T08:51:08.065508Z"
-    },
-    {
       "id": "ccc9e29b9355",
       "text": "$26.2 billion against a $27.5 billion cutoff is a math test, not a verdict on Nebius.\n\nIndex funds must sell if the ranking holds, so Monday's session decides membership before Nasdaq announces anything.\n\nI give the cutoff math more weight than the weekend token print above Friday's share close: a save has to be bought on Monday, not priced on Sunday.\n\nStay in or drop out, Monday's close decides.\n\n$NBISB #Nebius",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nebius-nasdaq100-cutoff-2026-11-30.png",
@@ -5303,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T08:50:33.659019Z"
+    },
+    {
+      "id": "a43c8da8ed71",
+      "text": "69,000 BTC in the biggest wallets looks like whales buying the dip, until the next band answers it.\n\nLarge holdings together fell about 45,000 BTC over the past month, and bands count address size, not ownership, so a custodian reshuffle can fill the top band without a single buy.\n\nI call that a reshuffle, not a buy, until large holdings rise together and the Coinbase premium turns positive.\n\nWhale buying or custodian reshuffle: which does the next large-holding print prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance346-cryptoquant-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T09:03:50.868983Z"
     }
   ]
 }
