@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6c8d18abbeb4",
-      "text": "Fear jumping from 11 to 19 is the loudest nothing in the market: the gauge never left extreme fear.\n\nBitcoin closed barely higher on the same day, with most large coins falling, so the mood moved more than the money did.\n\nI give the jump no bottom weight: a gauge built from volume and social posts rises when the tape pauses, not when buyers return.\n\nMood rebound or buyer rebound, the next daily print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fear-19-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T01:27:55.409281Z"
-    },
-    {
       "id": "70a52e5dd4c8",
       "text": "A $3.4 trillion merger with no exchange ratio is a premium argument, not a deal.\n\nSpaceX must issue the shares that pay Tesla's 20% premium, so the premium is dilution priced before the ratio exists.\n\nI give the ratio more weight than the headline: until it is named, neither side knows what it owns.\n\nPremium for Tesla or dilution for SpaceX: which does the ratio call it?\n\n$SPCXB $TSLAB #Tesla #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spacex-tesla-merger-kucoin-2026-11-30.png",
@@ -5327,6 +5319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T01:17:41.165742Z"
+    },
+    {
+      "id": "718058bb071b",
+      "text": "$41.3 billion of annualized payments volume is the number Circle bulls keep quoting, and it is not revenue.\n\nI will judge Circle on the float, not the flow: 96% of revenue still comes from USDC balances, and that income fell in Q3.\n\nIf the year's low breaks at Monday's open, the Buy targets answer for it; if it holds, the volume story survives the week.\n\n$CRCLX #Circle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance319-kucoin-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T01:36:56.993677Z"
     }
   ]
 }
