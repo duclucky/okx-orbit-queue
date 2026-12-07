@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "47036a62e16f",
-      "text": "3:59 p.m. is the hour IBIT stops being Bitcoin's shadow: creation closes, and the wrapper keeps trading with no anchor behind it.\n\nI read this Sunday's night session as a longer runway, not a deeper market: it reopens into a weekend of Bitcoin moves the creation desk never saw.\n\nDoes the first overnight print hold its premium into Monday's creation window, or close the gap the moment the desk returns?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibit-night-session-crop-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T11:23:46.113902Z"
-    },
-    {
       "id": "22dec0f20a2f",
       "text": "99.6% priced is no headwind in Ackman's read: the hike is done, and only Warsh's tone is left to price.\n\nHedge funds already sold and de-levered massively, so the sellers the hike was meant to scare are gone before the decision lands.\n\nI give the depleted seller side more weight than the hike: if Warsh sounds the all-clear on December 9, the same funds turn buyers.\n\nBuyers on the all-clear or sellers on a hawkish tone, December 9 settles it.\n\n#FOMC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ackman-kucoin-2026-11-30.png",
@@ -5311,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T11:18:44.304332Z"
+    },
+    {
+      "id": "7e13b517414c",
+      "text": "CKB gained 102.9% in a week on a quantum shield most holders have not put on.\n\nThe SPHINCS+ lock script is opt-in: protection starts only when a holder moves coins to a new address, and ordinary addresses still run secp256k1.\n\nI say the quantum-basket buyers lose this one: they paid for a migration the chain has not made the default.\n\nMigrated money or repriced money, the next weekly print settles it.\n\n$CKB #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance356-wisevoter-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T11:33:05.826405Z"
     }
   ]
 }
