@@ -119,6 +119,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396429846662663?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-07T20:37:34.685306Z"
+    },
+    {
+      "id": "ccad07d92e10",
+      "text": "BlackRock moved $660 million to Coinbase Prime, and no tracker can show a single coin sold.\n\nI read it as redemption plumbing, not fresh supply: the total sits close to Friday's $528 million IBIT outflow, and the coins landed in deposit addresses, not on an order book.\n\nSale or settlement: which side are you on, and what print would change your mind? Share it in the comments.\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance382-lookonchain-crop-2026-12-08.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396437169069333?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-07T21:07:30.106622Z"
     }
   ]
 }
