@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "040dd9efef40",
-      "text": "$96.74 is Anthropic's token print ahead of today's MSCI close: index buying priced in, or a weekend premium with no shares to check it.\n\nI favor the first: the token spent the weekend above Friday's $91.88 share close, and the share premarket caught up.\n\nForced buy or already priced: does today's close beat the token print, or match it?\n\n$ANTB #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/antb-venue-table-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T10:48:03.928670Z"
-    },
-    {
       "id": "ecf7f7930179",
       "text": "40,000 BTC in a Leipzig court file is not a sell order, it is a proposal both sides must still accept, with the hearing resuming December 3.\n\nThe transfer is only half the package: the defendant must also waive his claim to the €2.64 billion Saxony raised selling seized coins in 2024.\n\nI give the waiver more weight than the coins: the money is already held, the coins are not, and no sale plan has been announced.\n\nSupply event or court file, December 3 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/movie2k-40000-amp-2026-11-30.png",
@@ -5303,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T10:39:20.308562Z"
+    },
+    {
+      "id": "532bfdbbb2c7",
+      "text": "6.5x leverage on one stock, no expiry, no shares changing hands, and a 90-day fee waiver: that is a crypto perp in a suit, and Kraken opens it to all US users today.\n\nI read the extra hours as the copy, not the invention, because tokenized stocks already traded the night, and the first funding print will show whether the short or the hours brought the volume.\n\nRegulated perps or tokenized stocks: which one do stock traders actually use to short Tesla next week?\n\n#Kraken #Stocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kraken-stock-perps-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T10:52:52.246934Z"
     }
   ]
 }
