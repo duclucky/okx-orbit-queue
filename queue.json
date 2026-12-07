@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "113bd4e5b07c",
-      "text": "990 ETH of staking rewards could not save a $24.8 million loss.\n\nThe wallet bought near the December 2021 peak, staked for four years, and sold over the past two days at the price the market gives it now.\n\nI read the sale as an exit, not a rebalance: yield pays in the coin that fell, and the exit pays in dollars.\n\nPatience paid or patience cost, the wallet's next move settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-eth-sale-0x7245-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T08:33:28.171147Z"
-    },
-    {
       "id": "98d809c71146",
       "text": "$407.22 already priced the exit before KuCoin's last Monero pair closed today.\n\nTrading, bots and Convert stopped on a deadline ladder, while withdrawals run to December 31 and pledged loans face liquidation now.\n\nI give the deadline more weight than the price: a coin with no market left on one venue still has 31 days to leave it.\n\nWithdraw by December 31 or leave it on KuCoin: which side does the withdrawal deadline prove right?\n\n$XMR #Monero",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kucoin-xmr-delisting-weex-2026-11-30.png",
@@ -5295,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T08:25:45.190997Z"
+    },
+    {
+      "id": "0edbdaa9d779",
+      "text": "The week was supposed to punish the alts and leave Bitcoin standing.\n\nBitcoin fell 22.4% while Hyperliquid fell 3.6%, so the scare priced Q-Day unreadiness, not risk appetite.\n\nI read this as exposure pricing, not rotation, and I drop it if Bitcoin beats Hyperliquid over the next two closes.\n\nDraft proposals are due by the end of January, so the upgrade argument has a dated test.\n\nExposure priced the week, or alt season did: the January deadline settles it.\n\n$BTC $HYPE #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance344-cointelegraph-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T08:37:09.478624Z"
     }
   ]
 }
