@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "99920cc2b39c",
-      "text": "The KOSPI crossed 5,000 on a rescue expansion with no size attached.\n\nForeigners bought ₩752.4 billion of the rally while retail and institutions sold into it.\n\nI claim the expansion is paper only until Seoul names an amount and a buying date.\n\nRescue working, or promise priced: which verdict does the first purchase deliver?\n\n#KOSPI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kospi-fund-expansion-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T04:13:01.815036Z"
-    },
-    {
       "id": "93948f8b361f",
       "text": "Rune borrowed against his own SKY until the stUSDS pool ran dry, and withdrawals queued behind one loan.\n\nThe fix is an OTC sale to institutions, with the $77 million landing in the pool, and an update due within 48 hours either way.\n\nI give the deal weight only when that money lands, not when the update lands.\n\nRescue sale or paper promise, the 48-hour update settles it.\n\n$SKY #Sky",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sky-rune-sale-2026-11-30.png",
@@ -5311,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T04:07:31.221826Z"
+    },
+    {
+      "id": "806bd5a9700f",
+      "text": "$2.12 billion of Dec 5 losses came from the patient money, the holders who were supposed to sit this out.\n\nThat is 30% of the day's estimated losses, after two record days blamed almost entirely on recent buyers.\n\nI say the never-sell read loses this one: coins that moved below cost count as losses whether or not they hit an exchange, and the old coins moved anyway.\n\nCapitulation or rotation, the next Glassnode print decides which story the patient money tells.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance328-cryptobriefing-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T04:17:35.037545Z"
     }
   ]
 }
