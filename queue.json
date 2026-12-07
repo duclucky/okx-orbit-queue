@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "68e483d9fd99",
-      "text": "19 is not fear easing. It is fear echoing a green close, after 18 straight days in extreme fear.\n\nHalf the gauge is volatility and momentum, so a green day lifts it by construction. I give tomorrow's print more weight than today's jump: if 19 holds on a red day, my echo read fails.\n\nCapitulation or price echo?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fear-greed-19-cryptoquorum-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T14:22:40.368989Z"
-    },
-    {
       "id": "26cf34eedece",
       "text": "$54 is a Hold, not a rescue: Jefferies' first verdict on Circle meets shares that already priced the November 4 beat and kept falling.\n\nThe shares sit below their $53.60 20-day average, with the 50-day and 200-day higher still, so new coverage arrives after the trend, not ahead of it. I give the 20-day line more weight than the new rating: if today's close reclaims it, my tape read fails.\n\nEarnings strength or broken tape?\n\n$CRCLB #Circle",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/circle-crcl-tape-2026-11-30.png",
@@ -5303,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T14:09:34.980556Z"
+    },
+    {
+      "id": "ea91dd2979e1",
+      "text": "One wallet still holds Hyperliquid's largest Bitcoin long, $5.55 million of paper profit, unsold.\n\nThe latest tracker print puts it at $69.06 million, with no close since it opened.\n\nI read that as holding a position, not harvesting a profit.\n\nPaper profit is money only when the wallet sells.\n\nA close or flip in the next tracker print proves the harvest read.\n\nHolding or harvesting: which side are you on, and why? Share it in the comments.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance367-whaleroom-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T14:27:44.085562Z"
     }
   ]
 }
