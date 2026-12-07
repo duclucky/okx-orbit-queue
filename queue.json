@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "93948f8b361f",
-      "text": "Rune borrowed against his own SKY until the stUSDS pool ran dry, and withdrawals queued behind one loan.\n\nThe fix is an OTC sale to institutions, with the $77 million landing in the pool, and an update due within 48 hours either way.\n\nI give the deal weight only when that money lands, not when the update lands.\n\nRescue sale or paper promise, the 48-hour update settles it.\n\n$SKY #Sky",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sky-rune-sale-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T04:28:07.301951Z"
-    },
-    {
       "id": "41b5dd88ffe3",
       "text": "A $56.69 million short more than quadrupled in one add, just under $60,000.\n\nAdding size under the lid is a lid bet until it shrinks. I want the wallet's next print before I call this a hedge.\n\nLid holds or the add gets run over, tonight's close decides which.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-short-f705-2026-11-30.png",
@@ -5311,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T04:17:35.037545Z"
+    },
+    {
+      "id": "fe0f8d9aa4f2",
+      "text": "On Dec 4, $2.47 billion in liquidations fell almost entirely on longs.\n\nBy Dec 7 the tape turned: $309 million of shorts were liquidated in 24 hours.\n\nA rebound that only clears the other side is forced buying, not fresh demand: the shorts paid for the bounce with their positions.\n\nI say the bounce is borrowed until longs, not liquidations, carry the next leg.\n\nSqueeze fuel or fresh bids, the next CoinGlass print settles which side funded this rebound.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance329-kucoin-liquidations-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T04:35:00.118618Z"
     }
   ]
 }
