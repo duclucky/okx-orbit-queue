@@ -5295,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T09:42:43.976831Z"
+    },
+    {
+      "id": "f1ec7b52db04",
+      "text": "$11.7 billion moved to fresh wallets in a day, and the new addresses never spent a coin: that is a custodian hiding its keys, not an exit.\n\nThe receiving addresses sat unspent, and only 2% of the week's dormant coins reached an exchange, so I drop the quantum-selloff read until an exchange inflow print revives it.\n\nMigration or sale: does the next exchange inflow print vindicate the custodians or the selloff readers?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance349-cryptonews-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T09:49:44.268582Z"
     }
   ]
 }
