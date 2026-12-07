@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f239c7c4862a",
-      "text": "A 17-year low built on 180 coins is a label, not a sell-off.\n\nMiner reserves fell to their lowest since the month Bitcoin first got a price, yet the week behind the record barely moved.\n\nI read it as miners pledging coins, not dumping them: the same report says the balance can fall through loans and collateral, not only sales.\n\nSelling out or lending out: which does the next reserve print prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/miner-reserves-119m-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T02:11:20.649439Z"
-    },
-    {
       "id": "aff5bef7b69e",
       "text": "Buda blocked the intrusion, and 11 days later the count landed: 190,000 users exposed through the accounting system, not the wallets.\n\nThe entry was a contractor password into Odoo, and Buda says no accounts were touched and no funds moved.\n\nI read the breach as identity theft, not a funds hack: the next Buda statement that matters is a phishing report, not a withdrawal.\n\nData breach or funds breach, the next report settles it.\n\n#Security #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/buda-breach-2026-11-30.png",
@@ -5319,6 +5311,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T01:55:54.998589Z"
+    },
+    {
+      "id": "a860fb7c07a9",
+      "text": "$9 billion of losses locked in two days is not weak hands leaving, it is the buyers of this cycle selling.\n\nLoss sales drag the average cost down with them.\n\nBitcoin fell below its $52,900 realized price for the first time since March 2023, on losses almost entirely from coins bought in the last two years.\n\nI call that capitulation, not a bottom.\n\nCapitulation cleared or a buyer returned, reclaiming $52,900 settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance321-cryptobriefing-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T02:15:28.310651Z"
     }
   ]
 }
