@@ -39,6 +39,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396352248502005?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-07T15:21:56.412430Z"
+    },
+    {
+      "id": "2a5ec37894af",
+      "text": "340,525 BTC moved this week, and no seller moved with it.\n\nBinance published the new addresses before the transfer, and an early miner moved coins untouched since the earliest blocks to hide their keys.\n\nI read it as plumbing, not supply: the new format hides each public key until the coins move again, and one spend into an exchange deposit proves me wrong.\n\nPlumbing or fresh supply: which side wins the next print?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance372-cryptobriefing-crop-2026-12-07.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396355807546231?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-07T15:36:23.266937Z"
     }
   ]
 }
