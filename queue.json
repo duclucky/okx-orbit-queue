@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e34cd9db8356",
-      "text": "8 red weeks and 30.7% gone since the October 4 close is a calendar, not a dip.\n\nFriday's bounce faded into a down week, even as stocks posted their best week since April.\n\nI read the streak as sellers setting the week, not buyers failing the day.\n\nStreak continues or streak breaks, next Sunday settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eight-red-weeks-trade2spike-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T02:51:48.377300Z"
-    },
-    {
       "id": "d09f28552344",
       "text": "One address taking 48% of Liquid's locked bitcoin is not routine plumbing, it is a sidechain halved in a single move.\n\n2,274 BTC left, and the Bitfinex leg is what turns a withdrawal into a question: sidechain coins return to an exchange only when their holder wants them liquid again.\n\nI read it as a confidence exit, not a redemption queue: a routine unwind does not take half a network at once.\n\nRoutine redemption or confidence exit: which does the next Bitfinex move prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/liquid-tvl-withdrawal-2026-11-30.png",
@@ -5319,6 +5311,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T02:50:44.174255Z"
+    },
+    {
+      "id": "a5f662ee6cf2",
+      "text": "Above $640 in early November, Monero was the coin exchanges were delisting.\n\nIt collapsed from that peak, then rose 20.5% in a day on a roadmap announcement.\n\nI say the roadmap buyers lose this one: stage one of the plan is still classical cryptography, so the post-quantum label arrived before any post-quantum code shipped.\n\nPlan priced in, or delisting discount still priced in: which does the first shipped stage settle?\n\n$XMR #Monero",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance324-utoday-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T03:06:41.096066Z"
     }
   ]
 }
