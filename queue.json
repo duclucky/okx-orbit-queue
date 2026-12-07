@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "24b32a8d000a",
-      "text": "$62,000 is still Friday's max pain, and I read the book holding that line as a hedge, not a magnet.\n\nThe biggest single line on that expiry is a $58,000 put, and puts now hold more open interest than calls.\n\nI give the hedge read more weight than the magnet read, and a Friday settlement at $62,000 would prove me wrong.\n\nGravity or insurance: does Friday settle at $62,000, or under $58,000 with the puts paying out?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/maxpain-dec4-coinclass-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T09:52:40.501295Z"
-    },
-    {
-      "id": "72ad3e3af709",
-      "text": "$60,320 decides Aguila's latest short before any thesis does: 1,500 BTC, opened hours ago.\n\nI read the size as rented, not committed: the same short he held at the weekend, after a long round-trip in between.\n\nA position that flips this fast is a clock, not a conviction.\n\nLiquidation or another flip: $60,320 or the next trade?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-short-1500-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T10:08:35.515241Z"
-    },
-    {
       "id": "99d1d55e5310",
       "text": "$2.48 billion of HIP-3 stock perps traded in 24 hours while the shares were closed, against $2.14 billion still open.\n\nI read that as a weekend session, not a hedge book: the volume already exceeds the positions it is supposed to protect.\n\nPreview or parallel market: Monday's open or the perp print?\n\n#Hyperliquid #HIP3",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hip3-weekend-2026-11-30.png",
@@ -5303,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T09:49:44.268582Z"
+    },
+    {
+      "id": "7d0edc5c8f04",
+      "text": "$268 says double, and 797.6 million shares unlock Tuesday.\n\nMost of the pool was already free to sell.\n\nEarlier releases rose one day and fell the next.\n\nI say the unlock-dump sellers lose: eligibility is not selling.\n\nThe double call needs ground rentals, not orbit.\n\nIf Wednesday holds the IPO price, the panic pays; if it breaks Friday's close, the double call pays for orbit.\n\n$SPCXB #SpaceX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance350-webull-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T10:12:05.021063Z"
     }
   ]
 }
