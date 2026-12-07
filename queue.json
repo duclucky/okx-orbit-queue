@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "770e7aeaf8a6",
-      "text": "WatcherGuru: \"... $WLFI continues to crash, now down over 63% in the past week.\"\n\nBinance WLFI open interest fell from $136.9 million to $24.3 million in four hours, while the reserve wallet sold ETH, not WLFI.\n\nI give the unwind more weight than the crash headline: open interest rebuilding is the print that would prove holders, not leverage, moved the price.\n\nCrash or unwind: which does the next open-interest print prove?\n\n$WLFI #WLFI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-oi-collapse-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T06:53:38.109738Z"
-    },
-    {
-      "id": "8a168dd184f4",
-      "text": "$27.68 billion of ETH futures changed hands in a day, and that reads as churn, not a recovery.\n\nOpen interest fell 0.68% in ETH terms over the same day, so the busiest tape in weeks left fewer contracts standing than it found.\n\nI read volume without new exposure as churn until open interest rebuilds: a recovery needs fresh contracts, not just faster turnover.\n\nRecovery or churn: which does the next open interest print settle?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-futures-churn-newsbtc-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T06:57:44.142049Z"
-    },
-    {
-      "id": "6b89d9371bc3",
-      "text": "Whale-sized wallets deposited 31,600 BTC to exchanges in a week, the largest in nearly five months, and that is supply arriving, not demand returning.\n\nEvery smaller band withdrew, while Ether added 141,200 ETH of net deposits, its largest weekly inflow in about seven weeks.\n\nI read the flow, not the flat tape: if whale-sized deposits stop this week, the supply read fails.\n\nSupply waiting to be sold or margin staged for the next move, the next whale-band print settles it.\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-deposits-sigbtc-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T07:07:37.636862Z"
-    },
-    {
       "id": "d36a419b354b",
       "text": "Two states tried to force Kalshi out, and only Utah got an exit, by charging its founders.\n\nUtah withdrew the charges after Kalshi left, warning they return if it comes back, while a New York judge declined to grant a temporary ban.\n\nI give the founders' charges more weight than the federal swaps argument: personal exposure moved a company a court order did not.\n\nUtah's exit or New York's stay: which does the January 8 hearing copy?\n\n#Kalshi #PredictionMarkets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kalshi-utah-ny-2026-11-30.png",
@@ -5319,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T06:51:44.868443Z"
+    },
+    {
+      "id": "3112e349f61a",
+      "text": "The December 6 unlock was supposed to flood HYPE with $586 million, yet the staking queue showed only 60,000 coins prepared to move.\n\nI trust the queue over the calendar: unstaking takes seven days, so the supply that could move was fixed a week early, and the dip under the November low did not hold.\n\nIf the team wallet unstakes more by December 30, January 6 is the real test; if it stays quiet, the next calendar scare is the same empty trade.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance339-hype.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T07:15:20.857742Z"
     }
   ]
 }
