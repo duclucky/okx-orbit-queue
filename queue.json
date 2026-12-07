@@ -5303,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T12:08:02.476038Z"
+    },
+    {
+      "id": "22027883549c",
+      "text": "$5.3 million was taken from Bebop market makers on Saturday, and the theft is not the story.\n\nAbout 99% was frozen, which is not the same as returned.\n\nThe flaw was the settlement contract's signature checks, and it hit market makers only.\n\nI say the freeze stays a pause, not a rescue, until the postmortem lands.\n\nA freeze blocks the attacker; it moves no coin back to its owner.\n\nIf the postmortem returns the funds, the freeze was a rescue; if it never lands, it was only a pause.\n\n#DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance359-kucoin-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T12:20:39.844988Z"
     }
   ]
 }
