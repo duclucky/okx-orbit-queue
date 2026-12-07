@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "441a5f0f795b",
-      "text": "Lookonchain: \"Trader 0x9c6a ... opened another 20x long on 30,000 $ETH ($50.03M), making him the largest $ETH long onchain!\"\n\nHyperliquid shows the margin behind it is $2.52 million.\n\nI read that as a leveraged bet wearing a whale's clothes, and the last two trades are a sample of two, not a record.\n\nBiggest long or biggest liquidation risk: which does the next leg prove?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-long-0x9c6a-hypurrscan-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T04:55:19.048521Z"
-    },
-    {
       "id": "08e084934518",
       "text": "Bitcoin borrowing a stock rally to retake $60,400 is not strength, it is a rental.\n\nAfter dipping to about $58,300 on Sunday, Asia's AI bounce did the heavy lifting.\n\nI weight that rebound higher than any BTC bid: ETF money was still walking out at a record pace.\n\nReal reclaim or rented strength: does Bitcoin hold the line if stocks fade tonight?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-reclaim-60k-coingecko-2026-11-30.png",
@@ -5311,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T04:48:37.749244Z"
+    },
+    {
+      "id": "d6491033cfdf",
+      "text": "A $10.7 million token traded $33.5 million in a day while the Nvidia share it tracks sat frozen at its Friday close.\n\nI read that as churn, not demand: the same small float kept changing hands, with no new shares behind any of it.\n\nNasdaq's night session opened Sunday night, so the token's weekend monopoly was already expiring when the churn printed.\n\nPrice discovery or churn: did the weekend token lead the share, or only trade with itself?\n\n$NVDAC #NVIDIA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance331-cryptobubbles-nvdac-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T05:06:46.417771Z"
     }
   ]
 }
