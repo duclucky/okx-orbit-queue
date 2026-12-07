@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b238847e67ec",
-      "text": "HYPE at $66.64 is pricing tomorrow's index addition, not the fund behind it: EZPZ held about $17 million at September's end.\n\nFranklin is not choosing HYPE. CF Benchmarks put it in the index and the fund buys what the index buys at a weight it has not disclosed.\n\nI give the unlock later in the week more weight than tomorrow's addition, because the supply arriving then dwarfs any first buy from a fund this small.\n\nIndex bid or unlock supply, December 6 settles it.\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/hype-ezpz-theblock-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T06:26:54.414492Z"
-    },
-    {
       "id": "770e7aeaf8a6",
       "text": "WatcherGuru: \"... $WLFI continues to crash, now down over 63% in the past week.\"\n\nBinance WLFI open interest fell from $136.9 million to $24.3 million in four hours, while the reserve wallet sold ETH, not WLFI.\n\nI give the unwind more weight than the crash headline: open interest rebuilding is the print that would prove holders, not leverage, moved the price.\n\nCrash or unwind: which does the next open-interest print prove?\n\n$WLFI #WLFI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/wlfi-oi-collapse-2026-11-30.png",
@@ -5311,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T06:19:46.937514Z"
+    },
+    {
+      "id": "918190e7b596",
+      "text": "$1,243 was Ethereum's lowest print since January 2023, and the bounce has not earned a new name yet.\n\nIt now tests $1,505 from below, a floor days ago turned ceiling, with every major average still overhead.\n\nI want a daily close above $1,505 before I call this a recovery, because an oversold bounce proves a floor was tested, not a trend was changed.\n\nIf the close holds above $1,505, the bounce earns its name; if $1,243 is retested first, it was only oversold relief.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance337-alertachart-eth-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T06:36:50.539600Z"
     }
   ]
 }
