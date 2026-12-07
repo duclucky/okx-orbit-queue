@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "22dec0f20a2f",
-      "text": "99.6% priced is no headwind in Ackman's read: the hike is done, and only Warsh's tone is left to price.\n\nHedge funds already sold and de-levered massively, so the sellers the hike was meant to scare are gone before the decision lands.\n\nI give the depleted seller side more weight than the hike: if Warsh sounds the all-clear on December 9, the same funds turn buyers.\n\nBuyers on the all-clear or sellers on a hawkish tone, December 9 settles it.\n\n#FOMC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ackman-kucoin-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T11:37:28.277763Z"
-    },
-    {
-      "id": "2ad0e841e612",
-      "text": "Tether did not buy 119.6 million Rumble shares, it converted rights it already held into stock.\n\nSeptember already counted those warrant shares, so the exercise moved the register and not the total.\n\nI give the headline zero weight as new demand until a filing shows Tether holding more than September counted.\n\nThe $0.0001 exercise price is the tell: pre-funded rights get exercised, not bought.\n\nNew Tether buying, or a register entry catching up with September?\n\n#Tether",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tether-rumble-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T11:49:46.098842Z"
-    },
-    {
       "id": "dd0556159a44",
       "text": "71% of Bitcoin's November fall landed in the weekday nine-to-noon window, so the opening bell set the month, not round-the-clock trading.\n\nI read the morning as futures selling into an empty American spot book: aggressive futures selling ran $882 million ahead of buying in those hours, while spot barely moved, and the afternoon's buying never won the morning back.\n\nClock pattern or demand failure, the next weekday morning settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-morning-window-2026-11-30.png",
@@ -5311,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T11:33:05.826405Z"
+    },
+    {
+      "id": "89d04a9a0300",
+      "text": "12.21 million BTC sat at a loss, 61% of supply, on the day before the rebound.\n\nA coin leaves that count only when price climbs back above the price it last moved at, so a bounce from the low leaves a record built over weeks of higher closes mostly intact.\n\nI call it a pain count, not a bottom call: bottom signal or pain count, which does the next print show?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance357-kucoin-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T11:54:41.731458Z"
     }
   ]
 }
