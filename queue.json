@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3e835d45361d",
-      "text": "A 65% fall left every Ether whale cohort underwater, and that breadth is the news, not the drop.\n\nThe margin counts paper loss against the last move, not a sale, so no cohort holds a cushion to sell into strength.\n\nI give the gradient more weight than the headline: the smallest whales sit at -0.25 while the largest barely break below zero, so the pressure sits where the cushion is thinnest.\n\nFinal bottom or deeper drop, the next cohort print names it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-cohorts-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T13:10:24.962835Z"
-    },
-    {
       "id": "cd4ad44aa79b",
       "text": "$278.6 billion is a yearly low, not background noise, after supply had climbed back to $305.8 billion in September.\n\nStablecoins are the dollars already on chain, so a smaller supply means less capacity to absorb the next sale.\n\nI read the slide after the September recovery as dollars leaving, not dollars waiting, and I give the next DefiLlama print more weight than the price tape: if supply rises, my exit read fails.\n\nExit of dollars, or a pause before they return?\n\n#Stablecoins #Liquidity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/stablecoin-yearly-low-2026-11-30.png",
@@ -5303,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T12:50:31.761650Z"
+    },
+    {
+      "id": "f2c463e2a0fb",
+      "text": "Bitcoin open interest fell 2.9% in coin terms in a day as the all-crypto headline rose to $95 billion, and the leverage crowd reads price as positions.\n\nA higher price reprices what remains, while funding stayed negative and shorts paid longs as positions closed.\n\nI call it a repricing, not a rebuild: the book is still short.\n\nCoin open interest climbing with funding back positive would prove me wrong.\n\nNew leverage or repriced leverage, Wednesday's coin count settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance362-justscreener-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T13:13:42.940279Z"
     }
   ]
 }
