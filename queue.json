@@ -5311,6 +5311,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T02:34:28.166770Z"
+    },
+    {
+      "id": "6738cce51e58",
+      "text": "Traders paid 41 volatility points more for crash cover than for rebound cover on the same December 25 book, and that is priced fear, not a positioned bet.\n\nDVOL spiked to 139.31 and cooled as spot rebounded, and I trust that cooling over the cover buyers because the book still held more calls than puts open.\n\nCover buyers or rebound buyers, the December 25 expiry settles whose insurance was worth its price.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance323-dvol-skew-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T02:50:44.174255Z"
     }
   ]
 }
