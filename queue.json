@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ecf7f7930179",
-      "text": "40,000 BTC in a Leipzig court file is not a sell order, it is a proposal both sides must still accept, with the hearing resuming December 3.\n\nThe transfer is only half the package: the defendant must also waive his claim to the €2.64 billion Saxony raised selling seized coins in 2024.\n\nI give the waiver more weight than the coins: the money is already held, the coins are not, and no sale plan has been announced.\n\nSupply event or court file, December 3 settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/movie2k-40000-amp-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T11:13:24.718926Z"
-    },
-    {
       "id": "47036a62e16f",
       "text": "3:59 p.m. is the hour IBIT stops being Bitcoin's shadow: creation closes, and the wrapper keeps trading with no anchor behind it.\n\nI read this Sunday's night session as a longer runway, not a deeper market: it reopens into a weekend of Bitcoin moves the creation desk never saw.\n\nDoes the first overnight print hold its premium into Monday's creation window, or close the gap the moment the desk returns?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/ibit-night-session-crop-2026-11-30.png",
@@ -5303,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T10:52:52.246934Z"
+    },
+    {
+      "id": "636fc11d34ec",
+      "text": "A no-crimes weekend left Nvidia shares at $138.80, after $2.5 trillion lost since October.\n\nThe Justice Department found no evidence of crimes tied to chip diversion.\n\nThe 10-Q stayed missing over material weaknesses in its own controls.\n\nIt withdrew control assessments covering two quarters and the last annual report.\n\nI say relief readers lose: a cleared name restores no withdrawn sign-off.\n\nWednesday settles it: filed, relief was right; delayed, the filing priced Nvidia.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance354-energy-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T11:14:32.705467Z"
     }
   ]
 }
