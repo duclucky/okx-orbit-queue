@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ff45590353f4",
-      "text": "$65 is where Solana's obituary keeps getting rewritten, and the writers keep losing.\n\nFutures open interest fell by about a third while the floor held, so the bounce was not leverage begging for another test.\n\nI give the floor more weight than the ETF outflows: sellers had their month, and $65 still stands.\n\nFloor or trap: which does the next daily close prove?\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-65-floor-chart-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T01:12:28.613947Z"
-    },
-    {
       "id": "6c8d18abbeb4",
       "text": "Fear jumping from 11 to 19 is the loudest nothing in the market: the gauge never left extreme fear.\n\nBitcoin closed barely higher on the same day, with most large coins falling, so the mood moved more than the money did.\n\nI give the jump no bottom weight: a gauge built from volume and social posts rises when the tape pauses, not when buyers return.\n\nMood rebound or buyer rebound, the next daily print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/fear-19-2026-11-30.png",
@@ -5327,6 +5319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T01:12:01.308039Z"
+    },
+    {
+      "id": "982ea1615615",
+      "text": "$444 million sits in Tornado pools after its guarding curve was called insecure, and I say the waiters lose it.\n\nA forged proof can drain a pool, since the proof alone links deposit to withdrawal.\n\nBN254 is hardcoded into the contracts, so no patch arrives while holders wait.\n\n5,150 ETH left before noon, and I read the exit as the rational reply, not panic.\n\nWait weeks for calm or move now for the coins, a forged proof decides who kept the money.\n\n#Ethereum #Privacy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance318-bn254-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T01:17:41.165742Z"
     }
   ]
 }
