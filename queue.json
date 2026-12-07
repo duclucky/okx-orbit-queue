@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "625b068a268c",
-      "text": "$952 billion added in a single day is not a re-rating, it is a verdict on a chair, not on a chip.\n\nA board vote can return a chief executive, it cannot answer the export questions.\n\nI give Friday's fade more weight than Monday's record: November still ended down 26%, the worst month since April 2022.\n\nRe-rating or relief rally, which does Thursday's hearing prove?\n\n$NVDAB #NVIDIA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nvda-daily-chart-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T03:48:27.885351Z"
-    },
-    {
-      "id": "b3d0bb7705b8",
-      "text": "$797 million of tracked-whale money is short Bitcoin while the rest of Hyperliquid stays long.\n\nFunding pays the short side to wait. The wall that ends the wait sits at $70,276.\n\nI give this lean weight only until the next print: one whale adding margin moves the wall.\n\nTracked whales or the crowd, the $70,276 wall settles it.\n\n$BTC #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whaleradar-whale-short-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T03:55:39.324657Z"
-    },
-    {
       "id": "99920cc2b39c",
       "text": "The KOSPI crossed 5,000 on a rescue expansion with no size attached.\n\nForeigners bought ₩752.4 billion of the rally while retail and institutions sold into it.\n\nI claim the expansion is paper only until Seoul names an amount and a buying date.\n\nRescue working, or promise priced: which verdict does the first purchase deliver?\n\n#KOSPI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kospi-fund-expansion-2026-11-30.png",
@@ -5319,6 +5303,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T03:34:57.900281Z"
+    },
+    {
+      "id": "60fa8bc0f088",
+      "text": "A 6.26% rebound still leaves Ansem refusing to call it a turn, and $56,000 is why.\n\nHe reads it as short covering, not fresh demand, before the Dec 9 Fed decision.\n\nETH and SOL stay vulnerable to more falls this week, after leading the decline.\n\nI say the rebound buyers lose this one: a cover rally exits shorts, it does not hand back the market.\n\nA break above his bar before Dec 9 proves me wrong.\n\nCover rally or fresh turn, that break decides which side paid for Monday.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance327-ansem-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T04:07:31.221826Z"
     }
   ]
 }
