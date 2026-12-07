@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "70a52e5dd4c8",
-      "text": "A $3.4 trillion merger with no exchange ratio is a premium argument, not a deal.\n\nSpaceX must issue the shares that pay Tesla's 20% premium, so the premium is dilution priced before the ratio exists.\n\nI give the ratio more weight than the headline: until it is named, neither side knows what it owns.\n\nPremium for Tesla or dilution for SpaceX: which does the ratio call it?\n\n$SPCXB $TSLAB #Tesla #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/spacex-tesla-merger-kucoin-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T01:38:09.924506Z"
-    },
-    {
-      "id": "890430fd924f",
-      "text": "A 965.57 BTC long from a trader liquidated months ago is a comeback sized like a repeat.\n\nThe wallet waited out the silence, then re-entered the same way it left: leveraged, long, and one bad print from gone again.\n\nI read the return as the same risk in a new coin: Ether liquidated this wallet, and it answered with a leveraged Bitcoin long.\n\nComeback or repeat, $55,201.50 settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/lookonchain-return-trader-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T01:51:18.788096Z"
-    },
-    {
       "id": "f239c7c4862a",
       "text": "A 17-year low built on 180 coins is a label, not a sell-off.\n\nMiner reserves fell to their lowest since the month Bitcoin first got a price, yet the week behind the record barely moved.\n\nI read it as miners pledging coins, not dumping them: the same report says the balance can fall through loans and collateral, not only sales.\n\nSelling out or lending out: which does the next reserve print prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/miner-reserves-119m-2026-11-30.png",
@@ -5327,6 +5311,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T01:36:56.993677Z"
+    },
+    {
+      "id": "20f0b8c3f7ca",
+      "text": "Binance published 10 cold-wallet addresses, then 273,500 BTC moved into the listed ones, and I say the dump read skipped the list.\n\nA transfer that lands on a published cold address is custody moving house, not coins hitting a deposit address.\n\nI call the dump read wrong: a seller does not hand out the destination before moving.\n\nAlert-sellers or list-checkers, which side does the Proof of Reserves update vindicate?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance320-coincu-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T01:55:54.998589Z"
     }
   ]
 }
