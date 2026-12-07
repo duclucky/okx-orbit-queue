@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3291b708cb82",
-      "text": "AguilaTrades flipped again: a 498 BTC long now sits where this morning's short stood.\n\nIts liquidation sits at $55,625, and I read that wider clock as the point: he stopped defending a ceiling and started buying room underneath it.\n\nI give the smaller size more weight than the flip: if he re-shorts within a day, the flip was noise; if the long holds the dip, it was cover.\n\nCover or conviction: does the next session reward the flip or rewind it?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/aguila-long-flip-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T13:47:03.051862Z"
-    },
-    {
       "id": "6dd9faceec43",
       "text": "1,195 Bitcoin is not accumulation first in MSCI-exit week; it is funding defense with a buy attached.\n\nIt spent $227.1 million buying back preferred shares, more than it spent on Bitcoin, while index funds must sell the shares that fund the next buy.\n\nI give the buyback more weight than the buy: if Monday's close holds, the engine survives, and if it breaks toward the yearly low, the next buy shrinks.\n\nAccumulation or funding defense: does Monday's close leave the engine intact?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strategy-msci-buy-2026-11-30.png",
@@ -5303,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T13:35:53.658546Z"
+    },
+    {
+      "id": "24f42e5e7884",
+      "text": "$24.1 million is the Bitcoin headline, but it was not the main spend in Strategy's own filing.\n\nThe same raise sent $292.7 million to buy back preferred shares; I call this defending STRC, not buying the dip.\n\nA bigger Bitcoin buy than preferred buyback in the next filing proves the dip case; a smaller one proves the defence.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance365-cointelegraph-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T13:50:30.726595Z"
     }
   ]
 }
