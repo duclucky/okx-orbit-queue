@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "315b44863f36",
-      "text": "A 35% tax credit wrote SK Hynix's Ohio fab plan, not the chip shortage.\n\nMaeil reports a plan to break ground in December at Intel's New Albany site, and SK Hynix says nothing is final and it is not in discussions.\n\nI give the deadline more weight than the denial: the plan reads as new DRAM supply and as a tenant for Intel's delayed campus.\n\nNew supply or a rescued campus, the December filing names the winner.\n\n$SKHYB $INTCB #SKHynix #Intel",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/skhynix-ohio-maeil-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T12:42:06.420737Z"
-    },
-    {
-      "id": "e15407be6677",
-      "text": "A 4.95 bottom signal is not a bottom. It counts blocks, not the capital stacked above today's price.\n\nThat capital wall starts at $63,448, the lower edge of the cost band.\n\nI read the signal as stress, not repair: it proves sellers are exhausted, not that buyers absorbed the wall.\n\nBottom signal or supply wall: does $63,448 hold or fold?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-bottom-signal-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T12:47:45.100264Z"
-    },
-    {
       "id": "3e835d45361d",
       "text": "A 65% fall left every Ether whale cohort underwater, and that breadth is the news, not the drop.\n\nThe margin counts paper loss against the last move, not a sale, so no cohort holds a cushion to sell into strength.\n\nI give the gradient more weight than the headline: the smallest whales sit at -0.25 while the largest barely break below zero, so the pressure sits where the cushion is thinnest.\n\nFinal bottom or deeper drop, the next cohort print names it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/eth-whale-cohorts-2026-11-30.png",
@@ -5311,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T12:34:59.102291Z"
+    },
+    {
+      "id": "58e719eb2863",
+      "text": "Bitcoin fell to $40,800 on a threat no working machine can yet carry out, and the head of the largest exchange kept buying through it.\n\nI hold Teng's CNBC 'unfounded rumors' line to be a fear trade, not a safety case: he buys in extreme fear, laid out no roadmap, and 6.4 million coins already show the public keys a future machine would need.\n\nIf a dated upgrade plan lands first, Teng was early; if the next scare lands first, the fear sellers were.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance361-tradingview-crop-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T12:50:31.761650Z"
     }
   ]
 }
