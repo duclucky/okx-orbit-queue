@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b40c620a43fa",
-      "text": "Saylor posted his dots chart for 851,305 BTC on Sunday, and Cole copying him with a 43,404 BTC chart the same day is the real signal.\n\nNeither man confirmed a purchase, and both posted while underwater, so I read the pair as theatre until a filing proves otherwise.\n\nTwo filings or two teases, Monday's disclosures settle it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/strive-saylor-teases-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T00:59:22.704481Z"
-    },
-    {
       "id": "ff45590353f4",
       "text": "$65 is where Solana's obituary keeps getting rewritten, and the writers keep losing.\n\nFutures open interest fell by about a third while the floor held, so the bounce was not leverage begging for another test.\n\nI give the floor more weight than the ETF outflows: sellers had their month, and $65 still stands.\n\nFloor or trap: which does the next daily close prove?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/sol-65-floor-chart-2026-11-30.png",
@@ -5327,6 +5319,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T00:53:13.715908Z"
+    },
+    {
+      "id": "865f082a0751",
+      "text": "A 5% payment lane promises payments, until its list reads empty.\n\nBlocks run 22.8% full, so a lane that binds only when full binds nowhere.\n\nNothing is listed, so only bare BNB transfers qualify; stablecoins wait on a vote.\n\nI say payment-story buyers lose tomorrow: a USDT merchant gains nothing until governance lists it.\n\nUnused quota stays idle, so cost is certain and benefit waits on congestion.\n\nEmpty lane or payments lane, the first listed stablecoin contract settles it.\n\n$BNB #BNBChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance317-jenner-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T01:12:01.308039Z"
     }
   ]
 }
