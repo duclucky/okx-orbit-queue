@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "022dd3fc3e65",
-      "text": "In late October, Bitcoin was 7.3% down on the year, at the bottom of Bilello's table next to gold.\n\nBy late November the pair is still last, with Bitcoin down about 32% on the year.\n\nI read a last-place finish for both hedges as the label failing, not the year: a store of value with nothing beneath it stored nothing.\n\nDead hedge or cheap hedge, December 31 settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/btc-gold-worst-assets-coinotag-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T07:45:15.058218Z"
-    },
-    {
-      "id": "b7d35fb852e3",
-      "text": "1 billion XRP unlocks on December 1, and that one print supports two opposite reads.\n\nIt is a routine relock if Ripple repeats November's split, 700 million back in escrow and 300 million left outside.\n\nOr it is new supply if the relock falls short, and the ledger, not the headline, is what distinguishes them.\n\nI give the relock transaction more weight than the unlock count: which split does December 1 print, routine or new supply?\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/xrp-escrow-relock-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T07:50:15.387185Z"
-    },
-    {
       "id": "46300f6c184f",
       "text": "$26.4 billion makes Tesla the most-shorted stock in dollars, and that ranking measures size, not conviction.\n\nGoldman built the list at the start of the fourth quarter, as the hedge side of its long list, and many of those shorts offset other bets.\n\nI give the hedge read more weight than the attack read: Tesla shares closed Friday at $400, and the token's latest weekend print sits above that close.\n\nHedge offset or short attack, Monday's open settles it.\n\n$TSLAB #Tesla",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tslab-goldman-shorts-2026-11-30.png",
@@ -5311,6 +5295,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T07:40:22.954320Z"
+    },
+    {
+      "id": "14efe29a8c00",
+      "text": "$636 million of Bitcoin-backed loan liquidations in one week says the crash was code selling pledged coins, not old wallets dumping.\n\nI blame the pawn shop, not the miners: lending apps seized about $1.07 billion in two and a half days, most borrowers hit were Coinbase wallets, and the old rewards moved to fresh addresses and had not moved again.\n\nBorrowed money or old wallets: if the old coins move to an exchange, the whale story wins; if they sit, the loan book sold it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance342-bitquery-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T07:53:39.559455Z"
     }
   ]
 }
