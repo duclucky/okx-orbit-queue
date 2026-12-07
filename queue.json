@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "46300f6c184f",
-      "text": "$26.4 billion makes Tesla the most-shorted stock in dollars, and that ranking measures size, not conviction.\n\nGoldman built the list at the start of the fourth quarter, as the hedge side of its long list, and many of those shorts offset other bets.\n\nI give the hedge read more weight than the attack read: Tesla shares closed Friday at $400, and the token's latest weekend print sits above that close.\n\nHedge offset or short attack, Monday's open settles it.\n\n$TSLAB #Tesla",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/tslab-goldman-shorts-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T08:15:46.111357Z"
-    },
-    {
-      "id": "94f73015bbae",
-      "text": "Friday's 4.34% rise was hope for a fund; Monday's 6.21% close is the answer, and no purchase has been reported.\n\nForeign investors bought while retail and institutions sold, so the rally's buyer was already in the tape before any backstop money moved.\n\nI give the foreign flow more weight than the fund headline: a backstop with no reported purchase cannot explain a day it did not pay for.\n\nBackstop or signal: which does the fund's first purchase prove?\n\n#KOSPI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/kospi-fund-herald-2026-11-30.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-11-30T08:22:33.493768Z"
-    },
-    {
       "id": "113bd4e5b07c",
       "text": "990 ETH of staking rewards could not save a $24.8 million loss.\n\nThe wallet bought near the December 2021 peak, staked for four years, and sold over the past two days at the price the market gives it now.\n\nI read the sale as an exit, not a rebalance: yield pays in the coin that fell, and the exit pays in dollars.\n\nPatience paid or patience cost, the wallet's next move settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-eth-sale-0x7245-2026-11-30.png",
@@ -5303,6 +5287,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-07T07:53:39.559455Z"
+    },
+    {
+      "id": "c44ed540a6fb",
+      "text": "14 keys swapped on a running ledger, and the halt-or-freeze story just lost its best example.\n\nThe validators rotated in turn while the chain kept closing, and a test payment cleared on the new signatures.\n\nI read that as a swap without a shutdown: Falcon is the next trial, and the freeze debate is arguing against a working drill.\n\nIf that trial clears, the halt claim is buried; if it stalls, the drill was only a demo.\n\n$XRP #XRPLedger",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance343-xrpl-coindesk-2026-12-07.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-07T08:25:45.190997Z"
     }
   ]
 }
