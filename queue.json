@@ -335,6 +335,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396794969716312?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-08T21:23:29.387945Z"
+    },
+    {
+      "id": "b0742681f77a",
+      "text": "697,600 BTC back on Binance is not a sell wall; it is one venue's inventory while Coinbase thinned to 824,388 BTC.\n\nBalances are inventory, not orders, and I read four venues rebuilding against one thinning as staging for the Fed decision, not a uniform dump.\n\nIf those balances drain after the decision, staging wins; if Binance's balance turns into selling, the sell-wall readers keep the point.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance431-cryptopotato-crop-2026-12-09.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396799868580975?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-08T21:43:16.319247Z"
     }
   ]
 }
