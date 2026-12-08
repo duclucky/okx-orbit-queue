@@ -111,6 +111,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396584054219615?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-08T07:05:14.626536Z"
+    },
+    {
+      "id": "c1ffcafb8e57",
+      "text": "6,632 BTC left Coinbase Institutional for an unnamed wallet, and the accumulation story rests on that label.\n\nThe same window sent 6,631 BTC back into Coinbase Institutional.\n\nI call that plumbing, not a whale exit, and the receiving wallet's next move proves this read wrong.\n\nAnyone reading one transfer as dip-buying conviction loses if the coins come straight back.\n\nWhale accumulation or custody plumbing: which side are you on? Tell me in the comments.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance403-blockbot-crop-2026-12-08.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396592952947052?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-08T07:41:16.055060Z"
     }
   ]
 }
