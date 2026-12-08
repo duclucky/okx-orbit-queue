@@ -71,6 +71,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396547945170341?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-08T04:38:01.724625Z"
+    },
+    {
+      "id": "d2bd104b0905",
+      "text": "Hyperliquid's winning board is short its own token, with HYPE down to 7.5% long.\n\nI read that board as a verdict against HYPE longs, not a hedge: new shorts opened while the price fell and Bitcoin bounced back.\n\nA $63.39 reclaim proves the board wrong; holding below it leaves the winners short their own token.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance398-tokenpost-crop-2026-12-08.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396554995978550?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-08T05:06:44.137688Z"
     }
   ]
 }
