@@ -47,6 +47,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396524981571196?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-08T03:04:37.362831Z"
+    },
+    {
+      "id": "217fc5a346c5",
+      "text": "636,000 SOL ($38.65 million) to FalconX is not housekeeping, it is the largest SOL holder staging a sale.\n\nThe chairman's wallets sent SOL to the same desk and took USDC back, so this deposit arrives with a receipt pattern.\n\nI read it as a staged sale, not a rebalance; if those coins sit untouched through the Fed decision, that read fails.\n\nIf the next batch comes back as USDC, the staged-exit read wins; if the coins sit still, housekeeping does.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance395-lookonchain-crop-2026-12-08.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396532919351110?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-08T03:37:01.947478Z"
     }
   ]
 }
