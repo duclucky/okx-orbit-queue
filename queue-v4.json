@@ -255,6 +255,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396717867083682?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-08T16:10:03.675993Z"
+    },
+    {
+      "id": "cf944d425359",
+      "text": "Shorts pay 0.197% every hour to stay short of ZETA: that is rent, not conviction.\n\nZETA printed a 112.92% daily candle ahead of a chain shutdown that takes its final snapshot on December 9.\n\nI put the snapshot ahead of the funding print: a clean migration ends the rent, a stalled one pays the shorts.\n\nRent-payers or migration believers: which side are you on, and why? Share it in the comments.\n\n$ZETA #ZetaChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance421-prowdex-crop-2026-12-08.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396725457465127?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-08T16:40:16.805346Z"
     }
   ]
 }
