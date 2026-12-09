@@ -639,6 +639,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397072636102544?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T16:13:27.719826Z"
+    },
+    {
+      "id": "ba452c65abe8",
+      "text": "68.3% of Moonriver's trading sits on the exchange that set its exit date. That is a forced exit, not a delisting.\n\nBinance already stopped new margin borrowing this morning.\n\nEvery futures and margin position auto-settles on Monday morning, holders or not.\n\nI call that settlement the real test: forced closes decide the price.\n\nForced sellers or dip buyers: which side are you on, and why? Tell me in the comments.\n\n$MOVR #Moonriver",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-469.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397080636285422?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T16:45:37.850218Z"
     }
   ]
 }
