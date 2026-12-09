@@ -607,6 +607,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397043893846637?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T14:16:54.058472Z"
+    },
+    {
+      "id": "f3762ca889f4",
+      "text": "500 BTC moving to Coinbase is not a dormant whale selling, it is a recovered wallet reaching custody.\n\nThe same stash has sent 3,000 BTC to Coinbase from recovered wallets since March, so I read the address as a custody endpoint, not a sell order.\n\nPanic sellers or recovery readers: the next move out of Coinbase names the winner.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-465.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397049226307392?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T14:37:41.393404Z"
     }
   ]
 }
