@@ -391,6 +391,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396843944905147?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T00:42:30.569143Z"
+    },
+    {
+      "id": "c968a980fd5b",
+      "text": "The options book calls $55,000 the least painful Friday close, while the same market's priced range tops out at $50,000.\n\nMax pain is arithmetic on the open book, not a forecast, and yesterday's flow bought puts while the book still holds the calls.\n\nI read that strike as stale gravity, not a magnet: today's Fed print decides whether Friday's range even reaches its top.\n\nIf Friday settles near the top, the magnet readers win; if it retests the weekend low, the range readers do.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance438-castle-crop-2026-12-09.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396851719392118?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T01:14:43.605127Z"
     }
   ]
 }
