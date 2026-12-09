@@ -383,6 +383,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396837482793396?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T00:16:34.953871Z"
+    },
+    {
+      "id": "4951d956c30d",
+      "text": "A single APE became 268 million APE in one transaction, and no patch announcement undoes it.\n\nThe bug doubled one balance again and again in one call.\n\nYuga patched it, scanned it with OpenAI models, and parked 138 million APE to refill the bridge.\n\nI read restart day as a treasury test, not a code test: the coins are gone, and Yuga's balance sheet pays.\n\nOld-image nodes at the upgrade block build a different chain.\n\nClean restart or second halt, the upgrade block settles it.\n\n$APE #ApeCoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance437-forklog-crop-2026-12-09.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396843944905147?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T00:42:30.569143Z"
     }
   ]
 }
