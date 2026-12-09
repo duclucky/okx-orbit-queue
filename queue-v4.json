@@ -679,6 +679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397108871289048?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T18:40:41.079073Z"
+    },
+    {
+      "id": "9de23b7cfd53",
+      "text": "Bitcoin hit $51,100 as fear fell to 5, and both cannot be live.\n\nThe index is scored once a day, and this reading comes from last night, not this morning's gains.\n\nI give the live print more weight than the gauge: a price trades while a gauge waits.\n\nIf tomorrow's reading lifts, the gauge was only late; if it stays pinned, the rebound has no sentiment behind it.\n\nGauge readers or price readers, tomorrow's print settles who read today right.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-474.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397114973995805?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T19:05:38.072467Z"
     }
   ]
 }
