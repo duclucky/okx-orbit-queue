@@ -711,6 +711,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397138300209604?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T20:40:11.624907Z"
+    },
+    {
+      "id": "2d15552e19cc",
+      "text": "97% of the estimated ETH shorts near the price were swept, and the longs below got swept too.\n\nThe same estimate puts the longs at 100% swept, so the day took both sides.\n\nI read that as a leverage cleanout, not a demand verdict: price ran both ways through stacked leverage.\n\nIf the next sweep takes one side only, my cleanout read fails.\n\nShorts or longs, which side are you defending after a day that swept both, and why in the comments?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-478.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397144670392990?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T21:06:26.111768Z"
     }
   ]
 }
