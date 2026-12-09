@@ -535,6 +535,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396977506282670?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T09:45:53.174027Z"
+    },
+    {
+      "id": "f12d2d8aa6b2",
+      "text": "19,300 BTC moved after seventeen years, and the dump call is backwards.\n\nKairos traced every output ten hops: not one coin reached an exchange.\n\nThe coins left exposed public-key outputs for hashed SegWit ones.\n\nI read that as fortifying, not exiting: this miner used exchanges before, and used none now.\n\nOne exchange deposit proves me wrong.\n\nDump or custody upgrade: the next exchange print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-456.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396982449169499?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T10:06:27.709417Z"
     }
   ]
 }
