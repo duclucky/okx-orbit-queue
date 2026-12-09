@@ -447,6 +447,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/396893998773528?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T04:06:26.384361Z"
+    },
+    {
+      "id": "a5873bead617",
+      "text": "3,738 BTC left FalconX in one sweep to a fresh wallet, and that proves nothing about demand.\n\nFalconX settles off exchange, so years-old coins can move vaults without touching the books.\n\nI give the repeated Binance batches more weight than the sweep: a schedule repeats, a sweep only moves once.\n\nIf that wallet sends coins back to an exchange, the accumulation read dies with it.\n\nWhich side are you on, custody noise or quiet accumulation, and why? Tell me in the comments.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance445-whalealert-crop-2026-12-09.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/396901815479355?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T04:37:54.852704Z"
     }
   ]
 }
