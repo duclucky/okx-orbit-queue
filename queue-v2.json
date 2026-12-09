@@ -575,6 +575,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397013701461748?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-09T12:13:57.163799Z"
+    },
+    {
+      "id": "a7ec46daa261",
+      "text": "58.7 million EDEN reached KuCoin while the token still led the tape, up 89% in a day.\n\nSafe multisig wallets routed it through an intermediary into KuCoin deposit addresses.\n\nThe next on-chain print settles it: coins leaving KuCoin unsold kills the staging read.\n\nI call this staged supply waiting for buyers, not buyers chasing a launch.\n\nStaged supply or real demand: which side does the next KuCoin print prove?\n\n$EDEN #EDEN",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-461.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397020928477310?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-09T12:42:40.646782Z"
     }
   ]
 }
