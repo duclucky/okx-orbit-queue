@@ -935,6 +935,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397351771400035?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-10T11:09:01.700736Z"
+    },
+    {
+      "id": "39b76f3df8f2",
+      "text": "18,000 BTC to unknown wallets was only the fragment the alerts could label.\n\nThe full move was 186,000 BTC into fresh addresses; Upbit said it was internal, balances unchanged.\n\nSpent coins leave the key on the chain; fresh addresses hide it until they spend.\n\nI trust the notice: an exit does not say balances are unchanged.\n\nA spend from a new address breaks the housekeeping read.\n\nPick housekeeping or pick an exit, and say in the comments what you watch next.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-506.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397357849434261?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-10T11:33:36.572442Z"
     }
   ]
 }
