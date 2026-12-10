@@ -767,6 +767,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397198119975234?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-10T00:43:33.014374Z"
+    },
+    {
+      "id": "b52629860fc7",
+      "text": "57,400 BTC flooded exchanges in the crash, and the flood already stopped.\n\nThe latest day pulled 10,600 BTC back out, after withdrawals won the days before it.\n\nI read that as a rush that paused, not supply still arriving: deposits landed at the lows, withdrawals came after.\n\nThe pile is still higher than December 1, so the next netflow print settles whether buyers keep draining it.\n\nDeposit wave over or supply still parked: which side are you on, and why in the comments?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-485.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397203968347663?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-10T01:07:28.438207Z"
     }
   ]
 }
