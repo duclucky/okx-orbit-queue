@@ -775,6 +775,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397203968347663?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-10T01:07:28.438207Z"
+    },
+    {
+      "id": "aea1e79ac6d0",
+      "text": "Bitcoin closed December 9 at $50,306 with the reclaim intact.\n\nAt 01:36 UTC it printed $49,317, and one Asia session gave the close back.\n\nI read that Asia session as the reclaim's first test, and it failed it.\n\nUS-hours reclaims must survive the thin overnight tape, and this one did not.\n\nCPI at 13:30 UTC decides: positioning, or the unwind starting.\n\nIf CPI restores the reclaim, the night was noise; if it extends the slide, the reclaim was the artifact.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-486.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397213017146937?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-10T01:45:36.366749Z"
     }
   ]
 }
