@@ -1031,6 +1031,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397441038882000?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-10T17:12:24.647407Z"
+    },
+    {
+      "id": "aeb991785e1d",
+      "text": "Daily-reset leverage does not wait for a trend: BITH fell 8.5% in its first half-hour.\n\nI judge BITH and ETHK by the second close, not the launch: neither holds coins, only CME futures, and the 3x target resets at every close.\n\nA trend tool or a one-day trade: share in the comments which side you hold and the print that flips you.\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-518.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397447537469771?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-10T17:38:42.997391Z"
     }
   ]
 }
