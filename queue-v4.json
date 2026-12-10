@@ -1095,6 +1095,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397499990806628?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-10T21:12:12.680686Z"
+    },
+    {
+      "id": "a2bd1bee2ca1",
+      "text": "$9.97 billion of Bitcoin longs were liquidated in Q4, yet each bounce is read as a fresh start.\n\nThe Block counts $3.09 billion in Q3: the forced-selling bill more than tripled as price fell.\n\nI read the tape, not the bounce: longs re-lever into the same range, and forced selling sets the ceiling.\n\nIf the next The Block print shows the pace slowing, my read fails.\n\nWashed-out longs or re-levered longs: the next quarterly print decides which side keeps its story.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-526.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397506280464696?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-10T21:37:35.450185Z"
     }
   ]
 }
