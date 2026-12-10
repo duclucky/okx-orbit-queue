@@ -943,6 +943,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397357849434261?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-10T11:33:36.572442Z"
+    },
+    {
+      "id": "00b93ffe6ee0",
+      "text": "A 174% surge in Solana perp volume left SOL stuck under $60, and that gap is the trade.\n\nThe flow on DeFiLlama turned over instead of building, with open interest a fraction of the volume traded.\n\nI read it as churn, not demand, and the demand bulls lose the moment the liquidation tape slows.\n\nA week of high perp volume with SOL holding above its support would prove the demand read right.\n\nDemand or churn, the next DeFiLlama weekly print settles it.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-507.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397367525555242?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-10T12:13:16.302364Z"
     }
   ]
 }
