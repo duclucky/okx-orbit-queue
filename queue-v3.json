@@ -1223,6 +1223,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397624499166528?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T05:38:33.488317Z"
+    },
+    {
+      "id": "bb1c8c46c887",
+      "text": "$54,000 is Deribit's max-pain level for the Bitcoin options expiring at 08:00 UTC: the strike where holders are paid least.\n\nBitcoin sat $7,346 below that level, and I read the gap as a stale book, not a magnet: max pain minimizes payouts, it never promised a pull.\n\nSettlement near $54,000 proves the pin; settlement $7,346 below it proves the book was stale.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-543.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397632500480448?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T06:11:03.556541Z"
     }
   ]
 }
