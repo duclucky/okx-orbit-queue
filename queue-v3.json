@@ -1399,6 +1399,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397793765149993?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T17:07:17.020469Z"
+    },
+    {
+      "id": "10b3f286a0bf",
+      "text": "Alert feeds counted 604,431 BTC on the move; Galaxy counted the same coins in fresh addresses with hidden keys.\n\nFirst a spent address exposes its key, then the move hides it, and the exposed share fell to 33% with balances unchanged.\n\nI call that key-hiding, not distribution: the sale read loses without an exchange print.\n\nBithumb moves by the end of January; its print extends the fall or breaks the pattern.\n\nKey-hiding or slow exit: the next exposed-share print picks the side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-565.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397802881521435?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T17:44:23.896539Z"
     }
   ]
 }
