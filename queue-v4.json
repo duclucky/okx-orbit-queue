@@ -1367,6 +1367,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397756569099521?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T14:35:57.288006Z"
+    },
+    {
+      "id": "6e81ab5164ff",
+      "text": "$41.23M left Fidelity's fund as $40.8M entered BlackRock's, yet the day printed as an exit.\n\nFirst, each fund settles its own flows, so one outflow never cancels another inflow.\n\nThen the table sums the doors, and a near-even split reads as one small net number.\n\nI read that as two flows, not one exit: the uniform-exit read loses on the table's math.\n\nThe next fund table settles it: a repeat split keeps this read alive.\n\nUniform exit or two doors apart: the table picks the side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-561.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397764496707670?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T15:08:12.044409Z"
     }
   ]
 }
