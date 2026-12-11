@@ -1359,6 +1359,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397749046340996?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T14:06:00.366196Z"
+    },
+    {
+      "id": "358519d7e7aa",
+      "text": "A deposit became a dump in the replies, before 163,000 ETH worth $236 million met a sell order.\n\nFirst, an unknown wallet sent the coins to Binance; the alert records a move, not a trade.\n\nThen they sit as inventory until a sell order meets them.\n\nI call that availability, not a sale: the dump callers price a trade that has not happened.\n\nA matching outflow or a netflow reversal ends this read.\n\nDeposit or dump: share your side in the comments, and the print that flips you.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-560.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397756569099521?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T14:35:57.288006Z"
     }
   ]
 }
