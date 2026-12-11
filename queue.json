@@ -1327,6 +1327,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397721482731285?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T12:13:41.048728Z"
+    },
+    {
+      "id": "b3862244eeaa",
+      "text": "12.06 million ZEC sit in transparent addresses, and the quantum fix is testnet only.\n\nFirst, NU8 turned on Bonsai signatures, replacing the kind quantum computers threaten.\n\nNext, no coin is protected until its holder moves it, and no mainnet date is set.\n\nI read this as a promise, not protection: holders counting today's coins as safe are early.\n\nA mainnet height or the first real Bonsai payment settles it.\n\nTestnet promise or mainnet protection: the migration picks the side.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-556.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397727934687934?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T12:39:30.860738Z"
     }
   ]
 }
