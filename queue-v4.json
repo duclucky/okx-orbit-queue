@@ -1383,6 +1383,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397780217459161?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T16:12:51.392647Z"
+    },
+    {
+      "id": "1f8cecc94f82",
+      "text": "3.15 million SOL left staking in a week, and no sale followed it out.\n\nFirst the wallet burned fwdSOL and deactivated the stake, then the filing shows zero-interest loans against pledged SOL that repaid old debt, and I read that chain as refinancing, not a dump, until an exchange sale print proves otherwise.\n\nCall it refinancing or call it a slow dump: which label fits, and why, in the comments?\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-563.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397786428582637?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T16:37:22.671551Z"
     }
   ]
 }
