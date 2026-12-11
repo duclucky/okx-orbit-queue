@@ -1135,6 +1135,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397535157021260?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-10T23:35:01.544832Z"
+    },
+    {
+      "id": "9bc86d2c90a8",
+      "text": "604,432 BTC changed locks in a week, and 90% of it is two exchanges shuffling cold wallets, not holders fleeing quantum fear.\n\nI read the tally as custody plumbing, not an exodus: the two largest moves are exchange cold wallets, and Galaxy published no addresses behind the rest.\n\nBet the plumbing read or bet the exodus: the next Galaxy address list charges the wrong side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-531.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397543080717334?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T00:07:47.579655Z"
     }
   ]
 }
