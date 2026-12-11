@@ -1463,6 +1463,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397852965923702?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T21:08:23.398404Z"
+    },
+    {
+      "id": "5482acf87709",
+      "text": "December 17 makes Bittensor's block keys quantum-resistant, not the chain quantum-proof.\n\nFirst the upgrade went live, then block keys switch, and operators must update by the deadline.\n\nWallets stay classical unless holders migrate, so I read the chain as covered, wallets exposed.\n\nIf wallets stay classical after the switch, the label fails.\n\nDecember 17 settles it: covered chain, exposed wallets, or covered wallets too.\n\n$TAO #Bittensor",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-573.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397861432069612?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T21:42:46.745724Z"
     }
   ]
 }
