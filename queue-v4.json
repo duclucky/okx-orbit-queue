@@ -1159,6 +1159,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397566118062750?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T01:40:56.725435Z"
+    },
+    {
+      "id": "ff87feb44f82",
+      "text": "Big validators vote every epoch, small ones only when picked, and reversing finality gets modelled 38% cheaper: PQ-Orbit buys quantum speed with concentration.\n\nButerin calls it acceptable, de Tychey weaker fork-choice resistance. I side with the critic: scenarios hand up to 96% of staked ETH the epoch vote, and Ethlabs is funded by Bitmine, a giant the plan needs to consolidate.\n\nBet the speedup or bet the concentration: the giants merging validators settles which PQ-Orbit is.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-535.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397575937363444?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T02:21:33.445714Z"
     }
   ]
 }
