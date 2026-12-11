@@ -1199,6 +1199,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397602957500792?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T04:11:21.409564Z"
+    },
+    {
+      "id": "bbaf9d89ec17",
+      "text": "Moving 87,292 ETH to fresh wallets is relocation, not a sale.\n\nThe wallet that actually sold held 3,000 ETH, swapped for USDC.\n\nI read quiet, unlabelled wallets as relocation: nothing reached an exchange.\n\nTheir Ethereum Classic sat untouched since the 2016 fork.\n\nIf a new wallet hits an exchange, the sale-callers win and I lose.\n\nRelocation or slow distribution: the next move settles it.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-540.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397611753734084?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T04:46:41.452185Z"
     }
   ]
 }
