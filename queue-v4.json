@@ -1487,6 +1487,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397875785422832?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T22:41:01.407520Z"
+    },
+    {
+      "id": "0466697b4c31",
+      "text": "7 more apps share the flaw, and a safe seed phrase does not save a reused address.\n\nFirst the SDK skewed each signature, then repeats left enough to rebuild the key.\n\nUpdate, then move, Ledger says: a new version cannot un-leak old signatures.\n\nI call it a device patch, not a pardon, and repeat signers lose until they move.\n\nIf the report names a theft in any of those apps, the scope was understated.\n\nFresh account, or only updated: the next move from the address decides it.\n\n#Ledger #Security",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-576.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397882816623070?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T23:09:48.133420Z"
     }
   ]
 }
