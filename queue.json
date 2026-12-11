@@ -1495,6 +1495,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397882816623070?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T23:09:48.133420Z"
+    },
+    {
+      "id": "b8af7fea9fdc",
+      "text": "The biggest tracked ZEC liquidation cluster sits at $647.50, and it belongs to the longs.\n\nI read that as a crowded long paying 11% a year to stay in a falling coin, not a floor, and the next funding flip settles it.\n\nIf the cluster breaks, longs pay twice, funding and forced sales; if it holds, shorts keep paying to stay short.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-577.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397889204144505?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T23:35:38.105186Z"
     }
   ]
 }
