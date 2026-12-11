@@ -1231,6 +1231,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397632500480448?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T06:11:03.556541Z"
+    },
+    {
+      "id": "1ef5732132ff",
+      "text": "A 6.4% difficulty cut is the clock resetting, not miners walking away.\n\nBlocks averaged 10.7 minutes this epoch, slower than target, so the formula must cut.\n\nCapitulation needs machines switching off; the data shows only slow blocks.\n\nI give the arithmetic more weight than the exodus story: payback for the last hike.\n\nIf the print lands far from 6.4%, the slow-block read fails.\n\nClock arithmetic or miner exodus: block 979,776 settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-544.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397638988218582?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T06:37:34.942791Z"
     }
   ]
 }
