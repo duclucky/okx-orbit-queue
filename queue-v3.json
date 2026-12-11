@@ -1279,6 +1279,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397677520661248?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T09:15:02.379827Z"
+    },
+    {
+      "id": "b39eb1debc8b",
+      "text": "Banks got a 120-day answer on issuing stablecoins, and holders got the opposite: no pass-through deposit insurance at all.\n\nReserve deposits count as the issuer's corporate cover, while tokenized deposits keep full deposit treatment: the line runs between the two, not around both.\n\nI read the insurance sentence as the decision: if the Fed's final rule restores pass-through cover, this read fails.\n\nBank coin or bank deposit: which one does the holder actually own?\n\n#Stablecoins #GENIUSAct",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-550.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397682364319868?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T09:34:05.946891Z"
     }
   ]
 }
