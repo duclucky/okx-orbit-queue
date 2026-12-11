@@ -1415,6 +1415,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397808828891411?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T18:08:59.761124Z"
+    },
+    {
+      "id": "0d2aebd6927f",
+      "text": "47 tokenized stocks reached the XRP Ledger, and a buyer arriving there found zero sell offers.\n\nFirst SODAX whitelisted Robinhood-issued tokens, then its solver draws liquidity from other networks, so I call this a listing without a market: the access story loses until a seller shows up.\n\nIf a verified payout or a sell offer appears, the access story wins; until then, listing or market: the next indexer print picks the side.\n\n$XRP #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-567.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397816545566296?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T18:40:05.151368Z"
     }
   ]
 }
