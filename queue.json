@@ -1151,6 +1151,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397551126223181?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T00:41:16.065036Z"
+    },
+    {
+      "id": "5b49c1232c69",
+      "text": "76,056 ETH labelled unknown-to-unknown is not a sale, it is a wallet label failing in public.\n\nWithin 13 minutes, 63,104 ETH of it landed in the Beacon Deposit Contract, locked into validators, not an order book.\n\nI read it as exit money restaking, not distribution: the sender was fed from an EigenPod minutes before it moved.\n\nIf the leftover ETH stakes next, the sale-callers were wrong; if it lands on an exchange, I am.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-534.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397566118062750?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T01:40:56.725435Z"
     }
   ]
 }
