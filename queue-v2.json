@@ -1407,6 +1407,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397802881521435?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T17:44:23.896539Z"
+    },
+    {
+      "id": "233d0ed490dd",
+      "text": "A 5,777-byte signature is Bitcoin's quantum fix, and it protects no coin today.\n\nFirst developers filed the draft, then wallets must track a counter to shrink it, and next consensus rules must ship before it spends anything.\n\nI call that a paper shield, not protection: readers counting a draft as deployed cover lose until a merged BIP exists, while the 64-byte signature runs the chain.\n\nPaper shield or live fix: which side do you hold, and what flips you? Share it in the comments.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-566.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397808828891411?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T18:08:59.761124Z"
     }
   ]
 }
