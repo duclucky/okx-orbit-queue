@@ -1335,6 +1335,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397727934687934?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T12:39:30.860738Z"
+    },
+    {
+      "id": "d0be0bec598b",
+      "text": "52,950 BTC left Binance in one transaction, and none of it was sold.\n\nFirst, 182 inputs were swept, most from one Binance cold wallet.\n\nNext, they landed in one new address, not an order book.\n\nI read the sweep as cold storage moving house: no buyer stands on the other side.\n\nIf that address returns coins to an exchange, the exit read wins.\n\nCustody move or quiet exit: share which side you hold and the print that flips you.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-557.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397735318354621?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T13:09:50.163913Z"
     }
   ]
 }
