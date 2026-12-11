@@ -1311,6 +1311,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397705097812229?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T11:06:28.640835Z"
+    },
+    {
+      "id": "d55be8cf2ea3",
+      "text": "12 bStocks lose their way out, starting with METAB, while the market trades.\n\nFirst conversions stop, then deposits and withdrawals stop, while spot trading stays open.\n\nNext, a snapshot one hour after a halt decides the dividend, paid as units, not cash.\n\nI call waiting it out wrong: late movers miss the snapshot, and a token discount would prove the lock moved the price.\n\nDividend or halt: locked in or locked out, which side are you on, and why? Share it here.\n\n$METAB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-554.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397713134346520?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T11:39:08.928700Z"
     }
   ]
 }
