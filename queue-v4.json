@@ -1295,6 +1295,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397690742433892?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T10:08:33.790792Z"
+    },
+    {
+      "id": "3539467433cb",
+      "text": "163,000 ETH went straight to Binance, the venue move a relocation cannot fake.\n\nYesterday's 87,293 ETH only changed addresses: no exchange label, no onward move in the hours checked.\n\nI read the destination as the signal, not the size: exchange coins sell in one step, fresh wallets cannot.\n\nA Binance outflow with no sale, or a sale print from that deposit, settles which story this was.\n\nSale staging or custody reshuffle: the next outflow picks the side, not the alert.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-552.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397698116074635?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T10:38:00.524157Z"
     }
   ]
 }
