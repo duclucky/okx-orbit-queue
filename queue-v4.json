@@ -1215,6 +1215,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397620084191063?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T05:20:49.483680Z"
+    },
+    {
+      "id": "3fc9d641ccaa",
+      "text": "Fidelity's fund shed $41.2 million while BlackRock's took in $40.8 million, and the tape called the day an outflow.\n\nI read that as rotation between issuers, not an exit from Bitcoin: a session with a buyer as big as the seller is not net selling.\n\nIf Farside's update revises the BlackRock leg away, the rotation read fails.\n\nRotation or exit: share in the comments which side you hold and the print that flips you.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-542.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397624499166528?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T05:38:33.488317Z"
     }
   ]
 }
