@@ -1319,6 +1319,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397713134346520?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T11:39:08.928700Z"
+    },
+    {
+      "id": "0f0fa9a057c1",
+      "text": "4 exchanges lost the dollar wire, and trading never stopped.\n\nFirst, a wire travels the bank rail, and then that rail stalls.\n\nNext, instant transfers on a separate network still move, while the wire waits.\n\nI read that split as one broken rail, not frozen funds: delayed dollars, unlocked coins.\n\nA trading halt ends this read; a closed Kraken or Bullish warning confirms it.\n\nBroken rail or frozen exchange: the next status update picks the side, not the headline.\n\n#Crypto #Banking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-555.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397721482731285?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T12:13:41.048728Z"
     }
   ]
 }
