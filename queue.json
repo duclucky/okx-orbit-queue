@@ -1303,6 +1303,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397698116074635?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T10:38:00.524157Z"
+    },
+    {
+      "id": "776c9f9922a9",
+      "text": "22 Taproot addresses were emptied; the same seeds kept their other coins.\n\nFirst, each signature spends a one-time secret the old app generated the wrong way.\n\nRepeated signing then left enough secrets on chain to rebuild the key without the device.\n\nI read the seed-is-safe line as a trap for holders who update and stay put.\n\nOne more drained address after the fix settles if the scope was understated.\n\nUpdate and move, and the fix holds; stay put, and the leaked key decides it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-553.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397705097812229?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T11:06:28.640835Z"
     }
   ]
 }
