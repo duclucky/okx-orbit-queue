@@ -1439,6 +1439,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397832396856962?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T19:44:28.165330Z"
+    },
+    {
+      "id": "896c394ff815",
+      "text": "A year of Gate-custody staking matured, and 3,000 BTC moved back to a Gate routing wallet.\n\nFirst the Gate-custody stake came due, about 2,999 BTC around the end of November, then the return landed while the proposal to end staking stays unadopted.\n\nI call that scheduled unwinding, not fresh supply: sale-callers lose until a sell print follows the return.\n\nScheduled unwind or staged sale: the next transfer names the winner.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-570.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397840105728732?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T20:16:29.282037Z"
     }
   ]
 }
