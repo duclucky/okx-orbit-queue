@@ -1351,6 +1351,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397742334543958?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-11T13:37:58.681772Z"
+    },
+    {
+      "id": "b6c02e2766b5",
+      "text": "175,000 BTC a day moved on a 30-day average, and nothing was sold.\n\nFirst, consolidation bundles unspent outputs into one, and the chain records a move.\n\nThen, a tracker pricing that move today can book a loss on coins still held.\n\nI call that record housekeeping, not capitulation: moved coins are not sold coins.\n\nMore consolidation with no exchange inflow ends that story; rising deposits revive it.\n\nHousekeeping or capitulation: the next Coinbase round charges the wrong side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-559.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397749046340996?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-11T14:06:00.366196Z"
     }
   ]
 }
