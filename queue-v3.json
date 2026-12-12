@@ -1527,6 +1527,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397919040222001?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T01:36:59.623372Z"
+    },
+    {
+      "id": "0c369c7fb257",
+      "text": "A 22% cut to ATOM per block is no supply cut, just a fix for the stale block count.\n\nFirst blocks arrived faster than the old count assumed, then minting passed its own ceiling, and the vote restores the denominator.\n\nI call that stakers paying for the correction: gross rewards fall to 15.7%, and holders keep slower dilution.\n\nWatch the next reward print: it must land at the new rate, or the block count is stale again.\n\nDiscipline or pay cut, the next reward print picks the side.\n\n$ATOM #Cosmos",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-582.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397927233381182?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T02:11:00.651114Z"
     }
   ]
 }
