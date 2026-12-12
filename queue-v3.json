@@ -1599,6 +1599,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397986336942588?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T06:11:08.979067Z"
+    },
+    {
+      "id": "ed1b18908daa",
+      "text": "$45,621 was a sweep, not a breakdown: Bitcoin took the low and came straight back.\n\nFirst price broke the floor, then the same hourly candle closed back above it, and the recovery held toward $47,454.\n\nI read that as leverage cleared out, not demand arriving, and the breakdown callers lose while the low holds.\n\nIf the low breaks again the sweep was only a pause, and if it holds the chop itself was the trap: pause or trap, the next print decides.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-591.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397993296984337?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T06:39:05.033965Z"
     }
   ]
 }
