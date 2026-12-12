@@ -1711,6 +1711,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398088102390958?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T13:05:09.292649Z"
+    },
+    {
+      "id": "5f361eee1ad4",
+      "text": "An AI agent moved 1.0707 BTC from 31 Ledger wallets, and I don't understand why that is called a rescue.\n\nThe wallets ran the old Ledger app with the flaw attackers already used.\n\nRescue before a thief arrives, or the same move with a nicer name?\n\nThe coins sit untouched, and owners prove who they are without handing over keys.\n\nIf the first owner claims the coins back happily, the rescue read wins.\n\nRescue or theft with good manners: which side are you on, and why, tell me.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-605.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398094899900765?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T13:32:27.944698Z"
     }
   ]
 }
