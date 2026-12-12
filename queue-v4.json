@@ -1551,6 +1551,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397943746230343?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T03:17:31.647658Z"
+    },
+    {
+      "id": "3b1a622baced",
+      "text": "Bitcoin trades far above its 2022 low, yet miners earn $21.20 a day per petahash, 63% less than at that low.\n\nFirst hashrate outran the price, then the halved subsidy split the same reward, and each share shrank.\n\nI read that as miners pushed toward selling the coins they hold and mine, not a quiet bottom forming.\n\nThe next seven-day hashprice print settles it: back toward the 2022 line, and the squeeze read fails.\n\nReserve sales or quiet holding, the next print picks the side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-585.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397948744333827?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T03:37:52.665498Z"
     }
   ]
 }
