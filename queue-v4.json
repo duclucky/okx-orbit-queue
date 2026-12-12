@@ -1863,6 +1863,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398229032973993?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T22:38:16.986795Z"
+    },
+    {
+      "id": "4d06ce408bda",
+      "text": "MetaMask ends two staking products on January 31, and I don't get why that reads as ETH trapped.\n\nIt exits every validator in the first week of January, even without a user asking, while Lido and Rocket Pool stay live.\n\nIs it quitting validators, or pushing stakers to the exit queue?\n\nValidator funds stay claimable from the contract; the trapped read needs pooled funds to fail.\n\nTrapped funds or closed interface: January exits settle it, and I lose if the pooled return fails.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-624.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398236209904314?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T23:07:50.098297Z"
     }
   ]
 }
