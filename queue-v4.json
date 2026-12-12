@@ -1815,6 +1815,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398184792124197?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T19:38:19.395143Z"
+    },
+    {
+      "id": "4837bee36dfe",
+      "text": "ICE lets traders post USDC as margin next Monday, and I don't get why a dollar needs a discount.\n\nThe rule takes a 2% haircut: each USDC dollar counts as 98 cents, crypto futures first.\n\nA dollar joining Wall Street, or a stablecoin on probation with custodian and discount?\n\nIf a firm posts USDC for a weekend call, probation is wrong; if none opts in, the discount was the tell.\n\nDollar at ICE, or probationary dollar: the first deposit settles it, and I lose if firms queue.\n\n$USDC #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-618.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398193440338162?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T20:14:03.776878Z"
     }
   ]
 }
