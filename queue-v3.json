@@ -1759,6 +1759,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398133725589846?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T16:10:40.813582Z"
+    },
+    {
+      "id": "c3a59c977ee1",
+      "text": "$130 million of the $159 million liquidated in 24 hours were shorts, and I don't get why that reads as fresh demand.\n\nA short getting liquidated has to buy back, so the bounce feeds on forced buying, not new believers.\n\nIf the next CoinGlass window flips back to longs, my squeeze read breaks.\n\nShort squeeze or fresh demand: pick your side and tell me why in one reply.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-611.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398138841206692?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T16:31:15.615662Z"
     }
   ]
 }
