@@ -1623,6 +1623,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398007826083496?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T07:38:18.487739Z"
+    },
+    {
+      "id": "8388cc515970",
+      "text": "33,161 BTC of net spot buying looks like demand returning.\n\nFirst the taker balance flipped from net selling to net buying.\n\nThen one session supplied 17,884 BTC of the total.\n\nI call that one day wearing a week's clothes.\n\nBottom-callers lose if the rest of the week cannot carry it, and the roll-out print settles it.\n\nAccumulation or one-day spike: the roll-out print picks the side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-594.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398015409094854?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T08:09:12.723805Z"
     }
   ]
 }
