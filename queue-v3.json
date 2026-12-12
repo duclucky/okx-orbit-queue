@@ -1543,6 +1543,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397937203578881?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T02:51:25.168394Z"
+    },
+    {
+      "id": "0a9c4e14fe39",
+      "text": "An unknown wallet sent 899,999 SOL to Coinbase Institutional; another sent 37,042 ETH to the same venue within the hour.\n\nFirst the coins enter an institutional account, then they sit a step from an order book; next, a sale print or an onward custody move settles the deposit.\n\nI read this as staging, not a sale yet, and the sale-call side loses if the coins sit untouched.\n\nStaging or custody: which side are you on, and share why in the comments?\n\n$SOL $ETH #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-alert-pair-584.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397943746230343?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T03:17:31.647658Z"
     }
   ]
 }
