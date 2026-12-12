@@ -1671,6 +1671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398050567041383?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T10:32:13.016157Z"
+    },
+    {
+      "id": "593055c16385",
+      "text": "1.5 million ETH wait to exit staking, facing a 26-day wait, and I genuinely don't get why a line reads as quitting.\n\nThe door opens a trickle a day, so the line grows with coins still locked, while new stakers queue in.\n\nIs this validators giving up for good, or a slow door making a reshuffle look like an exit?\n\nIf the next print shrinks, my confusion was wrong; if exits keep winning, quitting wins.\n\nQuitting or a slow door: the next print picks the side.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-600.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398059515110536?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T11:08:38.234296Z"
     }
   ]
 }
