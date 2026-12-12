@@ -1823,6 +1823,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398193440338162?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T20:14:03.776878Z"
+    },
+    {
+      "id": "37c6dc1f1be3",
+      "text": "Ethereum's share of dollar stablecoins fell to 46%, from 52.7% in January, and I don't get why that reads as money leaving stablecoins at all.\n\nIs this stablecoins moving to Tron and the new chains, or stablecoins leaving crypto while Ethereum takes the blame?\n\nIf the next print shows the total holding while Ethereum keeps sliding, migration wins; if the total slides with it, exit wins and I lose.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-619.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398200633127856?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T20:42:49.974543Z"
     }
   ]
 }
