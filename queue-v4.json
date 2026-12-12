@@ -1647,6 +1647,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398028920722253?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T09:04:04.000460Z"
+    },
+    {
+      "id": "4eb27e23ea14",
+      "text": "3,613 BTC moved in one second, and I cannot work out why three near-identical chunks share the same second.\n\nThe morning batch took eighteen minutes for 8,421 BTC, so this looks like a programme on a timer, not a person.\n\nCustody programme on a schedule, or a sale staged in pieces?\n\nIf a receiving wallet sends coins to an exchange next, the sale story wins and my confusion was the tell.\n\nCustody programme or staged sale, the next transfer settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-597.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398036867337325?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T09:36:24.134929Z"
     }
   ]
 }
