@@ -1807,6 +1807,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398178785221815?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T19:15:20.142865Z"
+    },
+    {
+      "id": "3c7393ee10ff",
+      "text": "Spot selling took KITE down 36.3% in two days while Bitcoin rose, and I genuinely don't get how.\n\nOnly $158,120 was liquidated, so no cascade forced it, and the fall came in two one-hour legs.\n\nFunding flipped until shorts paid longs, backwards for a crash nobody can explain.\n\nQuiet exit in spot, or no buyers left to catch it?\n\nAnother leg with no statement settles it for no buyers; a statement, for a quiet exit.\n\nQuiet exit or no buyers: which side are you on, and why? Tell me.\n\n$KITE #KITE",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-617.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398184792124197?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T19:38:19.395143Z"
     }
   ]
 }
