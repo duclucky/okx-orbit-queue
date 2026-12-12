@@ -1767,6 +1767,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398138841206692?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T16:31:15.615662Z"
+    },
+    {
+      "id": "1892ff783c06",
+      "text": "23,276 BTC woke from Satoshi-era addresses since the quantum panic, and I don't get why that reads as Satoshi selling.\n\nThe last 12 hours added nothing new and none of the woken coins moved again, yet an old address exposes its key and a fresh one hides it, so is this organised migration or a sale staging that never comes?\n\nIf the next window stays empty, migration wins; if new addresses wake, the sale panic gets its proof.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-612.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398146517305075?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T17:02:44.203300Z"
     }
   ]
 }
