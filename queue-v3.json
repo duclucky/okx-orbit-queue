@@ -1839,6 +1839,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398207033052832?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T21:09:02.210194Z"
+    },
+    {
+      "id": "84ebef479e83",
+      "text": "Titan built 51% of Ethereum blocks and kept 93% of builder profit, and I genuinely don't get how that is decentralised.\n\nA builder orders the transactions in a block, so half the blocks is half the ordering calls.\n\nIs Titan winning on speed and flow, or have the other builders quietly given up?\n\nIf the next count puts Titan under half, competition wins; if it stays above half, I lose.\n\nCompetition or concentration: the next count settles it, and I lose if Titan stays above half.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-621.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398215058210984?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T21:41:26.741019Z"
     }
   ]
 }
