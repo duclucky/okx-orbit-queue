@@ -1559,6 +1559,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397948744333827?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T03:37:52.665498Z"
+    },
+    {
+      "id": "57564b743ece",
+      "text": "IBIT's net assets fell 49.7% since September 30, and that is not an exit: only 11.2% of its shares left.\n\nFirst a fund owns IBIT and shorts futures for the gap, then the gap stops paying, so it closes both legs and redeems in kind. I call that an unwind, not an exit: readers counting the outflow as conviction lost lose until owners leave.\n\nIf shares outstanding hold while Bitcoin steadies, the unwind story wins; if they keep falling, the exit story wins.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-586.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397958787213979?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T04:18:54.458357Z"
     }
   ]
 }
