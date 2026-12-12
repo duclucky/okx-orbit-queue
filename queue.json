@@ -1519,6 +1519,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/397912108262126?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T01:09:02.847644Z"
+    },
+    {
+      "id": "3a9cc7b21701",
+      "text": "$2.527 billion of futures buying lifted Bitcoin to $47,080, not spot demand.\n\nFirst shorts covered and longs were flushed, then open interest fell as price rose and spot flow stayed negative.\n\nI read that as covering, not buying: a bounce built on closing positions runs out at the range top.\n\nAn hourly close above the day high with spot flow turning positive proves the buying read.\n\nCovering or fresh buying: which side do you hold, and what flips you? Share it in the comments.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-581.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/397919040222001?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T01:36:59.623372Z"
     }
   ]
 }
