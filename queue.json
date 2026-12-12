@@ -1743,6 +1743,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398117570301525?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T15:05:00.528835Z"
+    },
+    {
+      "id": "868d940f9d85",
+      "text": "This morning I asked sale signal or house move, and I don't get the answer.\n\n20,000 BTC came from an address Binance itself filled, in a 105,901.6 BTC batch.\n\nWhale deposit or Binance moving its own coins?\n\nBinance says the round reached disclosed cold storage, but never named this transfer.\n\nA spend from a receiving wallet breaks the house-move read.\n\nHouse move or whale deposit, I lose if the next move is a sale.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-609.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398125229694998?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T15:35:58.026725Z"
     }
   ]
 }
