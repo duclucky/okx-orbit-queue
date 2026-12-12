@@ -1727,6 +1727,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398103746244629?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T14:09:02.956022Z"
+    },
+    {
+      "id": "f98ecf553c20",
+      "text": "I don't get how a stablecoin priced off a stale rate lost $5.19 million in 12 seconds and the story is only the hacker.\n\nIs this an attacker outsmarting the protocol, or a protocol handing the attacker a stale price to use?\n\nFlash loans from one wallet used the gap between the live and stored rates, and the pause came thirteen minutes later.\n\nIf the bounty brings the funds back, the pause worked; if hyUSD stays below its peg, the depositors paid for a stale price.\n\n#Solana #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-607.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398110281135690?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T14:35:03.501272Z"
     }
   ]
 }
