@@ -1663,6 +1663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398045064681521?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T10:09:45.908222Z"
+    },
+    {
+      "id": "73600da89ec6",
+      "text": "Bitcoin's difficulty fell 7.18% this morning, and I am stuck on why the fifth cut this deep this year reads as miners giving up.\n\nIs the network just paying the machines that stayed on more for the same work, or is this miners switching off for good?\n\nIf hashrate recovers by the next retarget, my confusion was wrong; if it stays down, the exit story wins.\n\nPay rise for the machines still on, or miners leaving for good, which one, someone explain it to me.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-599.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398050567041383?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T10:32:13.016157Z"
     }
   ]
 }
