@@ -1775,6 +1775,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398146517305075?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T17:02:44.203300Z"
+    },
+    {
+      "id": "428d0dbbc48b",
+      "text": "A break below $45,489 forces longs to sell, and I don't get why it is called a floor.\n\nCoinGlass puts an estimated $1 billion in long liquidations below it, so a break feeds its own selling.\n\nThe other side is forced buying, not demand, if price runs first.\n\nFloor holding, or a liquidation shelf waiting for one push?\n\nIf that shelf breaks, the long flush wins and my confusion was the tell.\n\nLong flush or short squeeze: the first break settles it, and I lose if it is the squeeze.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-613.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398154417161290?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T17:34:42.857985Z"
     }
   ]
 }
