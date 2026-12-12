@@ -1831,6 +1831,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398200633127856?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T20:42:49.974543Z"
+    },
+    {
+      "id": "d6546c98053e",
+      "text": "10,579 customers are locked out of $18.5 million, and I don't get why anyone still calls that their crypto balance.\n\nIs this a freeze until a buyer shows up, or coins that were never theirs to begin with?\n\nIf the creditors' meeting names a buyer, freeze wins; if it names a shortfall, I lose.\n\nFreeze or never-owned, which side are you on, and what would make you trust an app balance again?\n\n#Custody",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-620.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398207033052832?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T21:09:02.210194Z"
     }
   ]
 }
