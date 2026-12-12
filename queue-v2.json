@@ -1631,6 +1631,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398015409094854?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T08:09:12.723805Z"
+    },
+    {
+      "id": "94fb68a53173",
+      "text": "First one Wrapped address, then seven transfers in eighteen minutes: 8,421 BTC split into equal chunks, and that is staging, not a sale.\n\nThen each chunk over 1,200 BTC landed in a different address, no exchange named at the other end, which I read as custody reorganised, not coins distributed.\n\nIf any of the seven wallets sends coins to an exchange next, the sale story wins and I am wrong.\n\nReorganisation or distribution: the next transfer from those wallets picks the side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-595.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398021785949224?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-12T08:35:00.515238Z"
     }
   ]
 }
