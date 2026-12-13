@@ -2127,6 +2127,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398480635232002?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T15:42:07.202211Z"
+    },
+    {
+      "id": "2020ef4826a3",
+      "text": "$10.4 billion of USDT reached a sanctioned Russian network, and I don't get how only six wallets got frozen.\n\nWait, if Tether can freeze any address it identifies, was the problem seeing them or acting?\n\nThe FT needed leaked ledgers to map them, so a freeze button is only as good as its address list.\n\nIf more wallets freeze now, it was visibility; if none do, enforcement was the bottleneck.\n\nVisibility gap or weak enforcement, someone explain which one this is.\n\n$USDT #Tether",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-658.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398487728925211?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T16:11:09.475230Z"
     }
   ]
 }
