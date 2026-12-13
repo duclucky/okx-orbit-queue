@@ -1959,6 +1959,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398317530119617?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T04:38:22.019870Z"
+    },
+    {
+      "id": "5c178083a706",
+      "text": "Three exchanges shut CFX transfers while Conflux found no attack so far, and I don't get why the fix is an emergency hard fork.\n\nIs this a block-generation fault a fork patches cleanly, or a halt with no cause named that a fork only papers over?\n\nA fork that restores blocks and reopens deposits settles it for a fault; a fork with transfers still shut settles it the other way.\n\nFault patched or halt papered over: the fork picks it, and I lose if transfers stay shut after it.\n\n$CFX #Conflux",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-636.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398326471102724?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T05:15:15.347566Z"
     }
   ]
 }
