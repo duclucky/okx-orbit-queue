@@ -2215,6 +2215,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398559750556404?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T21:04:24.336688Z"
+    },
+    {
+      "id": "12e273ca4a5e",
+      "text": "ETH, BTC and SOL did 98% of dYdX trading in October, and I don't get why permissionless listings are suddenly the problem.\n\nWait, if the long tail was already dead, is setting its cap to zero a security pause or an admission?\n\nIf governance restores listings once the feeds harden, pause wins; if it never comes back, admission wins, so tell me your side and why.\n\n#dYdX #PerpDEX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-669.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398567984822806?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T21:37:34.923300Z"
     }
   ]
 }
