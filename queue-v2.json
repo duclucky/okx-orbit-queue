@@ -1903,6 +1903,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398266445786794?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T01:11:18.177752Z"
+    },
+    {
+      "id": "c0b80a170b45",
+      "text": "$37.6 million of Kaspa left 15 wallets, and I don't get the rescue label when nobody explained the signing.\n\nLedger's signing flaw let a key be rebuilt from enough old signatures, so exposed addresses were open to anyone.\n\nIs this a rescue beating thieves to exposed keys, or a sweep nobody asked for?\n\nThe coins already moved to an unlabeled address, and Unlost saying how it signed is the next proof.\n\nRescue or unauthorized sweep: which side are you on, and why? Tell me.\n\n$KAS #Kaspa",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-629.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398274303019014?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T01:42:37.619332Z"
     }
   ]
 }
