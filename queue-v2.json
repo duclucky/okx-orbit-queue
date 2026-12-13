@@ -1951,6 +1951,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398311188219111?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T04:12:46.289102Z"
+    },
+    {
+      "id": "2c89bd3d93c1",
+      "text": "A 200 BTC short liquidates at $48,344, and I don't get why adding to a loser reads as conviction.\n\nOther shorts were squeezed out and flipped long overnight, while this wallet doubled down on Dec 11.\n\nThe add dragged its own exit toward the price, the opposite of breathing room.\n\nIs this a short with a reason to stay, or an add that left no room to be wrong?\n\nThat print shuts it mechanically, so conviction or a trapped add: which side are you on, and why? Tell me.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-635.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398317530119617?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T04:38:22.019870Z"
     }
   ]
 }
