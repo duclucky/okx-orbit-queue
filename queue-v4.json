@@ -2183,6 +2183,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398531222704322?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T19:07:56.079265Z"
+    },
+    {
+      "id": "f1c0894d7517",
+      "text": "Polymarket goes dark for 2 hours today to install an engine it says is roughly 10 times faster, and I don't get why faster needs everyone locked out first.\n\nWait, if the new engine is that fast, why reopen close-only first instead of just opening?\n\nIf full trading resumes clean, speed wins; if another maintenance window gets used this week, the lockout was the warning. Speed or lockout, tell me which you see.\n\n#Polymarket #PredictionMarkets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-665.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398537620332828?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T19:33:59.743928Z"
     }
   ]
 }
