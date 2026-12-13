@@ -2167,6 +2167,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398515983444899?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T18:06:04.267109Z"
+    },
+    {
+      "id": "6b5d3d403b42",
+      "text": "A fully paid buy with no delivery inside 28 days can count as leveraged, and I don't get why declining margin does not settle it.\n\nWait, is the risk the loan I refused, or the offer in the paperwork?\n\nThe CFTC read says the offer pulls the trade in, and coins on an exchange ledger are not delivered until I hold the keys.\n\nComments close December 14, and the draft text after shows if paid buyers stay in.\n\nOffer or borrowing, tell me which should decide. I keep picking borrowing.\n\n#CFTC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-663.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398523175787693?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T18:35:08.688068Z"
     }
   ]
 }
