@@ -2023,6 +2023,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398383697051893?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T09:07:44.187171Z"
+    },
+    {
+      "id": "b6053ddd6dcd",
+      "text": "$8.74 million, mostly ETH, still sits on Abstract, and I don't get why everyone repeats the shutdown date like it is the deadline.\n\nThe native bridge can take a full day to settle, so the last day may already be too late.\n\nNo forced exit, no rescue claim on the other side either.\n\nI think the honest deadline is the day before the poster date, unless a rescue claim appears.\n\nReal deadline or calendar deadline, which are you trusting, tell me in the comments?\n\n$ETH #Ethereum #Layer2",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-645.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398390797211205?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T09:36:29.196887Z"
     }
   ]
 }
