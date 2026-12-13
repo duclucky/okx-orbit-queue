@@ -2207,6 +2207,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398551993165098?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T20:32:27.234487Z"
+    },
+    {
+      "id": "467c8f0d7894",
+      "text": "Bhutan's tracked wallets fell from about 13,000 BTC to about 500 BTC, and I don't get why headlines call all of it a sale.\n\nWait, does a wallet going empty prove the coins were sold, or only that they left?\n\nThe value figure measures coins no longer held, not money received, so the sale story is running ahead of the wallet.\n\nSold for cash or moved out of sight, the destination of those coins settles it.\n\n$BTC #Bitcoin #Bhutan",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-668.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398559750556404?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T21:04:24.336688Z"
     }
   ]
 }
