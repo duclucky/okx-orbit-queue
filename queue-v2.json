@@ -1935,6 +1935,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398302221772084?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T03:36:19.698479Z"
+    },
+    {
+      "id": "a09afb1503e9",
+      "text": "CFX traded 171% above the global price on Upbit while Conflux produced no new block for hours, and I don't get why a sealed market reads as demand.\n\nIs this buyers paying for a token they cannot withdraw, or a book with no sellers left because only holders already on the exchange could sell?\n\nSealed premium or real demand: deposits reopening settles it, and I lose if the premium holds.\n\n$CFX #Conflux",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-633.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398307451702118?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T03:57:42.959119Z"
     }
   ]
 }
