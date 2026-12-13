@@ -1879,6 +1879,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398244936238819?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-12T23:43:07.106073Z"
+    },
+    {
+      "id": "b4b04439799d",
+      "text": "One wallet cast 15 million UNI for a fee hike, and I don't get why that is governance.\n\nIt still needs 40 million UNI to pass, so one holder carries the tally so far.\n\nGovernance working, or one holder lending it a quorum?\n\nThe hook passes the fee to the trader, yet the sample found no swaps to reprice.\n\nMore wallets voting kills the one-wallet read; a stalled tally proves it.\n\nOne-wallet governance or real consensus: which side are you on, and why? Tell me.\n\n$UNI #Uniswap",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-626.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398250936960562?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T00:07:55.654695Z"
     }
   ]
 }
