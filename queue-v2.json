@@ -1991,6 +1991,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398346116336529?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T06:34:42.221812Z"
+    },
+    {
+      "id": "60e6815b9c05",
+      "text": "1,428 ETH of stolen Hylo funds was swapped for USDS and parked in a yield vault, and I don't get why traced money stops to earn yield.\n\nThe same wallet still holds 2,741 ETH, so this was a split, not an exit.\n\nIs the parked slice waiting to come back, or hiding because a vault beats another bridge?\n\nFunds back means a pause; funds still earning means the pause was the plan.\n\nBounty pause or vault shelf: tonight picks the side, and I lose if it walks back.\n\n$ETH #Hylo",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-640.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398356082249242?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T07:16:13.218453Z"
     }
   ]
 }
