@@ -2231,6 +2231,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398575027151497?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T22:06:17.930284Z"
+    },
+    {
+      "id": "2c2b06659ff7",
+      "text": "A 60.8% DAO vote handed an attacker admin control on Base, and I don't get why the protocol gets called fine.\n\nWait, did Unlock die from no money, or from governance giving away the keys?\n\nHosted tools close January 15.\n\nContracts outside Base keep running, but Base locks are compromised, so I think it lives only where the attacker holds no admin.\n\nIf Base locks empty first, compromised wins; if funds sit there after January 15, protocol lives was the dangerous half.\n\n$UP #UnlockProtocol",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-671.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398582832417840?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T22:37:55.179056Z"
     }
   ]
 }
