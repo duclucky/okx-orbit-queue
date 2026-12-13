@@ -1975,6 +1975,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398331215684671?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T05:34:04.978716Z"
+    },
+    {
+      "id": "8720c4147b5a",
+      "text": "Babylon lost 92% of its locked value, and I don't get why that reads as staking demand leaving.\n\nKraken pulled an estimated 33,000 BTC before its service ended.\n\nThe co-founder proposed shutting staking first, so the staker left early.\n\nHolders rejecting staking, or one staker leaving a protocol that was mostly its own book?\n\nA shutdown vote settles it for a decision; new deposits settle it for demand.\n\nOne staker leaving, or staking demand dying: which side are you on? Tell me.\n\n$BTC #Babylon",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-638.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398339219287053?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T06:08:53.546942Z"
     }
   ]
 }
