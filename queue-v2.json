@@ -1887,6 +1887,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398250936960562?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T00:07:55.654695Z"
+    },
+    {
+      "id": "db954bea41eb",
+      "text": "An audit warned this flaw could drain Hylo, yet $5.19 million left in 12 seconds, and I don't get what an audit is for.\n\nTwo prices for one token drifted apart, and one wallet donated, sold high and bought low until the pool paid the difference.\n\nIf the bounty deadline brings the coins back, the warning was the save; if nothing returns, the audit was decoration.\n\nAudit that warned or audit that worked, the deadline picks the side, and depositors already paid the difference.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-627.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398257659069711?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T00:34:47.155082Z"
     }
   ]
 }
