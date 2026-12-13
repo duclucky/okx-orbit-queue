@@ -2151,6 +2151,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398502081068800?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T17:09:34.941728Z"
+    },
+    {
+      "id": "f8c051185582",
+      "text": "Coinbase certified 107 stock perps but only 57 open tomorrow, and I don't get why the rest get announced before they can trade.\n\nWait, is this a real launch, or a land grab on paper while a court fight still questions whether these are even legal security futures?\n\nIf the missing contracts get dates and volume follows, it was a launch; if they sit certified and silent, the filing was the product.\n\nReal launch or paper land grab, which side are you on and why?\n\n#Coinbase #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-661.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398507765458045?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T17:32:28.315435Z"
     }
   ]
 }
