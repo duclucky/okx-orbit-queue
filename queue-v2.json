@@ -2223,6 +2223,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398567984822806?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T21:37:34.923300Z"
+    },
+    {
+      "id": "9db689961b7e",
+      "text": "Coinbase starts single-use keys for five UTXO networks today, and I don't get why that is quantum protection if staked assets still wait.\n\nWait, is the order set by risk, or by which wallets are easiest to move first?\n\nThe target is 85% of custody by February, and staked coins wait on each protocol, so I think this is an engineering queue wearing a security headline.\n\nIf staked assets get dates next, protection wins; if they keep waiting, queue wins.\n\n#Quantum #Custody",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-670.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398575027151497?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-13T22:06:17.930284Z"
     }
   ]
 }
