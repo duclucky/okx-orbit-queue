@@ -2431,6 +2431,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T10:32:51.651311Z"
+    },
+    {
+      "id": "2759a933dad5",
+      "text": "Microsoft's Azure outage cancelled over 270 IndiGo flights, and I don't get why that reads as a one-day glitch.\n\nWait, storage software kept crashing for about 11 hours across regions, so is this one bad update or the reliability bill for building fast?\n\nIt is the second major outage in about a month, so if its own review calls this systemic, the shrug side loses.\n\nOne bad update or reliability bill due, which side and why, explain it to me in the comments.\n\n$MSFTON #Microsoft #Azure",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-696.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T11:10:55.103493Z"
     }
   ]
 }
