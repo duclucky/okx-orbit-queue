@@ -2511,6 +2511,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T15:36:50.083463Z"
+    },
+    {
+      "id": "69b0a83bdf03",
+      "text": "Abstract still has about 4,133 ETH in its bridge ledger and shuts down at midnight UTC, and I don't get how late users are supposed to leave.\n\nWait, its own docs say native withdrawals can take up to 24 hours, so is the deadline an exit window or a trap for anyone starting now?\n\nIf in-flight withdrawals still get executed tomorrow, the deadline was soft; if they freeze, the clock was the whole story, so which side are you on?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-706.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T16:04:27.682488Z"
     }
   ]
 }
