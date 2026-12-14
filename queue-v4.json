@@ -2287,6 +2287,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398626807764217?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T01:36:53.594654Z"
+    },
+    {
+      "id": "b985d1b4bf47",
+      "text": "About 1.47 million ETH is waiting to leave staking, and I don't get why the exit line is now the long one.\n\nWait, only about 405,000 ETH is waiting to get in, so I think control is beating rewards: nobody queues to leave unless staying feels worse.\n\nYield trade or lockup people regret: which side are you on?\n\n$ETH #Ethereum #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-678.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398634005309339?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T02:06:23.733673Z"
     }
   ]
 }
