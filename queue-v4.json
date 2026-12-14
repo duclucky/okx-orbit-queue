@@ -2575,6 +2575,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T19:39:40.038027Z"
+    },
+    {
+      "id": "c96f3033ac4f",
+      "text": "Trezor says another 114,133 customers had their names and home addresses leaked, and I don't get why self-custody still needs a shipping list.\n\nWait, 103,964 of those records were mostly from 2021 and should have been anonymized, so is the wallet safe if the address book is not?\n\nIf the next leak comes from another partner, the device worked and privacy failed; if it stops here, explain why this time is different.\n\n$BTC #Bitcoin #SelfCustody",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-714.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398899338427625?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T20:05:46.623429Z"
     }
   ]
 }
