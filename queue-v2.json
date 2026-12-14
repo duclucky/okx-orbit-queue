@@ -2295,6 +2295,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398634005309339?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T02:06:23.733673Z"
+    },
+    {
+      "id": "5d92975ea122",
+      "text": "A wallet tied to Kyle Samani sent 1.159 million SOL to FalconX and Wintermute, and I don't get why only 39.1 million USDC came back.\n\nWait, if he sold it all, where is the rest, and if he borrowed, why does it look like an exit?\n\nI think half the cash back means half an answer: not a clean sale.\n\nIf SOL returns to that wallet, collateral wins; if more USDC leaves, the exit side was right.\n\nCollateral or quiet exit, someone explain which one the missing half proves.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-679.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398640262434832?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T02:31:39.215246Z"
     }
   ]
 }
