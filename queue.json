@@ -2439,6 +2439,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T11:10:55.103493Z"
+    },
+    {
+      "id": "19ed84b57f70",
+      "text": "Wait, WBTC is backed 1-to-1, so why did its best bid on Crypto.com sit 5.9% below bitcoin this morning, I genuinely don't get it.\n\nWithdrawals are already off and trading ends this week, so is that discount about doubting the backing or about being trapped on one exchange?\n\nTrapped or backing, pick before Crypto.com names its conversion rate: 1-to-1 proves trapped, pricing off that book proves the discount was the exit fee.\n\n$WBTC $BTC #WBTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-697.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T11:32:31.935563Z"
     }
   ]
 }
