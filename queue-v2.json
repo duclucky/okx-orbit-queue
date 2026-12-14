@@ -2503,6 +2503,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T15:10:51.792796Z"
+    },
+    {
+      "id": "7baa9a51822d",
+      "text": "A Cayman court handed BitMart customer assets to three provisional liquidators, and I don't get why users should call that protection.\n\nWait, if withdrawals stay frozen and claims are not open, what got protected today?\n\nNobody has said whether customers get coins back or queue with unsecured creditors, so control changed before ownership got answered.\n\nJan. 6 findings settle it: a clear customer pool means protection, a mixed creditor pool means the freeze got a court stamp.\n\n#BitMart #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-705.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T15:36:50.083463Z"
     }
   ]
 }
