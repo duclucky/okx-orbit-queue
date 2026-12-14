@@ -2599,6 +2599,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T21:07:08.232341Z"
+    },
+    {
+      "id": "1cb19684c631",
+      "text": "The OCC opened stablecoin license applications 35 days before January 18, and I don't get why that is called open for business.\n\nWait, if existing issuers need a waiver just to keep issuing while approval is pending, is this a door opening or a deadline with paperwork?\n\nA bridge you must apply for is not the same as a right to issue.\n\nIf waivers land by January 18, the bridge worked; if an issuer misses it, explain how permissionless dollars survive a permission slip.\n\n#Stablecoin #GENIUSAct",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-717.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398920687734937?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T21:32:36.451832Z"
     }
   ]
 }
