@@ -2375,6 +2375,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398707984050283?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T07:07:06.082514Z"
+    },
+    {
+      "id": "685a95124cf7",
+      "text": "Christmas-expiry puts at $45,000 outnumber calls 19 to 1, and I don't get why that automatically reads as fear.\n\nWait, is this traders expecting a drop, or holders paying for insurance so they can keep their coins through expiry?\n\nExpecting a drop or insuring a hold: which side are you on?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-689.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398714101745466?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T07:31:56.680061Z"
     }
   ]
 }
