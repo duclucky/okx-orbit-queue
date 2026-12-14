@@ -2615,6 +2615,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T22:05:37.317017Z"
+    },
+    {
+      "id": "cf5b5d49e43b",
+      "text": "$194 million of longs got liquidated in 24 hours, and I don't get why 70.2% of Binance BTC accounts are still long.\n\nWait, if the flush already happened, why is the crowd still leaning the same way it got flushed?\n\nA flush that leaves the lean untouched was not a reset, it was a refill.\n\nFlush finished or flush refilled, the next long-share print settles it, so name your side before it prints.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-719.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T22:30:53.369659Z"
     }
   ]
 }
