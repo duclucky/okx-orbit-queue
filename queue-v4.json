@@ -2327,6 +2327,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398664005533486?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T04:09:49.499035Z"
+    },
+    {
+      "id": "1dff0a26642b",
+      "text": "A wallet slept for years, then moved all 3,901 BTC at once, and I don't get why a transfer gets read as a sale.\n\nWait, it received those coins near $9,170, so is this cashing out or just changing custody?\n\nI think destination decides: an exchange deposit is exit pressure, a fresh cold wallet is housekeeping, so which side are you on?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-683.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398670143915852?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T04:33:04.833722Z"
     }
   ]
 }
