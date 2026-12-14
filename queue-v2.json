@@ -2455,6 +2455,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T12:02:24.872021Z"
+    },
+    {
+      "id": "ab9abc9c2316",
+      "text": "Bitcoin just packed 11,423 transactions into one block and paid about $80 in fees, and I don't get how both can be true.\n\nWait, almost every transaction was an automated mint of the same collectible token, so is the network busy or just full of bots copying each other?\n\nIf the next crowded blocks still pay near zero in fees, the bot side wins and my confusion was the tell.\n\nBusy network or bot traffic: which one explains a record block that pays almost nothing?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-699.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T12:35:34.808440Z"
     }
   ]
 }
