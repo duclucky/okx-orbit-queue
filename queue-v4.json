@@ -2519,6 +2519,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T16:04:27.682488Z"
+    },
+    {
+      "id": "1ace4f029fca",
+      "text": "A 9.8-rated Microsoft flaw got into some Etherscan servers, and I don't get why no funds held means no harm done.\n\nIs the prize phishing users, or watching what explorer users look up?\n\nThey are rotating keys and cannot say what was reached yet.\n\nNo confirmed breach is not the same as nothing happened.\n\nIf the next update names user data or API keys, the harmless story dies.\n\nPhishing setup or deanonymization, which side are you on and why?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-707.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T16:32:04.478871Z"
     }
   ]
 }
