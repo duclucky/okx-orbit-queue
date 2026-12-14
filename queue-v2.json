@@ -2343,6 +2343,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398678242003815?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T05:07:48.590566Z"
+    },
+    {
+      "id": "7db9cd761cea",
+      "text": "Upgrade 22 is due today, and a proven withdrawal can lose its proof, which I don't get calling progress.\n\nWait, shared plumbing, or a restarted clock for people leaving?\n\nPending proofs stop counting when OP Mainnet and Unichain share settlement contracts.\n\nProve again, pay gas again, restart the 7-day wait.\n\nFunds safe is not cost zero when withdrawers lose the week.\n\nShared plumbing or restarted clock: migration settles it, defend one.\n\n$OP #Optimism",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-685.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398685851910751?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T05:37:40.538663Z"
     }
   ]
 }
