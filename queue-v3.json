@@ -2335,6 +2335,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398670143915852?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T04:33:04.833722Z"
+    },
+    {
+      "id": "800fa99b6ced",
+      "text": "A 200 BTC short got liquidated when Bitcoin touched $48,700, and I don't get why that counts as buyers winning.\n\nWait, if price closed back near where the day started, was that demand, or just shorts being forced to buy?\n\nI think forced buying ends when the liquidation ends, so the next push has to come from real bids, not trapped shorts.\n\nIf Bitcoin cannot hold above that high next, the squeeze side loses: forced buying or real demand, defend one.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-684.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398678242003815?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T05:07:48.590566Z"
     }
   ]
 }
