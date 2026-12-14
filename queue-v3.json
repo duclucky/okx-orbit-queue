@@ -2415,6 +2415,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398743226081019?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T09:30:31.531156Z"
+    },
+    {
+      "id": "c1d111f36398",
+      "text": "More than 65% of Dogecoin derivatives traders are long, and I don't get why that reads as confidence after a fall of nearly 60%.\n\nWait, open interest tops $100 million while spot volume stays low, so are longs buying the bottom or renting a bounce nobody spot-bought?\n\nIf spot volume stays quiet while longs crowd in, the bounce side loses and my confusion was the tell.\n\nCrowded bottom or rented bounce: the next spot-volume print settles it, pick your side first.\n\n$DOGE #Dogecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-694.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398750450973229?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T09:59:57.754696Z"
     }
   ]
 }
