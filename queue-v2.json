@@ -2255,6 +2255,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398598386354643?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-13T23:41:12.701130Z"
+    },
+    {
+      "id": "553ecdeef005",
+      "text": "HEI longs are paying +0.2330% funding while the contract gets force-settled today, and I don't get why anyone pays rent on a room being demolished.\n\nWait, if every position closes at 09:00 UTC anyway, is that funding a bet or just a fee for leaving last?\n\nI think the delisting clock, not the chart, is trading this coin now: last squeeze or forced exit, pick the side the settlement price will embarrass.\n\n$HEI #Heima",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-674.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398605563501408?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T00:11:02.329074Z"
     }
   ]
 }
