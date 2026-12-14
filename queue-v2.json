@@ -2471,6 +2471,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T13:08:05.499108Z"
+    },
+    {
+      "id": "95c2fc873b69",
+      "text": "Capital B reports 2.27% BTC Yield, and I don't get how yield rises while its bitcoin reserve sits 50.6% below cost.\n\nWait, does yield here count coins per share instead of euros actually made?\n\nIt bought more bitcoin today anyway, which looks like averaging down or refusing to admit the metric flatters it.\n\nNext release settles it: if coins per share rise again while the euro gap widens, I will call it a hiding metric, not smart averaging.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-701.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T13:31:43.215021Z"
     }
   ]
 }
