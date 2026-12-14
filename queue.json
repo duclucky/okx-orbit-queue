@@ -2271,6 +2271,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398612295705501?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T00:37:51.929523Z"
+    },
+    {
+      "id": "461bb0059cf2",
+      "text": "Waves says about 57% of WAVES sits on Korean exchanges, and I don't get how delisting there is just a listing decision.\n\nWait, if the November incident is resolved like Waves says, why do Upbit and Bithumb still call it unresolved?\n\nBoth end trading January 11.\n\nI think the rollback fixed the chain, but not the trust, and trust is what an exchange lists.\n\nIf either reverses before that date, resolved wins; if both hold it, unresolved was the verdict that mattered.\n\n$WAVES #Waves",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-676.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398619047973720?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T01:05:13.775799Z"
     }
   ]
 }
