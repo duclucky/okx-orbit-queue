@@ -2263,6 +2263,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398605563501408?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T00:11:02.329074Z"
+    },
+    {
+      "id": "ccad58b56228",
+      "text": "One CFG for one Centrifuge share sounds equal until you ask what a share is worth, and nobody has published that.\n\nWait, Coinbase stops CFG trading December 18 and will not run the conversion, so who holds the door?\n\nI think the ratio is easy and the missing valuation is the price: an unpriced share is not automatically worth more than a tradable token.\n\nIf conversion opens with valuation and rights, upgrade; if only a deadline, locked door: which side?\n\n$CFG #Centrifuge #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-675.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/398612295705501?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-14T00:37:51.929523Z"
     }
   ]
 }
