@@ -2487,6 +2487,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/398811004015709?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-14T14:06:29.319725Z"
+    },
+    {
+      "id": "20208a1dca9b",
+      "text": "Binance says it spent over $6.3 billion of company money covering the October hack, and I don't get why that should make me trust the vault more.\n\nWait, is paying every loss proof the exchange is strong, or proof one hot wallet could cost that much?\n\nIts reserve snapshot covers 198 tokens, so the next snapshot is the print that settles it.\n\nStrong vault or expensive warning, which one do you see?\n\n#ProofOfReserves",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-703.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-14T14:33:39.864551Z"
     }
   ]
 }
