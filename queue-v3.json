@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a7685f1ebb52",
-      "text": "SpaceX frees 797.6 million shares after Tuesday's close, and locks its largest holder out until next June.\n\nThat frees about 6% of the company in one evening for employees and early investors.\n\nEligible is not sold: eight earlier releases split between a gain and a drop.\n\nI call the crush call early: this tests absorption, not an insider exit.\n\nA close below the IPO price proves supply moved it.\n\nAbsorbed or dumped, Wednesday settles which side won.\n\n$SPCXB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance392-fool-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396512658113293?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T02:14:31.867093Z"
-    },
-    {
       "id": "759f6ee0ba36",
       "text": "16,272 ETH at $1,445 is not fresh demand, it is stolen money finding a bid.\n\nThe print has two readings, and one survives the trail: trackers tie the wallets to Coinbase-user thefts.\n\nThe funds earned yield in Sky's savings product, then came out as USDS and swapped via CoW Protocol: redeployment, not conviction.\n\nI read it as proceeds parking, not a bottom call; a reclaim of the June low proves that read wrong.\n\nFresh demand or recycled proceeds, the next move settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance393-investinglive-crop-2026-12-08.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T02:06:01.017708Z"
+    },
+    {
+      "id": "7908e3f0e7f7",
+      "text": "A wallet dormant over 4 years just bought 4,916 ETH, and I don't get why anyone calls that accumulation when it went straight into TornadoCash.\n\nWait, if the buy disappears into a mixer, what exactly are we supposed to follow?\n\nThe purchase is visible, the owner after the deposit is not, so the bullish signal eats itself.\n\nIf that ETH resurfaces on an exchange, it was staging; if it stays dark, privacy was the point.\n\nStaging or privacy, explain which one a mixer deposit proves.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-727.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T02:34:22.752620Z"
     }
   ]
 }
