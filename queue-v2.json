@@ -2639,6 +2639,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-14T23:32:26.548269Z"
+    },
+    {
+      "id": "d25b11e569ca",
+      "text": "AshCrypto: \"BREAKING: Ethereum has launched a testnet for quantum-safe transactions, with a mainnet launch in Q1 2027.\"\n\nWait, why did a developer devnet become a launch date in my feed?\n\nThe new signature is 5,646 bytes, today's is 65, and no Hegotá date is confirmed.\n\nIs safety just expensive, or is this still lab plumbing?\n\nIf January's review slips the target, certainty was the product.\n\nQuantum safety arriving, or a devnet dressed as a launch?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-722.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T00:07:00.586171Z"
     }
   ]
 }
