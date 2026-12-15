@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5efec26f7841",
-      "text": "A 94.9% priced hike cannot ambush a market that already sold the fear.\n\nBitcoin hit its lowest in nearly three years on Saturday, then climbed more than 17% as certainty replaced the question.\n\nI call Wednesday a non-event and the press conference the real test.\n\nIf the decision itself breaks the rebound, that call fails, and the short-the-announcement crowd wins.\n\nPriced in or a presser trap, which side do you hold? Drop your side and reason in the comments.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance397-cointelegraph-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396547945170341?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T04:38:01.724625Z"
-    },
-    {
-      "id": "d2bd104b0905",
-      "text": "Hyperliquid's winning board is short its own token, with HYPE down to 7.5% long.\n\nI read that board as a verdict against HYPE longs, not a hedge: new shorts opened while the price fell and Bitcoin bounced back.\n\nA $63.39 reclaim proves the board wrong; holding below it leaves the winners short their own token.\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance398-tokenpost-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396554995978550?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T05:06:44.137688Z"
-    },
-    {
       "id": "c2600ec41620",
       "text": "That $49,080 average is not accumulation, it is a custody move wearing an accumulation story.\n\nThe second withdrawal came four days after the first, in one evening burst.\n\nI read the timing as housekeeping, not demand, and coins returning to Binance prove that read wrong.\n\nAt $47,246, the average is already underwater before any verdict on demand.\n\nAccumulation or custody move, the wallet's next transfer settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance399-tokenpost-crop-2026-12-08.png",
@@ -2655,6 +2639,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399024368694673?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-15T04:34:33.269604Z"
+    },
+    {
+      "id": "c73dc72f6e5a",
+      "text": "SpaceX wants to catch both halves of Starship on December 20, and I don't get why that date sounds fixed when approval is still pending.\n\nWait, if the regulator has not signed yet, is Sunday a launch date or just a wish with a countdown?\n\nIf approval lands and both halves come home, doubters lose; if Sunday slips, the fixed-date crowd does, explain which side you back.\n\n$SPCXB #SpaceX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-732.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/399032297645137?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-15T05:07:02.598310Z"
     }
   ]
 }
