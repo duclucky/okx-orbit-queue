@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "759f6ee0ba36",
-      "text": "16,272 ETH at $1,445 is not fresh demand, it is stolen money finding a bid.\n\nThe print has two readings, and one survives the trail: trackers tie the wallets to Coinbase-user thefts.\n\nThe funds earned yield in Sky's savings product, then came out as USDS and swapped via CoW Protocol: redeployment, not conviction.\n\nI read it as proceeds parking, not a bottom call; a reclaim of the June low proves that read wrong.\n\nFresh demand or recycled proceeds, the next move settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance393-investinglive-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396518812344692?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T02:39:28.766232Z"
-    },
-    {
-      "id": "19214c123abd",
-      "text": "Last week ended with XRP ETFs as the only green line, and the resilience story is already oversold.\n\n$2.83 million is a rounding error next to the money that left the other funds, and a green flow print cannot rebuild value the crash already took.\n\nI treat it as conviction only if XRP reclaims $0.80 before the Fed decision; a rejection there proves the inflow was noise.\n\nResilience or rounding error: which side are you on, and why? Tell me in the comments.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance394-bitcoincom-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396524981571196?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T03:04:37.362831Z"
-    },
-    {
       "id": "217fc5a346c5",
       "text": "636,000 SOL ($38.65 million) to FalconX is not housekeeping, it is the largest SOL holder staging a sale.\n\nThe chairman's wallets sent SOL to the same desk and took USDC back, so this deposit arrives with a receipt pattern.\n\nI read it as a staged sale, not a rebalance; if those coins sit untouched through the Fed decision, that read fails.\n\nIf the next batch comes back as USDC, the staged-exit read wins; if the coins sit still, housekeeping does.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance395-lookonchain-crop-2026-12-08.png",
@@ -2655,6 +2639,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T02:34:22.752620Z"
+    },
+    {
+      "id": "55b0c013cf67",
+      "text": "Oracle cloud infrastructure revenue jumped 146%, and I don't get why the stock gave back its pop if the AI story works.\n\nWait, free cash flow was negative $24.4 billion in the same quarter, so is this growth paying for itself or eating the balance sheet?\n\nIf cash burn narrows next half, doubters lose; if it stays deep, the growth crowd does, so self-funding or balance-sheet growth?\n\n$ORCLB #Oracle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-728.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/399002987933012?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-15T03:07:35.949618Z"
     }
   ]
 }
