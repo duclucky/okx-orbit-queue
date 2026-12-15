@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "96e7da99eb94",
-      "text": "$33.6M left Ethereum funds the day Bitcoin's comeback made headlines.\n\nBitcoin funds printed $214M in, so the comeback is real, just one asset wide.\n\nBlackRock's Ethereum doors split: ETHA took money in, staked ETHB lost more.\n\nI call it a Bitcoin flow in a market costume, and one Ethereum inflow print strips it off.\n\nComeback readers wear that costume until the Ethereum table says otherwise.\n\nBitcoin comeback or fund-wide turn, December 8's Ethereum print settles it.\n\n$ETH $BTC #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance407-cryptodataapi-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396622063779102?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T09:39:34.531008Z"
-    },
-    {
       "id": "bbb5aa760403",
       "text": "Sunday's $464M pool is $420.3M today, and the warning did that.\n\nThe Foundation called the BN254 curve insecure on Sunday, and the pool's immutable contracts cannot swap it out.\n\nI call it an orderly exit, not a panic: the money left in a queue, not a run.\n\nStayers bet the attack stays theoretical, while fresh deposits still went in after the warning.\n\nIf withdrawals keep running, the warning wins; if they stall, the stayers own the curve.\n\n#Ethereum #TornadoCash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance408-cointelegraph-crop-2026-12-08.png",
@@ -2655,6 +2647,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399099052485183?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-15T09:38:33.492826Z"
+    },
+    {
+      "id": "89b65d43d7ac",
+      "text": "Solana's cut is meant to issue 18.9 million fewer SOL, and I don't get why the chain still shows the old 15% taper.\n\nWait, did the faster cut actually switch on, or did only the calendar window open?\n\nIf the taper flips next, the cut is live; if it stays put, tell me which side you back, live cut or calendar headline.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-742.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/399104726916022?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-15T10:01:31.829340Z"
     }
   ]
 }
