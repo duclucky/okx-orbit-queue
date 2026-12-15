@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cf944d425359",
-      "text": "Shorts pay 0.197% every hour to stay short of ZETA: that is rent, not conviction.\n\nZETA printed a 112.92% daily candle ahead of a chain shutdown that takes its final snapshot on December 9.\n\nI put the snapshot ahead of the funding print: a clean migration ends the rent, a stalled one pays the shorts.\n\nRent-payers or migration believers: which side are you on, and why? Share it in the comments.\n\n$ZETA #ZetaChain",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance421-prowdex-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396725457465127?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T16:40:16.805346Z"
-    },
-    {
       "id": "d2dd128d53da",
       "text": "Stifel cut Micron's target to $1,000 and kept its Buy; Bernstein cut to $760 and downgraded.\n\nStifel left its near-term estimates unchanged, so the cut reprices the multiple, not the earnings.\n\nThe buyback window opens tomorrow, when the CHIPS limits ease.\n\nI read the target cuts as Wall Street paying less for the same quarter, not a business breaking.\n\nMultiple cut or business cut: the December 17 margin print settles which side the cuts described.\n\n$MUB #Micron",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance422-finbold-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399201051412578?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-15T16:33:26.482265Z"
+    },
+    {
+      "id": "19aa7c11fcce",
+      "text": "Wells Fargo raised Amazon to $360 on Monday while free cash flow was a $42.4 billion outflow, and I don't get how spending more makes the target go up.\n\nWait, is AWS capacity already earning its keep, or are buyers just paying today for cash that has not shown up yet?\n\nIf February guidance lands in the top half, capacity wins; if cash stays negative, explain why the target rose anyway.\n\n$AMZNX #Amazon",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-756.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T17:07:33.274087Z"
     }
   ]
 }
