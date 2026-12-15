@@ -2647,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T01:10:08.006212Z"
+    },
+    {
+      "id": "71f6da5f7dab",
+      "text": "Metaplanet moved 1,410 BTC to Coinbase Prime today, and I don't get why a treasury buyer needs that much coin at an exchange door.\n\nWait, if 32.3% of its reported holdings have gone there since December 3, is this custody housekeeping or a seller getting dressed?\n\nCustody shuffle or quiet exit prep, which one does the next holdings disclosure prove?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-725.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T01:34:59.010596Z"
     }
   ]
 }
