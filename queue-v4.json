@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6b58e303b757",
-      "text": "Friday's notice promised the filing by Wednesday.\n\nMonday's Semafor report says some directors want more time; a $150 billion buyback is at stake.\n\nMiss it and Nvidia is out of compliance, with capital raises and buybacks harder to run.\n\nI call Wednesday a board test, not a paperwork test: filing on time answers the controls questions, slipping does not.\n\nFile on time or slip past Wednesday: the deadline settles whether the board chose speed or certainty.\n\n$NVDAB #NVIDIA #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance414-coingape-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396674401909198?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T13:12:53.178073Z"
-    },
-    {
       "id": "7b9789bdd4b7",
       "text": "A 97.2% collapse in whale deposits is not whales going quiet.\n\nThat print counts one venue, Binance, where XRP deposit transactions fell 94% after the October hack.\n\nThe same series spiked on November 4, mostly Binance moving its own coins.\n\nI give one exchange's broken pipe no weight as a read on whale selling until deposits look normal somewhere else.\n\nWhales gone quiet, or one venue's pipe broke after the hack: which side are you on, and why? Share it in the comments.\n\n$XRP #Ripple",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance415-coingape-crop-2026-12-08.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T13:10:09.859814Z"
+    },
+    {
+      "id": "912ea4ec1e38",
+      "text": "He unstaked his ETH a month ago, then sent 8,646 ETH to Binance today, and I don't get what the waiting was for.\n\nWait, if the exit was already prepared, did patience protect him or just let the loss reach $42 million?\n\nA ready exit you refuse to use is not conviction, it is a decision you keep postponing.\n\nIf he sells here, waiting was the mistake; if he pulls it back, tell me which side you back, patience or postponement.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-749.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T13:30:11.951274Z"
     }
   ]
 }
