@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "20540cd885ce",
-      "text": "Bottom-callers see spent sellers and an oversold chart; the weekly chart answers with nine straight red weeks and a 46% fall tying 2022's only other streak.\n\nI call the bottom read early: in 2022 the same nine weeks ended and the real low still came months later, far below the streak's final close.\n\nBottom-callers or streak readers, which side are you on and why, and what must Sunday's close show to change your mind?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance409-odaily-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396635980158659?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T10:36:09.798834Z"
-    },
-    {
       "id": "d86320938b7b",
       "text": "Huang was restored 11 days after resigning, sold as stability. A Delaware suit calls it a board acting before its probe finished.\n\nThe complaint says directors leaned on a presidential endorsement, not the outside firm's findings, and damages may include a $290 billion buyback plan.\n\nI read it as the case moving from filing to court: Wednesday's 10-Q answers the books, not the board.\n\nA board that judged the return, or deferred it: the investigation settles it.\n\n$NVDAB #NVIDIA #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance410-lawcommentary-crop-2026-12-08.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T10:32:48.155424Z"
+    },
+    {
+      "id": "ad8ecffb0a77",
+      "text": "BofA cut its Intel target to $60 on Monday, and I don't get how that is the bearish number when Citi was at $90 four days earlier.\n\nWait, are they even looking at the same Intel, or is one target just stale?\n\nThe shares fell that day, so the market treated the lower number as the fresh one, not the higher one.\n\nIf the next close turns green, the $90 side gets its turn; if it slides again, the $60 side was the tell.\n\nSay which target you trust, the fresh cut or the higher one.\n\n$INTCB #Intel",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-744.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T11:05:26.915609Z"
     }
   ]
 }
