@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3271cc91e315",
-      "text": "Leverage left Solana before the bounce could use it: open interest fell from $7 billion to $3.2 billion since October.\n\nTokenPost's December print sits at the bottom of its yearly range, after long liquidations spiked.\n\nI read that as the flush spent in derivatives: the book shrank for months, not in a cascade.\n\nSpot demand decides the next leg, not forced selling; rebuilding open interest proves me wrong.\n\nFlush spent or bounce loaded, the next open-interest print decides it.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance428-tokenpost-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396778690061991?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T20:17:22.004873Z"
-    },
-    {
       "id": "60d62fc4d5aa",
       "text": "$16.4 billion locked in over seven days is the largest dollar capitulation ever, and Glassnode still calls it mid-sized.\n\nThe sellers were mostly recent buyers, and leverage grew instead of flushing.\n\nI read that as a receipt for panic selling, not a bottom: a bottom needs leverage cleared and losses fading, and neither has happened yet.\n\nCall it a base only when price reclaims $51.7K with open interest falling; a sweep of the low leaves the bottom-callers paying for the retest.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance429-glassnode-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T20:07:30.086114Z"
+    },
+    {
+      "id": "326eda80c523",
+      "text": "Wait, if redemption requests pass 10% of a bank stablecoin in 24 hours, the issuer must call the FDIC immediately, so is that a run alarm or a run brake?\n\nI thought full reserves meant nobody needed to phone a regulator mid-exit.\n\nBut crossing that line does not let the issuer delay payment on its own, right?\n\nSo it pays on the normal clock while asking permission to slow down?\n\nAlarm that protects holders, or paperwork that panics them first, which one is it?\n\n#Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-763.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T20:31:53.611171Z"
     }
   ]
 }
