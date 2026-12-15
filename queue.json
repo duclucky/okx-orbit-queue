@@ -2647,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T00:07:00.586171Z"
+    },
+    {
+      "id": "d1276b070a11",
+      "text": "$750 million in USDC flowed into Binance in four days, and I don't get why that gets called dry powder returning.\n\nThe same exchange's total stablecoin pile had already shrunk by roughly $10 billion after the hack, so is this a refill or a puddle?\n\nIf the next balance print gives it all back, the comeback was just passing traffic.\n\nRefill or puddle, the next stablecoin balance print settles it, so pick before it lands.\n\n$USDC #USDC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-723.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T00:38:40.154320Z"
     }
   ]
 }
