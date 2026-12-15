@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "49560eceb205",
-      "text": "A 3% option is not a stake, whatever ENA holders call Tether's Ethena deal.\n\nThe amount is undisclosed, the option runs a year, and the lending starts next quarter.\n\nEthena's backing tells the story: $130 million in USDT sits inside USDe, behind a larger USDC pile.\n\nI read it as Tether buying distribution for USDT where USDC already leads, not the yield machine.\n\nValidation of Ethena, or a distribution deal for Tether: which side are you on, and what print would flip you?\n\n$ENA #Ethena #Tether",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance427-theblock-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396769408872192?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T19:39:24.239639Z"
-    },
-    {
       "id": "3271cc91e315",
       "text": "Leverage left Solana before the bounce could use it: open interest fell from $7 billion to $3.2 billion since October.\n\nTokenPost's December print sits at the bottom of its yearly range, after long liquidations spiked.\n\nI read that as the flush spent in derivatives: the book shrank for months, not in a cascade.\n\nSpot demand decides the next leg, not forced selling; rebuilding open interest proves me wrong.\n\nFlush spent or bounce loaded, the next open-interest print decides it.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance428-tokenpost-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T19:31:27.748653Z"
+    },
+    {
+      "id": "f6963a4a784f",
+      "text": "Wait, 21 validators voted to let some XRP Ledger token holders hide balances, so how is that still a public ledger?\n\nI thought public meant everyone checks everyone.\n\nTotal supply stays auditable though. Only amounts go dark?\n\nReal privacy, or transparency with the interesting parts removed?\n\nSeven more yes votes and privacy wins; a stalled count and transparency keeps its ledger.\n\nWhich side loses if those votes land, explain it to me.\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-762.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T20:07:30.086114Z"
     }
   ]
 }
