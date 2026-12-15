@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "217fc5a346c5",
-      "text": "636,000 SOL ($38.65 million) to FalconX is not housekeeping, it is the largest SOL holder staging a sale.\n\nThe chairman's wallets sent SOL to the same desk and took USDC back, so this deposit arrives with a receipt pattern.\n\nI read it as a staged sale, not a rebalance; if those coins sit untouched through the Fed decision, that read fails.\n\nIf the next batch comes back as USDC, the staged-exit read wins; if the coins sit still, housekeeping does.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance395-lookonchain-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396532919351110?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T03:37:01.947478Z"
-    },
-    {
-      "id": "08b2a02cc82d",
-      "text": "The merger was Tesla's lifeline, not SpaceX's: Tesla fell 10.36% as the talks died, SpaceX 2.89%.\n\nTesla gave back the whole merger-talk gain in one session.\n\nI call the gap a verdict on who needed whom, and a Tesla reclaim of the pre-collapse close proves it wrong.\n\nSpaceX earns multiples of Tesla's operating profit on about half the revenue.\n\nLifeline or dead premium, the unlock week settles it.\n\n$TSLAB $SPCXB #Tesla #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance396-odaily-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396539812314231?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T04:05:10.661452Z"
-    },
-    {
       "id": "5efec26f7841",
       "text": "A 94.9% priced hike cannot ambush a market that already sold the fear.\n\nBitcoin hit its lowest in nearly three years on Saturday, then climbed more than 17% as certainty replaced the question.\n\nI call Wednesday a non-event and the press conference the real test.\n\nIf the decision itself breaks the rebound, that call fails, and the short-the-announcement crowd wins.\n\nPriced in or a presser trap, which side do you hold? Drop your side and reason in the comments.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance397-cointelegraph-crop-2026-12-08.png",
@@ -2655,6 +2639,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399008953143039?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-15T03:31:51.545002Z"
+    },
+    {
+      "id": "f3770f3e49b0",
+      "text": "ZEC fell about 12% in a day, and I don't get why a quantum upgrade due Thursday is not holding it up.\n\nWait, if Zebra nodes must upgrade before block 3,685,000, why was their release still not out yesterday?\n\nThe date is fixed, the software was still missing, so the countdown is real and the tool is not.\n\nIf the release lands and nodes move, doubters lose; if Thursday arrives first, the upgrade crowd does.\n\nFixed date or missing software, explain which one a holder should fear.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-730.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T04:05:21.131430Z"
     }
   ]
 }
