@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e21fe18c886b",
-      "text": "ETH back at $1,500 is not institutions returning, it is a spot rebound with no flow print behind it.\n\nUS spot funds lost $365 million last week, a tenth straight red week, as price reclaimed the level.\n\nCreations print on the fund table, not the candle, and it shows sellers, so I read relief, not demand.\n\nA green flow print proves the skeptics wrong; a slip under the level first proves the dip-buyers bought air.\n\nWill the next flow print side with spot buyers or ETF sellers?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance389-cryptobriefing-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396489266924486?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T00:39:24.210784Z"
-    },
-    {
-      "id": "8bd7ceabd221",
-      "text": "45,000 BTC left large wallets in a month, so the whale accumulation story is a reshuffle, not a rescue.\n\nCryptoQuant counts 255,000 BTC shifting bands in a day with no change in the combined total: housekeeping, not new demand.\n\nI call the rebound retail-sized until large-wallet supply rises and the Coinbase premium turns positive.\n\nWhale buying or housekeeping, the next band print settles it: rising supply means buyers returned, flat means reshuffle.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance390-cryptoquant-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396495985189360?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T01:06:37.459454Z"
-    },
-    {
       "id": "6acee73ce7fb",
       "text": "Volume sold the crash at $223 billion across crypto, and volume is barely buying the rebound.\n\nFunding flipped so shorts now pay longs on a $57 billion tape, and I call that a short-cover bounce, not fresh demand, until volume returns.\n\nShort-cover bounce or fresh demand: which side are you on, and why? Tell me in the comments.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance391-cryptonews-crop-2026-12-08.png",
@@ -2655,6 +2639,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T00:38:40.154320Z"
+    },
+    {
+      "id": "03395471354d",
+      "text": "JPMorgan kept a $375 target on Alphabet and named it a top pick, and I don't get why a stock down 14% this year needs that much faith.\n\nWait, is the market missing the AI stack, or are analysts defending a laggard?\n\nA top pick that still slips on the day is not being bought like a top pick.\n\nIf the next earnings print shows AI answers earning less per query, analysts were early; if Cloud carries it, sellers were.\n\nMissed stack or defended laggard, pick before earnings.\n\n$GOOGLB #Alphabet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-724.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T01:10:08.006212Z"
     }
   ]
 }
