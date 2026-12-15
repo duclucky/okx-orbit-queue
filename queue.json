@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8083843cc3fd",
-      "text": "$1.799 billion left Bitcoin funds in one week, and Monday's $214M inflow is being sold as the turn.\n\nI read that as one green day against the second-worst week on record: BlackRock's fund set its own weekly outflow record, so the exit was led by the largest fund, not a fringe seller.\n\nTurn readers win on two green days; exit readers win on one red day.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance413-tradingview-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396665534295808?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T12:36:31.420143Z"
-    },
-    {
       "id": "6b58e303b757",
       "text": "Friday's notice promised the filing by Wednesday.\n\nMonday's Semafor report says some directors want more time; a $150 billion buyback is at stake.\n\nMiss it and Nvidia is out of compliance, with capital raises and buybacks harder to run.\n\nI call Wednesday a board test, not a paperwork test: filing on time answers the controls questions, slipping does not.\n\nFile on time or slip past Wednesday: the deadline settles whether the board chose speed or certainty.\n\n$NVDAB #NVIDIA #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance414-coingape-crop-2026-12-08.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T12:35:45.915973Z"
+    },
+    {
+      "id": "38275eca7444",
+      "text": "Nebius is down 64% in Q4, and I don't get how Monday gave it a $115 Buy target and a Sell downgrade.\n\nWait, do multiyear contracts make the buildout financeable, or do chips needing replacement every few years eat the cash anyway?\n\nNew Street says contracts secure revenue and financing. The Sell case says replacement bills never stop.\n\nBack contracts funding growth and you lose if the next raise dilutes you; back old chips eating cash and you lose if prepayments cover the build.\n\n$NBISB #Nebius",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-748.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T13:10:09.859814Z"
     }
   ]
 }
