@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b0af3f4abe7c",
-      "text": "Two taps at $48,000 came with $122.6 million in liquidations, and longs took most of it.\n\nMonday peaked above the level and Tuesday morning brought a retest, and both times thin Fed-eve liquidity left no follow-through.\n\nI call it stalling, not turning: the two rejections outweigh the rebound that produced them.\n\nThe Fed decision Wednesday settles whether the ceiling holds or the dots break it.\n\nCeiling holds or breakout believers win: the Wednesday close picks the side.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance432-newsbitcoin-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396807922581872?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T22:16:09.780052Z"
-    },
-    {
       "id": "c7d3e9ba247a",
       "text": "13,173 ETH from 5% of all ETH, BitMine's ceiling is a headline, not buying power.\n\nLee called that a ceiling in October: a finish line, not a floor under demand.\n\nStaked coins earn their keep, so holding pays without buying more.\n\nI read the milestone as marketing done: the ceiling ends BitMine as a weekly buyer.\n\nNext Monday settles it: past 5% and buying stopped proves the ceiling.\n\nCeiling honored or buying continues: which side are you on, and why?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance433-tradingview-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T22:09:38.320490Z"
+    },
+    {
+      "id": "92387153db5e",
+      "text": "Wait, $1.05 billion of BTC moved in three hours, so why did exchanges end up only $60 million ahead?\n\nI thought transfers that big meant coins lining up to be sold, not passing between unknown wallets.\n\nMaybe the size is scary and the unknown owner is the boring part nobody can price.\n\nIf those wallets deposit to exchanges next, panic wins; if they sit still, it was shuffling.\n\nWhale panic, or wallet shuffling, which side are you on?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-767.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T22:36:46.236704Z"
     }
   ]
 }
