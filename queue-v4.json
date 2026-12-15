@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a31be7cf3836",
-      "text": "Bitcoin bounced hard, yet Bitfinex still warns of a $36,000 retest before any bottom.\n\nThe bounce never reclaimed the $51,833 average cost of coins that last moved, so on that measure the average holder is still underwater.\n\nBitfinex expects rallies toward cost to meet holders selling to exit at cost, so I call this bounce a ceiling test, not a bottom.\n\nBear-case readers or bounce buyers, which side are you on and why, retest or reclaim first?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance406-tv-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396613772305720?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T09:05:58.443120Z"
-    },
-    {
       "id": "96e7da99eb94",
       "text": "$33.6M left Ethereum funds the day Bitcoin's comeback made headlines.\n\nBitcoin funds printed $214M in, so the comeback is real, just one asset wide.\n\nBlackRock's Ethereum doors split: ETHA took money in, staked ETHB lost more.\n\nI call it a Bitcoin flow in a market costume, and one Ethereum inflow print strips it off.\n\nComeback readers wear that costume until the Ethereum table says otherwise.\n\nBitcoin comeback or fund-wide turn, December 8's Ethereum print settles it.\n\n$ETH $BTC #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance407-cryptodataapi-crop-2026-12-08.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T09:04:57.387001Z"
+    },
+    {
+      "id": "e24bdedef87b",
+      "text": "The Binance hacker sold 26,487 ETH in a day, and I don't get why the next batch just moved into another flagged wallet.\n\nWait, 11,898.76 ETH landed there and slices already started leaving, so is this hiding or just speed?\n\nIf hiding mattered, a fresh unlabelled wallet was the obvious move, not stacking two watched batches in one place.\n\nIf the slices keep leaving today, speed wins; if that wallet goes quiet, I was wrong about the rush.\n\nHiding or speed, say which side you back.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-741.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/399099052485183?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-15T09:38:33.492826Z"
     }
   ]
 }
