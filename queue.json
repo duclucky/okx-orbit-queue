@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0898c06a663e",
-      "text": "A 7 on the Fear & Greed Index is not a sale price, it is 26 days of disbelief.\n\nThe buy read says fear is putting Bitcoin on sale.\n\nFear that will not lift while price rebounds is not capitulation finishing.\n\nI say the fear-buyers are one Fed print early: if Wednesday does not lift sentiment, the buy read fails.\n\nA move out of extreme fear by Thursday, with ETF money following, proves the reset real.\n\nBuy the 7, or wait for the reset: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance423-coingraph-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396739258513627?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T17:36:40.131600Z"
-    },
-    {
       "id": "29cd199641b5",
       "text": "The last quarter this bad marked the bottom, and that is exactly why the calendar is not a floor.\n\nBitcoin is down about 43% this quarter against a median fourth quarter of 28%, with more than three weeks of the quarter still to run.\n\nI treat the median as history built by quarters with ETF buyers, a dovish Fed and no security scare, and this week offers none of the three yet.\n\nSeasonal bottom or broken playbook: tell me which side you hold and why.\n\n$BTC #Bitcoin #Fed",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance424-coinfuty-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T17:36:16.020833Z"
+    },
+    {
+      "id": "8f45c5f78e2d",
+      "text": "Wait, Solana's post-quantum prototype did about 18,000 transactions a second, so is it already quantum-safe or not?\n\nI thought stronger signatures would slow everything down, that was the whole worry.\n\nBut this was a private test with simple transfers, not mainnet traffic, right?\n\nIf March 31, 2027 asset security ships on time, early movers win; if it slips, explain why the speed headline came first.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-758.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T18:03:31.881088Z"
     }
   ]
 }
