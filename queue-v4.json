@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7ae91b11285a",
-      "text": "Apollo owns the pods; SpaceX signed $51.3 billion of leases at 8.28%, earned at spot prices.\n\nTranches run about five years, rent paid before delivery, against spot-rate revenue.\n\nGive me the rental-price print: easing rents turn fixed rent into margin lost each quarter.\n\nThe filing leaves chip model, sites and accounting open; the financed slice tops September debt and leases.\n\nEfficient lease or debt in all but name: which side are you on, and why? Share it in the comments.\n\n$SPCXB #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance430-tikr-crop.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396794969716312?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T21:23:29.387945Z"
-    },
-    {
       "id": "b0742681f77a",
       "text": "697,600 BTC back on Binance is not a sell wall; it is one venue's inventory while Coinbase thinned to 824,388 BTC.\n\nBalances are inventory, not orders, and I read four venues rebuilding against one thinning as staging for the Fed decision, not a uniform dump.\n\nIf those balances drain after the decision, staging wins; if Binance's balance turns into selling, the sell-wall readers keep the point.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance431-cryptopotato-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T21:03:00.795498Z"
+    },
+    {
+      "id": "73eb93f0983d",
+      "text": "CertiK counted $9.62 billion in gross crypto losses this year, and I don't get how security improves while the record keeps breaking.\n\nWait, even removing each year's biggest breach, losses still rose 33.9%, so is it one giant vault or the whole street getting robbed more?\n\nIf next year has no giant breach and losses still rise, the safer story dies; if they collapse, it was mostly concentration.\n\nSafer for most users, or robbed more everywhere, which side are you on?\n\n#CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-765.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T21:36:35.554912Z"
     }
   ]
 }
