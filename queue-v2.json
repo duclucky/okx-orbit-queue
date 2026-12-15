@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c62f942ac6e2",
-      "text": "Nvidia closed at $130.87 and Super Micro at $23.08 on the same transcript, and the blocker fell with the blocked.\n\nNvidia tracks the end customer behind every server order and blocked several Super Micro deals, while the Megaspeed block was never proactively shared with partners.\n\nI call that control priced as contamination, and Wednesday's filing decides control or overreach.\n\n$NVDAB #NVIDIA #ExportControls",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance426-tradingview-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396761570595128?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T19:07:29.883275Z"
-    },
-    {
       "id": "49560eceb205",
       "text": "A 3% option is not a stake, whatever ENA holders call Tether's Ethena deal.\n\nThe amount is undisclosed, the option runs a year, and the lending starts next quarter.\n\nEthena's backing tells the story: $130 million in USDT sits inside USDe, behind a larger USDC pile.\n\nI read it as Tether buying distribution for USDT where USDC already leads, not the yield machine.\n\nValidation of Ethena, or a distribution deal for Tether: which side are you on, and what print would flip you?\n\n$ENA #Ethena #Tether",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance427-theblock-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T19:03:38.999613Z"
+    },
+    {
+      "id": "6065740f0127",
+      "text": "7,321.6 ETH got liquidated from one borrower, and I still do not get why that counts as deleveraging.\n\nMost of the collateral is still pledged against the same USDT loan, so the forced seller did not leave, it just got smaller.\n\nWait, if the next liquidation price is $1,359, is the market trading ETH or trading this one wallet's margin call?\n\nCall it cleaned up only if $1,359 passes with no new liquidation print, otherwise the cleanup story was just the first slice.\n\n$ETH $USDT #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-761.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T19:31:27.748653Z"
     }
   ]
 }
