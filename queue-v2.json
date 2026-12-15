@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bbb5aa760403",
-      "text": "Sunday's $464M pool is $420.3M today, and the warning did that.\n\nThe Foundation called the BN254 curve insecure on Sunday, and the pool's immutable contracts cannot swap it out.\n\nI call it an orderly exit, not a panic: the money left in a queue, not a run.\n\nStayers bet the attack stays theoretical, while fresh deposits still went in after the warning.\n\nIf withdrawals keep running, the warning wins; if they stall, the stayers own the curve.\n\n#Ethereum #TornadoCash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance408-cointelegraph-crop-2026-12-08.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396628204911017?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T10:04:36.987071Z"
-    },
-    {
       "id": "20540cd885ce",
       "text": "Bottom-callers see spent sellers and an oversold chart; the weekly chart answers with nine straight red weeks and a 46% fall tying 2022's only other streak.\n\nI call the bottom read early: in 2022 the same nine weeks ended and the real low still came months later, far below the streak's final close.\n\nBottom-callers or streak readers, which side are you on and why, and what must Sunday's close show to change your mind?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance409-odaily-crop-2026-12-08.png",
@@ -2655,6 +2647,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399104726916022?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-15T10:01:31.829340Z"
+    },
+    {
+      "id": "5f0ddf40f653",
+      "text": "Stablecoin supply grew $2.47 billion last week, and I don't get why everyone calls fresh dollars bullish.\n\nWait, DEX spot volume fell 48.15% in the same week, so did the money arrive to buy or just to hide?\n\nNew dollars that refuse to trade are not demand yet, they are a waiting room with a ticker.\n\nWaiting room or dry powder, which side are you on?\n\n$USDT $USDC #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-743.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T10:32:48.155424Z"
     }
   ]
 }
