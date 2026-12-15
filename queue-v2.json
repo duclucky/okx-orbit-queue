@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "20472e41ed05",
-      "text": "23 hours open, and 4% of Monday's money bothered to show up before the bell.\n\nThe official crosses still set the benchmarks, and the exchanges would not even quote their own overnight volume.\n\nI read the first night as a satellite, not a second market: Asia demand beat expectations, yet the tape stayed thin where institutions trade size.\n\nIf the next big news night still trades thin, the always-on readers lose; if institutions lean in, the opening bell loses its monopoly.\n\n$QQQB #Nasdaq",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance434-trade-crop.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396823411708775?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T23:19:49.993070Z"
-    },
-    {
-      "id": "8165717279fa",
-      "text": "Calling GameStop's exit a panic sale flatters the bottom-callers: 3,858 BTC left at about $85,200, before December ever happened.\n\nI read the covered calls as the tell: coins pledged to Coinbase left under option settlements, so the reserve was already a trading book, not permanent capital.\n\nFunding exit or Bitcoin verdict: the next 10-Q picks the side, since the policy still permits buying again.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance435-bitcoinmag-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396828754225051?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T23:40:40.290533Z"
-    },
-    {
       "id": "1c0997f14ef2",
       "text": "Washington opened an $11 trillion door and required no one to walk through it.\n\nThe Labor rule shields fiduciaries who follow a six-factor process, names no coin, and requires no addition.\n\nThat removes the lawsuit fear without creating demand.\n\nI will call the flood read proven only when a named target-date allocation lands before it takes effect; until then, the gate holds.\n\nRetirement flood or lawsuit shield: which side are you on, and what announcement flips you?\n\n#Crypto #Retirement",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance436-bitcoinmag-crop-2026-12-09.png",
@@ -2655,6 +2639,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T23:04:49.073037Z"
+    },
+    {
+      "id": "57f38ad3e77f",
+      "text": "Wait, headlines open a $16 trillion ETF market onchain, so why only a proposed WisdomTree fund?\n\nI thought tokenized shares could move to any wallet, like a coin.\n\nThen the catch: wallets need WisdomTree approval, and token shares skip the listing exchange.\n\nMaybe it is the real share on a new rail, or a brokerage account in a token costume.\n\nIf Jan. 10, 2027 arrives with transfers locked to approved wallets, costume wins; if any wallet can receive it, rail wins.\n\n#TokenizedETF #WisdomTree",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-769.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T23:41:16.686601Z"
     }
   ]
 }
