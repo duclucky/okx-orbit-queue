@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "60d62fc4d5aa",
-      "text": "$16.4 billion locked in over seven days is the largest dollar capitulation ever, and Glassnode still calls it mid-sized.\n\nThe sellers were mostly recent buyers, and leverage grew instead of flushing.\n\nI read that as a receipt for panic selling, not a bottom: a bottom needs leverage cleared and losses fading, and neither has happened yet.\n\nCall it a base only when price reclaims $51.7K with open interest falling; a sweep of the low leaves the bottom-callers paying for the retest.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance429-glassnode-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396783912305173?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-08T20:38:12.037902Z"
-    },
-    {
       "id": "7ae91b11285a",
       "text": "Apollo owns the pods; SpaceX signed $51.3 billion of leases at 8.28%, earned at spot prices.\n\nTranches run about five years, rent paid before delivery, against spot-rate revenue.\n\nGive me the rental-price print: easing rents turn fixed rent into margin lost each quarter.\n\nThe filing leaves chip model, sites and accounting open; the financed slice tops September debt and leases.\n\nEfficient lease or debt in all but name: which side are you on, and why? Share it in the comments.\n\n$SPCXB #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance430-tikr-crop.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-15T20:31:53.611171Z"
+    },
+    {
+      "id": "963378176462",
+      "text": "Bernstein made Broadcom its top chip pick with a $475 target, and I don't get why 75% of fiscal 2028 AI revenue coming from two model developers is the good part.\n\nWait, is that focus, or is Broadcom one delayed roadmap away from explaining the whole target?\n\nTwo durable labs fund the growth, or two customers hold the off switch, right?\n\nBack focus and you lose if either lab pauses; back the off switch and you lose if both keep spending.\n\n$AVGOB #Broadcom",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-764.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-15T21:03:00.795498Z"
     }
   ]
 }
