@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "181c4eb2ac54",
-      "text": "A 9.74% MSTRB jump ending within cents of the share price is catch-up, not a premium.\n\nThe token printed $62.76 while the share market was shut, so its percentage starts from a base the share never saw.\n\nI read parity as buyers paying extra for the wrapper getting the same share.\n\nA token print above the share's intraday high would prove a premium exists.\n\nPremium or catch-up, which side are you on, and what print settles it in the comments?\n\n$MSTRB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-472.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397100894501758?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T18:08:10.107745Z"
-    },
-    {
       "id": "23012cc2c8f7",
       "text": "2,052 BTC landed on Kraken while the tape cheered $426 million of whale buying, and only the deposit can be sold into the Fed print.\n\nI read the deposit as parked supply: coins gathered from dozens of inputs into one hot wallet are there to be used, not held.\n\nIf Bitcoin holds the round level through Warsh, it was supply waiting; if it slips, the buying cheer was early.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-473.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T18:06:32.818195Z"
+    },
+    {
+      "id": "9dd7af4a36fa",
+      "text": "Wait, Ukraine sold over 8.3 million seized USDT for over €7.2 million, but nobody disclosed the rate, fees or sale date, so how do I know the state got a fair price?\n\nMaybe wartime speed matters more than receipts, yet a private exchange just became the cash register before the crypto law even takes effect.\n\nIf the next seized-coin sale publishes its price, it is a system; if not, it is trust-me finance, which side are you on?\n\n$USDT #Ukraine",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-807.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T18:31:29.032673Z"
     }
   ]
 }
