@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "551099099b38",
-      "text": "The morning's heaviest liquidation hour took the ceiling, and its biggest single close was a $4.2 million short at $48,931.\n\nI read that as one concentrated burst taking the level, not a day of steady buying behind it.\n\nIf the Fed print holds the ceiling with no second burst, the hour was the turn; if it slips back, the burst was all there was.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-459.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397007209152099?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T11:47:06.491652Z"
-    },
-    {
       "id": "a55dfb0ad44b",
       "text": "$102 billion in SpaceX stock went sellable today, and buyers lifted it above IPO price.\n\nARK bought Monday before the lock lifted; Tuesday closed above the $135 IPO price.\n\nEligible is not sold: no new shares, largest holder locked to next June.\n\nI call Tuesday a bluff-call by buyers, not a queue to exit.\n\nTonight's close settles it: hold the line, absorption won; lose it, supply won.\n\nDump believers or absorption buyers: which side are you on, and why? Tell me in the comments.\n\n$SPCXB #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-460.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T11:31:15.607529Z"
+    },
+    {
+      "id": "c723fb5941f1",
+      "text": "Wait, 53.28 million UNI voted yes and none voted no, so why did one 15 million vote decide it?\n\nI don't get calling that broad consent when removing that single Monday vote leaves the fee overhaul short of quorum, with higher v4 fees for some traders waiting behind it.\n\nIf one key opening the fee door is still governance, defend it; if consent needs more than a whale, say the unanimous headline is rented.\n\n$UNI #Uniswap",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-794.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T12:07:23.074249Z"
     }
   ]
 }
