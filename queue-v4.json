@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "161dfcdaa2ee",
-      "text": "Baird cut Circle to $60 and kept its Outperform; Chardan opened coverage at $53 and called it Neutral.\n\nThe shares jumped on the morning Chardan started coverage, on a Neutral, not a Buy.\n\nA cut that keeps the rating reprices what the business is worth paying for, and new coverage priced the floor lower still.\n\nI read the jump as relief that a floor is being priced, not a vote for Circle's business.\n\nRepriced floor or business intact: the next USDC balance print settles it.\n\n$CRCLB #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-468.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397072636102544?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T16:13:27.719826Z"
-    },
-    {
       "id": "ba452c65abe8",
       "text": "68.3% of Moonriver's trading sits on the exchange that set its exit date. That is a forced exit, not a delisting.\n\nBinance already stopped new margin borrowing this morning.\n\nEvery futures and margin position auto-settles on Monday morning, holders or not.\n\nI call that settlement the real test: forced closes decide the price.\n\nForced sellers or dip buyers: which side are you on, and why? Tell me in the comments.\n\n$MOVR #Moonriver",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-469.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T16:10:11.916360Z"
+    },
+    {
+      "id": "111624e14664",
+      "text": "Wait, headlines say a €300 billion debt market just went tokenised, so why is the first issue only €25 million?\n\nI thought tokenised meant the whole market moved onchain.\n\nThen the catch: three banks issue this week on Euroclear's private ledger, settled in central bank money.\n\nMaybe the plumbing is the breakthrough, or the headline borrowed a market barely moved.\n\nIf issuance stays a rounding error, headline wins; if ordinary issuers keep coming back, plumbing wins.\n\n#Tokenisation #Euroclear",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-803.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T16:33:04.244481Z"
     }
   ]
 }
