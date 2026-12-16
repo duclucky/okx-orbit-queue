@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "aa0ae13755d0",
-      "text": "$115.8 billion arrived inside a filing admitting Nvidia's disclosure controls were not effective.\n\nIt says senior management set the wrong tone at the top and withdraws reliance on the earlier conclusion.\n\nI read that as the quarter clearing while the governance failed in one document.\n\nHolding $132.82 through Thursday says the market bought the quarter, slipping says it bought the admission.\n\nClean bill or conviction, Thursday's close settles it.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-480.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397160996795712?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T22:13:02.780671Z"
-    },
-    {
       "id": "72c8199d3e89",
       "text": "Hyperliquid whales sit 34% long, the crowd 59%: two samples, not one market arguing.\n\nDollars lean one way, heads the other, and the lean has held all week.\n\nI read the whale side as a hedge, leaning short on the perp while the crowd leans long.\n\nThe shorts got swept on Wednesday and the lean survived; if the whale book flips long while Bitcoin holds, I am wrong.\n\nNext tape pays the crowd, the whales were hedged; if it pays the whales, the crowd was the exit liquidity.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-481.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T22:11:24.647446Z"
+    },
+    {
+      "id": "db4194f4aaf1",
+      "text": "Wait, Ark bought about $16.2 million of Coinbase and Circle at one-year lows, so why does that headline feel bigger than the trade?\n\nSame day it sold about $42.2 million of Nvidia, right?\n\nI don't get calling that a brave dip buy if each crypto add was a small top-up to positions Ark already held.\n\nIs this conviction, or portfolio housekeeping wearing a dip-buy headline, and which side are you defending?\n\n#ArkInvest #Coinbase #Circle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-815.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T22:34:04.672110Z"
     }
   ]
 }
