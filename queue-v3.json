@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ba452c65abe8",
-      "text": "68.3% of Moonriver's trading sits on the exchange that set its exit date. That is a forced exit, not a delisting.\n\nBinance already stopped new margin borrowing this morning.\n\nEvery futures and margin position auto-settles on Monday morning, holders or not.\n\nI call that settlement the real test: forced closes decide the price.\n\nForced sellers or dip buyers: which side are you on, and why? Tell me in the comments.\n\n$MOVR #Moonriver",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-469.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397080636285422?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T16:45:37.850218Z"
-    },
-    {
       "id": "501ab78ea4e5",
       "text": "Bitcoin printed $50,809 and ether $1,510 in the same minute, and that spends the hike before it lands.\n\nI read both prints as positioning, not demand returning, because buying that arrives before the decision cannot be a reaction to it.\n\nIf both levels hold through Warsh's words, the hike-crush readers were early; if either gives back first, the reclaim was positioning, not a turn.\n\n$BTC $ETH #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-470.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T16:33:04.244481Z"
+    },
+    {
+      "id": "2bec8e71983c",
+      "text": "Wait, tokenised stocks traded at a median 0.79% discount to the real shares today, so is the token just the same share on sale?\n\nI thought cheaper meant bargain, then saw Ondo pools holding $2,400 or less while xStocks prices sit in public pools.\n\nMaybe the discount is not a gift, it is the exit toll nobody can arbitrage from a wallet.\n\nBargain or toll booth, which side are you on?\n\n$MSTRX #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-804.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T17:06:27.955476Z"
     }
   ]
 }
