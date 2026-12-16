@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0d4bef30899c",
-      "text": "A 42% net buying tilt from banks and brokers is no market turn, it is one cohort buying while quant accounts ran a 32% net selling tilt.\n\nEach tilt is a share of its own cohort's Talos volume, not dollars, so the split names who traded, not how much was bought.\n\nI call that two trades into one decision, not a consensus bid: slow money absorbing an exit while fast money prices the hike.\n\nSlow money absorbing or fast money front-running the hike, tonight's decision settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-471.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397093592460853?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T17:38:28.025116Z"
-    },
-    {
       "id": "181c4eb2ac54",
       "text": "A 9.74% MSTRB jump ending within cents of the share price is catch-up, not a premium.\n\nThe token printed $62.76 while the share market was shut, so its percentage starts from a base the share never saw.\n\nI read parity as buyers paying extra for the wrapper getting the same share.\n\nA token print above the share's intraday high would prove a premium exists.\n\nPremium or catch-up, which side are you on, and what print settles it in the comments?\n\n$MSTRB #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-472.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T17:35:35.075654Z"
+    },
+    {
+      "id": "43f15faa22be",
+      "text": "Wait, Bittensor cut the minimum subnet short from 10 TAO to 0.25 TAO in one evening, and I don't get if that is listening or panic.\n\nShorting just went live on mainnet, longs are still off, and members already say the interest formula can be gamed.\n\nMaybe tiny shorts finally give weak subnets a real price check, or the pool drain warning was the real launch note.\n\nPrice discovery or pool drain, the first parameter tweak after launch tells me which one I am looking at, right?\n\n$TAO #Bittensor",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-806.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T18:06:32.818195Z"
     }
   ]
 }
