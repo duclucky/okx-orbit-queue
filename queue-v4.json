@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "deec1aa67c40",
-      "text": "BlackRock's $52 million ether creation is not demand coming back.\n\nFidelity's fund lost $39.7 million the same day, and the whole ether complex still ended in the red.\n\nCreations net against redemptions, so I call that one creation inside a redemption streak, not a bid returning, and the next flow print proves me wrong.\n\nIf Fidelity buys again on the next print, the comeback readers were right; if BlackRock stands alone again, they were early.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-467.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397064695162935?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T15:40:39.901995Z"
-    },
-    {
       "id": "161dfcdaa2ee",
       "text": "Baird cut Circle to $60 and kept its Outperform; Chardan opened coverage at $53 and called it Neutral.\n\nThe shares jumped on the morning Chardan started coverage, on a Neutral, not a Buy.\n\nA cut that keeps the rating reprices what the business is worth paying for, and new coverage priced the floor lower still.\n\nI read the jump as relief that a floor is being priced, not a vote for Circle's business.\n\nRepriced floor or business intact: the next USDC balance print settles it.\n\n$CRCLB #Circle",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-468.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T15:37:26.606687Z"
+    },
+    {
+      "id": "51dcafc30a8c",
+      "text": "ETH futures buying on Binance fell about 50% in a week, and I don't get why that alone is called capitulation.\n\nWait, sellers went quiet too and open interest barely moved, so did traders leave, or just stop crossing the spread?\n\nIf positions stay open while buying stays dead, nobody capitulated; if open interest finally cracks, the exit was only delayed, so that is the side I am watching.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-802.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T16:10:11.916360Z"
     }
   ]
 }
