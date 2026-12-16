@@ -2647,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T19:08:37.278134Z"
+    },
+    {
+      "id": "6f132efb4cbb",
+      "text": "853.78 million ZK voted to end yes votes on upgrades, and I don't get if that keeps control or gives it away politely.\n\nWait, the 630 million ZK that used to approve an upgrade is now needed to block one, so silence counts as consent?\n\nI think a veto matters only if holders can gather it against something they hate, not just for something they like.\n\nIf an unpopular upgrade sails through because blockers never show up, it was decoration: real veto or polite goodbye, defend one.\n\n$ZK #ZKsync",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-809.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/399599266500345?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-16T19:33:56.197355Z"
     }
   ]
 }
