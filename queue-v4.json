@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "398c55458c03",
-      "text": "Melius sees $130 billion of buybacks coming; Bernstein says the buyback cannot surprise anyone.\n\nThe filed ceiling is $35.16 billion, and Micron already promised all of its excess cash away.\n\nI read it as a ceiling being priced like a bid: an authorization is not a purchase, and December 9 opens a window, not a scheduled buy.\n\nCeiling or a bid: the December 17 margin print and Micron's pace comment settle which.\n\n$MUB #Micron",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-455.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396977506282670?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T09:45:53.174027Z"
-    },
-    {
       "id": "f12d2d8aa6b2",
       "text": "19,300 BTC moved after seventeen years, and the dump call is backwards.\n\nKairos traced every output ten hops: not one coin reached an exchange.\n\nThe coins left exposed public-key outputs for hashed SegWit ones.\n\nI read that as fortifying, not exiting: this miner used exchanges before, and used none now.\n\nOne exchange deposit proves me wrong.\n\nDump or custody upgrade: the next exchange print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-456.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T09:30:35.599163Z"
+    },
+    {
+      "id": "936740f576d8",
+      "text": "Wait, Zcash cut the post-quantum fee by 80%, so why do the new safe addresses have to be transparent?\n\nI don't get calling it protection if holders must move coins into addresses where amounts and links stay visible.\n\nSapling stops taking new value tomorrow, yet another mandatory upgrade is due before January 12, so this looks like a doorway, not a destination.\n\nIf wallets move coins smoothly after activation, ready wins; if users wait for the January upgrade, doorway wins.\n\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-790.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T10:02:15.597297Z"
     }
   ]
 }
