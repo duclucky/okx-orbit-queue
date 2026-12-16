@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9096e082852d",
-      "text": "18 dots set Bitcoin's 2027 path, and the chair who must defend them drew none.\n\nOne read says the dots are the forecast Bitcoin must trade. I read his hint that the dots go away as the real forecast: Warsh favors little or no forward guidance, and he pledged to report his colleagues' dots only until a different practice is set.\n\nGuidance that holds into January, or a chart Warsh already buried: January's task-force report settles which one the dots were.\n\n$BTC #Fed",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-477.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397138300209604?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T20:40:11.624907Z"
-    },
-    {
-      "id": "2d15552e19cc",
-      "text": "97% of the estimated ETH shorts near the price were swept, and the longs below got swept too.\n\nThe same estimate puts the longs at 100% swept, so the day took both sides.\n\nI read that as a leverage cleanout, not a demand verdict: price ran both ways through stacked leverage.\n\nIf the next sweep takes one side only, my cleanout read fails.\n\nShorts or longs, which side are you defending after a day that swept both, and why in the comments?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-478.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397144670392990?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T21:06:26.111768Z"
-    },
-    {
       "id": "2f7256e76144",
       "text": "January hike odds jumped from 67% before the announcement to 75.9% after it, so the hike repriced the path instead of calming it.\n\nI read that as futures saying the tightening is not done: a market that believed the dots were a bluff would have cut the odds, not raised them.\n\nBitcoin held its reclaim through the same evening, relief the decision is done, not proof tighter policy stopped mattering.\n\nDoes Thursday's CPI lock in the January hike or talk the odds back down?\n\n$BTC #Bitcoin #Fed",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-479.png",
@@ -2655,6 +2639,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T20:32:48.980125Z"
+    },
+    {
+      "id": "d3d5897f8218",
+      "text": "Wait, CoreWeave jumped about 14% Wednesday, days before Nasdaq-100 funds must sell it, and I don't get who blinks first.\n\nIs that relief financing covers the buildout, or buyers borrowing a rally before forced selling?\n\nI think the index exit is the small problem, because interest still costs more than the business earns before paying it.\n\nIf it holds the jump through removal, relief wins; if forced selling takes it back, it was borrowed. Pick relief or borrowed rally.\n\n$CRWVON #CoreWeave",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-812.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T21:08:45.182775Z"
     }
   ]
 }
