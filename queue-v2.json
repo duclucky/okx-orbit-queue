@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "23012cc2c8f7",
-      "text": "2,052 BTC landed on Kraken while the tape cheered $426 million of whale buying, and only the deposit can be sold into the Fed print.\n\nI read the deposit as parked supply: coins gathered from dozens of inputs into one hot wallet are there to be used, not held.\n\nIf Bitcoin holds the round level through Warsh, it was supply waiting; if it slips, the buying cheer was early.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-473.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397108871289048?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T18:40:41.079073Z"
-    },
-    {
-      "id": "9de23b7cfd53",
-      "text": "Bitcoin hit $51,100 as fear fell to 5, and both cannot be live.\n\nThe index is scored once a day, and this reading comes from last night, not this morning's gains.\n\nI give the live print more weight than the gauge: a price trades while a gauge waits.\n\nIf tomorrow's reading lifts, the gauge was only late; if it stays pinned, the rebound has no sentiment behind it.\n\nGauge readers or price readers, tomorrow's print settles who read today right.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-474.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397114973995805?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T19:05:38.072467Z"
-    },
-    {
       "id": "96f19f1ab50c",
       "text": "September's dots saw no hikes next year; December's put the median at 4.6%, and that revision is the decision.\n\nA dot revision reprices a whole year of policy, so Bitcoin traded the forecast, not the priced-in hike, and slipped to $49,646 after the release.\n\nI give the dots more weight than Warsh's words tonight: if his tone lifts Bitcoin above its pre-decision high, I am wrong.\n\nDots or tone, which moves Bitcoin first, the printed forecast or the press conference?\n\n$BTC #Fed",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-475.png",
@@ -2655,6 +2639,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T18:31:29.032673Z"
+    },
+    {
+      "id": "3db845eb3d29",
+      "text": "Wait, Jabil raised its outlook to $50.4 billion, and almost all of the raise is AI, so is it still a broad manufacturer?\n\nI don't get it: AI revenue is expected up 92%, while the rest of the business barely moved in the new outlook.\n\nMaybe that is focus, or maybe one spending cycle now carries the story and everyone else is decoration.\n\nIf AI orders pause and the rest cannot fill the hole, I will know which one it was.\n\nAI factory or one-cycle bet, which side are you on?\n\n$JBLON #Jabil #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-808.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T19:08:37.278134Z"
     }
   ]
 }
