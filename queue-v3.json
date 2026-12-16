@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4951d956c30d",
-      "text": "A single APE became 268 million APE in one transaction, and no patch announcement undoes it.\n\nThe bug doubled one balance again and again in one call.\n\nYuga patched it, scanned it with OpenAI models, and parked 138 million APE to refill the bridge.\n\nI read restart day as a treasury test, not a code test: the coins are gone, and Yuga's balance sheet pays.\n\nOld-image nodes at the upgrade block build a different chain.\n\nClean restart or second halt, the upgrade block settles it.\n\n$APE #ApeCoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance437-forklog-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396843944905147?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T00:42:30.569143Z"
-    },
-    {
       "id": "c968a980fd5b",
       "text": "The options book calls $55,000 the least painful Friday close, while the same market's priced range tops out at $50,000.\n\nMax pain is arithmetic on the open book, not a forecast, and yesterday's flow bought puts while the book still holds the calls.\n\nI read that strike as stale gravity, not a magnet: today's Fed print decides whether Friday's range even reaches its top.\n\nIf Friday settles near the top, the magnet readers win; if it retests the weekend low, the range readers do.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance438-castle-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399319183334733?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-16T00:34:12.591283Z"
+    },
+    {
+      "id": "734e918c13e1",
+      "text": "Wait, Cloudflare signed over $8.6 billion with a customer it will not name, so who takes the risk?\n\nI thought a deal that big means cash in, not spending about $2.3 billion first to build capacity.\n\nThen the catch: the buyer pays each tranche only after delivery, so the unnamed side risks less than the seller.\n\nIf capacity turns into cash, believers win, and if spending shows up first, skeptics do, name your side before the first tranche settles.\n\n$NETON #Cloudflare",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-772.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T01:04:48.781071Z"
     }
   ]
 }
