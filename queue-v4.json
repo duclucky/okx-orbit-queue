@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a55dfb0ad44b",
-      "text": "$102 billion in SpaceX stock went sellable today, and buyers lifted it above IPO price.\n\nARK bought Monday before the lock lifted; Tuesday closed above the $135 IPO price.\n\nEligible is not sold: no new shares, largest holder locked to next June.\n\nI call Tuesday a bluff-call by buyers, not a queue to exit.\n\nTonight's close settles it: hold the line, absorption won; lose it, supply won.\n\nDump believers or absorption buyers: which side are you on, and why? Tell me in the comments.\n\n$SPCXB #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-460.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397013701461748?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T12:13:57.163799Z"
-    },
-    {
       "id": "a7ec46daa261",
       "text": "58.7 million EDEN reached KuCoin while the token still led the tape, up 89% in a day.\n\nSafe multisig wallets routed it through an intermediary into KuCoin deposit addresses.\n\nThe next on-chain print settles it: coins leaving KuCoin unsold kills the staging read.\n\nI call this staged supply waiting for buyers, not buyers chasing a launch.\n\nStaged supply or real demand: which side does the next KuCoin print prove?\n\n$EDEN #EDEN",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-461.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T12:07:23.074249Z"
+    },
+    {
+      "id": "09f610d21fde",
+      "text": "Wait, the SEC expects 270 brokers to touch crypto, so why would only about 35 hold it for customers?\n\nI don't get calling that a custody opening if most firms want activity without the keys.\n\nBitcoin can sit beside shares, but customer crypto still lacks SIPC protection if a broker fails.\n\nThat is a trading door with a weaker safety net, not the same account.\n\nIf custody stays rare after comments open, activity wins; if firms line up for keys, custody wins.\n\n$BTC #Bitcoin #SEC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-795.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T12:32:17.011436Z"
     }
   ]
 }
