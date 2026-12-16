@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2f7256e76144",
-      "text": "January hike odds jumped from 67% before the announcement to 75.9% after it, so the hike repriced the path instead of calming it.\n\nI read that as futures saying the tightening is not done: a market that believed the dots were a bluff would have cut the odds, not raised them.\n\nBitcoin held its reclaim through the same evening, relief the decision is done, not proof tighter policy stopped mattering.\n\nDoes Thursday's CPI lock in the January hike or talk the odds back down?\n\n$BTC #Bitcoin #Fed",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-479.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397154295698852?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T21:45:23.306274Z"
-    },
-    {
       "id": "aa0ae13755d0",
       "text": "$115.8 billion arrived inside a filing admitting Nvidia's disclosure controls were not effective.\n\nIt says senior management set the wrong tone at the top and withdraws reliance on the earlier conclusion.\n\nI read that as the quarter clearing while the governance failed in one document.\n\nHolding $132.82 through Thursday says the market bought the quarter, slipping says it bought the admission.\n\nClean bill or conviction, Thursday's close settles it.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-480.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T21:35:52.650524Z"
+    },
+    {
+      "id": "b81d1257eec2",
+      "text": "Wait, Hayes leads a $100,000 charity bet while both tokens are down, so how is losing less winning?\n\nHe says Samani is dumping SOL, but 1.17 million SOL sent to trading firms proves no sale, right?\n\nMaybe the real bet is who explains their wallet first.\n\nI think Hayes wins today on accusation, not on two red numbers.\n\nIf Samani says custody or lending, dumping dies; silence keeps Hayes loud.\n\nDefend one: scoreboard win or wallet accusation.\n\n$HYPE $SOL #Hyperliquid #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-814.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T22:11:24.647446Z"
     }
   ]
 }
