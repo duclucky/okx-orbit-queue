@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b5212c43aee3",
-      "text": "Argus cut Nvidia to $175, kept its Buy; Jason Snipe, holding since 2016, calls it dead money.\n\nBoth price the late filing and export controls, not demand.\n\nEarnings are forecast to roughly double, yet it trades at 9 times forward earnings.\n\nI call it a governance discount, not a broken business; the filing due today settles it.\n\nA clean 10-Q leaves the multiple no excuse; a late one proves dead money right.\n\nGovernance discount or dead money: the filing decides.\n\n$NVDAB #NVIDIA #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-464.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397043893846637?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T14:16:54.058472Z"
-    },
-    {
       "id": "f3762ca889f4",
       "text": "500 BTC moving to Coinbase is not a dormant whale selling, it is a recovered wallet reaching custody.\n\nThe same stash has sent 3,000 BTC to Coinbase from recovered wallets since March, so I read the address as a custody endpoint, not a sell order.\n\nPanic sellers or recovery readers: the next move out of Coinbase names the winner.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-465.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T14:12:11.163223Z"
+    },
+    {
+      "id": "453b4bd4a588",
+      "text": "SEC waived a 30-day wait for 3x Bitcoin and Ether ETFs, and I don't get why that reads as approval to trade.\n\nWait, shares still cannot trade until registration is effective, with no ticker, fee or launch date.\n\nThat is Nasdaq racing Cboe for shelf space, not a product launch.\n\nIf a launch date lands soon, the race was real; if the filing sits quiet, the headline was the product.\n\nShelf race or real launch, which side are you on, tell me in the comments.\n\n$BTC $ETH #BitcoinETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-799.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/399526222641177?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-16T14:36:51.050497Z"
     }
   ]
 }
