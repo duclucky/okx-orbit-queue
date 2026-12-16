@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0b75b3e5e96f",
-      "text": "The day that swept both sides saved its biggest hour for longs.\n\nEther longs were liquidated for $19.1 million in the 19:00 UTC hour, including one $10.3 million long at 19:06.\n\nI read that as the decision flushing the reclaim longs, not punishing the shorts: the forced exits came from the side that had just won the day, and Thursday's CPI settles whether the flush was the turn.\n\nReclaim longs or patient shorts, which side are you holding into CPI, and why in the comments?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-482.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397175093477462?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T23:10:05.322417Z"
-    },
-    {
       "id": "bb8696385354",
       "text": "-0.1% is the consensus forecast for Thursday's headline print, and it flatters the Fed's hawkish turn instead of softening it.\n\nGasoline does the falling; consensus still puts the yearly rate at 3.7%.\n\nI read that split as the trap: the doves claim victory the morning after the Fed signaled more hikes.\n\nCore moves slower than gasoline, and Thursday's core print settles the headline story.\n\nSticky core, the hike stays priced; soft core, it dies: Thursday settles which side was early.\n\n#CPI #Fed",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-483.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T23:09:20.597553Z"
+    },
+    {
+      "id": "af3db4560190",
+      "text": "Wait, a stranger moved about $37 million in Kaspa from Bitpanda, unasked, and got thanked, so rescue or theft with good branding?\n\nI thought a hardware wallet meant nobody could touch the key, right?\n\nLedger says old signatures leaked key clues across eight apps, and updating does not un-leak them.\n\nIf the coins come back after checks, rescue wins; if they sit with the rescuer, the thank-you was premature.\n\nRescue or theft with good branding, which side are you on?\n\n$KAS #Kaspa #Ledger",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-817.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T23:36:50.942526Z"
     }
   ]
 }
