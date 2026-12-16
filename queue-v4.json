@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d56ed9fd4c2b",
-      "text": "175 coins is all that separates second place from third, and Strive's new title is a coin count, not a balance sheet.\n\nAbout $2.1 billion of preferred stock stands ahead of the common shares, paid first in any wind-down.\n\nThe coins are real and the filing proves them.\n\nI read the title as the thinnest lead in the race: one more Twenty One purchase takes it back.\n\nA 175-coin title or a $2.1B claim ahead of it: the next filing settles which number prices the shares.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-450.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396939259063551?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T07:10:55.536835Z"
-    },
-    {
       "id": "a714d8d0d49d",
       "text": "$591K bought back less than a fifth of the ENA Hayes sold a month ago, yet ENA still jumped 17% on the headline.\n\nThe headline is Tether's planned Ethena investment, and the plan discloses no size, no valuation, and no closing date.\n\nI give the undisclosed plan less weight than the exit beside it: if Tether names a size, the pop was early, not wrong.\n\nPress-release repricing or a real turn: which side holds your money, and what settles it for you in the comments?\n\n$ENA #Ethena",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-451.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T07:10:30.416882Z"
+    },
+    {
+      "id": "fedfc77f2a38",
+      "text": "Wait, STON.fi put over 19,000 GRAM of its own money into seven attacked pools, so is the exploit fixed now?\n\nI don't get calling it a full reopening when pools on 18 upgraded routers can swap but can never take new liquidity again.\n\nIf the new pools pull providers back, recovery wins; if liquidity stays only in the replacements, the old pools are exhibits. Defend your side.\n\n$GRAM #TON #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-785.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T07:31:41.293139Z"
     }
   ]
 }
