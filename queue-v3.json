@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f3762ca889f4",
-      "text": "500 BTC moving to Coinbase is not a dormant whale selling, it is a recovered wallet reaching custody.\n\nThe same stash has sent 3,000 BTC to Coinbase from recovered wallets since March, so I read the address as a custody endpoint, not a sell order.\n\nPanic sellers or recovery readers: the next move out of Coinbase names the winner.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-465.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397049226307392?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T14:37:41.393404Z"
-    },
-    {
       "id": "c282c0411416",
       "text": "Bitcoin printed $50,534 before the Fed spoke, and the stall call lost its level early.\n\nOne read says fresh demand came back ahead of the decision.\n\nThe other read says roughly $380 million in liquidations, mostly shorts, forced the buying.\n\nI call it a squeeze break, not a demand break, because the buying arrived before any Fed word.\n\nSqueeze or demand, which side are you on into the Fed print? Tell us in the comments what the decision must show to prove you right.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-466.png",
@@ -2655,6 +2647,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399526222641177?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-16T14:36:51.050497Z"
+    },
+    {
+      "id": "3a8bddd4b12c",
+      "text": "88 Hong Kong stocks just went onchain, and I don't get why that is borderless when only eligible customers can touch them.\n\nWait, Tencent, Xiaomi and Pop Mart still trade only in Hong Kong hours, so did the token remove the broker or just add a new shelf?\n\nIf volume shows up outside those hours, borderless wins; if they sit quiet until the local bell, the catalogue grew and the border stayed.\n\nCatalogue or borderless market, the first quiet week settles it.\n\n#TokenizedStocks #xStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-800.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T15:03:53.350104Z"
     }
   ]
 }
