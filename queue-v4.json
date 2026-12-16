@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f12d2d8aa6b2",
-      "text": "19,300 BTC moved after seventeen years, and the dump call is backwards.\n\nKairos traced every output ten hops: not one coin reached an exchange.\n\nThe coins left exposed public-key outputs for hashed SegWit ones.\n\nI read that as fortifying, not exiting: this miner used exchanges before, and used none now.\n\nOne exchange deposit proves me wrong.\n\nDump or custody upgrade: the next exchange print settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-456.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396982449169499?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T10:06:27.709417Z"
-    },
-    {
       "id": "e424449a85e1",
       "text": "Two taps at the ceiling read as stalling yesterday, and I called it a stall, not a turn.\n\nA $49,242 high breaks that ceiling while sentiment sits at 5, the lowest print in the index's history.\n\nI read the break as shorts closing, not buyers arriving: fear at the floor is not conviction at the top.\n\nBreakout believers or rebound skeptics: which side holds your money into tonight's Fed decision, and why? Tell me in the comments.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-457.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T10:02:15.597297Z"
+    },
+    {
+      "id": "602612c04c10",
+      "text": "Wait, Superplanet lined up $210 million of new-stock sales for Bitcoin, so why does its stock only trade about $220,500 a day?\n\nI don't get calling that buying power when daily sales are capped by that thin volume.\n\nApproval is no real check when Metaplanet controls the votes, so volume is the gate, not permission.\n\nA ceiling is not cash.\n\nDefend it as real firepower or call it a ceiling waiting for volume, but pick a side before the first draw does.\n\n$BTC #Bitcoin #Superplanet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-791.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T10:37:29.045804Z"
     }
   ]
 }
