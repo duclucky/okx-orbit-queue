@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a714d8d0d49d",
-      "text": "$591K bought back less than a fifth of the ENA Hayes sold a month ago, yet ENA still jumped 17% on the headline.\n\nThe headline is Tether's planned Ethena investment, and the plan discloses no size, no valuation, and no closing date.\n\nI give the undisclosed plan less weight than the exit beside it: if Tether names a size, the pop was early, not wrong.\n\nPress-release repricing or a real turn: which side holds your money, and what settles it for you in the comments?\n\n$ENA #Ethena",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-451.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396946015488549?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T07:37:42.421749Z"
-    },
-    {
-      "id": "06cec722cedf",
-      "text": "$177 billion underwater is no bottom call: the average holder is losing money for the first time since 2023.\n\nGlassnode nets losses against gains at the last moved price.\n\nThat is underwater supply, not money out.\n\nThree bear lows formed underwater, but past winters lost more relative to market size.\n\nI call it exhaustion only if the next print shrinks after the Fed decision.\n\nBottom marker or bear-market proof: the Fed decision settles which story the $177 billion told.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-452.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396954881855230?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T08:13:54.756017Z"
-    },
-    {
       "id": "7750590c85c7",
       "text": "Bids below $1 billion for a firm running over 130 mandates price the exit, not the assets.\n\nI say Amber is pricing the business it already shrank, not begging for a rescue.\n\nPlanned exit or distress sale: which does the first named bidder prove?\n\n#Crypto #MarketMakers",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-453.png",
@@ -2655,6 +2639,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T07:31:41.293139Z"
+    },
+    {
+      "id": "3147944c16f2",
+      "text": "Wait, Litecoin open interest reached 8.34 million LTC and longs lead 1.17 to 1, so is this rally real demand?\n\nI don't get it: spot LTC ETFs stayed muted for three weeks while derivatives did the pushing.\n\nLeverage can lift price without a spot buyer underneath, and that crowd has to keep paying to stay.\n\nReal demand arriving late, or borrowed conviction renting the chart? Defend your side.\n\n$LTC #Litecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-786.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T08:14:27.796698Z"
     }
   ]
 }
