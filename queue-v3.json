@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1a38f052c284",
-      "text": "$1.04 billion is still in the attackers' wallets, and the freeze crowd calls that a win.\n\nIt was $1.68 billion on November 29, and I read the fall as a cash-out beating a freeze: Ether moves through THORChain because no issuer can freeze it, while the frozen stablecoins sit still.\n\nFrozen next or gone for good: which side are you on, and why? Tell me in the comments.\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance439-cipherowl-crop-2026-12-09.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396858559299530?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T01:41:58.150764Z"
-    },
-    {
       "id": "d5d9779964e7",
       "text": "BNP took $152 a share off Tesla for a dead deal, while Baird kept the deal alive at a lower target.\n\nBNP left its earnings forecasts unchanged, so the cut is premium arithmetic, not an earnings break.\n\nI treat $268 as a receipt for a dead premium, not a verdict on Tesla's earnings.\n\nA revived talk, or a January report funding the spending plan from operations, overturns that receipt.\n\nDead deal or paused deal, the next headline settles it: BNP's years or Baird's yet.\n\n$TSLAB #Tesla",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance440-gurufocus-crop-2026-12-09.png",
@@ -2655,6 +2647,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399333419623517?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-16T01:32:02.341991Z"
+    },
+    {
+      "id": "6816478b5c5d",
+      "text": "Wait, Ethereum is testing exits four times faster, but people already waiting still face about 26 days, so who does the fix help today?\n\nI thought a faster door means the line moves, not that the line watches a test door open elsewhere.\n\nThe exit line still dwarfs the entry line, and no mainnet date is set.\n\nIf the fix lands before the queue clears, trapped validators win, and if the queue clears first, the test helped nobody in line, name your side.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-774.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T02:01:48.210672Z"
     }
   ]
 }
