@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7750590c85c7",
-      "text": "Bids below $1 billion for a firm running over 130 mandates price the exit, not the assets.\n\nI say Amber is pricing the business it already shrank, not begging for a rescue.\n\nPlanned exit or distress sale: which does the first named bidder prove?\n\n#Crypto #MarketMakers",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-453.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396961919251244?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T08:42:43.406841Z"
-    },
-    {
-      "id": "22f89bb0c1f2",
-      "text": "401,000 of the oldest coins moved in the crash, and the dump story is backwards.\n\n345,000 never left their owners: Binance rotating cold wallets to fresh addresses.\n\nThe selling came from younger coins, not the oldest, and the rush to exchanges has paused since the low.\n\nI read it as younger holders folding while the oldest hardened their wallets; a new rush to exchanges proves me wrong.\n\nOld-whale dump or cold-wallet reshuffle: which side holds your money in the comments?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-454.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/396968205562222?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-09T09:09:03.717702Z"
-    },
-    {
       "id": "398c55458c03",
       "text": "Melius sees $130 billion of buybacks coming; Bernstein says the buyback cannot surprise anyone.\n\nThe filed ceiling is $35.16 billion, and Micron already promised all of its excess cash away.\n\nI read it as a ceiling being priced like a bid: an authorization is not a purchase, and December 9 opens a window, not a scheduled buy.\n\nCeiling or a bid: the December 17 margin print and Micron's pace comment settle which.\n\n$MUB #Micron",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-455.png",
@@ -2655,6 +2639,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399437984069669?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-16T08:37:32.796773Z"
+    },
+    {
+      "id": "07e42341dd98",
+      "text": "Wait, Nvidia reportedly lent Oracle $15.7 billion to buy Nvidia chips, so who is the customer here?\n\nI don't get it: Oracle gets the funding, Nvidia books the sale, and the collateral is the same equipment.\n\nIf Oracle draws and pays, smart vendor financing wins; if it draws because cash runs thin, Nvidia bought its own revenue.\n\nSmart financing or circular demand, defend your side before the next filing does.\n\n$NVDAB $ORCLB #Nvidia #Oracle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-788.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-16T09:09:41.700239Z"
     }
   ]
 }
