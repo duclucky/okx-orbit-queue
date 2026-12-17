@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "39b76f3df8f2",
-      "text": "18,000 BTC to unknown wallets was only the fragment the alerts could label.\n\nThe full move was 186,000 BTC into fresh addresses; Upbit said it was internal, balances unchanged.\n\nSpent coins leave the key on the chain; fresh addresses hide it until they spend.\n\nI trust the notice: an exit does not say balances are unchanged.\n\nA spend from a new address breaks the housekeeping read.\n\nPick housekeeping or pick an exit, and say in the comments what you watch next.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-506.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397357849434261?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T11:33:36.572442Z"
-    },
-    {
       "id": "00b93ffe6ee0",
       "text": "A 174% surge in Solana perp volume left SOL stuck under $60, and that gap is the trade.\n\nThe flow on DeFiLlama turned over instead of building, with open interest a fraction of the volume traded.\n\nI read it as churn, not demand, and the demand bulls lose the moment the liquidation tape slows.\n\nA week of high perp volume with SOL holding above its support would prove the demand read right.\n\nDemand or churn, the next DeFiLlama weekly print settles it.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-507.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T11:10:51.578520Z"
+    },
+    {
+      "id": "8e1b5156a670",
+      "text": "Wait, 401,000 old BTC moved in the crash, so why were the whale alerts screaming dump?\n\nI thought moving coins meant selling them, then saw at most 41,000 may actually have been sold.\n\nOne address change can trip coin-age, holder-supply and exchange-balance alarms at once, right?\n\nIf the next owner-grouped print shows those coins landing on exchanges, I will call it a dump.\n\nUntil then, panic side, your alert counted footsteps and called them exits.\n\n$BTC #Bitcoin #WhaleAlert",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-841.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T11:35:17.328895Z"
     }
   ]
 }
