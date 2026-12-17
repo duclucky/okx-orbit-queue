@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b52629860fc7",
-      "text": "57,400 BTC flooded exchanges in the crash, and the flood already stopped.\n\nThe latest day pulled 10,600 BTC back out, after withdrawals won the days before it.\n\nI read that as a rush that paused, not supply still arriving: deposits landed at the lows, withdrawals came after.\n\nThe pile is still higher than December 1, so the next netflow print settles whether buyers keep draining it.\n\nDeposit wave over or supply still parked: which side are you on, and why in the comments?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-485.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397203968347663?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T01:07:28.438207Z"
-    },
-    {
       "id": "aea1e79ac6d0",
       "text": "Bitcoin closed December 9 at $50,306 with the reclaim intact.\n\nAt 01:36 UTC it printed $49,317, and one Asia session gave the close back.\n\nI read that Asia session as the reclaim's first test, and it failed it.\n\nUS-hours reclaims must survive the thin overnight tape, and this one did not.\n\nCPI at 13:30 UTC decides: positioning, or the unwind starting.\n\nIf CPI restores the reclaim, the night was noise; if it extends the slide, the reclaim was the artifact.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-486.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T01:00:14.261035Z"
+    },
+    {
+      "id": "763b384b08b0",
+      "text": "Wait, USDT is now worth $171.5 billion and Ethereum $165.5 billion, so did the stablecoin win or did ETH just fall under it?\n\nI thought number two meant people rushed into dollars, right?\n\nBut USDT itself shrank while ETH fell faster, so the trophy moved because the floor dropped.\n\nMaybe this is not money hiding for the next trade, it is money leaving risk and forgetting to come back.\n\nHiding or leaving, which one are you calling it?\n\n$USDT $ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-821.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T01:35:17.005413Z"
     }
   ]
 }
