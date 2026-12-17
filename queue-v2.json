@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f68428e77419",
-      "text": "21 seconds is not a countdown, it is the running time of a fleet nobody built.\n\nGoogle's paper needs 13 machines on a quantum link its authors call unresolved.\n\nThe attack starts only once a public key is broadcast, and no such machine exists today.\n\nI read the relief as a verdict on the fleet, not the seconds.\n\nJanuary's draft proposals settle whether the fix beats the fleet.\n\nDrafts on time and the panic was early, fleet talk first and it returns: January decides.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-510.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397389942038739?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T13:44:03.438874Z"
-    },
-    {
       "id": "06c264d7c73a",
       "text": "A softer core print bought Bitcoin five minutes, and $48,823 was all it could buy.\n\nIt fell to $48,010 within minutes, back near its pre-release level.\n\nI read that as the rate path beating the data print: Wednesday pencilled in at least two more hikes for 2027, and one soft month does not unpencil them.\n\nJanuary 13 CPI is the next print that can change the path.\n\nCPI relief for five minutes or rate-path selling for the month, the January odds pick the winner.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-511.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T13:32:06.380426Z"
+    },
+    {
+      "id": "95762494d1f6",
+      "text": "A whale woke after a year of silence and staked 4,235.05 ETH, and I do not get locking coins up now.\n\nWait, if you wanted out, would you not send them to an exchange instead of the Beacon Chain?\n\nOr is staking just getting paid to wait before selling later?\n\nIf that wallet queues an exit and the ETH lands on an exchange, I will call it delayed selling, not conviction.\n\nConviction lock-up or paid waiting room, which side are you on and why? Tell me below.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-846.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T14:09:53.889404Z"
     }
   ]
 }
