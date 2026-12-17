@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "10b9c9268417",
-      "text": "10x leverage reached US retail days after the crash wiped leveraged longs.\n\nRobinhood opened crypto perps for eligible US customers and a 3x bitcoin fund debuts on Cboe today; I call both leverage supply chasing the trade that just blew up, since both doors reset or close on the next move instead of absorbing it.\n\nDepth or fuel, today's CPI session settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-495.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397279216278904?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T06:13:50.419442Z"
-    },
-    {
-      "id": "d5c892f7a6b1",
-      "text": "Micron closed at $739.08 on the day it was allowed to buy, and the day it almost certainly could not.\n\nThe $35.16 billion authorization is a ceiling, not a purchase, and the earnings blackout blocks discretionary buying until December 17.\n\nOnly a preset 10b5-1 plan could have bought on day one, and no filing says one did, so I read the jump as the market buying the window.\n\nMicron bought, or the market bought the window: which does December 17 prove?\n\n$MUB #Micron",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-496.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397284320441555?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T06:34:18.299409Z"
-    },
-    {
       "id": "3b838221cd80",
       "text": "Winners cut $110 million of Bitcoin shorts in the rise losers chased with fresh shorts.\n\nBoth read one climb and did the opposite; neither flipped.\n\nThe profitable accounts still sit 61% short, paid by funding to wait.\n\nI read the trim as doubt without conviction: fear cut the position, belief did not flip it.\n\nToday's CPI print pays one side, punishes the other, with shorts stacked just above.\n\nWinners trimming or losers chasing: which side, and why in the comments?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-497.png",
@@ -2663,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T06:09:54.867333Z"
+    },
+    {
+      "id": "50a58e522e6b",
+      "text": "Wait, the US wants 1.167 billion USDC forfeited, but Nest says 342.3 million never left its own wallets, so whose money is it seizing?\n\nI don't get how frozen means stolen if hackers never possessed that part.\n\nNest says never possessed, prosecutors say control was already lost.\n\nIf that slice comes back, possession won, if it is forfeited, lost control won without a transfer.\n\nInnocent owner if possession decides, government if control decides, which rule would you pick?\n\n$USDC #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-831.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T06:34:21.562691Z"
     }
   ]
 }
