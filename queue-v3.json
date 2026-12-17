@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c59804dbc530",
-      "text": "Nvidia shares closed at $132.82 before the filing landed.\n\nThe token trades above that close overnight.\n\nI give this afternoon's classified hearing more weight than Wednesday's close.\n\nThe filing already showed a subpoena stayed hidden for a year, so the hearing is not a formality.\n\nIf the session ends with nothing new, the relief read holds; if it adds a new probe, the close was early.\n\nFormality or fresh disclosure: which does the closed session deliver?\n\n$NVDAB #NVIDIA #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-492.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397256524049979?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T04:41:11.115879Z"
-    },
-    {
       "id": "f70812066ae5",
       "text": "A $45 billion building pause took Bitcoin to $48,900 before inflation even printed.\n\nNscale said financing for its Anthropic campus is not yet secured, and the news landed after US stocks closed, so Bitcoin priced the AI-spending doubt first.\n\nI read that as Bitcoin trading the buildout, not the Fed print: one paused campus repriced the demand the AI trade is priced on.\n\nIf CPI is soft and Bitcoin stays here, the Fed-only read was wrong; a reclaim says the pause was one delay.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-493.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T04:35:29.124301Z"
+    },
+    {
+      "id": "b6466a683df3",
+      "text": "Wait, Raydium says $10 billion of tokenized stocks traded there, so is Wall Street open all night?\n\nI thought that meant buying stocks, then saw about 60% traded outside US hours and some volume is coins paired with them. The clock may be real, the headline may count the casino around it.\n\nIf direct trades still dominate the next breakdown, real market wins; if paired coins carry it, counting trick wins.\n\nAll-night market or counting trick, which one, explain it to me?\n\n#TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-828.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T05:07:40.161373Z"
     }
   ]
 }
