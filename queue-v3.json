@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "423c633e3bca",
-      "text": "A $250 target on shares testing $125.10 is not a valuation, it is a placeholder.\n\nRosenblatt cut its target and kept its Buy while warning of disclosures to come, and Cantor reiterated the same day.\n\nI read that as analysts pricing Nvidia: multiples cut on governance caution, and the tape testing its year low on the filing, not waiting for a new disclosure.\n\nHold the low and the $250 crowd keeps its story; break it and the filing, not the target, priced the stock.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-525.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397499990806628?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T21:12:12.680686Z"
-    },
-    {
       "id": "a2bd1bee2ca1",
       "text": "$9.97 billion of Bitcoin longs were liquidated in Q4, yet each bounce is read as a fresh start.\n\nThe Block counts $3.09 billion in Q3: the forced-selling bill more than tripled as price fell.\n\nI read the tape, not the bounce: longs re-lever into the same range, and forced selling sets the ceiling.\n\nIf the next The Block print shows the pace slowing, my read fails.\n\nWashed-out longs or re-levered longs: the next quarterly print decides which side keeps its story.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-526.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T21:04:27.320918Z"
+    },
+    {
+      "id": "6ad1a20ff5b4",
+      "text": "I genuinely do not get how whale accumulation drops from 517,000 BTC to about 35,000 BTC just because VanEck removes address migrations.\n\nWere whales quietly buying the dip, or were the same owners moving coins to newer addresses and fooling the dashboards, including me?\n\nReal buying or moving day: if the next entity-adjusted print stays small, the accumulation bulls lose their best chart, so tell me which side you are on.\n\n$BTC #Bitcoin #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-861.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T21:35:23.286193Z"
     }
   ]
 }
