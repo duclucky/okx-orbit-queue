@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "aeb991785e1d",
-      "text": "Daily-reset leverage does not wait for a trend: BITH fell 8.5% in its first half-hour.\n\nI judge BITH and ETHK by the second close, not the launch: neither holds coins, only CME futures, and the 3x target resets at every close.\n\nA trend tool or a one-day trade: share in the comments which side you hold and the print that flips you.\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-518.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397447537469771?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T17:38:42.997391Z"
-    },
-    {
       "id": "6fbbbda70155",
       "text": "A 69% volume collapse in four days is not a recovery, it is a thin book talking.\n\nXRP climbed while Binance open interest fell 22% in a week, and the fall held in token terms.\n\nI read that as sellers stepping back, not buyers stepping in.\n\nFewer contracts cut forced-selling fuel, but no spot holder is stopped from selling.\n\nBet the empty book or bet demand: the next CoinGlass print charges the wrong side.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-519.png",
@@ -2663,6 +2655,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/399923043752501?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-17T17:31:40.184827Z"
+    },
+    {
+      "id": "48f74ea2afa4",
+      "text": "Wait, CZ swapped $2 billion of USD1 into Bitcoin and other assets, so was that a vote for Bitcoin or against USD1?\n\nI thought the MGX payment was the stablecoin's big endorsement, right?\n\nBut USD1 supply is down 63% from its February peak, and nobody gave the swap dates or the Bitcoin share.\n\nMaybe the endorsement was just the payment rail, and the exit is the real review.\n\nDefend one: Bitcoin conviction or quiet USD1 rejection?\n\n$BTC $USD1 #Bitcoin #USD1",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-854.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T18:02:52.556175Z"
     }
   ]
 }
