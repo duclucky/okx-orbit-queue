@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "89bbb61392a4",
-      "text": "$1,541.74 was the high of the hike-night bounce, and the morning gave it straight back.\n\nDecember 9 funds printed $6.1 million net positive, carried by one BlackRock creation.\n\nI read one creation in a redemption run as paperwork, not demand, until a second fund joins.\n\nToday's CPI print is the test: a hot print holding near the high breaks my read.\n\nIf CPI cools and ether reclaims the high, the creation was early; if CPI runs hot and it loses the pivot, it was one fund alone.\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-498.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397302200875014?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T07:47:05.735633Z"
-    },
-    {
-      "id": "8d177c17b75c",
-      "text": "Calling 37,500 BTC a market-wide exit reads the headline, not the venues behind the biggest weekly net inflow in two years.\n\nCoinbase bled while Binance filled, and 83% of Coinbase's seven-day outflow landed on December 5, so I call it one venue's worst day, not a market exit.\n\nOne-venue panic or market-wide selling, December 12 settles it when December 5 rolls out of the seven-day window.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-499.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397307919921178?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T08:10:19.615615Z"
-    },
-    {
       "id": "971cb560fe5b",
       "text": "A squeeze does not split $413 million across both sides in the 24 hours to 07:00 UTC, $253 million of it shorts.\n\nThe Fed hour ran the other way, with longs taking the biggest hour of the day while the decision landed.\n\nI want the CPI print before I call the day a squeeze, because the hour that mattered punished longs, not shorts.\n\nSqueeze or trap: which side are you on, and why in the comments?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-500.png",
@@ -2663,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T07:35:00.612881Z"
+    },
+    {
+      "id": "712acc7cc57e",
+      "text": "Wait, the XRP deposit gap on Binance narrowed 95.2% in 21 days, so is the selling finally over?\n\nI thought yes, then saw it only counts transactions, not how much XRP actually moved.\n\nOne big withdrawal can outweigh many small deposits, and coins already sitting on the exchange can sell with no deposit at all.\n\nIf balances keep falling while the gap stays even, relief wins; if price keeps sliding, it was just quieter plumbing.\n\nRelief or quieter plumbing, tell me which one you see.\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-834.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T08:25:46.363448Z"
     }
   ]
 }
