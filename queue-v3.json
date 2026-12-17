@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6fbbbda70155",
-      "text": "A 69% volume collapse in four days is not a recovery, it is a thin book talking.\n\nXRP climbed while Binance open interest fell 22% in a week, and the fall held in token terms.\n\nI read that as sellers stepping back, not buyers stepping in.\n\nFewer contracts cut forced-selling fuel, but no spot holder is stopped from selling.\n\nBet the empty book or bet demand: the next CoinGlass print charges the wrong side.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-519.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397454053664585?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T18:05:01.060577Z"
-    },
-    {
-      "id": "f07e117ec385",
-      "text": "37,500 BTC hit exchanges last week, the largest weekly inflow in over two years.\n\nBy December 9, a separate tracker counted 20,815 BTC leaving in a day.\n\nA deposit is a position, not a sale, and no tracker says the same coins left.\n\nI give December 9 more weight than the headline: panic deposits reverse faster than sell walls.\n\nIf deposits climb again on the next print, the panic reading fails.\n\nPanic parked or supply waiting: inflow or outflow, which print settles it?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-520.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397461501913892?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T18:36:09.371374Z"
-    },
-    {
       "id": "291402531e9b",
       "text": "Stifel opened coverage at $185 while the Street average sits at $407.71: one new voice just cut Alphabet's price tag by more than half.\n\nI read the two sessions since the initiation as the tape repricing toward Stifel, not shrugging one new voice off.\n\nIf Alphabet reclaims its moving average, my read fails and the consensus keeps the room.\n\nStifel's discount or the Street's premium: the next close settles which side the tape believes.\n\n$GOOGLB #Alphabet #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-521.png",
@@ -2663,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T18:02:52.556175Z"
+    },
+    {
+      "id": "f7cf7ab3b9fe",
+      "text": "Wait, 40,887 BTC left a Deribit-tagged cold wallet for a new address, so did the vault move or did the coins leave?\n\nI thought cold storage was the quiet part, right?\n\nBut the wallet emptied in one transaction and split 440 BTC to its working address.\n\nMaybe that split is the tell: a reshuffle leaves a working slice, a rushed exit does not tidy up.\n\nIf the coins later hit an exchange, the calm reading dies; if they sit still, the panic side loses, defend your side.\n\n$BTC #Bitcoin #WhaleAlert",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-855.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T18:36:10.427338Z"
     }
   ]
 }
