@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b58bbf355035",
-      "text": "First in line takes the cash, and $75 million in Dolomite's USD1 pool is still stuck after repayments.\n\nWorld Liberty repaid in thirteen payments, and nearly every dollar was gone within seconds, mostly to a Gate-listed wallet.\n\nI trust the queue over the solvency line: three borrowers owe 99% of the pool, and only liquidating or repaying the below-line AI Financial loan proves the queue wrong.\n\nIn the comments, tell me which you see: a queue failure or a solvency failure.\n\n$USD1 #Dolomite",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-512.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397404437703368?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T14:43:08.526348Z"
-    },
-    {
       "id": "5ed568bd9a32",
       "text": "August set the sale and December set the price, but the $2.87 million headline only tells the second half.\n\nI read it as a preset plan doing its job: sales fire on the calendar, even into a slide toward the year's low.\n\nIf the next Form 4 shows the same plan still selling, it was the calendar; if Allaire rewrites it, call it a warning.\n\n$CRCLB #Circle",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-513.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T14:33:18.181113Z"
+    },
+    {
+      "id": "fd30d1af4cff",
+      "text": "Wait, CarMax earned $0.76 adjusted when analysts expected about $0.42, and I do not get how that is a beat.\n\nI thought selling more cars at thinner profit per car would squeeze earnings, right?\n\nBut volume jumped, protection plans paid more, and the adjusted number leaves out pension and restructuring charges.\n\nIf next quarter needs another price cut to keep volume, the turnaround was rented, not earned.\n\nReal turnaround or bought volume with adjusted math, defend your side.\n\n$KMXX #CarMax",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-848.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T15:04:21.802543Z"
     }
   ]
 }
