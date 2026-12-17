@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "971cb560fe5b",
-      "text": "A squeeze does not split $413 million across both sides in the 24 hours to 07:00 UTC, $253 million of it shorts.\n\nThe Fed hour ran the other way, with longs taking the biggest hour of the day while the decision landed.\n\nI want the CPI print before I call the day a squeeze, because the hour that mattered punished longs, not shorts.\n\nSqueeze or trap: which side are you on, and why in the comments?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-500.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397316240315408?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T08:44:21.506948Z"
-    },
-    {
       "id": "de1d9bdef5a5",
       "text": "Algos sold a month-old resignation as fresh news, and Nvidia shares fell 7% to $123 in one minute.\n\nThe headline dropped the November 11 date, and the correction landed five seconds later.\n\nThe filing landed two minutes later, and the shares bounced above the wick's start.\n\nI read that as headline speed priced, not the filing: no number in the report changed.\n\nIf Thursday's close holds, the wick was noise; if it loses the wick low, the algos were early.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-501.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T08:25:46.363448Z"
+    },
+    {
+      "id": "1d8a9caa5e15",
+      "text": "Wait, fear is 8 out of 100 but 72.7% of Binance BTC accounts are long, so who is scared?\n\nI thought extreme fear meant everyone gave up, then saw the index reads price and volatility, not positions.\n\nAccounts count heads, not money, so one big short can outweigh many small longs.\n\nIf the next dip liquidates longs again, the crowd was fuel; if price holds, fear was just weather.\n\nCapitulation or crowded long, which are you seeing?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-835.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T08:48:08.458616Z"
     }
   ]
 }
