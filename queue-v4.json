@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "aea1e79ac6d0",
-      "text": "Bitcoin closed December 9 at $50,306 with the reclaim intact.\n\nAt 01:36 UTC it printed $49,317, and one Asia session gave the close back.\n\nI read that Asia session as the reclaim's first test, and it failed it.\n\nUS-hours reclaims must survive the thin overnight tape, and this one did not.\n\nCPI at 13:30 UTC decides: positioning, or the unwind starting.\n\nIf CPI restores the reclaim, the night was noise; if it extends the slide, the reclaim was the artifact.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-486.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397213017146937?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T01:45:36.366749Z"
-    },
-    {
-      "id": "6e0e804b86b5",
-      "text": "Lookonchain called 3,250 BTC in six hours accumulation, and the wallets underneath it say otherwise.\n\nI read $163.15 million across three new wallets and two venues as one delivery note, not demand: a FalconX receipt settles a transfer without proving a purchase.\n\nAccumulation or reshuffle, the next move of those three wallets settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-487.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397218496616586?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T02:06:30.306160Z"
-    },
-    {
       "id": "a8aa0aa5703c",
       "text": "Shares rose after hours on a filing that finally named the December 2025 grand jury subpoena Nvidia never disclosed.\n\nI read the rise as relief the deadline was met, not clearance on Megaspeed: the filing adds probes and lawsuits the August report never carried.\n\nHuang gave up $189 million in unvested stock on his exit, which prices a scandal, not a paperwork delay.\n\nDeadline met or probes just starting: which side are you on, and why in the comments?\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-488.png",
@@ -2663,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T01:35:17.005413Z"
+    },
+    {
+      "id": "ae0194889d3b",
+      "text": "Wait, 1.52 million ETH is waiting to leave staking and only about 300,600 ETH is waiting to enter, so why do people say staking is holding firm?\n\nI thought a queue that lopsided meant holders were running, right?\n\nMaybe the door is just narrow and a few big holders are squeezing through it, which is not the same as everyone leaving.\n\nDoor or stampede: the staked share after this queue clears settles it, and the losing side stops calling this firm.\n\n$ETH #Ethereum #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-822.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T02:06:59.296697Z"
     }
   ]
 }
