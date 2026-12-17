@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fe6fc694b37c",
-      "text": "A $116.2 million bitcoin inflow is no comeback when ether funds lost $13.8 million the same day.\n\nI call that two asset trades, not one comeback: creations are per fund and per asset, so one asset's inflow cannot speak for the other.\n\nBitcoin funds back or ether funds still bleeding: which flow are you trusting, and why in the comments?\n\n$BTC $ETH #Bitcoin #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-491.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397251396647428?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T04:20:34.738564Z"
-    },
-    {
       "id": "c59804dbc530",
       "text": "Nvidia shares closed at $132.82 before the filing landed.\n\nThe token trades above that close overnight.\n\nI give this afternoon's classified hearing more weight than Wednesday's close.\n\nThe filing already showed a subpoena stayed hidden for a year, so the hearing is not a formality.\n\nIf the session ends with nothing new, the relief read holds; if it adds a new probe, the close was early.\n\nFormality or fresh disclosure: which does the closed session deliver?\n\n$NVDAB #NVIDIA #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-492.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T04:00:13.235454Z"
+    },
+    {
+      "id": "bc1924d2524b",
+      "text": "Wait, 500 million EURCV landed in one wallet, so is Societe Generale really moving treasury money on Ethereum?\n\nI thought a bank using its own stablecoin would announce it, right?\n\nReports say internal transfers, but the mints do not name the wallet owner or prove the rollout.\n\nMaybe the supply jump is plumbing, not outside demand, and those are very different headlines.\n\nIf the wallet starts paying group entities, adoption wins; if it just sits there, mint theatre wins.\n\n$EURCV #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-827.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T04:35:29.124301Z"
     }
   ]
 }
