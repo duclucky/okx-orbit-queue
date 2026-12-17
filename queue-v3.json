@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b1b0c26c81a5",
-      "text": "180 days buys time, not a payout: the gap in Lummis's fork bill.\n\nBlackRock's prospectus lets one sponsor pick the chain and abandon the rest.\n\nThe HOLD Act would make funds keep fork coins and publish chain rules.\n\nI read it as delay, not protection: payouts stay voluntary, and a payout clause would prove me wrong.\n\nA fork at 10% for a full trading month needs SEC approval to sell or abandon.\n\nKept whole, or kept waiting: which side does a hold without a payout serve?\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-502.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397329337750085?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T09:37:40.197671Z"
-    },
-    {
       "id": "0c87e3c5dfec",
       "text": "A $1.5 million buyback is no floor when the venue behind it has gone quiet.\n\nThe same fund bought $22.7 million five days earlier, because the bid runs on trading fees, and I read the rise since as borrowed from the broad tape, not bought by the fund.\n\nFloor back, or borrowed bounce: which side are you on, and why in the comments, with the next volume print settling it?\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-503.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T09:34:18.007493Z"
+    },
+    {
+      "id": "a9cb9736d4f0",
+      "text": "Wait, Bitcoin ETFs lost $281.6 million while BTC climbed back near $45,000, so who is buying?\n\nI thought five red sessions meant no bid was left, then saw redemptions are only the fund door, not every spot buyer.\n\nFunds can keep leaving while someone catches the dip, and each side can call the other trapped.\n\nIf the next print stays red and BTC loses the bounce, exit wins; if flows turn green, the floor was real.\n\nETF exit or spot floor, which side are you on and why?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-838.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T10:06:48.050950Z"
     }
   ]
 }
