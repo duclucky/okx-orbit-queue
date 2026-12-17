@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0c87e3c5dfec",
-      "text": "A $1.5 million buyback is no floor when the venue behind it has gone quiet.\n\nThe same fund bought $22.7 million five days earlier, because the bid runs on trading fees, and I read the rise since as borrowed from the broad tape, not bought by the fund.\n\nFloor back, or borrowed bounce: which side are you on, and why in the comments, with the next volume print settling it?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-503.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397336987365230?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T10:08:56.655932Z"
-    },
-    {
       "id": "85cc8f87f758",
       "text": "The bill does not punish a crime committed with a mixer, it punishes the mixer itself: up to 5 years for the transaction.\n\nThe text names no coin and requires no criminal proceeds, and it revives the wallet registry the Senate rejected.\n\nI count the €50,000 registry beside the penalty as the real tell: a list first, and the privacy exit closed second.\n\nCrime-fighting or a registry with a prison term attached, the finance committee settles it.\n\n#France #Privacy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-504.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T10:06:48.050950Z"
+    },
+    {
+      "id": "2281815f6c17",
+      "text": "Coinbase listed 57 stock perps in the US, and I do not get how a contract with no expiry can still have a December 31 deadline.\n\nWait, is the product permanent, or is its permission slip temporary?\n\nA Cboe and Citadel backed group is suing, and the SEC can set the rules aside by December 31.\n\nIf the SEC lets that date pass, permanent wins.\n\nIf it steps in, temporary was the honest label all along.\n\nPermanent product or temporary permission, which one did traders get?\n\n#Coinbase #StockPerps",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-839.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/399820388613473?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-17T10:33:35.370616Z"
     }
   ]
 }
