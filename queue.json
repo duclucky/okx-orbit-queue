@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d677c08f4fc8",
-      "text": "Broadcom's AI chips printed $22.3 billion, up 245%, the evening Nvidia filed material weaknesses in its reporting controls.\n\nI put the demand print first: Broadcom sold the chips, Nvidia disclosed controls that could let a misstatement through.\n\nNext quarter's $38.7 billion guide is what Thursday must reprice; the filing changes who investors trust, not what the chips sold for.\n\nThursday trades the demand beat or the governance shock: which print sets the chip tape?\n\n$AVGOB #Broadcom",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-484.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397198119975234?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T00:43:33.014374Z"
-    },
-    {
       "id": "b52629860fc7",
       "text": "57,400 BTC flooded exchanges in the crash, and the flood already stopped.\n\nThe latest day pulled 10,600 BTC back out, after withdrawals won the days before it.\n\nI read that as a rush that paused, not supply still arriving: deposits landed at the lows, withdrawals came after.\n\nThe pile is still higher than December 1, so the next netflow print settles whether buyers keep draining it.\n\nDeposit wave over or supply still parked: which side are you on, and why in the comments?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-485.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T00:32:34.341387Z"
+    },
+    {
+      "id": "c3c743bc37ce",
+      "text": "Wait, seven tokenized stocks open on OKX today and tomorrow, trading 24/7, so why does the price guess when America sleeps?\n\nI thought 24/7 meant a market that never closes, right?\n\nOutside US hours the price is last close plus a market estimate, with no ownership or voting rights.\n\nMaybe the shelf never closes, but the share keeps office hours.\n\nShelf or share, defend one: if weekend prints track Monday opens, shelf wins; if they gap, the estimate was the product.\n\n#TokenizedStocks #xStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-820.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T01:00:14.261035Z"
     }
   ]
 }
