@@ -2655,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T00:13:52.218415Z"
+    },
+    {
+      "id": "42f62e150363",
+      "text": "$22.9 million left US spot Bitcoin ETFs on Dec 16, all of it GBTC, and I am confused: is the selling dying or just hiding?\n\nWait, that was the fifth red day in a row, but the smallest one, right?\n\nBlackRock IBIT has not reported yet, so the biggest fund could still flip this tiny print either way.\n\nIf IBIT lands near zero, the exit is fading; if it lands deep red, the streak was never small.\n\n$BTC #BitcoinETF #GBTC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post819-etf.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T00:32:34.341387Z"
     }
   ]
 }
