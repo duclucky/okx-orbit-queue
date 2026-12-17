@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "00b93ffe6ee0",
-      "text": "A 174% surge in Solana perp volume left SOL stuck under $60, and that gap is the trade.\n\nThe flow on DeFiLlama turned over instead of building, with open interest a fraction of the volume traded.\n\nI read it as churn, not demand, and the demand bulls lose the moment the liquidation tape slows.\n\nA week of high perp volume with SOL holding above its support would prove the demand read right.\n\nDemand or churn, the next DeFiLlama weekly print settles it.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-507.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397367525555242?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T12:13:16.302364Z"
-    },
-    {
       "id": "b30b9f35fbd3",
       "text": "Shorts are paying to stay short, and $349 million liquidated near-even in 24 hours before CPI.\n\nLongs took 53% of it, so neither side got carried out while the price slipped.\n\nFunding is still negative, and I give the shorts paying to wait more weight than the longs waiting for a bounce, and the next CoinGlass print settles which side was right.\n\nCPI flushes one side or neither: longs or shorts, which side does the 13:30 print take out?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance508-coinglass-crop.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T12:03:30.113837Z"
+    },
+    {
+      "id": "8a81575608d4",
+      "text": "Wait, 63 more institutions got an EU transaction ban, and KuCoin is on the crypto list, so is offshore still offshore?\n\nI thought sanctions named bad actors one by one, then Kyrgyzstan got the first countrywide crypto anti-circumvention tool.\n\nSo the EU is deciding which places count as clean plumbing, right?\n\nKuCoin calls it unfounded; no EU cut-off by Friday means paper, broken access means jurisdiction was the product.\n\nPaper ban or real border?\n\n#KuCoin #CryptoRegulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-843.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T12:31:22.532140Z"
     }
   ]
 }
