@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5761a40c550c",
-      "text": "Derive priced a Christmas crash at 46% on Saturday and a breakout at 7% now, after a bounce that answered the date, not the quantum question.\n\nThat is not fear easing, it is a dead range.\n\nI read it as traders abandoning a deadline, not a thesis.\n\nVolatility never returned to its old level, so the book charges for a move it will not name.\n\nA close outside the range breaks my read, whichever edge hits first.\n\nRange-bound or a break either way: pick the side the book has wrong.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-528.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397523057978724?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T22:45:46.931843Z"
-    },
-    {
-      "id": "123023709a4c",
-      "text": "A 15% fall in SOXL is not chips collapsing, it is triple leverage resetting on a bad day for Nvidia's filing.\n\nThe fund triples one day, resets overnight, and charges that reset again the next morning.\n\nI read it as a one-day instrument held like a chip stock, and the shares' 72% slide since July is the receipt for that mistake.\n\nIf the next two closes climb straight back, dip-buyers win; if they chop, the reset keeps its toll. Dip or decay trap, those closes settle it.\n\n$SOXLB #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-529.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397528018898169?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T23:05:50.311546Z"
-    },
-    {
       "id": "65992361ab73",
       "text": "12,626 ETH in 24 hours is a seller working a stash, not a market calling a top.\n\nI give the small lots more weight than the macro story: fresh wallets, sold whether the tape is up or down.\n\nThat is why $1,500 keeps saying no: supply reloads at the ceiling.\n\nI trust the next wallet update over the next forecast: one quiet day settles it.\n\nA daily close above $1,500, or another sale day like this one: which comes first?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-530.png",
@@ -2663,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T22:34:15.157903Z"
+    },
+    {
+      "id": "067d4628abc2",
+      "text": "Wait, Micron printed a record $63.61 billion and the shares still fell after hours, and I do not get what else buyers wanted.\n\nIt beat estimates, guided to about $68 billion next, and said HBM is sold out for next year.\n\nSo was the record already in the price, or is memory topping out at the record print?\n\nIf Friday buyers step in, perfection was the problem; if sellers keep hitting it, peak cycle wins.\n\nPriced for perfection or peak cycle, defend your side.\n\n$MUB #Micron #Earnings",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-864.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T23:06:35.734265Z"
     }
   ]
 }
