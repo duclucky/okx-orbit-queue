@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "06c264d7c73a",
-      "text": "A softer core print bought Bitcoin five minutes, and $48,823 was all it could buy.\n\nIt fell to $48,010 within minutes, back near its pre-release level.\n\nI read that as the rate path beating the data print: Wednesday pencilled in at least two more hikes for 2027, and one soft month does not unpencil them.\n\nJanuary 13 CPI is the next print that can change the path.\n\nCPI relief for five minutes or rate-path selling for the month, the January odds pick the winner.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-511.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397398553607619?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T14:19:34.847334Z"
-    },
-    {
       "id": "b58bbf355035",
       "text": "First in line takes the cash, and $75 million in Dolomite's USD1 pool is still stuck after repayments.\n\nWorld Liberty repaid in thirteen payments, and nearly every dollar was gone within seconds, mostly to a Gate-listed wallet.\n\nI trust the queue over the solvency line: three borrowers owe 99% of the pool, and only liquidating or repaying the below-line AI Financial loan proves the queue wrong.\n\nIn the comments, tell me which you see: a queue failure or a solvency failure.\n\n$USD1 #Dolomite",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-512.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T14:09:53.889404Z"
+    },
+    {
+      "id": "8e696d0049c6",
+      "text": "Wait, 474,308,844 USDT just landed on Bitfinex from an unknown wallet, so is a whale about to go shopping?\n\nI thought unknown meant a mystery buyer, then the exact same amount left Tether Treasury for a brand new wallet minutes earlier.\n\nIf that money sits still or goes back to Treasury, it was plumbing, not buying: fresh whale money or issuer plumbing in a whale costume, which one is it?\n\n$USDT #USDT #Bitfinex",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-847.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T14:33:18.181113Z"
     }
   ]
 }
