@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "89fd80664392",
-      "text": "Tesla lost 15% in three sessions while SpaceX gained, and Morgan Stanley put a $1 trillion gap between the merger and a revival.\n\nI call that premium gone, not a Tesla break: with the gap less than half the hurdle, the merger cannot carry Tesla, so the shares stand on earnings alone.\n\nIf the talks revive before the gap widens, the premium was paused, not gone: premium gone for good or premium waiting, say in the comments which side you hold and why.\n\n$TSLAB $SPCXB #Tesla #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-509.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397381325101400?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T13:09:44.087626Z"
-    },
-    {
       "id": "f68428e77419",
       "text": "21 seconds is not a countdown, it is the running time of a fleet nobody built.\n\nGoogle's paper needs 13 machines on a quantum link its authors call unresolved.\n\nThe attack starts only once a public key is broadcast, and no such machine exists today.\n\nI read the relief as a verdict on the fleet, not the seconds.\n\nJanuary's draft proposals settle whether the fix beats the fleet.\n\nDrafts on time and the panic was early, fleet talk first and it returns: January decides.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-510.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T13:08:22.577052Z"
+    },
+    {
+      "id": "68d3195d283e",
+      "text": "Wait, Robinhood is the newest of 17 pending crypto charter filings, so is my crypto about to live in a bank?\n\nI thought bank meant deposits and insurance, then this filing only asks for custody and says nothing about moving existing coins.\n\nSo the word bank is doing the marketing while the permission is still just Receipt, right?\n\nIf comments close January 7 with no approval, call it a queue ticket, not a bank: real custody upgrade or borrowed bank label, pick one.\n\n#Robinhood #CryptoCustody",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-845.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T13:32:06.380426Z"
     }
   ]
 }
