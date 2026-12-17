@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "de1d9bdef5a5",
-      "text": "Algos sold a month-old resignation as fresh news, and Nvidia shares fell 7% to $123 in one minute.\n\nThe headline dropped the November 11 date, and the correction landed five seconds later.\n\nThe filing landed two minutes later, and the shares bounced above the wick's start.\n\nI read that as headline speed priced, not the filing: no number in the report changed.\n\nIf Thursday's close holds, the wick was noise; if it loses the wick low, the algos were early.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-501.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397322194965587?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T09:08:36.644036Z"
-    },
-    {
       "id": "b1b0c26c81a5",
       "text": "180 days buys time, not a payout: the gap in Lummis's fork bill.\n\nBlackRock's prospectus lets one sponsor pick the chain and abandon the rest.\n\nThe HOLD Act would make funds keep fork coins and publish chain rules.\n\nI read it as delay, not protection: payouts stay voluntary, and a payout clause would prove me wrong.\n\nA fork at 10% for a full trading month needs SEC approval to sell or abandon.\n\nKept whole, or kept waiting: which side does a hold without a payout serve?\n\n$BTC #Bitcoin #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-502.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T09:06:15.030566Z"
+    },
+    {
+      "id": "912ea5e773d2",
+      "text": "Wait, DeFi lending holds $37.53 billion and the SEC called some pools not securities, so who actually won?\n\nI thought Aave won, then saw governance changing rates and loan limits can push a pool outside the covered set.\n\nMaybe clarity went to pools nobody can steer, while the biggest lender must argue its votes are only administration.\n\nIf Aave fits, clarity wins; if it needs a case-by-case answer, the exception ate the headline, so which side?\n\n$AAVE #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-837.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T09:34:18.007493Z"
     }
   ]
 }
