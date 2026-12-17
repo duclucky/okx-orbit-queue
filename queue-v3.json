@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "291402531e9b",
-      "text": "Stifel opened coverage at $185 while the Street average sits at $407.71: one new voice just cut Alphabet's price tag by more than half.\n\nI read the two sessions since the initiation as the tape repricing toward Stifel, not shrugging one new voice off.\n\nIf Alphabet reclaims its moving average, my read fails and the consensus keeps the room.\n\nStifel's discount or the Street's premium: the next close settles which side the tape believes.\n\n$GOOGLB #Alphabet #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-521.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397471413651302?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T19:15:52.042022Z"
-    },
-    {
       "id": "2c3d691a910e",
       "text": "$339.91 million in one day is a headline, not a turn: ETF wallets are still $491.82 million lighter over seven days.\n\nLookonchain's Dec 10 update counts wallet balances, not session creations, and the green day sits in a red week.\n\nI trust the seven-day clock while the week stays red.\n\nFarside's Dec 10 flow, due after the US close, tests whether creations backed the print.\n\nOne green day or a real turn: the next Lookonchain update decides which side keeps its story.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-522.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T19:02:43.166554Z"
+    },
+    {
+      "id": "59f1a5f5f874",
+      "text": "Wait, 478 wallets were drained without signing anything that day, so who gave permission?\n\nI thought approvals died with the old product, but about 1,460 are still live and someone already tested moving tokens through them.\n\nIs an approval a one-time click or a standing key, which side are you on?\n\n$USDC $DAI #PoolTogether #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-857.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T19:34:54.968142Z"
     }
   ]
 }
