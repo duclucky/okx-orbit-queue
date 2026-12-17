@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2c3d691a910e",
-      "text": "$339.91 million in one day is a headline, not a turn: ETF wallets are still $491.82 million lighter over seven days.\n\nLookonchain's Dec 10 update counts wallet balances, not session creations, and the green day sits in a red week.\n\nI trust the seven-day clock while the week stays red.\n\nFarside's Dec 10 flow, due after the US close, tests whether creations backed the print.\n\nOne green day or a real turn: the next Lookonchain update decides which side keeps its story.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-522.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397477812023824?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T19:41:40.294073Z"
-    },
-    {
       "id": "5a8fdcfe24e1",
       "text": "A 17% rebound fund redemptions refused to follow is traders repricing panic, not allocators returning.\n\n$21.6 million left US spot SOL funds in the same week the tape climbed off its low.\n\nI read that split as short-covering doing the lifting, because creations would have shown up in the fund table first.\n\nIf the next flow print turns green, my read fails.\n\nRebound traders or exiting allocators: share in the comments which side you hold and what print flips you.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-523.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T19:34:54.968142Z"
+    },
+    {
+      "id": "bc576a48cc8a",
+      "text": "Wait, ENA jumped 12.6% the day six-month card locks opened, so did card users really buy that much?\n\nI thought locking for a card tier was a small perk, not a market event, right?\n\nBut nobody has published how much ENA actually got locked, while open interest climbed with the price.\n\nMaybe the lock story is real demand, or leverage just rented the headline for a day.\n\nCall it lock demand only if the first locked total is big; until then I am calling it a rented headline.\n\n$ENA #Ethena",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-858.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T20:06:33.070635Z"
     }
   ]
 }
