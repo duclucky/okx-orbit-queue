@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5ed568bd9a32",
-      "text": "August set the sale and December set the price, but the $2.87 million headline only tells the second half.\n\nI read it as a preset plan doing its job: sales fire on the calendar, even into a slide toward the year's low.\n\nIf the next Form 4 shows the same plan still selling, it was the calendar; if Allaire rewrites it, call it a warning.\n\n$CRCLB #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-513.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397412078044797?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T15:14:54.003846Z"
-    },
-    {
       "id": "9a4dd4b1cb14",
       "text": "Spot holders were blamed for the crash, but $9.03 billion of futures selling says otherwise.\n\nSpot selling was only $642 million that week, after both markets bought the week before.\n\nLeveraged longs were the forced actor: a warning naming no attack still flushed them out.\n\nI read the futures tape, not the spot tape, as the crash.\n\nIf spot selling catches up next week, that read is wrong.\n\nFutures washout or holder exit, the next spot week settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-514.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T15:04:21.802543Z"
+    },
+    {
+      "id": "40807d2cbff4",
+      "text": "Wait, one dollar stablecoin gets a 2% haircut and another gets 100%, so are they both still one dollar?\n\nI thought the peg was the whole point, right?\n\nBut the SEC proposal counts the GENIUS label, not just the reserves, so the wrong badge makes a dollar worth zero for capital.\n\nIf comments soften that cliff, plumbing wins; if 100% survives, the label was the product.\n\n#Stablecoins #SEC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-849.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/399894321224964?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-17T15:34:22.843391Z"
     }
   ]
 }
