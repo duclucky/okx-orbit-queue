@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bb8696385354",
-      "text": "-0.1% is the consensus forecast for Thursday's headline print, and it flatters the Fed's hawkish turn instead of softening it.\n\nGasoline does the falling; consensus still puts the yearly rate at 3.7%.\n\nI read that split as the trap: the doves claim victory the morning after the Fed signaled more hikes.\n\nCore moves slower than gasoline, and Thursday's core print settles the headline story.\n\nSticky core, the hike stays priced; soft core, it dies: Thursday settles which side was early.\n\n#CPI #Fed",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-483.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397189927100659?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T00:10:44.117680Z"
-    },
-    {
       "id": "d677c08f4fc8",
       "text": "Broadcom's AI chips printed $22.3 billion, up 245%, the evening Nvidia filed material weaknesses in its reporting controls.\n\nI put the demand print first: Broadcom sold the chips, Nvidia disclosed controls that could let a misstatement through.\n\nNext quarter's $38.7 billion guide is what Thursday must reprice; the filing changes who investors trust, not what the chips sold for.\n\nThursday trades the demand beat or the governance shock: which print sets the chip tape?\n\n$AVGOB #Broadcom",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-484.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-16T23:36:50.942526Z"
+    },
+    {
+      "id": "16d82c1b837d",
+      "text": "Wait, Aave takes 15 stock tokens as loan collateral, but their price feed freezes all weekend, so always-on finance or a loan with office hours?\n\nI thought onchain meant never sleeps, yet positions can still be liquidated at Friday's frozen price while the risk keeps moving.\n\nOffice-hours loan or always-on finance, defend one side, and whether the unchanged 21 million USDC borrowing cap fills or sits empty settles it.\n\n$AAVE #Aave #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-818.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T00:13:52.218415Z"
     }
   ]
 }
