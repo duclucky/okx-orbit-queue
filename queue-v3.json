@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3b838221cd80",
-      "text": "Winners cut $110 million of Bitcoin shorts in the rise losers chased with fresh shorts.\n\nBoth read one climb and did the opposite; neither flipped.\n\nThe profitable accounts still sit 61% short, paid by funding to wait.\n\nI read the trim as doubt without conviction: fear cut the position, belief did not flip it.\n\nToday's CPI print pays one side, punishes the other, with shorts stacked just above.\n\nWinners trimming or losers chasing: which side, and why in the comments?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-497.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397292501437298?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T07:07:48.208218Z"
-    },
-    {
       "id": "89bbb61392a4",
       "text": "$1,541.74 was the high of the hike-night bounce, and the morning gave it straight back.\n\nDecember 9 funds printed $6.1 million net positive, carried by one BlackRock creation.\n\nI read one creation in a redemption run as paperwork, not demand, until a second fund joins.\n\nToday's CPI print is the test: a hot print holding near the high breaks my read.\n\nIf CPI cools and ether reclaims the high, the creation was early; if CPI runs hot and it loses the pivot, it was one fund alone.\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-498.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T07:06:38.890078Z"
+    },
+    {
+      "id": "3b794c0ac7f2",
+      "text": "Wait, 4,403 BTC moved onto exchanges, so is that whales dumping?\n\nI thought yes, then saw about half came from FalconX, a prime broker moving client coins, in just nine hours.\n\nThe rest came from one unnamed whale over a full day, so the headline adds two clocks and calls it one seller.\n\nIf the coins leave again, parking wins; if they stay and exchange balances rise, dumping wins.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-833.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T07:35:00.612881Z"
     }
   ]
 }
