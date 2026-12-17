@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a8aa0aa5703c",
-      "text": "Shares rose after hours on a filing that finally named the December 2025 grand jury subpoena Nvidia never disclosed.\n\nI read the rise as relief the deadline was met, not clearance on Megaspeed: the filing adds probes and lawsuits the August report never carried.\n\nHuang gave up $189 million in unvested stock on his exit, which prices a scandal, not a paperwork delay.\n\nDeadline met or probes just starting: which side are you on, and why in the comments?\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-488.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397228074672604?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T02:45:23.837814Z"
-    },
-    {
       "id": "34c30fcb7ae1",
       "text": "One wallet sold ether at $1,586 in the crash and bought it back at $1,510: one trade, not two signals.\n\nThe buyback came after the price steadied.\n\nIt ended the round trip holding more ether than it sold, part of the sale still in dollars.\n\nI read that as timing, not capitulation: it sold the slide, bought the calm, and kept dry powder.\n\nIf it holds the re-entry through Thursday's CPI, the round trip was timing; if it sells, it was a bounce trade.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-489.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T02:31:56.128227Z"
+    },
+    {
+      "id": "3fff1b8ae143",
+      "text": "Wait, Goldman raised TSMC's US target to $700 and kept Buy, so is this cheap growth or just expensive faith?\n\nI thought a target that far away needed calm spending, right?\n\nBut the same model has capex reaching $123 billion, so the bargain only works if AI buyers keep paying up for years.\n\nMaybe the discount is not on the stock, it is on how much doubt you are willing to carry.\n\nDefend one side: bargain if hyperscaler budgets hold, faith if they blink first.\n\n$TSMB #TSMC #Semiconductors",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-824.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T03:03:15.075418Z"
     }
   ]
 }
