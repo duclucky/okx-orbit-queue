@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dcf2989ebce2",
-      "text": "$11 billion already flowed through Chainlink's prediction plumbing before the launch post, so the launch is the receipt, not the catalyst.\n\nI give the Polymarket volume more weight than the 13-platform list: venues keep the final call, and a venue rejecting the next proposed outcome breaks my read.\n\nReceipt or catalyst: share in the comments which side you hold and what print flips you.\n\n$LINK #Chainlink",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-527.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397515243585771?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-10T22:14:22.890660Z"
-    },
-    {
       "id": "5761a40c550c",
       "text": "Derive priced a Christmas crash at 46% on Saturday and a breakout at 7% now, after a bounce that answered the date, not the quantum question.\n\nThat is not fear easing, it is a dead range.\n\nI read it as traders abandoning a deadline, not a thesis.\n\nVolatility never returned to its old level, so the book charges for a move it will not name.\n\nA close outside the range breaks my read, whichever edge hits first.\n\nRange-bound or a break either way: pick the side the book has wrong.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-528.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-17T22:10:49.397764Z"
+    },
+    {
+      "id": "9052f424550f",
+      "text": "Bullish calls Equiniti a $4.2 billion deal, and I don't get why that headline stays frozen while its share price moved.\n\nWait, the stock part was priced months ago, so at this week's close the deal looks closer to $3.13 billion, right?\n\nI read that as buying the shareholder register cheap, not paying the May price for digital shares.\n\nIf issuers move registers onchain after closing, bargain wins; if they stay on paper, it was a cheaper ledger, defend your side.\n\n#TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-863.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-17T22:34:15.157903Z"
     }
   ]
 }
