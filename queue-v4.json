@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f9d19e4a5737",
-      "text": "Nebius fell 9.9% on a financing scare that belonged to Nscale.\n\nNvidia warned of neocloud capital delays; Nscale paused its West Virginia build unfunded.\n\nNebius is the exception: prepayments covered more than 100% of new capacity, up from about half last quarter.\n\nI call it guilt by association: if February shows prepayments below full coverage, contagion wins and I lose.\n\nGuilt by association or contagion: share the side you hold and the print that flips you.\n\n$NBISB #Nebius",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-545.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397650251444656?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T07:23:45.266509Z"
-    },
-    {
-      "id": "1bacb2a80818",
-      "text": "A new wallet took $32.34 million of HYPE off Kraken while HYPE fell 6.4%, and the bullish read calls that accumulation.\n\nI give one fresh wallet no weight as demand: a withdrawal is not a purchase, and no second move has followed it.\n\nIf the wallet sends HYPE back to any exchange, the accumulation read fails on its own evidence.\n\nAccumulating or parking it for a sale: which side does a wallet with no second move belong to?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-546.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397653363921827?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T07:35:59.977159Z"
-    },
-    {
-      "id": "06a99cf159c9",
-      "text": "$9.97 billion of Bitcoin longs flushed this quarter did not clear leverage: open interest rose 9% after the crash.\n\nI call that leverage renewed, not cleared: a flush that leaves a bigger book behind is a reload, not a reset.\n\nIf liquidations beat the record, the flush failed; if open interest shrinks first, the reload story dies.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-547.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397660215987743?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T08:04:22.810160Z"
-    },
-    {
       "id": "a2d84d861268",
       "text": "Goldman did not quit Bitcoin income: it paid $2.25 billion for NEOS, then withdrew its own Bitcoin income ETF filing.\n\nBTCI held $847.3 million selling covered calls for monthly income, the design Goldman filed.\n\nBuying it removed the need for a second Goldman copy.\n\nOnly a Goldman statement naming another reason ends this read for me; the paperwork shows a purchase, not a retreat.\n\nConsolidation or retreat: share in the comments which side you hold and the print that flips you.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-548.png",
@@ -2671,6 +2647,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/400123399519300?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-18T07:06:38.326545Z"
+    },
+    {
+      "id": "a94b74ec85fc",
+      "text": "Wait, 83.6% of USDC reserves sit in one BlackRock fund, but the new cap is 40%, so is that a safety problem or a pay raise waiting?\n\nI thought forced diversification costs money, yet direct Treasuries yielded more than the fund, so compliance could raise Circle's reserve income.\n\nIf income rises after the shift, the safety rule paid Circle; if it falls, safety charged its price.\n\n$USDC #Stablecoins #Circle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-881.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T08:09:21.260192Z"
     }
   ]
 }
