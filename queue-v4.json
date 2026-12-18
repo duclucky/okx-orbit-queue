@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8e0ebb7dd445",
-      "text": "Calling a $16.54 cost basis bullish reads the filing backwards: the shares opened at $6.93.\n\nI read the August amendment as the verdict: it let a falling XRP shrink SBI's share count before the stock ever traded, so one fall charged SBI twice.\n\nTreasury exposure or exposure squared: share in the comments which side you hold and the print that flips you.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-539.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397602957500792?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T04:11:21.409564Z"
-    },
-    {
       "id": "bbaf9d89ec17",
       "text": "Moving 87,292 ETH to fresh wallets is relocation, not a sale.\n\nThe wallet that actually sold held 3,000 ETH, swapped for USDC.\n\nI read quiet, unlabelled wallets as relocation: nothing reached an exchange.\n\nTheir Ethereum Classic sat untouched since the 2016 fork.\n\nIf a new wallet hits an exchange, the sale-callers win and I lose.\n\nRelocation or slow distribution: the next move settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-540.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T04:07:44.879208Z"
+    },
+    {
+      "id": "b6348144b8c3",
+      "text": "Wait, UBS reserve shares need $1,000,000 for a first onchain purchase, so who is this door for?\n\nI thought onchain meant opening access, not copying the institutional gate onto Ethereum.\n\nMaybe issuers need settlement beside their coins, or UBS just wants reserve fees while small holders stay out.\n\nIf issuers move real money in after launch, settlement wins; if the class stays nearly empty, fee capture wins.\n\nSettlement tool or fee brochure, which side are you on?\n\n#Stablecoins #Tokenization",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-875.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/400085214448532?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-18T04:31:07.429341Z"
     }
   ]
 }
