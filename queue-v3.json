@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5b49c1232c69",
-      "text": "76,056 ETH labelled unknown-to-unknown is not a sale, it is a wallet label failing in public.\n\nWithin 13 minutes, 63,104 ETH of it landed in the Beacon Deposit Contract, locked into validators, not an order book.\n\nI read it as exit money restaking, not distribution: the sender was fed from an EigenPod minutes before it moved.\n\nIf the leftover ETH stakes next, the sale-callers were wrong; if it lands on an exchange, I am.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-534.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397566118062750?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T01:40:56.725435Z"
-    },
-    {
       "id": "ff87feb44f82",
       "text": "Big validators vote every epoch, small ones only when picked, and reversing finality gets modelled 38% cheaper: PQ-Orbit buys quantum speed with concentration.\n\nButerin calls it acceptable, de Tychey weaker fork-choice resistance. I side with the critic: scenarios hand up to 96% of staked ETH the epoch vote, and Ethlabs is funded by Bitmine, a giant the plan needs to consolidate.\n\nBet the speedup or bet the concentration: the giants merging validators settles which PQ-Orbit is.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-535.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T01:29:52.884100Z"
+    },
+    {
+      "id": "0264e04e8d55",
+      "text": "Wait, 47% of Cash App Bitcoin peer-to-peer volume was tied to suspended or terminated accounts, so what did suspension actually stop?\n\nMaybe the label changed but the door stayed open, because Block removed controls that kept terminated users from coming back, and now pays $964 million.\n\nIf compliance really fixed that door, cleanup wins; if banned users can still return, growth bill wins, defend your side.\n\n$BTC #Bitcoin #CashApp",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/binance-post-870.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T02:01:58.848055Z"
     }
   ]
 }
