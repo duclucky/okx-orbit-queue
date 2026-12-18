@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a2d84d861268",
-      "text": "Goldman did not quit Bitcoin income: it paid $2.25 billion for NEOS, then withdrew its own Bitcoin income ETF filing.\n\nBTCI held $847.3 million selling covered calls for monthly income, the design Goldman filed.\n\nBuying it removed the need for a second Goldman copy.\n\nOnly a Goldman statement naming another reason ends this read for me; the paperwork shows a purchase, not a retreat.\n\nConsolidation or retreat: share in the comments which side you hold and the print that flips you.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-548.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397670555246378?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T08:46:00.302609Z"
-    },
-    {
       "id": "6d20c4227fa6",
       "text": "Washington set aside the $4 million fine, calling staking no security at all.\n\nThe win rests on federal guidance, not staking: state law must follow the SEC.\n\nThree states still block new staking deposits, and the director can still review it.\n\nI call it a paper win until review closes: coordination cuts both ways.\n\nIf it stands and states follow, the win is live; if not, one state's paper.\n\nPaper win or live win: the review decides which one Coinbase holds.\n\n$COINB #Coinbase",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinb-onchainbeat.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T08:35:31.489015Z"
+    },
+    {
+      "id": "d4ab82d3fcc8",
+      "text": "Wait, $37.5 billion sits in DeFi lending pools and SEC staff say covered pools are not securities sales, so why does covered mean pools nobody can tune?\n\nI thought Aave calling it a big win meant Aave was cleared, yet its $11.88 billion markets tune risk by vote.\n\nMaybe locked code won, governed pools got hope.\n\nIf a governed pool is named covered, big win wins; if the line stays locked code, fine print wins.\n\nLocked code or governed pools, the first named pool settles it.\n\n$ETH $BTC #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-883.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T09:13:10.237609Z"
     }
   ]
 }
