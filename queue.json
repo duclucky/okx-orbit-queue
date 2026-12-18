@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bb1c8c46c887",
-      "text": "$54,000 is Deribit's max-pain level for the Bitcoin options expiring at 08:00 UTC: the strike where holders are paid least.\n\nBitcoin sat $7,346 below that level, and I read the gap as a stale book, not a magnet: max pain minimizes payouts, it never promised a pull.\n\nSettlement near $54,000 proves the pin; settlement $7,346 below it proves the book was stale.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-543.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397632500480448?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T06:11:03.556541Z"
-    },
-    {
       "id": "1ef5732132ff",
       "text": "A 6.4% difficulty cut is the clock resetting, not miners walking away.\n\nBlocks averaged 10.7 minutes this epoch, slower than target, so the formula must cut.\n\nCapitulation needs machines switching off; the data shows only slow blocks.\n\nI give the arithmetic more weight than the exodus story: payback for the last hike.\n\nIf the print lands far from 6.4%, the slow-block read fails.\n\nClock arithmetic or miner exodus: block 979,776 settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-544.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T06:10:06.273394Z"
+    },
+    {
+      "id": "4322700c72cd",
+      "text": "Wait, three new wallets took 4,986 BTC, about $223 million, out of Binance, so whales are buying, right?\n\nI don't get how a new wallet proves a new buyer when nobody knows who controls them.\n\nA withdrawal shows coins left, not that anyone bought them today.\n\nBinance also plans single-use cold-wallet addresses by end-March, so fresh addresses are literally the plan.\n\nIf these coins get labelled Binance's own, housekeeping wins; if they sit untouched unlabelled, accumulation wins.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-879.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T06:35:27.958727Z"
     }
   ]
 }
