@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0577d67b71bb",
-      "text": "Alphabet spent $51.4 billion in one quarter, past the cash its own business made.\n\nFirst, $42.3 billion of operating cash comes in, then the building bill takes it all.\n\nI read that as a cash verdict, not a growth verdict: the target crowd prices the backlog, not the bill.\n\nThe next quarter's print settles it: spending inside operating cash kills this read.\n\nIf the bill keeps beating the cash, call it a cash-burn discount; if not, the backlog believers were right.\n\n$GOOGLB #Alphabet",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-558.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397742334543958?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T13:37:58.681772Z"
-    },
-    {
       "id": "b6c02e2766b5",
       "text": "175,000 BTC a day moved on a 30-day average, and nothing was sold.\n\nFirst, consolidation bundles unspent outputs into one, and the chain records a move.\n\nThen, a tracker pricing that move today can book a loss on coins still held.\n\nI call that record housekeeping, not capitulation: moved coins are not sold coins.\n\nMore consolidation with no exchange inflow ends that story; rising deposits revive it.\n\nHousekeeping or capitulation: the next Coinbase round charges the wrong side.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-559.png",
@@ -2663,6 +2655,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/400218524034636?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-18T13:33:44.334964Z"
+    },
+    {
+      "id": "34fdd6653131",
+      "text": "Wait, about $7.6 trillion of options expire today, so is that all about to be sold?\n\nI thought expiry meant everyone dumps shares at the close, right?\n\nBut that number is notional, not cash changing hands, and long and short sides mostly offset.\n\nThe scary part is dealers re-hedging into a thin close, not the size.\n\nIf the close passes calm, the crash crowd loses its record number; if it whipsaws, they get proof.\n\nRecord expiry or nothing-burger, defend yours.\n\n$QQQB #TripleWitching #Options",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-893.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T14:04:50.542681Z"
     }
   ]
 }
