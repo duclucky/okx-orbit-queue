@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6d20c4227fa6",
-      "text": "Washington set aside the $4 million fine, calling staking no security at all.\n\nThe win rests on federal guidance, not staking: state law must follow the SEC.\n\nThree states still block new staking deposits, and the director can still review it.\n\nI call it a paper win until review closes: coordination cuts both ways.\n\nIf it stands and states follow, the win is live; if not, one state's paper.\n\nPaper win or live win: the review decides which one Coinbase holds.\n\n$COINB #Coinbase",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/coinb-onchainbeat.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397677520661248?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T09:15:02.379827Z"
-    },
-    {
-      "id": "b39eb1debc8b",
-      "text": "Banks got a 120-day answer on issuing stablecoins, and holders got the opposite: no pass-through deposit insurance at all.\n\nReserve deposits count as the issuer's corporate cover, while tokenized deposits keep full deposit treatment: the line runs between the two, not around both.\n\nI read the insurance sentence as the decision: if the Fed's final rule restores pass-through cover, this read fails.\n\nBank coin or bank deposit: which one does the holder actually own?\n\n#Stablecoins #GENIUSAct",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-550.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397682364319868?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T09:34:05.946891Z"
-    },
-    {
       "id": "3dfb9a92cee4",
       "text": "87,293 ETH woke up after eleven years, and the feared sale has not happened yet.\n\nI call that relocation, not an exit: six fresh wallets, no exchange label and no onward move in the hours checked, while the one early holder who sold swapped to stablecoins within days; one exchange deposit or swap ends this read.\n\nRelocation or staging a sale: put your side in the comments, with the wallet move that would settle it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-551.png",
@@ -2663,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T09:13:10.237609Z"
+    },
+    {
+      "id": "654a9f7ce1e0",
+      "text": "Wait, Novo's Glemway shows 22.7% weight loss and also 20.4%, so which number do I believe?\n\nI thought one drug gets one result, did I miss something dumb here?\n\nThe bigger number assumes everyone stayed on treatment for the full trial.\n\nI think the smaller number is honest, because it counts people whether they stayed or quit.\n\nIf January buyers stay on it, the headline wins; if they quit early, real life wins.\n\nHeadline number or real-life number, defend your side.\n\n$NVOON #NovoNordisk",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-884.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T09:35:14.942964Z"
     }
   ]
 }
