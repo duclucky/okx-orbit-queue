@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1c4874a8f065",
-      "text": "Buyers paid for an 85.1% margin, then SanDisk's CEO called consumer demand flat to down.\n\nFirst buyers balked at higher prices, then two to three months of softening forced the cut.\n\nContracts cover some bits, so the covered part is priced and the supercycle bet lives or dies on the rest.\n\nIf Micron's December 17 print spreads the refusal to contract pricing, the defense fails.\n\nContract floors or consumer refusal: which side are you on, and why?\n\n$SNDKB #SanDisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-575.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397875785422832?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T22:41:01.407520Z"
-    },
-    {
-      "id": "0466697b4c31",
-      "text": "7 more apps share the flaw, and a safe seed phrase does not save a reused address.\n\nFirst the SDK skewed each signature, then repeats left enough to rebuild the key.\n\nUpdate, then move, Ledger says: a new version cannot un-leak old signatures.\n\nI call it a device patch, not a pardon, and repeat signers lose until they move.\n\nIf the report names a theft in any of those apps, the scope was understated.\n\nFresh account, or only updated: the next move from the address decides it.\n\n#Ledger #Security",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-576.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397882816623070?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T23:09:48.133420Z"
-    },
-    {
       "id": "b8af7fea9fdc",
       "text": "The biggest tracked ZEC liquidation cluster sits at $647.50, and it belongs to the longs.\n\nI read that as a crowded long paying 11% a year to stay in a falling coin, not a floor, and the next funding flip settles it.\n\nIf the cluster breaks, longs pay twice, funding and forced sales; if it holds, shorts keep paying to stay short.\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-577.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T22:30:44.579272Z"
+    },
+    {
+      "id": "6a8b2bd595f8",
+      "text": "Wait, future quantum machines could crack a Bitcoin key in about 21 seconds, so why make the backup optional?\n\nI thought emergency protection meant forcing everyone onto the safer path, right?\n\nBut Waystone drops the Tripwire shutoff because a migration nobody adopts protects nobody.\n\nIf wallets default to the backup, choice wins; if they bury it, compulsion was right.\n\nSmart consensus or a seatbelt left unbuckled, which side are you on and why?\n\n$BTC #Bitcoin #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-911.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T23:11:27.471674Z"
     }
   ]
 }
