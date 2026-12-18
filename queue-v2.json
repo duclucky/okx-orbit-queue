@@ -2663,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T03:39:23.294058Z"
+    },
+    {
+      "id": "292d6e640e2f",
+      "text": "Wait, Tornado Cash outflows fell from nearly 43,000 ETH in three days to just over 10,000 in the next seven, so why did the exit warning shrink from weeks to days?\n\nI thought slower exits meant safer, but Drake says a very bad attack on its hardcoded curve is now plausible, so did the calm crowd leave first or did the danger move closer?\n\nIf the balance drops fast now, late listeners win; if it barely moves, stuck money wins, defend your side.\n\n$ETH #Ethereum #TornadoCash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-874.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T04:07:44.879208Z"
     }
   ]
 }
