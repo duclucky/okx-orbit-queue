@@ -2655,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T08:09:21.260192Z"
+    },
+    {
+      "id": "cdbf73f57ef6",
+      "text": "Wait, Glamsterdam targets 200 million gas per block on Jan 26, so why does a first send to a new address need about 204,600 gas?\n\nI thought bigger blocks mean cheaper transfers, not a ten-times bill just to create one fresh address.\n\nMaybe capacity is getting cheaper while permanent state starts paying rent, and the smallest user feels it first.\n\nIs that smart housekeeping, or an upgrade taxing newcomers to clean the house?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-882.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T08:35:31.489015Z"
     }
   ]
 }
