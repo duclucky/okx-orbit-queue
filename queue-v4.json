@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b8af7fea9fdc",
-      "text": "The biggest tracked ZEC liquidation cluster sits at $647.50, and it belongs to the longs.\n\nI read that as a crowded long paying 11% a year to stay in a falling coin, not a floor, and the next funding flip settles it.\n\nIf the cluster breaks, longs pay twice, funding and forced sales; if it holds, shorts keep paying to stay short.\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-577.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397889204144505?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T23:35:38.105186Z"
-    },
-    {
       "id": "3d8068e69568",
       "text": "The Fed will buy about $10 billion of bills again after hiking, and the QE crowd calls it a pivot.\n\nFirst the Desk posts the schedule, then it buys from December 15, and the cash lands as reserves, not a rate cut.\n\nI read that as plumbing at a quarter of the $40 billion launch pace, not stimulus.\n\nIf the first operation fills, the plumbing read holds; if reserves drain, it was too small.\n\nPlumbing or pivot: which side do you hold, and what flips you? Share it in the comments.\n\n#Fed #Markets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-578.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T23:11:27.471674Z"
+    },
+    {
+      "id": "ca6b2030de9e",
+      "text": "Wait, the GALA bridge mint is either about 7.5% of supply or about 2.7%, so which supply are holders supposed to trust?\n\nI thought total supply was the easy number, right?\n\nBut tokens reportedly came through the bridge in batches while other assets left too.\n\nAnd this follows earlier breaches, with no company statement yet.\n\nSo the scary part is not only the mint, it is not knowing the denominator.\n\nIs this a contained bridge incident, or a supply nobody can audit?\n\n$GALA #GalaGames",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-912.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T23:36:47.435905Z"
     }
   ]
 }
