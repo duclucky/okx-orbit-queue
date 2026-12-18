@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "776c9f9922a9",
-      "text": "22 Taproot addresses were emptied; the same seeds kept their other coins.\n\nFirst, each signature spends a one-time secret the old app generated the wrong way.\n\nRepeated signing then left enough secrets on chain to rebuild the key without the device.\n\nI read the seed-is-safe line as a trap for holders who update and stay put.\n\nOne more drained address after the fix settles if the scope was understated.\n\nUpdate and move, and the fix holds; stay put, and the leaked key decides it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-553.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397705097812229?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T11:06:28.640835Z"
-    },
-    {
       "id": "d55be8cf2ea3",
       "text": "12 bStocks lose their way out, starting with METAB, while the market trades.\n\nFirst conversions stop, then deposits and withdrawals stop, while spot trading stays open.\n\nNext, a snapshot one hour after a halt decides the dividend, paid as units, not cash.\n\nI call waiting it out wrong: late movers miss the snapshot, and a token discount would prove the lock moved the price.\n\nDividend or halt: locked in or locked out, which side are you on, and why? Share it here.\n\n$METAB #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-554.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T11:05:23.551741Z"
+    },
+    {
+      "id": "f8793f8f5032",
+      "text": "Wait, Drift closed this vault years ago, so how did someone drain about $540,000 from it this week?\n\nI thought closed meant nobody could touch the money, but new accounts could still join the refund list and claim again and again.\n\nThe refunds sat unclaimed for four and a half years while the old program stayed switched on.\n\nSo was this a hack of a live protocol, or a dead one nobody remembered to bury?\n\n$USDC $SOL #Drift #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-888.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T11:38:57.199647Z"
     }
   ]
 }
