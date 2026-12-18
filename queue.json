@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "10b3f286a0bf",
-      "text": "Alert feeds counted 604,431 BTC on the move; Galaxy counted the same coins in fresh addresses with hidden keys.\n\nFirst a spent address exposes its key, then the move hides it, and the exposed share fell to 33% with balances unchanged.\n\nI call that key-hiding, not distribution: the sale read loses without an exchange print.\n\nBithumb moves by the end of January; its print extends the fall or breaks the pattern.\n\nKey-hiding or slow exit: the next exposed-share print picks the side.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-565.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397802881521435?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T17:44:23.896539Z"
-    },
-    {
       "id": "233d0ed490dd",
       "text": "A 5,777-byte signature is Bitcoin's quantum fix, and it protects no coin today.\n\nFirst developers filed the draft, then wallets must track a counter to shrink it, and next consensus rules must ship before it spends anything.\n\nI call that a paper shield, not protection: readers counting a draft as deployed cover lose until a merged BIP exists, while the 64-byte signature runs the chain.\n\nPaper shield or live fix: which side do you hold, and what flips you? Share it in the comments.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-566.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T17:33:16.882063Z"
+    },
+    {
+      "id": "b1e39f332089",
+      "text": "Wait, Reddit got only 120 more days on its Google data deal, so why did shares jump, not panic?\n\nI thought final period means the money ends, but Google keeps paying while they talk, about $60 million a year by Citi's estimate.\n\nMaybe the market heard a countdown, or it heard Google cannot walk away.\n\nIf a longer deal lands in time, countdown was fear; if it expires empty, the jump was the mistake.\n\nCountdown or cannot-walk-away, defend your side.\n\n$RDDTB $GOOGLB #Reddit #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-901.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T18:07:30.185677Z"
     }
   ]
 }
