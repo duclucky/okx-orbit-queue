@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3fc9d641ccaa",
-      "text": "Fidelity's fund shed $41.2 million while BlackRock's took in $40.8 million, and the tape called the day an outflow.\n\nI read that as rotation between issuers, not an exit from Bitcoin: a session with a buyer as big as the seller is not net selling.\n\nIf Farside's update revises the BlackRock leg away, the rotation read fails.\n\nRotation or exit: share in the comments which side you hold and the print that flips you.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-542.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397624499166528?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T05:38:33.488317Z"
-    },
-    {
       "id": "bb1c8c46c887",
       "text": "$54,000 is Deribit's max-pain level for the Bitcoin options expiring at 08:00 UTC: the strike where holders are paid least.\n\nBitcoin sat $7,346 below that level, and I read the gap as a stale book, not a magnet: max pain minimizes payouts, it never promised a pull.\n\nSettlement near $54,000 proves the pin; settlement $7,346 below it proves the book was stale.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-543.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/400099786894399?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-18T05:30:21.766032Z"
+    },
+    {
+      "id": "334b54770fa0",
+      "text": "Wait, Uphold says XRP Earn withdrawals usually take up to 24 hours, so why can getting my own coins back take days?\n\nI thought yield meant my XRP stays XRP, not wrapped, pledged for loans, then queued while the vault unwinds.\n\nIf exits stay inside a day in a hard selloff, convenience wins; if redemptions pause, exit queue wins, which side are you on and why?\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-878.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T06:10:06.273394Z"
     }
   ]
 }
