@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b3862244eeaa",
-      "text": "12.06 million ZEC sit in transparent addresses, and the quantum fix is testnet only.\n\nFirst, NU8 turned on Bonsai signatures, replacing the kind quantum computers threaten.\n\nNext, no coin is protected until its holder moves it, and no mainnet date is set.\n\nI read this as a promise, not protection: holders counting today's coins as safe are early.\n\nA mainnet height or the first real Bonsai payment settles it.\n\nTestnet promise or mainnet protection: the migration picks the side.\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-556.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397727934687934?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T12:39:30.860738Z"
-    },
-    {
-      "id": "d0be0bec598b",
-      "text": "52,950 BTC left Binance in one transaction, and none of it was sold.\n\nFirst, 182 inputs were swept, most from one Binance cold wallet.\n\nNext, they landed in one new address, not an order book.\n\nI read the sweep as cold storage moving house: no buyer stands on the other side.\n\nIf that address returns coins to an exchange, the exit read wins.\n\nCustody move or quiet exit: share which side you hold and the print that flips you.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-557.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397735318354621?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T13:09:50.163913Z"
-    },
-    {
       "id": "0577d67b71bb",
       "text": "Alphabet spent $51.4 billion in one quarter, past the cash its own business made.\n\nFirst, $42.3 billion of operating cash comes in, then the building bill takes it all.\n\nI read that as a cash verdict, not a growth verdict: the target crowd prices the backlog, not the bill.\n\nThe next quarter's print settles it: spending inside operating cash kills this read.\n\nIf the bill keeps beating the cash, call it a cash-burn discount; if not, the backlog believers were right.\n\n$GOOGLB #Alphabet",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-558.png",
@@ -2663,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T12:34:02.186934Z"
+    },
+    {
+      "id": "e493c7056a97",
+      "text": "Wait, Japan raised rates to 1.5%, so why is the yen still near 161 like nothing happened?\n\nI thought a hike was supposed to make borrowing yen scary, right?\n\nBut Bitcoin barely blinked, because the scary part is not the hike, it is a yen jump that forces carry trades to repay.\n\nIf the yen stays weak, the unwind crowd loses its trigger; if it rips, they get proof fast.\n\nCarry trade still comfy or unwind just loading, which side are you on and why?\n\n$BTC #Bitcoin #BOJ",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-891.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T13:11:35.917136Z"
     }
   ]
 }
