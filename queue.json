@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1ef5732132ff",
-      "text": "A 6.4% difficulty cut is the clock resetting, not miners walking away.\n\nBlocks averaged 10.7 minutes this epoch, slower than target, so the formula must cut.\n\nCapitulation needs machines switching off; the data shows only slow blocks.\n\nI give the arithmetic more weight than the exodus story: payback for the last hike.\n\nIf the print lands far from 6.4%, the slow-block read fails.\n\nClock arithmetic or miner exodus: block 979,776 settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-544.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397638988218582?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T06:37:34.942791Z"
-    },
-    {
       "id": "f9d19e4a5737",
       "text": "Nebius fell 9.9% on a financing scare that belonged to Nscale.\n\nNvidia warned of neocloud capital delays; Nscale paused its West Virginia build unfunded.\n\nNebius is the exception: prepayments covered more than 100% of new capacity, up from about half last quarter.\n\nI call it guilt by association: if February shows prepayments below full coverage, contagion wins and I lose.\n\nGuilt by association or contagion: share the side you hold and the print that flips you.\n\n$NBISB #Nebius",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-545.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T06:35:27.958727Z"
+    },
+    {
+      "id": "1404871fee47",
+      "text": "Wait, FactSet beat estimates with $5.25 adjusted EPS, so why is full-year guidance still capped at $19.65?\n\nI thought a beat means the year got better, not the same guide while a smaller share count does part of the EPS work.\n\nIf next quarter brings a guidance raise, caution wins; if the guide stays flat again, buyback math wins.\n\nCaution or buyback math, which one is it?\n\n$FDSX #FactSet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-880.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/400123399519300?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-18T07:06:38.326545Z"
     }
   ]
 }
