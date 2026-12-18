@@ -2655,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T13:11:35.917136Z"
+    },
+    {
+      "id": "f0abfb22ae3a",
+      "text": "Wait, Ether ETFs took in $49.2 million in their biggest day in weeks, so is demand back?\n\nI thought biggest meant lots of buyers, but BlackRock's fund took about 98% and eight funds took nothing.\n\nMaybe one big buyer can dress up as a whole market turning.\n\nIf the next print spreads beyond BlackRock, demand is back; if only BlackRock shows up again, was it ever really back?\n\n$ETH #Ethereum #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-892.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/400218524034636?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-18T13:33:44.334964Z"
     }
   ]
 }
