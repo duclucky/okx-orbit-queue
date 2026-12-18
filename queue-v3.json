@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ff87feb44f82",
-      "text": "Big validators vote every epoch, small ones only when picked, and reversing finality gets modelled 38% cheaper: PQ-Orbit buys quantum speed with concentration.\n\nButerin calls it acceptable, de Tychey weaker fork-choice resistance. I side with the critic: scenarios hand up to 96% of staked ETH the epoch vote, and Ethlabs is funded by Bitmine, a giant the plan needs to consolidate.\n\nBet the speedup or bet the concentration: the giants merging validators settles which PQ-Orbit is.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-535.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397575937363444?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T02:21:33.445714Z"
-    },
-    {
       "id": "9d6c12f3501c",
       "text": "8.5% became 16.5% by the close: BITH tracked, it did not decay.\n\nETHK landed near triple its benchmark too, on a thin debut.\n\nI read the close, not the headlines: decay needs chop, not one day.\n\nBoth hold futures, not coins, and reset at every close.\n\nIf the second close drifts from triple on real volume, my read fails.\n\nTracking receipt or decay warning: share in the comments which side you hold and the print that flips you.\n\n$BTC $ETH #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-536.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T02:01:58.848055Z"
+    },
+    {
+      "id": "3021fd3f7f8d",
+      "text": "Wait, a fake firm posted jobs on 8 platforms, so why break into a wallet when a hiring test opens the door?\n\nI thought code tests were harmless, but CITA Lab's installed malware when DevOps staff ran it.\n\nThen credentials were stolen, access raised, and company crypto became the target.\n\nThe FBI lists 4 domains, offline since October, so is the danger over or unreported?\n\nIf more firms report compromises, quiet ending loses; if none do, clean shutdown wins, defend your side.\n\n#CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-871.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T02:33:40.861602Z"
     }
   ]
 }
