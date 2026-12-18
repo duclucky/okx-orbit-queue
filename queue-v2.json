@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "233d0ed490dd",
-      "text": "A 5,777-byte signature is Bitcoin's quantum fix, and it protects no coin today.\n\nFirst developers filed the draft, then wallets must track a counter to shrink it, and next consensus rules must ship before it spends anything.\n\nI call that a paper shield, not protection: readers counting a draft as deployed cover lose until a merged BIP exists, while the 64-byte signature runs the chain.\n\nPaper shield or live fix: which side do you hold, and what flips you? Share it in the comments.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-566.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397808828891411?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T18:08:59.761124Z"
-    },
-    {
       "id": "0d2aebd6927f",
       "text": "47 tokenized stocks reached the XRP Ledger, and a buyer arriving there found zero sell offers.\n\nFirst SODAX whitelisted Robinhood-issued tokens, then its solver draws liquidity from other networks, so I call this a listing without a market: the access story loses until a seller shows up.\n\nIf a verified payout or a sell offer appears, the access story wins; until then, listing or market: the next indexer print picks the side.\n\n$XRP #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-567.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T18:07:30.185677Z"
+    },
+    {
+      "id": "100bc4b9e21b",
+      "text": "Wait, a wallet tagged Abraxas sent 22,590 ETH to Binance after its hedge short closed, so is this just leftover inventory now?\n\nI thought spot ETH beside a short was protection, but with the hedge gone, that same pile is plain exposure, right?\n\nIf it sits on Binance, it was staging; if a fresh short appears, the hedge story lives, so which side are you taking?\n\n$ETH #Ethereum #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post902-abraxas.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T18:34:15.594986Z"
     }
   ]
 }
