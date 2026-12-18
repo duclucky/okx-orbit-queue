@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9bc86d2c90a8",
-      "text": "604,432 BTC changed locks in a week, and 90% of it is two exchanges shuffling cold wallets, not holders fleeing quantum fear.\n\nI read the tally as custody plumbing, not an exodus: the two largest moves are exchange cold wallets, and Galaxy published no addresses behind the rest.\n\nBet the plumbing read or bet the exodus: the next Galaxy address list charges the wrong side.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-531.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397543080717334?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T00:07:47.579655Z"
-    },
-    {
       "id": "742fb8b9a2d2",
       "text": "The funds bought through the Fed hike, then $39 million left Bitcoin funds on December 10: the bid blinking.\n\nEthereum funds lost $16.2 million the same session, all of it from Grayscale funds.\n\nETF prints count creations and redemptions: fund plumbing, not spot selling.\n\nI give the next print more weight: a revised table flipping the total breaks my read.\n\nThe bid held the hike and broke on the slide.\n\nBlip or outflow run: the next print picks the funds' side.\n\n$BTC $ETH #Bitcoin #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-532.png",
@@ -2663,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T00:05:02.332982Z"
+    },
+    {
+      "id": "5616d92ca0ed",
+      "text": "Wait, Ethereum got a 1 from S&P and that is best, so lower means safer?\n\nI thought top grades were big numbers, not the smallest, right?\n\nBut it was low risk in all 12 categories, while Solana was flagged and Base came last.\n\nThen S&P says this is not a rating action, only one piece of a vault grade.\n\nInstitutions may pick Ethereum for a reason, or nobody can spend the report card.\n\nIf vault grades follow this order, edge wins; if not, report card wins, defend your side.\n\n$ETH $SOL #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-867.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T00:32:39.657218Z"
     }
   ]
 }
