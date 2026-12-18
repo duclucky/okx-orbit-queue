@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9d6c12f3501c",
-      "text": "8.5% became 16.5% by the close: BITH tracked, it did not decay.\n\nETHK landed near triple its benchmark too, on a thin debut.\n\nI read the close, not the headlines: decay needs chop, not one day.\n\nBoth hold futures, not coins, and reset at every close.\n\nIf the second close drifts from triple on real volume, my read fails.\n\nTracking receipt or decay warning: share in the comments which side you hold and the print that flips you.\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-536.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397580439241920?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T02:39:20.448427Z"
-    },
-    {
       "id": "109a58daf45d",
       "text": "$125 billion of AI guidance is a construction schedule, not a booked order: lease guarantees balloon toward $50 billion.\n\nAI chip sales tripled, and four customers take the custom accelerators in volume.\n\nI trust the cranes over the guidance: the outlook for the year after next rests on data centers not built yet.\n\nIf AVGOB closes at a premium to Broadcom shares tomorrow, my build read fails.\n\nDemand proof or build promise: the next quarterly print charges the wrong side.\n\n$AVGOB #Broadcom",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-537.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T02:33:40.861602Z"
+    },
+    {
+      "id": "356dc2f81bcf",
+      "text": "Wait, BlackBerry QNX revenue jumped 35% to a record, so why guide next quarter lower?\n\nI thought records mean the next step is higher, right, but the next QNX guide sits below $92.7 million.\n\nMaybe car royalties arrived in a lump, or the record quarter borrowed from the next one.\n\nIf QNX beats that guide, lump wins; if it lands inside, borrowed wins, defend your side.\n\n$BBB #BlackBerry #QNX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-872.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T03:02:59.749531Z"
     }
   ]
 }
