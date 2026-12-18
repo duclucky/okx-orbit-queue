@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b74584c49668",
-      "text": "OKXICE opened with six crypto names, and 67 companies had already refused its tokens.\n\nThen Nasdaq answered with the opposite order: first the issuer signs off, then BNY and Payward settle, in a test that moved no live shares.\n\nI call that consent as the gate: a token without the issuer behind it tracks a share, it is not one.\n\nIf regulators clear the issuer-first venue, consent wins; if they stall, the six-name venue keeps the field.\n\n#TokenizedStocks #Nasdaq",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-562.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397780217459161?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T16:12:51.392647Z"
-    },
-    {
       "id": "1f8cecc94f82",
       "text": "3.15 million SOL left staking in a week, and no sale followed it out.\n\nFirst the wallet burned fwdSOL and deactivated the stake, then the filing shows zero-interest loans against pledged SOL that repaid old debt, and I read that chain as refinancing, not a dump, until an exchange sale print proves otherwise.\n\nCall it refinancing or call it a slow dump: which label fits, and why, in the comments?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-563.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T16:08:50.752387Z"
+    },
+    {
+      "id": "3e30fe6eeda6",
+      "text": "Wait, a Solana treasury company sold 69,000 SOL to cut $3.81 million of Kamino debt, so is the treasury the asset or the exit liquidity?\n\nI thought treasury firms exist to hold the coin, then it warned more SOL sales may follow.\n\nMaybe paying the loan early is discipline, or maybe the loan was the real boss all along.\n\nIf the next filing shows no more sales, discipline wins, if another sale lands, the boss wins, so which one are you picking?\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post898-sol-strategies.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T16:32:18.168663Z"
     }
   ]
 }
