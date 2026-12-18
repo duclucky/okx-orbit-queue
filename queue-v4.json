@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0d2aebd6927f",
-      "text": "47 tokenized stocks reached the XRP Ledger, and a buyer arriving there found zero sell offers.\n\nFirst SODAX whitelisted Robinhood-issued tokens, then its solver draws liquidity from other networks, so I call this a listing without a market: the access story loses until a seller shows up.\n\nIf a verified payout or a sell offer appears, the access story wins; until then, listing or market: the next indexer print picks the side.\n\n$XRP #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-567.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397816545566296?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T18:40:05.151368Z"
-    },
-    {
       "id": "834c4fa9a91e",
       "text": "70 million PREDICT opened for claims; 35% now is the price of impatience.\n\nFirst the portal opened, then a lane is picked, with a month to switch back.\n\nUnclaimed tokens are forfeited; insiders stay locked for years.\n\nI call it a supply test, not a reward: lockers carry the risk if revenue fades like its peers.\n\nThe next revenue print settles it: hold and the lock wins, fade and instant was right.\n\nInstant or year lock: that print charges the wrong side.\n\n$PREDICT #PredictionMarkets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-568.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T18:34:15.594986Z"
+    },
+    {
+      "id": "9e8d3a0f9e17",
+      "text": "Wait, I do not get this: RLUSD has $2.15 billion on Ethereum and only $710 million on the XRP Ledger.\n\nI thought a Ripple dollar growing meant XRP was getting used more, but most of it never touches XRP at all, right?\n\nIf the XRP Ledger share keeps shrinking while RLUSD grows, the XRP story gets weaker, not stronger.\n\nSmart distribution where the liquidity is, or XRP left out of its own company's win, defend your side.\n\n$XRP $ETH #Ripple #RLUSD",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-903.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T19:05:24.846394Z"
     }
   ]
 }
