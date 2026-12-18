@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bbaf9d89ec17",
-      "text": "Moving 87,292 ETH to fresh wallets is relocation, not a sale.\n\nThe wallet that actually sold held 3,000 ETH, swapped for USDC.\n\nI read quiet, unlabelled wallets as relocation: nothing reached an exchange.\n\nTheir Ethereum Classic sat untouched since the 2016 fork.\n\nIf a new wallet hits an exchange, the sale-callers win and I lose.\n\nRelocation or slow distribution: the next move settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-540.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397611753734084?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T04:46:41.452185Z"
-    },
-    {
       "id": "0174a5ed4ecd",
       "text": "$125.57 is no fine discount: Nvidia shares closed near the $124.50 pre-return low.\n\nOne reading blames possible export fines in the filing; the other says Congress priced Nvidia as policeman.\n\nI favor the second: Huang pledged Nvidia keeps owning Vera Rubin systems for regional cloud firms, inspected, end users disclosed.\n\nIf the next close tops the pre-return close, the fine story wins and I lose.\n\nThe next close charges: control premium above the low, fine discount below it.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-541.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/400085214448532?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-18T04:31:07.429341Z"
+    },
+    {
+      "id": "6dc53a892ad9",
+      "text": "Wait, Cintas raised its full-year guidance while leaving the UniFirst deal outside the numbers, so is that confidence or just a cleaner spreadsheet?\n\nRevenue grew 9.5%, yet the new outlook excludes the deal's impact and the funding needed to close it.\n\nMeanwhile it still bought back $498.2 million of its own shares before that bill arrives.\n\nClean raise wins or missing bill wins, defend your side before regulators settle it.\n\n$CTASX #Cintas #Earnings",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-876.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T05:04:12.897747Z"
     }
   ]
 }
