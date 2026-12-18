@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3dfb9a92cee4",
-      "text": "87,293 ETH woke up after eleven years, and the feared sale has not happened yet.\n\nI call that relocation, not an exit: six fresh wallets, no exchange label and no onward move in the hours checked, while the one early holder who sold swapped to stablecoins within days; one exchange deposit or swap ends this read.\n\nRelocation or staging a sale: put your side in the comments, with the wallet move that would settle it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-551.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397690742433892?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-11T10:08:33.790792Z"
-    },
-    {
       "id": "3539467433cb",
       "text": "163,000 ETH went straight to Binance, the venue move a relocation cannot fake.\n\nYesterday's 87,293 ETH only changed addresses: no exchange label, no onward move in the hours checked.\n\nI read the destination as the signal, not the size: exchange coins sell in one step, fresh wallets cannot.\n\nA Binance outflow with no sale, or a sale print from that deposit, settles which story this was.\n\nSale staging or custody reshuffle: the next outflow picks the side, not the alert.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-552.png",
@@ -2655,6 +2647,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-18T09:35:14.942964Z"
+    },
+    {
+      "id": "3b887b1c7886",
+      "text": "Wait, a THORChain attacker split an Ethereum double spend into about 86 withdrawals of roughly $80 each, so was he stealing or just buying lunch slowly?\n\nI thought exploits grab everything at once, but bigger withdrawals risk a slash big enough to halt the network by itself.\n\nHe ended up depositing more than he took out, yet the bug had probably lived for years and ETH swaps still pause.\n\nSo is that security working, or luck wearing a helmet?\n\n$RUNE $ETH #THORChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-885.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-18T10:09:39.240494Z"
     }
   ]
 }
