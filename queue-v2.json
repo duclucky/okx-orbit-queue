@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "868d940f9d85",
-      "text": "This morning I asked sale signal or house move, and I don't get the answer.\n\n20,000 BTC came from an address Binance itself filled, in a 105,901.6 BTC batch.\n\nWhale deposit or Binance moving its own coins?\n\nBinance says the round reached disclosed cold storage, but never named this transfer.\n\nA spend from a receiving wallet breaks the house-move read.\n\nHouse move or whale deposit, I lose if the next move is a sale.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-609.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398125229694998?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T15:35:58.026725Z"
-    },
-    {
       "id": "841b492bbb35",
       "text": "He bought near $6,000 and still holds long, yet says the low $30,000s come very easily, and I genuinely don't get why.\n\nHe calls it FUD, would not short it, yet still sees capitulation ahead.\n\nIs this a warning for buyers up here, or a holder describing a market he refuses to short?\n\nIf the December low breaks, capitulation wins and my confusion was the tell.\n\nCapitulation warning or FUD pricing, the December low settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-610.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T15:05:19.821722Z"
+    },
+    {
+      "id": "8aa25f7fc866",
+      "text": "Wait, Binance blocked transfers involving KuCoin and 15 other providers, so an EU ban now travels through every exchange, right?\n\nI thought sanctions stopped at the border.\n\nBut Binance may hold attempted transfers for compliance review, and eligible users only get until Jan. 7 to end existing relationships.\n\nWait, does that mean KuCoin can call this EU-only while its users lose the Binance door anyway?\n\nIs this sanctions enforcement, or exchanges becoming the border?\n\n#KuCoin #Regulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance944dec19.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T15:39:50.553602Z"
     }
   ]
 }
