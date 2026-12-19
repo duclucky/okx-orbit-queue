@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1892ff783c06",
-      "text": "23,276 BTC woke from Satoshi-era addresses since the quantum panic, and I don't get why that reads as Satoshi selling.\n\nThe last 12 hours added nothing new and none of the woken coins moved again, yet an old address exposes its key and a fresh one hides it, so is this organised migration or a sale staging that never comes?\n\nIf the next window stays empty, migration wins; if new addresses wake, the sale panic gets its proof.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-612.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398146517305075?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T17:02:44.203300Z"
-    },
-    {
       "id": "428d0dbbc48b",
       "text": "A break below $45,489 forces longs to sell, and I don't get why it is called a floor.\n\nCoinGlass puts an estimated $1 billion in long liquidations below it, so a break feeds its own selling.\n\nThe other side is forced buying, not demand, if price runs first.\n\nFloor holding, or a liquidation shelf waiting for one push?\n\nIf that shelf breaks, the long flush wins and my confusion was the tell.\n\nLong flush or short squeeze: the first break settles it, and I lose if it is the squeeze.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-613.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T16:35:31.848930Z"
+    },
+    {
+      "id": "2060fd7a5211",
+      "text": "France dropped a plan to declare self-custody wallets above €100,000, and I don't get why that is called a clean win.\n\nThe stablecoin tax is back in a separate bill, with wallet reporting above €50,000 at any point in the year, not just year-end.\n\nWait, so the budget said no, but the replacement asks for more wallets, earlier?\n\nIf the finance committee sets a date, this was a delay, not relief, so tell me: real relief or a trap with a lower threshold?\n\n#France #CryptoTax",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance947dec19.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T17:06:45.828773Z"
     }
   ]
 }
