@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "841b492bbb35",
-      "text": "He bought near $6,000 and still holds long, yet says the low $30,000s come very easily, and I genuinely don't get why.\n\nHe calls it FUD, would not short it, yet still sees capitulation ahead.\n\nIs this a warning for buyers up here, or a holder describing a market he refuses to short?\n\nIf the December low breaks, capitulation wins and my confusion was the tell.\n\nCapitulation warning or FUD pricing, the December low settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-610.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398133725589846?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T16:10:40.813582Z"
-    },
-    {
-      "id": "c3a59c977ee1",
-      "text": "$130 million of the $159 million liquidated in 24 hours were shorts, and I don't get why that reads as fresh demand.\n\nA short getting liquidated has to buy back, so the bounce feeds on forced buying, not new believers.\n\nIf the next CoinGlass window flips back to longs, my squeeze read breaks.\n\nShort squeeze or fresh demand: pick your side and tell me why in one reply.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-611.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398138841206692?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T16:31:15.615662Z"
-    },
-    {
       "id": "1892ff783c06",
       "text": "23,276 BTC woke from Satoshi-era addresses since the quantum panic, and I don't get why that reads as Satoshi selling.\n\nThe last 12 hours added nothing new and none of the woken coins moved again, yet an old address exposes its key and a fresh one hides it, so is this organised migration or a sale staging that never comes?\n\nIf the next window stays empty, migration wins; if new addresses wake, the sale panic gets its proof.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-612.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T16:07:39.150477Z"
+    },
+    {
+      "id": "75859ceb325e",
+      "text": "Wait, Circle's USYC just became the largest tokenized T-bill fund at $2.52 billion, so institutions are piling in, right?\n\nBut 99% of it sits in one unidentified wallet, which may be one firm or a custodian for many clients.\n\nIs that broad adoption, or one address wearing the crown?\n\n$USYC #TokenizedTreasuries #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance946dec19.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T16:35:31.848930Z"
     }
   ]
 }
