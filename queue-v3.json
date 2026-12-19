@@ -2671,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T17:06:45.828773Z"
+    },
+    {
+      "id": "6f56f9d98ab8",
+      "text": "Wait, 829.2 million VELO left a bridge partner account without permission and sold for about $372,000, so the damage is small, right?\n\nVelo says its products run normally, with no other compromise found.\n\nBut that account held bridge reserves, and whether bridged VELO is still fully backed is unpublished.\n\nA cheap exit does not shrink the hole, only the exit was thin.\n\nIf reserves cover the bridged tokens, contained wins; if a shortfall appears, normal was just a word.\n\n$VELO #Velo #Bridge",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance948dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T17:32:07.006685Z"
     }
   ]
 }
