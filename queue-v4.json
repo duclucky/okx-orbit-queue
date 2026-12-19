@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "42f49b807367",
-      "text": "SpaceX closed at $144.76 on Friday, and I still cannot see how a dead merger plus one spy launch adds up to a turnaround.\n\nThe talks collapsed during the week, and the close still sits roughly 10% below the first-day IPO close.\n\nLaunch business back on track, or relief that Tesla is not joining it?\n\nIf Monday's close gives back the gain, my confusion was the tell.\n\nBack on track, or merger relief: which side are you on, and why, tell me below.\n\n$SPCXB #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-602.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398073785388143?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T12:06:35.319409Z"
-    },
-    {
       "id": "86f45697ddc8",
       "text": "TD Cowen cut Bitcoin to $104,038 for end-2027, and I genuinely don't get how a target cut by a third still counts as a Buy.\n\nThe same note kept every treasury Buy rating, because the selloff moved the starting point the targets were built on, and barely moved the $181,963 end-2028 target.\n\nDid the bank reprice Bitcoin, or just reprice the maths after the selloff?\n\nArithmetic reset or bluffed Buy: the quantum-fix timetable in 2027 settles which one it was.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-603.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T12:01:58.962495Z"
+    },
+    {
+      "id": "02a0e3cba47a",
+      "text": "Wait, six wallets staked about $128 million of HYPE with a Bitwise validator in the same minute, so institutions are locking up supply, right?\n\nBut Bitwise's own HYPE ETF held less than that stake, and nobody has confirmed who owns the six wallets.\n\nSo is this client conviction, or one coordinated holder wearing six addresses?\n\nIf the stake stays past its one-day lockup, conviction wins; if it undelegates fast, it was just parking.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-938.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T12:32:55.801459Z"
     }
   ]
 }
