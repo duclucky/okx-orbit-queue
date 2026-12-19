@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "428d0dbbc48b",
-      "text": "A break below $45,489 forces longs to sell, and I don't get why it is called a floor.\n\nCoinGlass puts an estimated $1 billion in long liquidations below it, so a break feeds its own selling.\n\nThe other side is forced buying, not demand, if price runs first.\n\nFloor holding, or a liquidation shelf waiting for one push?\n\nIf that shelf breaks, the long flush wins and my confusion was the tell.\n\nLong flush or short squeeze: the first break settles it, and I lose if it is the squeeze.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-613.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398154417161290?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T17:34:42.857985Z"
-    },
-    {
       "id": "5082905877cf",
       "text": "Trump Media sent 150 BTC to Binance again, and I don't get why that alone reads as a sale.\n\nThe same wallet sent the same 150 last week, and most of its 39% fall went to an intermediary address, not to Binance.\n\nIs this a company selling, or a company shuffling pledged coins under a margin call?\n\nA filing tying it to sale proceeds settles it for selling; coins coming back settles it for shuffling.\n\nSelling or shuffling pledged coins: which side are you holding, and why? Tell me.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-614.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T17:32:07.006685Z"
+    },
+    {
+      "id": "cae479c71da3",
+      "text": "Wait, foreign stakers can now skip 30% US withholding, so staking income is officially foreign, right?\n\nI thought the IRS had decided where the income comes from.\n\nBut Notice 2027-4 only lets agents treat it that way until Congress writes a source rule, and each platform may still withhold.\n\nIf major custodians still withhold, relief was paper; if they stop, foreign stakers keep the full reward.\n\nReal relief or a permission slip nobody has to use, which side are you on and why?\n\n#Staking #CryptoTax",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-949.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T18:01:20.574896Z"
     }
   ]
 }
