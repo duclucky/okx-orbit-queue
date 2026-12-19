@@ -2671,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T05:07:53.063823Z"
+    },
+    {
+      "id": "8cae14e25d11",
+      "text": "$343.63 million just moved from wallets a lawsuit calls abandoned, so I have a dumb question: who signed?\n\nWait, 95.6% came from addresses named in that case, not random old wallets waking up.\n\nIf nobody owns them, nobody can spend them, right?\n\nOr did the lawsuit just wake the owners it says do not exist?\n\nIf the next stop is an exchange, abandoned was wrong and exit was right; if they sit in fresh wallets, control was the point.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-924.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T05:36:02.995085Z"
     }
   ]
 }
