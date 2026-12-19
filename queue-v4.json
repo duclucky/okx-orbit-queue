@@ -2671,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T11:09:41.293356Z"
+    },
+    {
+      "id": "59a64d284763",
+      "text": "Wait, Binance and CME shed about $23 billion in Bitcoin open interest, so institutions all left, right?\n\nI thought a smaller dollar book meant the same share of contracts vanished.\n\nBut CME open interest in coins fell only about 27%, so much of the shrink is Bitcoin's lower price repricing the same risk.\n\nEmpty room or cheaper room: I back cheaper until coin counts collapse too.\n\n$BTC #Bitcoin #OpenInterest",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-936.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T11:30:00.871486Z"
     }
   ]
 }
