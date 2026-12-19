@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "86f45697ddc8",
-      "text": "TD Cowen cut Bitcoin to $104,038 for end-2027, and I genuinely don't get how a target cut by a third still counts as a Buy.\n\nThe same note kept every treasury Buy rating, because the selloff moved the starting point the targets were built on, and barely moved the $181,963 end-2028 target.\n\nDid the bank reprice Bitcoin, or just reprice the maths after the selloff?\n\nArithmetic reset or bluffed Buy: the quantum-fix timetable in 2027 settles which one it was.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-603.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398080630043246?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T12:34:33.906209Z"
-    },
-    {
-      "id": "b60bbc745f88",
-      "text": "An estimated 1 million BTC hacked and dumped, and I genuinely don't get why the BitGo chief says we would get through it pretty fast.\n\nThe coins sit in an old format that exposes the key, and his fix gives holders a window to move first.\n\nIs the calm because no hacker cracks it all, or because buyers swallow any dump?\n\nIf his 100 BTC challenge wallet moves, the calm read breaks.\n\nCryptography holding or buyers waiting: the next move settles it, and I lose if it is the fire sale.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-604.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398088102390958?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T13:05:09.292649Z"
-    },
-    {
       "id": "5f361eee1ad4",
       "text": "An AI agent moved 1.0707 BTC from 31 Ledger wallets, and I don't understand why that is called a rescue.\n\nThe wallets ran the old Ledger app with the flaw attackers already used.\n\nRescue before a thief arrives, or the same move with a nicer name?\n\nThe coins sit untouched, and owners prove who they are without handing over keys.\n\nIf the first owner claims the coins back happily, the rescue read wins.\n\nRescue or theft with good manners: which side are you on, and why, tell me.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-605.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T12:32:55.801459Z"
+    },
+    {
+      "id": "456e094b5c19",
+      "text": "Wait, Alphabet and Meta stopped buybacks while AI-linked firms cut repurchases 26%, so they are too profitable to support their own shares, right?\n\nI thought buybacks stop when cash is overflowing, not when free cash flow turns negative.\n\nBut both Alphabet and Meta had negative free cash flow, and Meta's was its first since 2012.\n\nCash machine pausing or cash machine feeding data centers, the next buyback print settles it, defend yours.\n\n$GOOGLB $METAB #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-939.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T13:10:40.459679Z"
     }
   ]
 }
