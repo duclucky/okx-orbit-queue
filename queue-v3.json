@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "27b79953f204",
-      "text": "Calling $5.7 billion a boom puzzles me, because $1.3 billion of it is one company's own shares on Solana.\n\nIs this a market growing, or a dashboard counting shares that were already there?\n\nIf the next Token Terminal print grows with no new coverage batch, my confusion was wrong; if rwa.xyz still shows less, the counting story wins.\n\nMarket boom or bigger dashboard: the next tracker print picks the side.\n\n$BLSH #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-598.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398045064681521?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T10:09:45.908222Z"
-    },
-    {
-      "id": "73600da89ec6",
-      "text": "Bitcoin's difficulty fell 7.18% this morning, and I am stuck on why the fifth cut this deep this year reads as miners giving up.\n\nIs the network just paying the machines that stayed on more for the same work, or is this miners switching off for good?\n\nIf hashrate recovers by the next retarget, my confusion was wrong; if it stays down, the exit story wins.\n\nPay rise for the machines still on, or miners leaving for good, which one, someone explain it to me.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-599.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398050567041383?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T10:32:13.016157Z"
-    },
-    {
       "id": "593055c16385",
       "text": "1.5 million ETH wait to exit staking, facing a 26-day wait, and I genuinely don't get why a line reads as quitting.\n\nThe door opens a trickle a day, so the line grows with coins still locked, while new stakers queue in.\n\nIs this validators giving up for good, or a slow door making a reshuffle look like an exit?\n\nIf the next print shrinks, my confusion was wrong; if exits keep winning, quitting wins.\n\nQuitting or a slow door: the next print picks the side.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-600.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T10:08:55.236779Z"
+    },
+    {
+      "id": "97b2fcbff806",
+      "text": "Wait, USDT supply fell $1.51 billion in one day while Bitcoin rose, so where did the bounce money come from?\n\nI thought stablecoins sitting on exchanges were dry powder waiting to buy, right?\n\nBitfinex alone sent $940.5 million back to Tether's treasury in three days, so this looks like one big door closing, not a crowd running.\n\nIs the powder still waiting, or is it quietly leaving?\n\n$USDT $BTC #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance934-usdt-supply.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T10:32:52.124010Z"
     }
   ]
 }
