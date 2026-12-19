@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0a9c4e14fe39",
-      "text": "An unknown wallet sent 899,999 SOL to Coinbase Institutional; another sent 37,042 ETH to the same venue within the hour.\n\nFirst the coins enter an institutional account, then they sit a step from an order book; next, a sale print or an onward custody move settles the deposit.\n\nI read this as staging, not a sale yet, and the sale-call side loses if the coins sit untouched.\n\nStaging or custody: which side are you on, and share why in the comments?\n\n$SOL $ETH #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/whale-alert-pair-584.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397943746230343?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T03:17:31.647658Z"
-    },
-    {
       "id": "3b1a622baced",
       "text": "Bitcoin trades far above its 2022 low, yet miners earn $21.20 a day per petahash, 63% less than at that low.\n\nFirst hashrate outran the price, then the halved subsidy split the same reward, and each share shrank.\n\nI read that as miners pushed toward selling the coins they hold and mine, not a quiet bottom forming.\n\nThe next seven-day hashprice print settles it: back toward the 2022 line, and the squeeze read fails.\n\nReserve sales or quiet holding, the next print picks the side.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-585.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T03:04:59.706216Z"
+    },
+    {
+      "id": "2b3c6045d930",
+      "text": "Wait, Anchorage moved 38,000 sats through a post-quantum vault and paid about 137,000 sats in fees, so the lock cost more than the coin, right?\n\nI thought quantum-proof meant Bitcoin was safe now.\n\nBut it is unaudited, on development hardware, and not offered to clients.\n\nThe vault worked, yet ordinary wallets got no new lock.\n\nI read that as a head start wearing demo economics.\n\nIf an audited client vault launches, head start wins; if it stays in the lab, demo wins.\n\n$BTC #Bitcoin #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-920.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T03:34:26.302429Z"
     }
   ]
 }
