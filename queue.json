@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6a2072cacaa7",
-      "text": "Max pain minimises payouts across the open book, so $64,000 is where Christmas holders hurt least, and I don't get why that reads as a magnet.\n\nIs the $10 billion book pointing at $64,000, or is $64,000 just where the payout maths bottoms out?\n\nI call it arithmetic, not a magnet, and a Christmas settlement near $64,000 proves me wrong.\n\nMagnet or arithmetic: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-623.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398229032973993?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T22:38:16.986795Z"
-    },
-    {
-      "id": "4d06ce408bda",
-      "text": "MetaMask ends two staking products on January 31, and I don't get why that reads as ETH trapped.\n\nIt exits every validator in the first week of January, even without a user asking, while Lido and Rocket Pool stay live.\n\nIs it quitting validators, or pushing stakers to the exit queue?\n\nValidator funds stay claimable from the contract; the trapped read needs pooled funds to fail.\n\nTrapped funds or closed interface: January exits settle it, and I lose if the pooled return fails.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-624.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398236209904314?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T23:07:50.098297Z"
-    },
-    {
       "id": "1f77d6b8d2d7",
       "text": "Stablecoins fell $14.7 billion, then added $2.59 billion back, and I don't get why the second print erases the first.\n\nSupply grows only when someone hands an issuer dollars for new coins, so this is deposits, not price.\n\nIs this USDC buyers reloading, or issuers restocking after a month of redemptions?\n\nIf the next total falls back to where the run started, the reload read dies.\n\nReloading buyers or restocking issuers: the next total settles it.\n\n$USDC #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-625.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T22:33:06.105997Z"
+    },
+    {
+      "id": "d16c9572685c",
+      "text": "Wait, CoreWeave leaves the Nasdaq-100 on Monday, but shares rose 36.2% in five days, so who was forced to sell to whom?\n\nIndex funds sold into Friday's close, buyers absorbed it, and the token still holds a 1.5% premium to that close.\n\nI do not get paying extra once the forced seller is done, unless the loan does all the work.\n\nIf Monday's open kills the premium, the exit crowd was early, not wrong.\n\nLoan repricing or exit bounce, which side are you on and why?\n\n$CRWVB #CoreWeave #Nasdaq100",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance959dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T23:10:38.598406Z"
     }
   ]
 }
