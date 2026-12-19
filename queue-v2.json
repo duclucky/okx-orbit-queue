@@ -2671,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T13:10:40.459679Z"
+    },
+    {
+      "id": "5a0bf3b5def1",
+      "text": "Wait, a wallet tied to the Orbit Chain theft bought 3,216 ETH, so part of the ETH bid is stolen money?\n\nEmberCN says much recent ETH buying may have come from hacker funds, right?\n\nI thought steady buying meant fresh demand, but this buyer spends a finite pile, not new money.\n\nWith 15 million DAI left, that bid can repeat only a few more times before it runs dry.\n\nIf buying stops when the DAI does, demand was borrowed; if fresh buyers replace it, demand was real.\n\n$ETH $DAI #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-940.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T13:32:00.128238Z"
     }
   ]
 }
