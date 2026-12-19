@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c41f4d78114d",
-      "text": "380,000 ETH left exchanges over the weekend, and I genuinely don't get why dip-buyers read that exit as accumulation.\n\nMore coins on exchanges means more coins ready to sell, or so I thought, and now 317,000 ETH has come back.\n\nIs this a round trip that only went for a walk, or holders lining up to sell?\n\nIf reserves fall again, my confusion was wrong; if they stay up, the sale shelf is still stocked.\n\nRound trip or lining up to sell, which one, someone explain it to me.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-596.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398028920722253?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T09:04:04.000460Z"
-    },
-    {
       "id": "4eb27e23ea14",
       "text": "3,613 BTC moved in one second, and I cannot work out why three near-identical chunks share the same second.\n\nThe morning batch took eighteen minutes for 8,421 BTC, so this looks like a programme on a timer, not a person.\n\nCustody programme on a schedule, or a sale staged in pieces?\n\nIf a receiving wallet sends coins to an exchange next, the sale story wins and my confusion was the tell.\n\nCustody programme or staged sale, the next transfer settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-597.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T08:37:51.490084Z"
+    },
+    {
+      "id": "e41d9e875abb",
+      "text": "Wait, Amazon may back small reactors for up to 960 megawatts, so its AI power problem is solved, right?\n\nBut no signed deal is public, and the reactors already running there make about 1,800 megawatts.\n\nI don't get why the unbuilt reactors get the headline when the running ones hold the power.\n\nNew reactors or old reactors, the signed contract settles which one Amazon actually bought.\n\n$AMZNX #Amazon #Nuclear",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-931.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T09:07:31.899549Z"
     }
   ]
 }
