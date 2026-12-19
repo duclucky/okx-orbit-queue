@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "211907de2ff1",
-      "text": "30,000 BTC hit Binance in one second, and I genuinely don't get why that is not the sale signal everyone waited for.\n\nAll morning the big moves went the other way, to unknown wallets, no exchange named.\n\nI called that custody, not selling.\n\nCoins arriving where sales start, or another house move landing on Binance?\n\nIf the coins sit untouched, the custody readers were right.\n\nUnsold by Monday, or sold in pieces: the next outflow print settles it, and I lose if it is the second.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-601.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398066012221511?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T11:35:01.502265Z"
-    },
-    {
       "id": "42f49b807367",
       "text": "SpaceX closed at $144.76 on Friday, and I still cannot see how a dead merger plus one spy launch adds up to a turnaround.\n\nThe talks collapsed during the week, and the close still sits roughly 10% below the first-day IPO close.\n\nLaunch business back on track, or relief that Tesla is not joining it?\n\nIf Monday's close gives back the gain, my confusion was the tell.\n\nBack on track, or merger relief: which side are you on, and why, tell me below.\n\n$SPCXB #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-602.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T11:30:00.871486Z"
+    },
+    {
+      "id": "e5e59daf30bd",
+      "text": "Wait, a Chainlink team wallet sent about $30.96 million of LINK to Coinbase, so fresh supply is arriving, right?\n\nI thought whales pulling LINK off exchanges was the bullish part.\n\nBut tracked whales took out only $13.1 million net in 24 hours, less than half that one team deposit.\n\nIf the deposit sits or returns, it was plumbing; if more follows, the supply side wins.\n\nTeam supply or whale exit, which flow matters more?\n\n$LINK #Chainlink",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-937.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T12:01:58.962495Z"
     }
   ]
 }
