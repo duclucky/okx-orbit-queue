@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "83b9e98bcd98",
-      "text": "$197.2 million left Bitcoin ETFs on December 11, not the inflow early tallies saw.\n\nFirst $809.3 million entered in three days; then two losing days left only Fidelity and BlackRock moving.\n\nI read a concentrated reversal, not a uniform exit; the exit readers lose if concentration holds.\n\nNext session's table settles it: inflows back, pause; a third outflow day, a turn.\n\nReversal or uniform exit, which side are you on, and why? Tell us in the comments.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-590.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397986336942588?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T06:11:08.979067Z"
-    },
-    {
       "id": "ed1b18908daa",
       "text": "$45,621 was a sweep, not a breakdown: Bitcoin took the low and came straight back.\n\nFirst price broke the floor, then the same hourly candle closed back above it, and the recovery held toward $47,454.\n\nI read that as leverage cleared out, not demand arriving, and the breakdown callers lose while the low holds.\n\nIf the low breaks again the sweep was only a pause, and if it holds the chop itself was the trap: pause or trap, the next print decides.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-591.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T06:06:49.989064Z"
+    },
+    {
+      "id": "3705577efece",
+      "text": "Wait, Brazil's central bank already made exchanges keep client coins in separate wallets, so why a new law?\n\nSenators sent the segregation bill to the president on Dec. 18, sign or veto by Jan. 11.\n\nI thought separate wallets already meant creditors could not touch the coins in a bankruptcy.\n\nBut a regulator's rule and a statute may not weigh the same when a court splits a dead exchange.\n\nReal bankruptcy shield, or the same rule with a stronger label?\n\n#Brazil #CryptoRegulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-926.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T06:34:29.188367Z"
     }
   ]
 }
