@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ed1b18908daa",
-      "text": "$45,621 was a sweep, not a breakdown: Bitcoin took the low and came straight back.\n\nFirst price broke the floor, then the same hourly candle closed back above it, and the recovery held toward $47,454.\n\nI read that as leverage cleared out, not demand arriving, and the breakdown callers lose while the low holds.\n\nIf the low breaks again the sweep was only a pause, and if it holds the chop itself was the trap: pause or trap, the next print decides.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-591.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397993296984337?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T06:39:05.033965Z"
-    },
-    {
       "id": "03da4e34af3f",
       "text": "105,900 BTC moved as quantum-safe, after a test Star says had already exposed the key.\n\nFirst came the promise of never-on-chain keys, then the test, then the large transfer to the same address.\n\nI read that sequence as the migration defeating its own test: the coins moved, the exposure stayed.\n\nIf the record is wrong, the challenge falls; if it stands, the claim does not.\n\nQuantum-safe migration or exposed-key move, the next batch decides which label sticks.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-592.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T06:34:29.188367Z"
+    },
+    {
+      "id": "5f44ac52de3c",
+      "text": "Wait, USDC transfers jumped 49% in Q3, so Circle must be printing money, right?\n\nI thought busier coins meant a bigger reserve pile earning interest.\n\nBut circulation ended September basically flat year over year, and reserve income fell 8%.\n\nReal payments business or busy tokens earning Circle nothing: I back busy until circulation grows again.\n\n$CRCLB #Circle #USDC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-927.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T07:03:11.571582Z"
     }
   ]
 }
