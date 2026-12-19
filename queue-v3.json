@@ -2671,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T15:39:50.553602Z"
+    },
+    {
+      "id": "e6096894e8dd",
+      "text": "Wait, over 550 million ADA in voting power loses its two representatives on Dec. 21, so Cardano just got more decentralized, right?\n\nI thought big founders leaving automatically spreads power out.\n\nBut delegators who do nothing cannot withdraw staking rewards until they pick again, so the exit forces a choice, not a spread.\n\nIf that power piles into a few big DReps or Always Abstain, decentralization lost; if it spreads wide, I am wrong.\n\n$ADA #Cardano #Governance",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance945dec19.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T16:07:39.150477Z"
     }
   ]
 }
