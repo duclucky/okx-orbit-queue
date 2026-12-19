@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4837bee36dfe",
-      "text": "ICE lets traders post USDC as margin next Monday, and I don't get why a dollar needs a discount.\n\nThe rule takes a 2% haircut: each USDC dollar counts as 98 cents, crypto futures first.\n\nA dollar joining Wall Street, or a stablecoin on probation with custodian and discount?\n\nIf a firm posts USDC for a weekend call, probation is wrong; if none opts in, the discount was the tell.\n\nDollar at ICE, or probationary dollar: the first deposit settles it, and I lose if firms queue.\n\n$USDC #Stablecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-618.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398193440338162?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T20:14:03.776878Z"
-    },
-    {
       "id": "37c6dc1f1be3",
       "text": "Ethereum's share of dollar stablecoins fell to 46%, from 52.7% in January, and I don't get why that reads as money leaving stablecoins at all.\n\nIs this stablecoins moving to Tron and the new chains, or stablecoins leaving crypto while Ethereum takes the blame?\n\nIf the next print shows the total holding while Ethereum keeps sliding, migration wins; if the total slides with it, exit wins and I lose.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-619.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T20:04:56.456480Z"
+    },
+    {
+      "id": "37895ec7a3d5",
+      "text": "Wait, Morgan Stanley added 57 BTC, so the bank itself is buying the dip, right?\n\nBut it is under 0.5% of what MSBT already held, and ETF coins back investor shares, not the bank's treasury.\n\nI genuinely cannot tell if this is conviction or plumbing, and Monday's MSBT flow is the receipt.\n\nBank conviction or client plumbing, which one am I looking at?\n\n$BTC #Bitcoin #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance954dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T20:35:23.431435Z"
     }
   ]
 }
