@@ -2671,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T19:40:12.357840Z"
+    },
+    {
+      "id": "bc919eb2dbe0",
+      "text": "Wait, a five-minute brake means \"fully quantum-resistant\" protects my TAO wallet, right?\n\nValidators upgraded, but ordinary wallets still use classical keys by default.\n\nI do not get how fully works when coins sit behind the old lock.\n\nA transfer signed before the brake stays final: a race, not a wall.\n\nThe adoption share due within about a week is the missing receipt.\n\nFully protected or validator layer upgraded, that figure settles it.\n\n$TAO #Bittensor #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance953dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T20:04:56.456480Z"
     }
   ]
 }
