@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "84ebef479e83",
-      "text": "Titan built 51% of Ethereum blocks and kept 93% of builder profit, and I genuinely don't get how that is decentralised.\n\nA builder orders the transactions in a block, so half the blocks is half the ordering calls.\n\nIs Titan winning on speed and flow, or have the other builders quietly given up?\n\nIf the next count puts Titan under half, competition wins; if it stays above half, I lose.\n\nCompetition or concentration: the next count settles it, and I lose if Titan stays above half.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-621.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398215058210984?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T21:41:26.741019Z"
-    },
-    {
       "id": "0c7a4405acdf",
       "text": "Derivatives traders pushed Bitcoin about $1,200 above $46,492, and I don't get why that reads as demand returning.\n\nBuyers back, or shorts buying back contracts to close their bets?\n\nSpot selling beat buying in the same hours, and ETF money left again.\n\nA close above ends the streak; below it sets a record.\n\nSpot demand next proves it real; none proves it was only derivatives.\n\nReal demand or a derivatives bounce: Sunday's close settles it, and I lose if spot stays missing.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-622.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T21:31:52.601315Z"
+    },
+    {
+      "id": "c03bd2c14f7a",
+      "text": "Wait, XRP Ledger servers spent 85% less time on some hashes in a test, so payments just got that much faster, right?\n\nBut the code only remembers answers it already worked out, it still awaits approval, and balances and results do not change.\n\nI genuinely do not get why cheaper server homework gets sold as a faster payment, and if it merges with no faster settlement, the speed headline was wrong.\n\nReal speed upgrade or remembered homework, which side are you defending?\n\n$XRP #XRP #XRPLedger",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance957dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T22:05:39.272091Z"
     }
   ]
 }
