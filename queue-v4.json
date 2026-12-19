@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "25cc61b2dfcb",
-      "text": "Friday's $33.73 repaired Thursday, not the $36.05 open it started from.\n\nThe 3x fund reset on Thursday's fall and locked it in, then did the same on Friday's bounce.\n\nI read that as leverage resetting, not demand returning; rebound callers lose while it holds below Thursday's open.\n\nIf Monday holds Friday's close, my read fails; if it slips toward Thursday's, the reset still rules.\n\nRebound or reset trap: which side are you holding, and why? Tell me below.\n\n$SOXLB #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-593.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398007826083496?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T07:38:18.487739Z"
-    },
-    {
       "id": "8388cc515970",
       "text": "33,161 BTC of net spot buying looks like demand returning.\n\nFirst the taker balance flipped from net selling to net buying.\n\nThen one session supplied 17,884 BTC of the total.\n\nI call that one day wearing a week's clothes.\n\nBottom-callers lose if the rest of the week cannot carry it, and the roll-out print settles it.\n\nAccumulation or one-day spike: the roll-out print picks the side.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-594.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/400483426343944?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-19T07:31:39.824528Z"
+    },
+    {
+      "id": "f7c0038ae0f2",
+      "text": "Wait, Aave may spend up to $53 million on Kelp bad debt, so the hole is closed, right?\n\nI thought paying Ethereum meant the whole exploit bill was gone.\n\nBut Arbitrum's deficit stays outside while frozen attacker funds wait on court.\n\nAfter the maximum payment, only 736 ETH from that pool would remain.\n\nIf delegates approve and Ethereum hits zero before year-end, cleanup wins.\n\nClean cleanup or AAVE holders paying Kelp's bill: I back the second until Arbitrum settles too.\n\n$AAVE #Aave #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-929.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T08:07:12.332283Z"
     }
   ]
 }
