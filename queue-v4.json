@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3a9cc7b21701",
-      "text": "$2.527 billion of futures buying lifted Bitcoin to $47,080, not spot demand.\n\nFirst shorts covered and longs were flushed, then open interest fell as price rose and spot flow stayed negative.\n\nI read that as covering, not buying: a bounce built on closing positions runs out at the range top.\n\nAn hourly close above the day high with spot flow turning positive proves the buying read.\n\nCovering or fresh buying: which side do you hold, and what flips you? Share it in the comments.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-581.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397919040222001?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T01:36:59.623372Z"
-    },
-    {
-      "id": "0c369c7fb257",
-      "text": "A 22% cut to ATOM per block is no supply cut, just a fix for the stale block count.\n\nFirst blocks arrived faster than the old count assumed, then minting passed its own ceiling, and the vote restores the denominator.\n\nI call that stakers paying for the correction: gross rewards fall to 15.7%, and holders keep slower dilution.\n\nWatch the next reward print: it must land at the new rate, or the block count is stale again.\n\nDiscipline or pay cut, the next reward print picks the side.\n\n$ATOM #Cosmos",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-582.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397927233381182?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T02:11:00.651114Z"
-    },
-    {
       "id": "56efed54d1b6",
       "text": "Nasdaq cut CoreWeave from the Nasdaq-100 at 8 p.m. Friday, after shares fell 7.2% to $40.75.\n\nFirst, the ranking is mechanical: six months of losses put it below the cutoff.\n\nThen index funds must sell before the December 21 open.\n\nFriday was credit fear, not the index sale. That selling is still ahead.\n\nThe test is the December 21 open: that is when the forced selling must show.\n\nI expect the gap down and buyers waiting; a hold says the sellers already sold.\n\n$CRWVB #CoreWeave #Nasdaq100",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/nasdaq100-crop-583.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T01:31:34.266006Z"
+    },
+    {
+      "id": "14ca91d1aef3",
+      "text": "Wait, ETH shorts took about $79.5 million of liquidations in a day, longs only $25.7 million, so who is crowded here, right?\n\nOpen interest is near a monthly high, yet long accounts are the least dominant in weeks.\n\nThe forced buyers are the people betting against it. Weird demand.\n\nFresh conviction, or shorts refilling the fuel and getting burned?\n\nIf open interest stays high after short liquidations fade, conviction wins; if it drops with them, fuel was the story.\n\n$ETH #Ethereum #Derivatives",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-917.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T02:34:09.926026Z"
     }
   ]
 }
