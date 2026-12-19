@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f98ecf553c20",
-      "text": "I don't get how a stablecoin priced off a stale rate lost $5.19 million in 12 seconds and the story is only the hacker.\n\nIs this an attacker outsmarting the protocol, or a protocol handing the attacker a stale price to use?\n\nFlash loans from one wallet used the gap between the live and stored rates, and the pause came thirteen minutes later.\n\nIf the bounty brings the funds back, the pause worked; if hyUSD stays below its peg, the depositors paid for a stale price.\n\n#Solana #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-607.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398110281135690?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T14:35:03.501272Z"
-    },
-    {
-      "id": "b1c834d19415",
-      "text": "Nakamoto moved 400 BTC out of its Kraken loan collateral, the third move totalling 1,250 BTC, and I don't get why the move is already read as a sale.\n\nThe last two moves ended in repayments, yet the collateral left behind barely covers the loan, so is this a forced sale in slow motion or a shuffle between Kraken wallets?\n\nIf a sale or repayment filing lands, the sale read wins; until then, sale or shuffle, which side are you on and why, tell me.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-608.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398117570301525?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T15:05:00.528835Z"
-    },
-    {
       "id": "868d940f9d85",
       "text": "This morning I asked sale signal or house move, and I don't get the answer.\n\n20,000 BTC came from an address Binance itself filled, in a 105,901.6 BTC batch.\n\nWhale deposit or Binance moving its own coins?\n\nBinance says the round reached disclosed cold storage, but never named this transfer.\n\nA spend from a receiving wallet breaks the house-move read.\n\nHouse move or whale deposit, I lose if the next move is a sale.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-609.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T14:33:37.241078Z"
+    },
+    {
+      "id": "03c761add8ba",
+      "text": "Wait, Citi raised Apple's target to $400 while iPhone 18 Pro waits fell to 1-2 days, so is demand strong or just easy to supply?\n\nI thought a higher target meant faster phone sales, but Citi kept shipments flat and raised the multiple instead.\n\nIf waits stay near zero while shipments stay flat, premium resilience is multiple expansion; if waits rebuild, demand was real.\n\n$AAPLB #Apple",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-943.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T15:05:19.821722Z"
     }
   ]
 }
