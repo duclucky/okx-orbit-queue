@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8388cc515970",
-      "text": "33,161 BTC of net spot buying looks like demand returning.\n\nFirst the taker balance flipped from net selling to net buying.\n\nThen one session supplied 17,884 BTC of the total.\n\nI call that one day wearing a week's clothes.\n\nBottom-callers lose if the rest of the week cannot carry it, and the roll-out print settles it.\n\nAccumulation or one-day spike: the roll-out print picks the side.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-594.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398015409094854?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T08:09:12.723805Z"
-    },
-    {
-      "id": "94fb68a53173",
-      "text": "First one Wrapped address, then seven transfers in eighteen minutes: 8,421 BTC split into equal chunks, and that is staging, not a sale.\n\nThen each chunk over 1,200 BTC landed in a different address, no exchange named at the other end, which I read as custody reorganised, not coins distributed.\n\nIf any of the seven wallets sends coins to an exchange next, the sale story wins and I am wrong.\n\nReorganisation or distribution: the next transfer from those wallets picks the side.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-595.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398021785949224?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T08:35:00.515238Z"
-    },
-    {
       "id": "c41f4d78114d",
       "text": "380,000 ETH left exchanges over the weekend, and I genuinely don't get why dip-buyers read that exit as accumulation.\n\nMore coins on exchanges means more coins ready to sell, or so I thought, and now 317,000 ETH has come back.\n\nIs this a round trip that only went for a walk, or holders lining up to sell?\n\nIf reserves fall again, my confusion was wrong; if they stay up, the sale shelf is still stocked.\n\nRound trip or lining up to sell, which one, someone explain it to me.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-596.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T08:07:12.332283Z"
+    },
+    {
+      "id": "305b77c02aaa",
+      "text": "Wait, Bitdeer mined 257 BTC last week and sold all of it, so miners hate Bitcoin now, right?\n\nCleanSpark sold about 7,442 BTC since September 30 to fund data centers.\n\nI thought miners were supposed to be the diamond hands.\n\nIf the next treasury update shows holdings rebuilding, I was wrong.\n\nTreasury asset or construction wallet, which is miner Bitcoin now?\n\n$BTC #Bitcoin #Mining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-930.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T08:37:51.490084Z"
     }
   ]
 }
