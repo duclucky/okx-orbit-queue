@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "57564b743ece",
-      "text": "IBIT's net assets fell 49.7% since September 30, and that is not an exit: only 11.2% of its shares left.\n\nFirst a fund owns IBIT and shorts futures for the gap, then the gap stops paying, so it closes both legs and redeems in kind. I call that an unwind, not an exit: readers counting the outflow as conviction lost lose until owners leave.\n\nIf shares outstanding hold while Bitcoin steadies, the unwind story wins; if they keep falling, the exit story wins.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-586.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397958787213979?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T04:18:54.458357Z"
-    },
-    {
       "id": "6ff392cece42",
       "text": "In 2022 the nine-week streak ended, and Bitcoin still fell further before it bottomed.\n\nThis run has already fallen 46%, and a Sunday close below $46,409 sets a record tenth week.\n\nA weekly close counts calendar weeks, not conviction, so I read a green Sunday as a break in the count, not proof of a bottom.\n\nTenth straight week or streak broken, which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-587.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T04:11:27.742151Z"
+    },
+    {
+      "id": "1a74feb2aece",
+      "text": "Wait, about $7 of collateral let an attacker keep about $2.23 million from Hydration, so was one price feed the whole security system?\n\nI thought no user losses meant the exploit failed, right?\n\nBut the treasury absorbed the bad debt depositors did not: clean rescue or socialized loss?\n\n#DeFi #Hydration",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-922.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T04:33:28.529573Z"
     }
   ]
 }
