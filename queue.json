@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "415338209e37",
-      "text": "Broadcom closed Friday at $350.80, up 8.7%, on the same print Thursday's selloff had already seen.\n\nFirst the earnings landed Wednesday; then the sector sold off.\n\nThen Friday buyers returned on heavy volume and repriced the fear.\n\nI read that as fear repriced, not Broadcom changed: Thursday's bubble sellers lose.\n\nMonday holds the close and Friday wins; a fall back hands it to the sellers.\n\nMonday settles it: AI trade revived, or one day of relief.\n$AVGOB #Broadcom",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-589.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397978545497388?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T05:39:01.184896Z"
-    },
-    {
       "id": "83b9e98bcd98",
       "text": "$197.2 million left Bitcoin ETFs on December 11, not the inflow early tallies saw.\n\nFirst $809.3 million entered in three days; then two losing days left only Fidelity and BlackRock moving.\n\nI read a concentrated reversal, not a uniform exit; the exit readers lose if concentration holds.\n\nNext session's table settles it: inflows back, pause; a third outflow day, a turn.\n\nReversal or uniform exit, which side are you on, and why? Tell us in the comments.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-590.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T05:36:02.995085Z"
+    },
+    {
+      "id": "1bbb4f56a762",
+      "text": "Wait, HYPE is up 158.8% this year and ZEC 24.9%, so the market is fine, right?\n\nI thought big coins moved together.\n\nBut they are the only top-20 names still green, while Bitcoin, Ether, XRP and Solana are deep red.\n\nTheir spot ETFs took in money on Dec. 18; other tracked altcoin ETFs recorded no net flow.\n\nCash flow and privacy got paid. Beta did not.\n\nIf inflows stop as Bitcoin falls, late survivors win; if they persist, beta-only loses.\n\n$HYPE $ZEC #Hyperliquid #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-925.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T06:06:49.989064Z"
     }
   ]
 }
