@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0c7a4405acdf",
-      "text": "Derivatives traders pushed Bitcoin about $1,200 above $46,492, and I don't get why that reads as demand returning.\n\nBuyers back, or shorts buying back contracts to close their bets?\n\nSpot selling beat buying in the same hours, and ETF money left again.\n\nA close above ends the streak; below it sets a record.\n\nSpot demand next proves it real; none proves it was only derivatives.\n\nReal demand or a derivatives bounce: Sunday's close settles it, and I lose if spot stays missing.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-622.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398222549622555?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T22:12:11.051512Z"
-    },
-    {
       "id": "6a2072cacaa7",
       "text": "Max pain minimises payouts across the open book, so $64,000 is where Christmas holders hurt least, and I don't get why that reads as a magnet.\n\nIs the $10 billion book pointing at $64,000, or is $64,000 just where the payout maths bottoms out?\n\nI call it arithmetic, not a magnet, and a Christmas settlement near $64,000 proves me wrong.\n\nMagnet or arithmetic: which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-623.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T22:05:39.272091Z"
+    },
+    {
+      "id": "75c6164be864",
+      "text": "Wait, Render emissions fall to 4.56 million today, but node rewards rise 20%, so who pays the difference?\n\nI thought a smaller pie meant everyone gets less, right?\n\nBut operations take the cut while grants grow, so the headline cut is really a budget reshuffle.\n\nReal cut or reshuffle: if node payouts rise while the pie shrinks, the cut crowd loses, so tell me your side.\n\n$RENDER #RenderNetwork",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance958dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T22:33:06.105997Z"
     }
   ]
 }
