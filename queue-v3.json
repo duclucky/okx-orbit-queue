@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "593055c16385",
-      "text": "1.5 million ETH wait to exit staking, facing a 26-day wait, and I genuinely don't get why a line reads as quitting.\n\nThe door opens a trickle a day, so the line grows with coins still locked, while new stakers queue in.\n\nIs this validators giving up for good, or a slow door making a reshuffle look like an exit?\n\nIf the next print shrinks, my confusion was wrong; if exits keep winning, quitting wins.\n\nQuitting or a slow door: the next print picks the side.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-600.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398059515110536?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T11:08:38.234296Z"
-    },
-    {
       "id": "211907de2ff1",
       "text": "30,000 BTC hit Binance in one second, and I genuinely don't get why that is not the sale signal everyone waited for.\n\nAll morning the big moves went the other way, to unknown wallets, no exchange named.\n\nI called that custody, not selling.\n\nCoins arriving where sales start, or another house move landing on Binance?\n\nIf the coins sit untouched, the custody readers were right.\n\nUnsold by Monday, or sold in pieces: the next outflow print settles it, and I lose if it is the second.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-601.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T10:32:52.124010Z"
+    },
+    {
+      "id": "1a3776128f9f",
+      "text": "Wait, Broadcom's AI rack guarantee exposure was $1.5 billion in November and is expected to reach about $50 billion by late fiscal 2027, so is it just selling chips?\n\nI thought a chip seller gets paid and walks away, right?\n\nIf a customer defaults and used racks do not cover the lease, Broadcom pays the gap.\n\nIf exposure climbs with no payments, the backstop works; if a payment appears, the chip story changes.\n\nChip seller or guarantor, which side are you on, and why?\n\n$AVGOB #Broadcom #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-935.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T11:09:41.293356Z"
     }
   ]
 }
