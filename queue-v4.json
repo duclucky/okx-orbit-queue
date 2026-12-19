@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5f361eee1ad4",
-      "text": "An AI agent moved 1.0707 BTC from 31 Ledger wallets, and I don't understand why that is called a rescue.\n\nThe wallets ran the old Ledger app with the flaw attackers already used.\n\nRescue before a thief arrives, or the same move with a nicer name?\n\nThe coins sit untouched, and owners prove who they are without handing over keys.\n\nIf the first owner claims the coins back happily, the rescue read wins.\n\nRescue or theft with good manners: which side are you on, and why, tell me.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-605.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398094899900765?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T13:32:27.944698Z"
-    },
-    {
       "id": "d0e4c9bca420",
       "text": "Solana ETFs took in $6.8 million, and I genuinely don't get why one green day counts as demand coming back.\n\nThe two days before it took $21.4 million out, so the comeback covers less than a third of what just left.\n\nIs that fresh buyers stepping in, or a quiet day while SOL kept falling anyway?\n\nIf the next ETF print turns red again, the one-day story breaks.\n\nReal demand or one quiet day: the next print picks the side.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-606.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T13:32:00.128238Z"
+    },
+    {
+      "id": "3cbb481a046a",
+      "text": "Wait, Texas miners switch off to help the grid, but new sites pay at least 85% of peak demand for 15 years even if idle?\n\nI thought flexibility was the product miners sold Texas, right?\n\nBut the floor means curtailing no longer cancels most of the bill, so the off switch stops being a discount.\n\nIf new mines still sign, access was worth it; if they build elsewhere, Texas taxed its own shock absorber.\n\nFair share for households, or killing the flexible load, which side are you on?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-941.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T14:04:33.927269Z"
     }
   ]
 }
