@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "03da4e34af3f",
-      "text": "105,900 BTC moved as quantum-safe, after a test Star says had already exposed the key.\n\nFirst came the promise of never-on-chain keys, then the test, then the large transfer to the same address.\n\nI read that sequence as the migration defeating its own test: the coins moved, the exposure stayed.\n\nIf the record is wrong, the challenge falls; if it stands, the claim does not.\n\nQuantum-safe migration or exposed-key move, the next batch decides which label sticks.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-592.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398000640110634?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T07:10:25.214458Z"
-    },
-    {
       "id": "25cc61b2dfcb",
       "text": "Friday's $33.73 repaired Thursday, not the $36.05 open it started from.\n\nThe 3x fund reset on Thursday's fall and locked it in, then did the same on Friday's bounce.\n\nI read that as leverage resetting, not demand returning; rebound callers lose while it holds below Thursday's open.\n\nIf Monday holds Friday's close, my read fails; if it slips toward Thursday's, the reset still rules.\n\nRebound or reset trap: which side are you holding, and why? Tell me below.\n\n$SOXLB #Semiconductors",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-593.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T07:03:11.571582Z"
+    },
+    {
+      "id": "1c5baf238c5a",
+      "text": "Wait, the SEC scrapped the 21-year-old ban on trading through a better stock price, so worse fills are legal now, right?\n\nBut exempt tokenized venues were never bound by Rule 611 and face little change, and best execution applies.\n\nI don't get the on-chain victory lap when registered brokers were the chained side.\n\nIf registered venues mix order books with AMMs first, broker freedom was the prize.\n\nOn-chain freedom or broker freedom, which side are you on and why?\n\n#TokenizedStocks #SEC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-928.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/400483426343944?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-19T07:31:39.824528Z"
     }
   ]
 }
