@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "61b94d406ff9",
-      "text": "Glassnode's $355 billion in paper losses gets called capitulation, and I don't get why a ledger entry counts as selling.\n\nNet: underwater coins minus coins still in profit, and a loss turns real only on a sale, yet most sits with long-term holders.\n\nPatient money underwater, or losses waiting for one more leg down: which does the next realized-loss print prove?\n\nIf long-term holders sell, the paper turns real and my confusion was the tell; if they hold, it stays a ledger number.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-616.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398178785221815?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T19:15:20.142865Z"
-    },
-    {
-      "id": "3c7393ee10ff",
-      "text": "Spot selling took KITE down 36.3% in two days while Bitcoin rose, and I genuinely don't get how.\n\nOnly $158,120 was liquidated, so no cascade forced it, and the fall came in two one-hour legs.\n\nFunding flipped until shorts paid longs, backwards for a crash nobody can explain.\n\nQuiet exit in spot, or no buyers left to catch it?\n\nAnother leg with no statement settles it for no buyers; a statement, for a quiet exit.\n\nQuiet exit or no buyers: which side are you on, and why? Tell me.\n\n$KITE #KITE",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-617.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398184792124197?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T19:38:19.395143Z"
-    },
-    {
       "id": "4837bee36dfe",
       "text": "ICE lets traders post USDC as margin next Monday, and I don't get why a dollar needs a discount.\n\nThe rule takes a 2% haircut: each USDC dollar counts as 98 cents, crypto futures first.\n\nA dollar joining Wall Street, or a stablecoin on probation with custodian and discount?\n\nIf a firm posts USDC for a weekend call, probation is wrong; if none opts in, the discount was the tell.\n\nDollar at ICE, or probationary dollar: the first deposit settles it, and I lose if firms queue.\n\n$USDC #Stablecoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-618.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T19:07:06.727967Z"
+    },
+    {
+      "id": "1ede71d24b52",
+      "text": "Wait, Panoptic paused V2 52 minutes after the drain, so the pause stopped the theft, right?\n\nBut the attacker already held 351,024 USDC by then, and the Tornado Cash deposits came after the pause.\n\nSo did the pause protect users, or only lock the users who were still inside?\n\nPause as protection or pause as a locked door, which one is it, someone explain it to me.\n\n$USDC #Panoptic #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance952dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T19:40:12.357840Z"
     }
   ]
 }
