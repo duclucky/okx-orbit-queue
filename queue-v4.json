@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5082905877cf",
-      "text": "Trump Media sent 150 BTC to Binance again, and I don't get why that alone reads as a sale.\n\nThe same wallet sent the same 150 last week, and most of its 39% fall went to an intermediary address, not to Binance.\n\nIs this a company selling, or a company shuffling pledged coins under a margin call?\n\nA filing tying it to sale proceeds settles it for selling; coins coming back settles it for shuffling.\n\nSelling or shuffling pledged coins: which side are you holding, and why? Tell me.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-614.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398162047958881?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T18:05:45.313359Z"
-    },
-    {
-      "id": "476508f6c669",
-      "text": "$570.9 million came back to Bitcoin ETFs, but only one fund's clients did the buying, and I don't get why the total gets the credit.\n\nFidelity's FBTC took in $606.1 million, more than the week's total, so one fund's clients carried a week the rest did not buy.\n\nBroad return or one fund carrying the week: which side does next week's flow print prove, and why?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-615.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398168994658843?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T18:34:01.202509Z"
-    },
-    {
       "id": "61b94d406ff9",
       "text": "Glassnode's $355 billion in paper losses gets called capitulation, and I don't get why a ledger entry counts as selling.\n\nNet: underwater coins minus coins still in profit, and a loss turns real only on a sale, yet most sits with long-term holders.\n\nPatient money underwater, or losses waiting for one more leg down: which does the next realized-loss print prove?\n\nIf long-term holders sell, the paper turns real and my confusion was the tell; if they hold, it stays a ledger number.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-616.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T18:01:39.536330Z"
+    },
+    {
+      "id": "3c4ed652109b",
+      "text": "Wait, Ether ETFs took in $47.7 million this week, so institutions are rotating into ETH, right?\n\nBut BlackRock's ETHA alone took in $100.4 million, which means every other Ether fund combined still lost money.\n\nOne fund carrying the headline or real rotation, Monday's print settles it, and I bet the others stay red.\n\n$ETH #Ethereum #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance950dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T18:38:01.325434Z"
     }
   ]
 }
