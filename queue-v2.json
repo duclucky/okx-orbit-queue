@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d0e4c9bca420",
-      "text": "Solana ETFs took in $6.8 million, and I genuinely don't get why one green day counts as demand coming back.\n\nThe two days before it took $21.4 million out, so the comeback covers less than a third of what just left.\n\nIs that fresh buyers stepping in, or a quiet day while SOL kept falling anyway?\n\nIf the next ETF print turns red again, the one-day story breaks.\n\nReal demand or one quiet day: the next print picks the side.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-606.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398103746244629?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T14:09:02.956022Z"
-    },
-    {
       "id": "f98ecf553c20",
       "text": "I don't get how a stablecoin priced off a stale rate lost $5.19 million in 12 seconds and the story is only the hacker.\n\nIs this an attacker outsmarting the protocol, or a protocol handing the attacker a stale price to use?\n\nFlash loans from one wallet used the gap between the live and stored rates, and the pause came thirteen minutes later.\n\nIf the bounty brings the funds back, the pause worked; if hyUSD stays below its peg, the depositors paid for a stale price.\n\n#Solana #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-607.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T14:04:33.927269Z"
+    },
+    {
+      "id": "0bf2b488b263",
+      "text": "Wait, Strategy spent $307 million buying back its own preferred shares and only $23.4 million buying Bitcoin, so which one is the treasury now?\n\nIs this still a Bitcoin treasury, or a preferred-share fund with coins attached?\n\nIf the next filing flips that ratio back toward coins, I am wrong; if buybacks stay bigger, the stack is funding the structure.\n\nStack first or structure first, the next filing settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-942.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T14:33:37.241078Z"
     }
   ]
 }
