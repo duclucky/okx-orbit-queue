@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6ff392cece42",
-      "text": "In 2022 the nine-week streak ended, and Bitcoin still fell further before it bottomed.\n\nThis run has already fallen 46%, and a Sunday close below $46,409 sets a record tenth week.\n\nA weekly close counts calendar weeks, not conviction, so I read a green Sunday as a break in the count, not proof of a bottom.\n\nTenth straight week or streak broken, which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-587.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397963684860783?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T04:38:30.990197Z"
-    },
-    {
-      "id": "c5dd31c1c6e3",
-      "text": "1,500 BTC bought in hours is not conviction, it is a liquidation line waiting for a print.\n\nFirst it grew by adds, then each add dragged the liquidation line up, so the exit is mechanical, not chosen.\n\nI read it as a forced bet, not smart money, and the conviction readers lose the moment $46,356.59 prints.\n\nIf that print never comes, the liquidation watch is wrong and the adds were right.\n\nLiquidation or survival, the next print decides which side pays for believing the flip.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-588.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/397970689832224?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T05:07:19.021306Z"
-    },
-    {
       "id": "415338209e37",
       "text": "Broadcom closed Friday at $350.80, up 8.7%, on the same print Thursday's selloff had already seen.\n\nFirst the earnings landed Wednesday; then the sector sold off.\n\nThen Friday buyers returned on heavy volume and repriced the fear.\n\nI read that as fear repriced, not Broadcom changed: Thursday's bubble sellers lose.\n\nMonday holds the close and Friday wins; a fall back hands it to the sellers.\n\nMonday settles it: AI trade revived, or one day of relief.\n$AVGOB #Broadcom",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-589.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T04:33:28.529573Z"
+    },
+    {
+      "id": "c4f00b98b35d",
+      "text": "Wait, Nvidia shares jumped 11.75% after a Senate hearing, so China is back, right?\n\nI thought a softer export stance meant new chip sales.\n\nBut Nvidia's $130 billion forecast assumes zero China data-center revenue, and it stopped H200 shipments there in November.\n\nRelief rally or reopening: I back relief until the guide puts China back in.\n\n$NVDAB #Nvidia #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-923.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-19T05:07:53.063823Z"
     }
   ]
 }
