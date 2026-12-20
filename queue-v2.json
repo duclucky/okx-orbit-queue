@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7fd6647a4679",
-      "text": "Circle shares closed Friday at $44.08, and I don't get why the token spent the weekend above it.\n\nThe token printed $45.99 while shares were shut, days after Circle became Palantir and Quicknode's first design partner.\n\nHead start on Monday, or a premium with nowhere to land when shares reopen?\n\nMonday's open settles it: near the token, head start; back at the close, stranded premium.\n\nHead start or stranded premium: which side are you on, and why? Tell me.\n\n$CRCLB #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-641.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398363033582024?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T07:44:50.479539Z"
-    },
-    {
       "id": "5af154c66be2",
       "text": "Gate opened an investigation into BTW after its valuation hit $45 billion, and I genuinely don't get how an exchange warning and a valuation like that arrive together.\n\nOnly 7% of the supply was circulating, so is that a market value, or a price times coins that are still locked?\n\nGate clears it and the label keeps its float excuse, or Gate acts and the label was the whole trade: pick the side Gate has not picked yet.\n\n$BTW #Bitway",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-642.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T07:29:45.661916Z"
+    },
+    {
+      "id": "cab3e41d7339",
+      "text": "Dogecoin led the six big coins on Saturday, up 4.7% to $0.0502, and somehow the meme coin is the strong one now.\n\nBy Sunday morning it had slipped back under five cents, holding up best while the rest of the board faded harder.\n\nIs that real strength, or just the lightest coin bouncing highest in a short squeeze?\n\nReal strength or lightest bounce, Monday spot buying settles it.\n\n$DOGE #Dogecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-977.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T08:05:38.354456Z"
     }
   ]
 }
