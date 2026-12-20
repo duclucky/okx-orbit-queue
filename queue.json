@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "685e762b0e7c",
-      "text": "KuCoin swaps ACE 1:1 only for balances held before the Nov 22 mint, and I don't get why buying after the crash makes the same token worth less.\n\nThe team gave no compensation plan, so everyone after the line waits on a subsidy with no amount.\n\nI think the cutoff protects the snapshot, not the buyer who trusted the listed price.\n\nIf the subsidy lands near swap value, the line was fair; if it lands near zero, the line was the loss, which side are you on?\n\n$ACE #Fusionist",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-647.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398406333812204?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T10:39:41.795566Z"
-    },
-    {
-      "id": "c7f465e39936",
-      "text": "$2.9 billion came back into stablecoins in seven days, and I don't get why everyone still talks like the dollars only left.\n\nUSDC added about twice what USDT did, so is this fresh money entering or just dollars changing issuer?\n\nI think one week only proves the exit slowed; a second weekly gain would prove money is returning.\n\nFresh money or issuer shuffle, which side are you on, tell me in the comments?\n\n$USDT $USDC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-648.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398412403757759?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T11:04:36.051768Z"
-    },
-    {
       "id": "66d97eb3d53d",
       "text": "$47.41 million went into leveraged Bitcoin ETFs in Korea during the crash, and I don't get why the dip needed leverage on top.\n\nThey also paid a 4.81% kimchi premium at the peak, so was that conviction or chasing the bounce faster?\n\nI think paying a premium for twice the daily move is not dip buying, it is impatience with a ticker.\n\nIf the next SEIBro print shows them still buying after the premium fades, I will call it conviction.\n\nConviction or impatience, which side?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-649.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T10:30:26.393079Z"
+    },
+    {
+      "id": "e8cadd33700d",
+      "text": "Tokenized stocks did $89.8 billion on DEXs, about 108 times last year, so why am I not cheering?\n\nBirdeye itself says memecoin launchpads used stock tokens as the quote asset, so part of that volume is meme traffic wearing a Nvidia or Tesla costume, and I read supply, not turnover.\n\nIf supply keeps climbing after meme volume cools, adoption wins; if both fade together, the casino-chip side was right.\n\n#TokenizedStocks #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance983dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T11:06:10.540756Z"
     }
   ]
 }
