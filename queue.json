@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8720c4147b5a",
-      "text": "Babylon lost 92% of its locked value, and I don't get why that reads as staking demand leaving.\n\nKraken pulled an estimated 33,000 BTC before its service ended.\n\nThe co-founder proposed shutting staking first, so the staker left early.\n\nHolders rejecting staking, or one staker leaving a protocol that was mostly its own book?\n\nA shutdown vote settles it for a decision; new deposits settle it for demand.\n\nOne staker leaving, or staking demand dying: which side are you on? Tell me.\n\n$BTC #Babylon",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-638.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398339219287053?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T06:08:53.546942Z"
-    },
-    {
-      "id": "87f0942810d1",
-      "text": "A wallet flipped short to long at midnight with $46,938 underneath it, and I don't get why getting squeezed out reads as a new conviction.\n\nAnother wallet did the same minutes later with $47,098 underneath it, after its short closed in pieces all day.\n\nIs this both wallets reading the same tape, or the tape pushing both onto the other side?\n\nFlipped conviction or squeezed shorts: if the first line underneath prints, the squeeze did it, and I lose if I called it conviction.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-639.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398346116336529?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T06:34:42.221812Z"
-    },
-    {
       "id": "60e6815b9c05",
       "text": "1,428 ETH of stolen Hylo funds was swapped for USDS and parked in a yield vault, and I don't get why traced money stops to earn yield.\n\nThe same wallet still holds 2,741 ETH, so this was a split, not an exit.\n\nIs the parked slice waiting to come back, or hiding because a vault beats another bridge?\n\nFunds back means a pause; funds still earning means the pause was the plan.\n\nBounty pause or vault shelf: tonight picks the side, and I lose if it walks back.\n\n$ETH #Hylo",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-640.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T06:03:59.797766Z"
+    },
+    {
+      "id": "7860a1d15365",
+      "text": "One whale trade just made $336,930, yet his whole week is only up $312,470, and that math is bothering me.\n\nHe closed his BTC and ETH longs on Hyperliquid, so the win is banked, not paper.\n\nWas that a smart exit, or was he just digging out of earlier losses?\n\nSmart exit or digging out, his next position settles it.\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-974.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T06:36:39.757662Z"
     }
   ]
 }
