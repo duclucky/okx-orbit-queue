@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fb9a8f079ed6",
-      "text": "The Fed median says 4.6%, yet the 2-year closed 1 basis point above the 5-year on Dec 11, and I don't get the recession read.\n\nThe 2-year prices the policy rate ahead, so a flip only says lower rates are expected later.\n\nBoth sat flat and equal two days earlier, so this is one basis point of movement, not a break.\n\nCuts priced in, or a flat curve rounding into a headline?\n\nRecession signal or rounding noise: if the 2-year falls to the funds rate, the cut story wins.\n\n#YieldCurve #Treasury",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-634.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398311188219111?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T04:12:46.289102Z"
-    },
-    {
       "id": "2c89bd3d93c1",
       "text": "A 200 BTC short liquidates at $48,344, and I don't get why adding to a loser reads as conviction.\n\nOther shorts were squeezed out and flipped long overnight, while this wallet doubled down on Dec 11.\n\nThe add dragged its own exit toward the price, the opposite of breathing room.\n\nIs this a short with a reason to stay, or an add that left no room to be wrong?\n\nThat print shuts it mechanically, so conviction or a trapped add: which side are you on, and why? Tell me.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-635.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T04:04:21.753890Z"
+    },
+    {
+      "id": "d0d616717629",
+      "text": "2,038.29 ETH was rescued from a thief and still never reached its owner, so who got saved?\n\nWhitehats outbid a sweeper bot set to pay 99.5% to the block builder, and that bid was paid out to stETH holders.\n\nNow the owner asks LDO holders to compensate him from the DAO treasury.\n\nI call that a rescue for everyone except the victim, and precedent says the vote still ends no.\n\nWhich side do you defend: the owner who lost it, or holders asked to pay for it?\n\n$ETH $LDO #Ethereum #Lido",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-970.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T04:32:14.493658Z"
     }
   ]
 }
