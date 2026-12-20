@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4b461d9f90d2",
-      "text": "74.6 million frozen ARB waits on a court while a separate 92.65 million ARB unlock lands this week, and I don't get why both get called supply.\n\nIs the scary part vesting to insiders, or hack proceeds that cannot move without a judge?\n\nThe vote said return them, so that pot is a legal queue, not a market queue.\n\nIf the unlock lands first and the frozen pot still sits, they were never one wave.\n\nTwo pots or one supply wave, which are you watching?\n\n$ARB #Arbitrum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-655.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398464950289217?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T14:38:12.531723Z"
-    },
-    {
       "id": "4e7716115b49",
       "text": "\"if ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90% and I am not selling,\" Vitalik wrote today.\n\nI don't get why that proves conviction when Arkham still links him to 224,250 ETH, a stack too visible to exit quietly.\n\nIf those linked wallets start sending ETH to exchanges, the not-selling story breaks; if they sit still, I was wrong to doubt it.\n\nConviction or trapped concentration, which side are you on and why?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-656.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T14:04:52.209144Z"
+    },
+    {
+      "id": "27419f427d14",
+      "text": "103 nominees cleared in one vote just after midnight, including new commissioners at the SEC and CFTC.\n\nHow does a senator approve a crypto regulator without ever voting on that regulator by name?\n\nTheir terms run as far as 2031, well past the January handover of the Senate majority.\n\nDefend that as normal staffing or admit the package did the approving, because both stories cannot be true.\n\n#CryptoRegulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post990-dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T14:38:16.546368Z"
     }
   ]
 }
