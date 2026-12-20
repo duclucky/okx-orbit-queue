@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f087378858a3",
-      "text": "The Fed starts buying $10 billion of Treasury bills tomorrow, days after raising rates, and I don't get how both are tightening.\n\nWait, is this plumbing for bank reserves, or easing with a different name?\n\nOnly that $10 billion adds reserves, yet Wall Street already expects $40 billion a month.\n\nIf January doubles it, plumbing was the cover story; if it stops, tightening holds.\n\nPlumbing or stealth easing, someone explain which one this is.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-660.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398502081068800?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T17:09:34.941728Z"
-    },
-    {
-      "id": "f8c051185582",
-      "text": "Coinbase certified 107 stock perps but only 57 open tomorrow, and I don't get why the rest get announced before they can trade.\n\nWait, is this a real launch, or a land grab on paper while a court fight still questions whether these are even legal security futures?\n\nIf the missing contracts get dates and volume follows, it was a launch; if they sit certified and silent, the filing was the product.\n\nReal launch or paper land grab, which side are you on and why?\n\n#Coinbase #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-661.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398507765458045?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T17:32:28.315435Z"
-    },
-    {
       "id": "45272bc8ef88",
       "text": "$24.15 million left AFX Trade with valid signatures, and I don't get why anyone still calls an audited bridge safe.\n\nWait, if no code broke and the dispute window still elapsed, was anyone actually watching the pause?\n\nIf AFX shows watchers challenged it in time, I was wrong; if the window passed in silence, the pause was decoration.\n\nCode audit or hot-key control, which one failed users here, and why?\n\n#Arbitrum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-662.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T17:04:19.381899Z"
+    },
+    {
+      "id": "c86537782e0a",
+      "text": "73% of the Bitcoin stolen from Coldcard users has never moved, five months after the theft.\n\nWho steals that much Bitcoin and then leaves it sitting in addresses everyone can watch?\n\nThe smaller waves got laundered through CoinJoins; the biggest pile never left its published addresses.\n\nIf those addresses move next, patience was the plan; if they stay frozen, the coins were too hot to spend.\n\n$BTC #Bitcoin #Coldcard",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post996-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T17:33:50.491316Z"
     }
   ]
 }
