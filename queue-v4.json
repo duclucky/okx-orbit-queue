@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ab0e0eff9998",
-      "text": "The liquidation line moved up to $46,451.63, and I don't get why a bigger bet reads as conviction when its exit moved closer.\n\nIt grew to 1,567 BTC, the largest long on Hyperliquid, while the line climbed with it.\n\nIs this a trader pressing a bounce, or a target that got bigger and closer at the same time?\n\nA dip to that line shuts the whole book at once, and no decision happens at the print.\n\nConviction or a bigger liquidation target: which side are you on, and why? Tell me.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-632.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398302221772084?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T03:36:19.698479Z"
-    },
-    {
       "id": "a09afb1503e9",
       "text": "CFX traded 171% above the global price on Upbit while Conflux produced no new block for hours, and I don't get why a sealed market reads as demand.\n\nIs this buyers paying for a token they cannot withdraw, or a book with no sellers left because only holders already on the exchange could sell?\n\nSealed premium or real demand: deposits reopening settles it, and I lose if the premium holds.\n\n$CFX #Conflux",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-633.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T03:10:20.823483Z"
+    },
+    {
+      "id": "0ca902180bae",
+      "text": "The UXLINK hacker lost $7.43 million closing a 72,000 ETH long, and that still does not repay the people he robbed.\n\nAm I missing a recovery step, or did the market collect the money instead of the victims?\n\nIf no freeze or repayment follows, this was punishment by price, not payback, so which one actually counts?\n\n$ETH #Ethereum #UXLINK",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance968dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T03:37:58.485638Z"
     }
   ]
 }
