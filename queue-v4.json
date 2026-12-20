@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "db954bea41eb",
-      "text": "An audit warned this flaw could drain Hylo, yet $5.19 million left in 12 seconds, and I don't get what an audit is for.\n\nTwo prices for one token drifted apart, and one wallet donated, sold high and bought low until the pool paid the difference.\n\nIf the bounty deadline brings the coins back, the warning was the save; if nothing returns, the audit was decoration.\n\nAudit that warned or audit that worked, the deadline picks the side, and depositors already paid the difference.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-627.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398257659069711?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T00:34:47.155082Z"
-    },
-    {
       "id": "fc35ec31ea61",
       "text": "Strategy sits about $24 billion underwater on coins bought at $75,409, and I don't get why that still reads as buying Bitcoin.\n\nIs this a buyer averaging down, or a company spending its new money on its own preferred stock instead of coins?\n\nIf the next filing shows money back to coins, the buyer story wins; if it keeps defending preferred stock, I lose.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-628.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T00:31:08.340711Z"
+    },
+    {
+      "id": "8c789f9a218e",
+      "text": "Wait, GM traded 75.8 million shares Friday, about nine times Thursday's volume, did a carmaker get nine times more popular overnight?\n\nIndex funds had to buy at Friday's close before GM joins the Nasdaq-100 Monday, so maybe nobody chose this volume, a rulebook did.\n\nMonday settles it: if volume collapses, it was forced flow, and if it stays hot, real buyers showed up.\n\nForced index flow or real demand, which side are you on and why? Explain it to me in the comments.\n\n$GMx #GeneralMotors",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance963dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T01:02:34.828248Z"
     }
   ]
 }
