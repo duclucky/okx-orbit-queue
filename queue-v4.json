@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b4b04439799d",
-      "text": "One wallet cast 15 million UNI for a fee hike, and I don't get why that is governance.\n\nIt still needs 40 million UNI to pass, so one holder carries the tally so far.\n\nGovernance working, or one holder lending it a quorum?\n\nThe hook passes the fee to the trader, yet the sample found no swaps to reprice.\n\nMore wallets voting kills the one-wallet read; a stalled tally proves it.\n\nOne-wallet governance or real consensus: which side are you on, and why? Tell me.\n\n$UNI #Uniswap",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-626.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398250936960562?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T00:07:55.654695Z"
-    },
-    {
       "id": "db954bea41eb",
       "text": "An audit warned this flaw could drain Hylo, yet $5.19 million left in 12 seconds, and I don't get what an audit is for.\n\nTwo prices for one token drifted apart, and one wallet donated, sold high and bought low until the pool paid the difference.\n\nIf the bounty deadline brings the coins back, the warning was the save; if nothing returns, the audit was decoration.\n\nAudit that warned or audit that worked, the deadline picks the side, and depositors already paid the difference.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-627.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T00:04:34.236868Z"
+    },
+    {
+      "id": "d56ed7fee1c5",
+      "text": "Wait, a fresh wallet pulled 350 billion PEPE off Binance and holds no ETH, so how is it supposed to move any of it?\n\nThat is a fortune parked in a wallet that cannot pay gas, which sounds less like conviction and more like a locked drawer.\n\nAnd it is only 0.08% of supply, so calling one stuck wallet accumulation feels generous to me.\n\nUntil ETH lands in that wallet, I am calling it a locked drawer, not accumulation, and the bulls can argue with the empty gas tank.\n\n$PEPE #Pepe",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance962dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T00:31:08.340711Z"
     }
   ]
 }
