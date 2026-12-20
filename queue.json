@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "66d97eb3d53d",
-      "text": "$47.41 million went into leveraged Bitcoin ETFs in Korea during the crash, and I don't get why the dip needed leverage on top.\n\nThey also paid a 4.81% kimchi premium at the peak, so was that conviction or chasing the bounce faster?\n\nI think paying a premium for twice the daily move is not dip buying, it is impatience with a ticker.\n\nIf the next SEIBro print shows them still buying after the premium fades, I will call it conviction.\n\nConviction or impatience, which side?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-649.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398420791411031?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T11:38:27.753053Z"
-    },
-    {
-      "id": "1fa41d42d7db",
-      "text": "Smarter Web sold 805 BTC to clear its Coinbase loan, then bought back 0.59 BTC, and I don't get why that counts as rebuilding.\n\nThe buyback came from preferred shares paying a double-digit yearly dividend, so is this discipline or paying rent to look bullish again?\n\nIf the next disclosure shows real size returning, I will call it a rebuild; until then it looks like a receipt.\n\nRebuild or receipt, which side are you on?\n\n$BTC #Bitcoin #Treasury",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-650.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398427275667137?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T12:05:11.755414Z"
-    },
-    {
       "id": "e2c708f1d4e7",
       "text": "$131 million was liquidated in 24 hours and 67% of it was shorts, and I don't get why Bitcoin is still flat.\n\nIf shorts paid two thirds of the bill, was that a squeeze or just forced buying into bids that would not chase?\n\nI think a real squeeze lifts price after the forced buying; if the next print flips to longs, this was rent, not fuel.\n\nSqueeze or rent, which side are you on, tell me in the comments?\n\n$BTC #Bitcoin #Liquidations",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-651.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T11:36:32.482450Z"
+    },
+    {
+      "id": "8736787e85ee",
+      "text": "Ether's futures pile grew 0.71% in coins in Saturday's bounce, while Bitcoin's shrank 1.74%.\n\nBoth rose, so why did only one add new bets?\n\nI thought a rebound means buyers arrived, not sellers carried out.\n\nEther ETFs took fresh money this week; Bitcoin's inflow stayed tiny beside what left.\n\nIs Ether leading, or is Bitcoin the one nobody new showed up for?\n\nIf Monday money follows Ether again, leadership wins; if it rotates to Bitcoin, the weekend fooled me.\n\n$BTC $ETH #Bitcoin #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance985dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T12:10:43.757444Z"
     }
   ]
 }
