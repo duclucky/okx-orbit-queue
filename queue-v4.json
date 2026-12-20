@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2020ef4826a3",
-      "text": "$10.4 billion of USDT reached a sanctioned Russian network, and I don't get how only six wallets got frozen.\n\nWait, if Tether can freeze any address it identifies, was the problem seeing them or acting?\n\nThe FT needed leaked ledgers to map them, so a freeze button is only as good as its address list.\n\nIf more wallets freeze now, it was visibility; if none do, enforcement was the bottleneck.\n\nVisibility gap or weak enforcement, someone explain which one this is.\n\n$USDT #Tether",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-658.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398487728925211?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T16:11:09.475230Z"
-    },
-    {
       "id": "667122c838d0",
       "text": "$15 million from BlackRock and Fidelity to guard Bitcoin, and I don't get who asked Wall Street to guard the thing built to need nobody.\n\nWait, is this paying for research, or buying a seat when someone decides if Satoshi's 1.1 million coins get frozen?\n\nThey fund, review and test the proposals, but have taken no public freeze position, so that first statement settles it.\n\nIf they stay silent on the freeze, it was research money; if they speak, the seat was the point.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-659.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T16:09:05.352027Z"
+    },
+    {
+      "id": "ea82029a406d",
+      "text": "About $10 billion of Bitcoin options expire on Christmas Day, with max pain far above where Bitcoin trades.\n\nAm I supposed to read that as a magnet pulling price up, or just old strikes the market left behind?\n\nAt Sunday's price, 97% of those calls expire worthless, and settlement has landed below max pain every Friday since mid-October in one tracker's record.\n\nMagnet or leftover, which side are you on before Christmas?\n\n$BTC #Bitcoin #Options",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post994-dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T16:31:46.534204Z"
     }
   ]
 }
