@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5851011a6b41",
-      "text": "Hayes doubled his directional risk with $2.61 million of HYPE, ENA and UNI, and I don't get why the smallest leg is doing the heavy lifting.\n\nUNI is up 5.12% in a day while ENA, his biggest leg, still sits below what he paid for it.\n\nIs this quantity beating price, or one green leg covering a basket that has barely moved?\n\nIf ENA reclaims his entry next, quantity wins; if UNI gives the move back first, the doubling was a louder nibble, pick the leg that settles it.\n\n$UNI $ENA $HYPE #Uniswap",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-644.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398383697051893?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T09:07:44.187171Z"
-    },
-    {
       "id": "b6053ddd6dcd",
       "text": "$8.74 million, mostly ETH, still sits on Abstract, and I don't get why everyone repeats the shutdown date like it is the deadline.\n\nThe native bridge can take a full day to settle, so the last day may already be too late.\n\nNo forced exit, no rescue claim on the other side either.\n\nI think the honest deadline is the day before the poster date, unless a rescue claim appears.\n\nReal deadline or calendar deadline, which are you trusting, tell me in the comments?\n\n$ETH #Ethereum #Layer2",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-645.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T08:59:01.171107Z"
+    },
+    {
+      "id": "34dd426f8b18",
+      "text": "$119.8 million of USDf landed in one wallet in three moves, and total supply grew by almost exactly that much the same day.\n\nSo was that fresh demand arriving, or one depositor minting dollars to itself and calling it growth?\n\nNothing left the wallet, and supply is still below last month, so I read one big refill, not a crowd rushing in.\n\nFresh demand or one-wallet refill, the next supply print settles it.\n\n$USDf #FalconFinance",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance980dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T09:35:16.566683Z"
     }
   ]
 }
