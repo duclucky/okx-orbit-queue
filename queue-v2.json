@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1f77d6b8d2d7",
-      "text": "Stablecoins fell $14.7 billion, then added $2.59 billion back, and I don't get why the second print erases the first.\n\nSupply grows only when someone hands an issuer dollars for new coins, so this is deposits, not price.\n\nIs this USDC buyers reloading, or issuers restocking after a month of redemptions?\n\nIf the next total falls back to where the run started, the reload read dies.\n\nReloading buyers or restocking issuers: the next total settles it.\n\n$USDC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-625.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398244936238819?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-12T23:43:07.106073Z"
-    },
-    {
       "id": "b4b04439799d",
       "text": "One wallet cast 15 million UNI for a fee hike, and I don't get why that is governance.\n\nIt still needs 40 million UNI to pass, so one holder carries the tally so far.\n\nGovernance working, or one holder lending it a quorum?\n\nThe hook passes the fee to the trader, yet the sample found no swaps to reprice.\n\nMore wallets voting kills the one-wallet read; a stalled tally proves it.\n\nOne-wallet governance or real consensus: which side are you on, and why? Tell me.\n\n$UNI #Uniswap",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-626.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-19T23:36:12.313672Z"
+    },
+    {
+      "id": "4cc83ff9ebc3",
+      "text": "Wait, WLD futures volume was more than six times spot volume, so who actually bought the coin?\n\nShorts were 84% of liquidations, and no confirmed link ties the rally to OpenAI or token demand.\n\nI do not get calling that demand when forced buybacks can do the lifting.\n\nIf spot keeps lagging futures, the squeeze story wins and my dumb question was the tell.\n\nReal buyers or a squeeze wearing a breakout costume, which one is it?\n\n$WLD #Worldcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance961dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T00:04:34.236868Z"
     }
   ]
 }
