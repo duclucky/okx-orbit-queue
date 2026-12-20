@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1906421df1a1",
-      "text": "Polygon moves 70.49 million $POL today with no signature from the wallets holding it, and I don't get how that is not rewriting ownership.\n\nWait, is this recovery from attackers, or proof any balance can move if validators agree the owner is bad?\n\nThe fork installs a sweeper anyone can trigger, but only to fixed recovery wallets, so the test is whether this stays a one-off.\n\nIf it never repeats, recovery; if the next dispute gets a fork too, precedent. Tell me which you see.\n\n$POL #Polygon",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-664.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398531222704322?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T19:07:56.079265Z"
-    },
-    {
       "id": "f1c0894d7517",
       "text": "Polymarket goes dark for 2 hours today to install an engine it says is roughly 10 times faster, and I don't get why faster needs everyone locked out first.\n\nWait, if the new engine is that fast, why reopen close-only first instead of just opening?\n\nIf full trading resumes clean, speed wins; if another maintenance window gets used this week, the lockout was the warning. Speed or lockout, tell me which you see.\n\n#Polymarket #PredictionMarkets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-665.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T19:04:10.137419Z"
+    },
+    {
+      "id": "92f3434097b1",
+      "text": "A bridged DOGE mint created tokens with no backing, then 100 billion of them sold for 1,353 ETH three minutes later.\n\nI thought buying DOGE on Ethereum meant real Dogecoin was sitting somewhere behind it.\n\nNative Dogecoin was not the target; the bridge copy and its minter signature were.\n\nDo you trust the ticker you see, or the bridge signature you never check?\n\n$ETH #Dogecoin #BridgeSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1000-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T19:30:34.533819Z"
     }
   ]
 }
