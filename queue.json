@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "45272bc8ef88",
-      "text": "$24.15 million left AFX Trade with valid signatures, and I don't get why anyone still calls an audited bridge safe.\n\nWait, if no code broke and the dispute window still elapsed, was anyone actually watching the pause?\n\nIf AFX shows watchers challenged it in time, I was wrong; if the window passed in silence, the pause was decoration.\n\nCode audit or hot-key control, which one failed users here, and why?\n\n#Arbitrum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-662.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398515983444899?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T18:06:04.267109Z"
-    },
-    {
       "id": "6b5d3d403b42",
       "text": "A fully paid buy with no delivery inside 28 days can count as leveraged, and I don't get why declining margin does not settle it.\n\nWait, is the risk the loan I refused, or the offer in the paperwork?\n\nThe CFTC read says the offer pulls the trade in, and coins on an exchange ledger are not delivered until I hold the keys.\n\nComments close December 14, and the draft text after shows if paid buyers stay in.\n\nOffer or borrowing, tell me which should decide. I keep picking borrowing.\n\n#CFTC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-663.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T17:33:50.491316Z"
+    },
+    {
+      "id": "7fd23b9af4d7",
+      "text": "House of Doge missed seven payments, owes $5.82 million, and freed every locked-up holder the day before telling the market.\n\nThe lender may sell collateral, and the filing does not say if the bill was paid or what secures it.\n\nAm I dumb for seeing an exit door opened before the fire was named, or is this dead-listing cleanup?\n\nA payment disclosure or collateral sale settles it, and I back exit door until the money shows.\n\nIn the comments: exit door, or cleanup?\n\n$DOGE #Dogecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post997-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T18:10:18.777111Z"
     }
   ]
 }
