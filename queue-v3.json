@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "667122c838d0",
-      "text": "$15 million from BlackRock and Fidelity to guard Bitcoin, and I don't get who asked Wall Street to guard the thing built to need nobody.\n\nWait, is this paying for research, or buying a seat when someone decides if Satoshi's 1.1 million coins get frozen?\n\nThey fund, review and test the proposals, but have taken no public freeze position, so that first statement settles it.\n\nIf they stay silent on the freeze, it was research money; if they speak, the seat was the point.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-659.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398493993329411?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T16:36:24.659797Z"
-    },
-    {
       "id": "f087378858a3",
       "text": "The Fed starts buying $10 billion of Treasury bills tomorrow, days after raising rates, and I don't get how both are tightening.\n\nWait, is this plumbing for bank reserves, or easing with a different name?\n\nOnly that $10 billion adds reserves, yet Wall Street already expects $40 billion a month.\n\nIf January doubles it, plumbing was the cover story; if it stops, tightening holds.\n\nPlumbing or stealth easing, someone explain which one this is.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-660.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T16:31:46.534204Z"
+    },
+    {
+      "id": "880866989611",
+      "text": "Palantir revenue nearly doubled at 96% growth, yet new contract value grew only 6%, so why do buyers act like the future is signed?\n\nRevenue is money from deals already won; contract value is the next pile being built.\n\nI read that gap as a great present being priced like a guaranteed future.\n\nIf February signings speed up again, the growth crowd was right; if they stay slow, the price borrowed from tomorrow.\n\nSigned future or borrowed future, February settles it.\n\n$PLTRB #Palantir #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post995-dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T17:04:19.381899Z"
     }
   ]
 }
