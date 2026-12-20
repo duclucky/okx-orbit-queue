@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4e7716115b49",
-      "text": "\"if ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90% and I am not selling,\" Vitalik wrote today.\n\nI don't get why that proves conviction when Arkham still links him to 224,250 ETH, a stack too visible to exit quietly.\n\nIf those linked wallets start sending ETH to exchanges, the not-selling story breaks; if they sit still, I was wrong to doubt it.\n\nConviction or trapped concentration, which side are you on and why?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-656.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398472936033094?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T15:10:55.903457Z"
-    },
-    {
       "id": "7f0279fedc50",
       "text": "Scaramucci says Bitcoin could fall into the low $30,000s very easily, and I don't get why that warning matters when he won't short it.\n\nHis average cost is about $6,000, so even the low $30,000s leaves him deep in profit while newer holders take the pain.\n\nCheap warning from a $6,000 cost basis, or honest capitulation call, which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-657.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T15:03:34.406692Z"
+    },
+    {
+      "id": "90f783aaa1a3",
+      "text": "Binance took in 32,289 BTC in seven days while all exchanges together gained only 11,815 BTC, and I cannot make that tell one sell story.\n\nThe gap means other exchanges lost coins on net, so this looks less like a rush to sell and more like coins changing venue.\n\nIf the total starts rising with Binance next week, the broad sell story wins and I am wrong.\n\nVenue shuffle or staged selling, the next flow print settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance992dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T15:32:35.332337Z"
     }
   ]
 }
