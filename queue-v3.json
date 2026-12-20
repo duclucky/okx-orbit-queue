@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6b5d3d403b42",
-      "text": "A fully paid buy with no delivery inside 28 days can count as leveraged, and I don't get why declining margin does not settle it.\n\nWait, is the risk the loan I refused, or the offer in the paperwork?\n\nThe CFTC read says the offer pulls the trade in, and coins on an exchange ledger are not delivered until I hold the keys.\n\nComments close December 14, and the draft text after shows if paid buyers stay in.\n\nOffer or borrowing, tell me which should decide. I keep picking borrowing.\n\n#CFTC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-663.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398523175787693?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T18:35:08.688068Z"
-    },
-    {
       "id": "1906421df1a1",
       "text": "Polygon moves 70.49 million $POL today with no signature from the wallets holding it, and I don't get how that is not rewriting ownership.\n\nWait, is this recovery from attackers, or proof any balance can move if validators agree the owner is bad?\n\nThe fork installs a sweeper anyone can trigger, but only to fixed recovery wallets, so the test is whether this stays a one-off.\n\nIf it never repeats, recovery; if the next dispute gets a fork too, precedent. Tell me which you see.\n\n$POL #Polygon",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-664.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T18:34:25.021328Z"
+    },
+    {
+      "id": "4bae4512f441",
+      "text": "Intel shares climbed about 15% in three sessions with no new Intel numbers behind the move.\n\nDid Intel suddenly get better, or did the whole chip index just drag it uphill?\n\nOutside foundry customers were only about 2.5% of revenue last quarter, and the next report still has to prove margins recover.\n\nIf the gain fades like the last one did, sector lift was the story; if it holds into that report, Intel finally did the lifting.\n\n$INTCB #Intel #Semiconductors",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post999-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T19:04:10.137419Z"
     }
   ]
 }
