@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "535a8e4b0a06",
-      "text": "Two Nevada lawmakers filed to kill the CFTC rule, and I don't get why that kills it.\n\nIt takes effect on February 8 unless both chambers pass the kill and it survives a veto.\n\nThe rule only sets a test per contract, so the filing bans nothing on its own.\n\nIs this stopping sports betting by another name, or a filing changing nothing yet?\n\nA passed vote kills it; February 8 first lets contracts list.\n\nRule dead or rule live: the vote picks it, and I lose if contracts list.\n\n#PredictionMarkets",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-630.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398283248073827?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T02:21:16.724776Z"
-    },
-    {
       "id": "20d46ebb8344",
       "text": "Polymarket traders price Bitcoin at 45.5% to close above $48,000 at the noon candle, and I don't get why that reads as doubt when the level already printed today.\n\nThe noon candle alone decides it, not the day, so a morning print above the level counts for nothing then.\n\nIs the crowd doubting the reclaim, or pricing thin Sunday trading that can drag the close back under?\n\nAbove $48,000 or below it at noon: which side does the crowd get wrong?\n\n$BTC #PredictionMarkets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-631.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T02:02:01.043538Z"
+    },
+    {
+      "id": "2962b1cb04d3",
+      "text": "Bybit INIT longs pay 1.0645% every eight hours while Bitget shorts pay 0.9996%, and that makes no sense to me.\n\nIs one crowd simply wrong, or does funding only measure which room got too full?\n\nEach venue prices its own perpetual, so I think the rent is local and the coin owes nobody a direction.\n\nIf the spread collapses with no big price move, the local-room read wins.\n\nLocal rooms or one crowd is wrong, tell me your side in the comments and why.\n\n$INIT #Initia #FundingRate",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance966dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T02:36:56.471579Z"
     }
   ]
 }
