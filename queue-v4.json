@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8d3b2e68dae6",
-      "text": "ETH deposits to Binance averaged 27,148 coins a day for a month, and I don't get why that is called capitulation if a deposit is not a sale.\n\nReserves rose 34% while nobody can prove those coins were sold, so is this holders giving up or just parking coins where selling is easiest?\n\nIf reserves keep rising next week, I will call it capitulation; if they fall back, the panic label was wrong, capitulation or parking?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-652.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398441822067608?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T13:04:17.488127Z"
-    },
-    {
       "id": "9109d7f27cef",
       "text": "Short-term holders sent 22,040 BTC to Binance and Coinbase, down from 97,600, and I don't get why fewer deposits is being called a bottom.\n\nA deposit is not a sale, so less arriving only means less new supply at the door.\n\nIs the seller rush over, or are buyers still missing while old coins already sit on exchanges?\n\nI think the rush eased, but that is not the same as demand returning; the next inflow print settles it.\n\nSeller exhaustion or missing buyers, which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-653.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T13:03:43.207143Z"
+    },
+    {
+      "id": "6f065f244b03",
+      "text": "Old Bitcoin wallets moved 1.84 million BTC in a month, so why read every moved coin as a sold coin?\n\nA move only means an old coin changed address, and Glassnode found about 86% of the oldest coins that moved in the crash stayed with the same owner.\n\nI read this as a custody reshuffle with real selling mixed in, not a clean exit by long-term holders.\n\nCustody reshuffle or quiet distribution, which side does the next exchange-inflow print support?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance988dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T13:32:04.000574Z"
     }
   ]
 }
