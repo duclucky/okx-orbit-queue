@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a09afb1503e9",
-      "text": "CFX traded 171% above the global price on Upbit while Conflux produced no new block for hours, and I don't get why a sealed market reads as demand.\n\nIs this buyers paying for a token they cannot withdraw, or a book with no sellers left because only holders already on the exchange could sell?\n\nSealed premium or real demand: deposits reopening settles it, and I lose if the premium holds.\n\n$CFX #Conflux",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-633.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398307451702118?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T03:57:42.959119Z"
-    },
-    {
       "id": "fb9a8f079ed6",
       "text": "The Fed median says 4.6%, yet the 2-year closed 1 basis point above the 5-year on Dec 11, and I don't get the recession read.\n\nThe 2-year prices the policy rate ahead, so a flip only says lower rates are expected later.\n\nBoth sat flat and equal two days earlier, so this is one basis point of movement, not a break.\n\nCuts priced in, or a flat curve rounding into a headline?\n\nRecession signal or rounding noise: if the 2-year falls to the funds rate, the cut story wins.\n\n#YieldCurve #Treasury",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-634.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T03:37:58.485638Z"
+    },
+    {
+      "id": "55519d591777",
+      "text": "Solana let developers test 8 KB post-quantum transactions on Edgenet, yet mainnet still cannot use those signatures, and that gap puzzles me.\n\nIs this real preparation for February, or a headline running ahead of the chain?\n\nA simple post-quantum transfer already fills most of the old size limit, so the bigger transaction is not decoration, it is the admission price.\n\nIf February slips, preparation becomes a promise, so defend preparation or promise in one reply.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance969dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T04:04:21.753890Z"
     }
   ]
 }
