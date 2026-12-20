@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b761d4fc2433",
-      "text": "Re raised reUSD pay to 350 bps, and I don't get why it also warned of an exit queue.\n\nWait, is that paying holders to stay, or paying them to wait?\n\nAbout a third of the money held left before the raise.\n\nRe is freeing reinsurance surplus to meet redemptions.\n\nMonday is the test: a queue opening or not.\n\nPick one for me: stay for the pay, or queue for the exit.\n\n#reUSD #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-672.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398590207501510?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T23:08:02.682546Z"
-    },
-    {
       "id": "e1e355a37d08",
       "text": "Individual NYC traders lost $52.5 million on Kalshi while institutional accounts gained over $340 million, and I don't get why that is called a fair market.\n\nWait, if one side keeps winning that big, is the other side trading or paying for the ads?\n\nI think today's sworn hearing is really about that split, so which side are you on: fair market or house edge?\n\n#PredictionMarkets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-673.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T23:04:15.320192Z"
+    },
+    {
+      "id": "788b8c886552",
+      "text": "32,094 BTC landed on Binance's books in a week, and I am supposed to read that as coins lining up to sell.\n\nDefiLlama counted only 7,129 BTC added to Binance's published wallets that week.\n\nSame exchange, same week, two counts far apart.\n\nSo which count gets to scare me, the big one or the published-wallet one?\n\nIf the next reading unwinds while price holds, plumbing beat the sale story.\n\nStaged sale or wallet-label mess, tell me which side you are on and why.\n\n$BTC #Bitcoin #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1008-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T23:33:26.842204Z"
     }
   ]
 }
