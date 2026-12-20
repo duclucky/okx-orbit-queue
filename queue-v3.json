@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "20d46ebb8344",
-      "text": "Polymarket traders price Bitcoin at 45.5% to close above $48,000 at the noon candle, and I don't get why that reads as doubt when the level already printed today.\n\nThe noon candle alone decides it, not the day, so a morning print above the level counts for nothing then.\n\nIs the crowd doubting the reclaim, or pricing thin Sunday trading that can drag the close back under?\n\nAbove $48,000 or below it at noon: which side does the crowd get wrong?\n\n$BTC #PredictionMarkets",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-631.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398289683717292?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T02:45:18.828762Z"
-    },
-    {
       "id": "ab0e0eff9998",
       "text": "The liquidation line moved up to $46,451.63, and I don't get why a bigger bet reads as conviction when its exit moved closer.\n\nIt grew to 1,567 BTC, the largest long on Hyperliquid, while the line climbed with it.\n\nIs this a trader pressing a bounce, or a target that got bigger and closer at the same time?\n\nA dip to that line shuts the whole book at once, and no decision happens at the print.\n\nConviction or a bigger liquidation target: which side are you on, and why? Tell me.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-632.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T02:36:56.471579Z"
+    },
+    {
+      "id": "c27b647d601c",
+      "text": "Alibaba hit a CNY30 billion AI revenue run rate three months early, yet shares barely moved Friday, and that shrug confuses me.\n\nIs AI too small to matter, or is the shrinking marketplace eating the good news?\n\nCloud grows fast while e-commerce revenue fell last quarter, so both can be true.\n\nIf AI keeps beating plan while commerce shrinks, Alibaba is a cloud company carrying a mall.\n\nCloud company carrying a mall, or mall with a cloud side business, defend your label.\n\n$BABAB #Alibaba #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance967dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T03:10:20.823483Z"
     }
   ]
 }
