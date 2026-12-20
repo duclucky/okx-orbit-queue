@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9db689961b7e",
-      "text": "Coinbase starts single-use keys for five UTXO networks today, and I don't get why that is quantum protection if staked assets still wait.\n\nWait, is the order set by risk, or by which wallets are easiest to move first?\n\nThe target is 85% of custody by February, and staked coins wait on each protocol, so I think this is an engineering queue wearing a security headline.\n\nIf staked assets get dates next, protection wins; if they keep waiting, queue wins.\n\n#Quantum #Custody",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-670.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398575027151497?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T22:06:17.930284Z"
-    },
-    {
       "id": "2c2b06659ff7",
       "text": "A 60.8% DAO vote handed an attacker admin control on Base, and I don't get why the protocol gets called fine.\n\nWait, did Unlock die from no money, or from governance giving away the keys?\n\nHosted tools close January 15.\n\nContracts outside Base keep running, but Base locks are compromised, so I think it lives only where the attacker holds no admin.\n\nIf Base locks empty first, compromised wins; if funds sit there after January 15, protocol lives was the dangerous half.\n\n$UP #UnlockProtocol",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-671.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T22:04:06.434781Z"
+    },
+    {
+      "id": "db9d3ef35ef3",
+      "text": "USDT supply shrank about $4.9 billion in a month, so why call that dry powder waiting to return?\n\nUSDC added only about $500 million over the same stretch.\n\nThat gap says most redeemed dollars never reappeared as another major stablecoin.\n\nIf total supply falls again on the next print, exit wins; if USDT supply stabilizes, pause wins.\n\nExit or pause, pick the side the next print will embarrass.\n\n$USDT $USDC #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1006-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T22:31:43.488626Z"
     }
   ]
 }
