@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "12e273ca4a5e",
-      "text": "ETH, BTC and SOL did 98% of dYdX trading in October, and I don't get why permissionless listings are suddenly the problem.\n\nWait, if the long tail was already dead, is setting its cap to zero a security pause or an admission?\n\nIf governance restores listings once the feeds harden, pause wins; if it never comes back, admission wins, so tell me your side and why.\n\n#dYdX #PerpDEX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-669.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398567984822806?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T21:37:34.923300Z"
-    },
-    {
       "id": "9db689961b7e",
       "text": "Coinbase starts single-use keys for five UTXO networks today, and I don't get why that is quantum protection if staked assets still wait.\n\nWait, is the order set by risk, or by which wallets are easiest to move first?\n\nThe target is 85% of custody by February, and staked coins wait on each protocol, so I think this is an engineering queue wearing a security headline.\n\nIf staked assets get dates next, protection wins; if they keep waiting, queue wins.\n\n#Quantum #Custody",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-670.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T21:04:28.142742Z"
+    },
+    {
+      "id": "4b05339520fe",
+      "text": "$1.2 million in LP positions left DexFi vaults across Base, Arbitrum and Robinhood Chain on Sunday night.\n\nThe upgrades came through DexFi's own multisig, signed with valid keys.\n\nI called that a hack in my head, then stopped: a lock opened with its own keys is a different failure.\n\nIf DexFi switches the code back and names how the keys were used, key theft wins; silence leaves admin control as the hole.\n\nOutside attacker with stolen keys, or admin control itself was the hole?\n\n#DeFi #DexFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1004-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T21:38:30.633591Z"
     }
   ]
 }
