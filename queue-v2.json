@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5af154c66be2",
-      "text": "Gate opened an investigation into BTW after its valuation hit $45 billion, and I genuinely don't get how an exchange warning and a valuation like that arrive together.\n\nOnly 7% of the supply was circulating, so is that a market value, or a price times coins that are still locked?\n\nGate clears it and the label keeps its float excuse, or Gate acts and the label was the whole trade: pick the side Gate has not picked yet.\n\n$BTW #Bitway",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-642.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398381414071322?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T08:58:12.977194Z"
-    },
-    {
       "id": "5851011a6b41",
       "text": "Hayes doubled his directional risk with $2.61 million of HYPE, ENA and UNI, and I don't get why the smallest leg is doing the heavy lifting.\n\nUNI is up 5.12% in a day while ENA, his biggest leg, still sits below what he paid for it.\n\nIs this quantity beating price, or one green leg covering a basket that has barely moved?\n\nIf ENA reclaims his entry next, quantity wins; if UNI gives the move back first, the doubling was a louder nibble, pick the leg that settles it.\n\n$UNI $ENA $HYPE #Uniswap",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-644.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T08:32:11.009330Z"
+    },
+    {
+      "id": "64ee184c4bd2",
+      "text": "Medline traded 83.0 million shares Friday, about seven times Thursday, and still closed down, so who was the index buying for?\n\nIt joins the Nasdaq-100 Monday, yet the close sat below the day's average price after an intraday high.\n\nWas that forced buying meeting eager sellers, or just a crowded door before Monday? Defend your side.\n\n$MDLNX #Medline #Nasdaq100",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance979dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T08:59:01.171107Z"
     }
   ]
 }
