@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "467c8f0d7894",
-      "text": "Bhutan's tracked wallets fell from about 13,000 BTC to about 500 BTC, and I don't get why headlines call all of it a sale.\n\nWait, does a wallet going empty prove the coins were sold, or only that they left?\n\nThe value figure measures coins no longer held, not money received, so the sale story is running ahead of the wallet.\n\nSold for cash or moved out of sight, the destination of those coins settles it.\n\n$BTC #Bitcoin #Bhutan",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-668.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398559750556404?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T21:04:24.336688Z"
-    },
-    {
       "id": "12e273ca4a5e",
       "text": "ETH, BTC and SOL did 98% of dYdX trading in October, and I don't get why permissionless listings are suddenly the problem.\n\nWait, if the long tail was already dead, is setting its cap to zero a security pause or an admission?\n\nIf governance restores listings once the feeds harden, pause wins; if it never comes back, admission wins, so tell me your side and why.\n\n#dYdX #PerpDEX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-669.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T20:32:51.994620Z"
+    },
+    {
+      "id": "6ec8bacba740",
+      "text": "SanDisk revenue rose 378% in its latest quarter, and Friday sellers treated that quarter like old news.\n\nSpot NAND wafer prices are down about half since October, while multiyear contracts cover only part of this year's bits.\n\nI thought price floors were built for exactly this crack, so why does the market price them near zero?\n\nJanuary guidance settles it: tell me in the comments, do floors hold or does spot win, and what print proves your side?\n\n$SNDKB #SanDisk #NAND",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1003-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T21:04:28.142742Z"
     }
   ]
 }
