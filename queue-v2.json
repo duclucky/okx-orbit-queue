@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2c2b06659ff7",
-      "text": "A 60.8% DAO vote handed an attacker admin control on Base, and I don't get why the protocol gets called fine.\n\nWait, did Unlock die from no money, or from governance giving away the keys?\n\nHosted tools close January 15.\n\nContracts outside Base keep running, but Base locks are compromised, so I think it lives only where the attacker holds no admin.\n\nIf Base locks empty first, compromised wins; if funds sit there after January 15, protocol lives was the dangerous half.\n\n$UP #UnlockProtocol",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-671.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398582832417840?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T22:37:55.179056Z"
-    },
-    {
       "id": "b761d4fc2433",
       "text": "Re raised reUSD pay to 350 bps, and I don't get why it also warned of an exit queue.\n\nWait, is that paying holders to stay, or paying them to wait?\n\nAbout a third of the money held left before the raise.\n\nRe is freeing reinsurance surplus to meet redemptions.\n\nMonday is the test: a queue opening or not.\n\nPick one for me: stay for the pay, or queue for the exit.\n\n#reUSD #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-672.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T22:31:43.488626Z"
+    },
+    {
+      "id": "60b563e9704a",
+      "text": "Tesla shares gained about 13% in a week on FSD wins, pricing software like it already changed the earnings base.\n\nThe FSD run rate adds only about 8% to 2027 earnings, so are buyers paying for subscriptions or for robotaxis with no revenue line yet?\n\nLate January needs subscription growth near the old pace; slow growth leaves robotaxis carrying the price alone.\n\nSubscriptions or robotaxis, which one is carrying this price?\n\n$TSLAB #Tesla #FSD",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1007-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T23:04:15.320192Z"
     }
   ]
 }
