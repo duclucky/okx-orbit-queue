@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e2c708f1d4e7",
-      "text": "$131 million was liquidated in 24 hours and 67% of it was shorts, and I don't get why Bitcoin is still flat.\n\nIf shorts paid two thirds of the bill, was that a squeeze or just forced buying into bids that would not chase?\n\nI think a real squeeze lifts price after the forced buying; if the next print flips to longs, this was rent, not fuel.\n\nSqueeze or rent, which side are you on, tell me in the comments?\n\n$BTC #Bitcoin #Liquidations",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-651.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398434344041170?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T12:33:52.598124Z"
-    },
-    {
       "id": "8d3b2e68dae6",
       "text": "ETH deposits to Binance averaged 27,148 coins a day for a month, and I don't get why that is called capitulation if a deposit is not a sale.\n\nReserves rose 34% while nobody can prove those coins were sold, so is this holders giving up or just parking coins where selling is easiest?\n\nIf reserves keep rising next week, I will call it capitulation; if they fall back, the panic label was wrong, capitulation or parking?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-652.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T12:33:24.640243Z"
+    },
+    {
+      "id": "0606c0d62275",
+      "text": "Sixty-seven issuers, Nvidia and Apple included, objected to tokenised copies of their shares, so whose stock is it?\n\nThe SEC gives issuers 30 days, and a timely objection is conclusive, no appeal, no expiry.\n\nI thought tokenising a share needed a buyer and a blockchain, not the company's permission.\n\nIf objections get withdrawn, open market lives; if the list grows, permission was the product.\n\nPermission market or open market: defend your side.\n\n#TokenizedStocks #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance987dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T13:03:43.207143Z"
     }
   ]
 }
