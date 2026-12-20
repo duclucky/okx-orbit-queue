@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c2688462b034",
-      "text": "He added 238.8 BTC to a short while BTC bounced, and I don't get why a winner presses here instead of banking it.\n\nHis liquidation sits just over $57,000, close enough that this bounce is either his exit liquidity or his trap.\n\nI think pressing here only looks smart if the bounce dies first, because a reclaim turns the best short of the year into fuel.\n\nPressing a winner or feeding a squeeze, which is it?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-646.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398398042451461?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T10:06:11.791883Z"
-    },
-    {
       "id": "685e762b0e7c",
       "text": "KuCoin swaps ACE 1:1 only for balances held before the Nov 22 mint, and I don't get why buying after the crash makes the same token worth less.\n\nThe team gave no compensation plan, so everyone after the line waits on a subsidy with no amount.\n\nI think the cutoff protects the snapshot, not the buyer who trusted the listed price.\n\nIf the subsidy lands near swap value, the line was fair; if it lands near zero, the line was the loss, which side are you on?\n\n$ACE #Fusionist",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-647.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T10:03:30.963612Z"
+    },
+    {
+      "id": "7b3dce06fdab",
+      "text": "Bitcoin holders are over $400 billion underwater on losers, so why is the net paper loss only $54.3 billion?\n\nAm I supposed to panic at the big number, or calm down because cheap old coins offset most of it?\n\nThe first counts only losers, the second nets winners against them, and long-term holders carry most of the pain.\n\nThat makes the big figure a census of trapped buyers to me, not cash that left.\n\nBottom signal or capitulation fuel, which reading wins before year-end?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance982dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T10:30:26.393079Z"
     }
   ]
 }
