@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c0b80a170b45",
-      "text": "$37.6 million of Kaspa left 15 wallets, and I don't get the rescue label when nobody explained the signing.\n\nLedger's signing flaw let a key be rebuilt from enough old signatures, so exposed addresses were open to anyone.\n\nIs this a rescue beating thieves to exposed keys, or a sweep nobody asked for?\n\nThe coins already moved to an unlabeled address, and Unlost saying how it signed is the next proof.\n\nRescue or unauthorized sweep: which side are you on, and why? Tell me.\n\n$KAS #Kaspa",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-629.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398274303019014?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T01:42:37.619332Z"
-    },
-    {
       "id": "535a8e4b0a06",
       "text": "Two Nevada lawmakers filed to kill the CFTC rule, and I don't get why that kills it.\n\nIt takes effect on February 8 unless both chambers pass the kill and it survives a veto.\n\nThe rule only sets a test per contract, so the filing bans nothing on its own.\n\nIs this stopping sports betting by another name, or a filing changing nothing yet?\n\nA passed vote kills it; February 8 first lets contracts list.\n\nRule dead or rule live: the vote picks it, and I lose if contracts list.\n\n#PredictionMarkets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-630.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T01:34:59.200022Z"
+    },
+    {
+      "id": "84467f2811b8",
+      "text": "About 96% of Bitcoin's net gain yesterday arrived in the first two hours, and the rest of the day mostly just defended it.\n\nSpot buyers paid up first, then short covering did the urgent buying, which sounds less like fresh demand arriving all day and more like a squeeze finishing early.\n\nIf Monday's US session pushes through Saturday's high on spot volume, I will drop the squeeze read.\n\nTwo-hour squeeze or real demand taking a rest, Monday settles it and I am on the squeeze side.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-965.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T02:02:01.043538Z"
     }
   ]
 }
