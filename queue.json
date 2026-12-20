@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9109d7f27cef",
-      "text": "Short-term holders sent 22,040 BTC to Binance and Coinbase, down from 97,600, and I don't get why fewer deposits is being called a bottom.\n\nA deposit is not a sale, so less arriving only means less new supply at the door.\n\nIs the seller rush over, or are buyers still missing while old coins already sit on exchanges?\n\nI think the rush eased, but that is not the same as demand returning; the next inflow print settles it.\n\nSeller exhaustion or missing buyers, which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-653.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398449964405368?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T13:37:14.659360Z"
-    },
-    {
-      "id": "cb9f5088f6c6",
-      "text": "Strategy already holds 853,000 BTC, and I don't get why Saylor's tracker post is being read like a purchase receipt.\n\nHe wrote \"Dots, don't panic,\" but that confirms no new buy, only a pattern people have seen before.\n\nIs tomorrow's disclosure going to show more BTC, or was this just calming words while the stack stayed still?\n\nNew dot or no new dot, the holdings update settles it, which side are you on?\n\n$BTC #Bitcoin #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-654.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398456562149896?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T14:04:20.994026Z"
-    },
-    {
       "id": "4b461d9f90d2",
       "text": "74.6 million frozen ARB waits on a court while a separate 92.65 million ARB unlock lands this week, and I don't get why both get called supply.\n\nIs the scary part vesting to insiders, or hack proceeds that cannot move without a judge?\n\nThe vote said return them, so that pot is a legal queue, not a market queue.\n\nIf the unlock lands first and the frozen pot still sits, they were never one wave.\n\nTwo pots or one supply wave, which are you watching?\n\n$ARB #Arbitrum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-655.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T13:32:04.000574Z"
+    },
+    {
+      "id": "a4830b43219a",
+      "text": "Coinbase may take 24% of a losing Bitcoin sale, so is the tax now on the sale instead of the profit?\n\nThe cut uses gross proceeds when a W-9 is unverified, and even a BTC-to-ETH swap can count with no dollars received.\n\nIf paperwork can block the exit or shrink it first, is that normal broker plumbing or a trap for old accounts?\n\n$BTC $ETH #Bitcoin #Coinbase",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance989dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T14:04:52.209144Z"
     }
   ]
 }
