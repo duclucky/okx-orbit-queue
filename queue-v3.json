@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5c178083a706",
-      "text": "Three exchanges shut CFX transfers while Conflux found no attack so far, and I don't get why the fix is an emergency hard fork.\n\nIs this a block-generation fault a fork patches cleanly, or a halt with no cause named that a fork only papers over?\n\nA fork that restores blocks and reopens deposits settles it for a fault; a fork with transfers still shut settles it the other way.\n\nFault patched or halt papered over: the fork picks it, and I lose if transfers stay shut after it.\n\n$CFX #Conflux",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-636.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398326471102724?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T05:15:15.347566Z"
-    },
-    {
-      "id": "4e7f0a2a6d6f",
-      "text": "The short built around the $48,344 line is gone, and I don't get why adding to it read as conviction.\n\nThe add dragged its exit toward the price, so the tape only had to reach a line it built itself.\n\nI think the print answers my last post the trapped way: a bigger bet, nearer tripwire, was never a supply signal.\n\nMinutes later it opened a 1,000 ETH short, so the question moves with it.\n\nConviction or a trapped add: which side called the $48,344 print right?\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-637.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398331215684671?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T05:34:04.978716Z"
-    },
-    {
       "id": "8720c4147b5a",
       "text": "Babylon lost 92% of its locked value, and I don't get why that reads as staking demand leaving.\n\nKraken pulled an estimated 33,000 BTC before its service ended.\n\nThe co-founder proposed shutting staking first, so the staker left early.\n\nHolders rejecting staking, or one staker leaving a protocol that was mostly its own book?\n\nA shutdown vote settles it for a decision; new deposits settle it for demand.\n\nOne staker leaving, or staking demand dying: which side are you on? Tell me.\n\n$BTC #Babylon",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-638.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T05:10:36.712095Z"
+    },
+    {
+      "id": "f60ad48ce2a7",
+      "text": "Grayscale staked 36,256 HYPE for its ETF, yet a16z asked to unstake 510,230 HYPE the same morning, and the smaller number is somehow the bullish headline.\n\nAm I meant to celebrate the lockup and ignore the far bigger unlock?\n\nUnstaking is not selling, even I know that much, but it is the step before selling becomes possible.\n\nIf those coins reach an exchange next, early profit-taking wins; if they sit still or restake, routine trim wins.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-972.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T05:38:56.578429Z"
     }
   ]
 }
