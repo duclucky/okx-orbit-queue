@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a4ffbff4f321",
-      "text": "Three trackers give three sizes for today's PIEVERSE unlock, $98 million to $164 million, and I don't get how anyone trades a number nobody can pin down.\n\nWait, is the real unlock the small one or the big one, or is there just no published schedule to check?\n\nNo tracker could check it against a project schedule, so the disagreement is the only verified fact here.\n\nIf the release lands quiet, tracker noise; if the float jumps, real unlock. Which do you believe?\n\n$PIEVERSE #Pieverse #TokenUnlocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-666.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398545759604782?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T20:07:10.925827Z"
-    },
-    {
-      "id": "a387a02d21b2",
-      "text": "634 BTC left 29 sealed Casascius pieces in one day, and I don't get why anyone breaks a hologram kept intact over a decade.\n\nWait, most moved inside two hours, so was this one owner panicking or a collector cashing out?\n\nNobody has shown a link to the quantum debate, and the chain cannot prove a seal was peeled.\n\nI think timing is the tell: fear moves in a burst, collecting does not.\n\nIf more seals break this month, fear is spreading; if this stops here, one owner took the money.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-667.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398551993165098?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T20:32:27.234487Z"
-    },
-    {
       "id": "467c8f0d7894",
       "text": "Bhutan's tracked wallets fell from about 13,000 BTC to about 500 BTC, and I don't get why headlines call all of it a sale.\n\nWait, does a wallet going empty prove the coins were sold, or only that they left?\n\nThe value figure measures coins no longer held, not money received, so the sale story is running ahead of the wallet.\n\nSold for cash or moved out of sight, the destination of those coins settles it.\n\n$BTC #Bitcoin #Bhutan",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-668.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T20:06:43.618934Z"
+    },
+    {
+      "id": "5664fee56f58",
+      "text": "Ethereum burned just 15 ETH in a day, against a 187 ETH daily average this month, so where did the deflation go?\n\nI thought busy blocks were supposed to shrink supply, not leave issuance almost untouched.\n\nIf tomorrow's burn stays near this level, cheap blocks win; if it jumps back, Sunday was just quiet.\n\n$ETH #Ethereum #ETHBurn",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1002-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T20:32:51.994620Z"
     }
   ]
 }
