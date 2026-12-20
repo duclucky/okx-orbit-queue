@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2c89bd3d93c1",
-      "text": "A 200 BTC short liquidates at $48,344, and I don't get why adding to a loser reads as conviction.\n\nOther shorts were squeezed out and flipped long overnight, while this wallet doubled down on Dec 11.\n\nThe add dragged its own exit toward the price, the opposite of breathing room.\n\nIs this a short with a reason to stay, or an add that left no room to be wrong?\n\nThat print shuts it mechanically, so conviction or a trapped add: which side are you on, and why? Tell me.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-635.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398317530119617?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T04:38:22.019870Z"
-    },
-    {
       "id": "5c178083a706",
       "text": "Three exchanges shut CFX transfers while Conflux found no attack so far, and I don't get why the fix is an emergency hard fork.\n\nIs this a block-generation fault a fork patches cleanly, or a halt with no cause named that a fork only papers over?\n\nA fork that restores blocks and reopens deposits settles it for a fault; a fork with transfers still shut settles it the other way.\n\nFault patched or halt papered over: the fork picks it, and I lose if transfers stay shut after it.\n\n$CFX #Conflux",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-636.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T04:32:14.493658Z"
+    },
+    {
+      "id": "9235f8b4a36e",
+      "text": "Index funds had to buy Hilton before Monday, yet 21.1 million shares traded Friday for a 0.02% move, and that math confuses me.\n\nWas that forced buying meeting eager sellers, or just a transfer price both sides had already agreed?\n\nMonday's first session without the deadline tells me which story was real, because a drop then means sellers were waiting.\n\nPick eager sellers or agreed transfer and tell me why I am misreading it.\n\n$HLTX #Hilton #Nasdaq100",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-971.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T05:10:36.712095Z"
     }
   ]
 }
