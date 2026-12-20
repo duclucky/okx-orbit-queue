@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b6053ddd6dcd",
-      "text": "$8.74 million, mostly ETH, still sits on Abstract, and I don't get why everyone repeats the shutdown date like it is the deadline.\n\nThe native bridge can take a full day to settle, so the last day may already be too late.\n\nNo forced exit, no rescue claim on the other side either.\n\nI think the honest deadline is the day before the poster date, unless a rescue claim appears.\n\nReal deadline or calendar deadline, which are you trusting, tell me in the comments?\n\n$ETH #Ethereum #Layer2",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-645.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398390797211205?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T09:36:29.196887Z"
-    },
-    {
       "id": "c2688462b034",
       "text": "He added 238.8 BTC to a short while BTC bounced, and I don't get why a winner presses here instead of banking it.\n\nHis liquidation sits just over $57,000, close enough that this bounce is either his exit liquidity or his trap.\n\nI think pressing here only looks smart if the bounce dies first, because a reclaim turns the best short of the year into fuel.\n\nPressing a winner or feeding a squeeze, which is it?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-646.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T09:35:16.566683Z"
+    },
+    {
+      "id": "9a7512e36cf3",
+      "text": "Twenty-three straight wins, then a $106 million ETH position got liquidated, so how much was skill?\n\nNow the same trader is shorting Bitcoin again. Confidence, or just refusing to sit out?\n\nA streak tells you how often, not what is left when the losing trade arrives.\n\nIf this short closes green, the comeback crowd gets proof; if it gets liquidated, leverage was waiting for a bad day.\n\nCopy the comeback if you believe the wins, fade it if you believe the liquidation.\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance981dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T10:03:30.963612Z"
     }
   ]
 }
