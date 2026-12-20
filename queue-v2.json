@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fc35ec31ea61",
-      "text": "Strategy sits about $24 billion underwater on coins bought at $75,409, and I don't get why that still reads as buying Bitcoin.\n\nIs this a buyer averaging down, or a company spending its new money on its own preferred stock instead of coins?\n\nIf the next filing shows money back to coins, the buyer story wins; if it keeps defending preferred stock, I lose.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-628.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398266445786794?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T01:11:18.177752Z"
-    },
-    {
       "id": "c0b80a170b45",
       "text": "$37.6 million of Kaspa left 15 wallets, and I don't get the rescue label when nobody explained the signing.\n\nLedger's signing flaw let a key be rebuilt from enough old signatures, so exposed addresses were open to anyone.\n\nIs this a rescue beating thieves to exposed keys, or a sweep nobody asked for?\n\nThe coins already moved to an unlabeled address, and Unlost saying how it signed is the next proof.\n\nRescue or unauthorized sweep: which side are you on, and why? Tell me.\n\n$KAS #Kaspa",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-629.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T01:02:34.828248Z"
+    },
+    {
+      "id": "c60034046032",
+      "text": "Tokenized funds reached $40.1 billion, but about 62% is Treasury and credit products, so did crypto win or did old finance just change clothes?\n\nCredit is more than half of what actually sits in DeFi, while much Treasury exposure stays whitelist-locked outside it, so the safest asset is the one open finance cannot freely use.\n\nIf that split stays, I will call this record-keeping with a credit side door, not open finance, and defenders of the label can take the other side.\n\n#RWA #TokenizedFunds",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance964dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T01:34:59.200022Z"
     }
   ]
 }
