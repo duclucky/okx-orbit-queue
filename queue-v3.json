@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7f0279fedc50",
-      "text": "Scaramucci says Bitcoin could fall into the low $30,000s very easily, and I don't get why that warning matters when he won't short it.\n\nHis average cost is about $6,000, so even the low $30,000s leaves him deep in profit while newer holders take the pain.\n\nCheap warning from a $6,000 cost basis, or honest capitulation call, which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-657.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398480635232002?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T15:42:07.202211Z"
-    },
-    {
       "id": "2020ef4826a3",
       "text": "$10.4 billion of USDT reached a sanctioned Russian network, and I don't get how only six wallets got frozen.\n\nWait, if Tether can freeze any address it identifies, was the problem seeing them or acting?\n\nThe FT needed leaked ledgers to map them, so a freeze button is only as good as its address list.\n\nIf more wallets freeze now, it was visibility; if none do, enforcement was the bottleneck.\n\nVisibility gap or weak enforcement, someone explain which one this is.\n\n$USDT #Tether",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-658.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T15:32:35.332337Z"
+    },
+    {
+      "id": "88cf4d72c9a4",
+      "text": "Hylo lost 78% of its Earn Pool in 12 seconds to a flaw its auditor had already written down, so what exactly did the audit protect?\n\nHylo is unstaking exploit proceeds to reopen its xSOL market, while Earn Pool depositors still have no repayment plan or date.\n\nIf compensation gets a date before xSOL reopens, recovery comes first; if the market reopens first, depositors were the footnote.\n\n$SOL #Solana #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance993dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T16:09:05.352027Z"
     }
   ]
 }
