@@ -2679,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T08:05:38.354456Z"
+    },
+    {
+      "id": "8a3d3d24e513",
+      "text": "Gala's own bridge admin minted 3.5 billion GALA in one block, so who was the bridge guarding against?\n\nThe same key unpaused it, emptied the reserves, then paused it again six minutes later.\n\nThat is not a code bug to me, that is one key holding the whole vault door.\n\nGala still had said nothing by Saturday, so the silence is part of the damage.\n\nIf its statement blames a stolen key, I will call it a custody failure; if not, defend trusting that bridge again.\n\n$GALA #GalaGames",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-978.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T08:32:11.009330Z"
     }
   ]
 }
