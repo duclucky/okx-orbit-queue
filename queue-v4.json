@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "60e6815b9c05",
-      "text": "1,428 ETH of stolen Hylo funds was swapped for USDS and parked in a yield vault, and I don't get why traced money stops to earn yield.\n\nThe same wallet still holds 2,741 ETH, so this was a split, not an exit.\n\nIs the parked slice waiting to come back, or hiding because a vault beats another bridge?\n\nFunds back means a pause; funds still earning means the pause was the plan.\n\nBounty pause or vault shelf: tonight picks the side, and I lose if it walks back.\n\n$ETH #Hylo",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-640.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398356082249242?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T07:16:13.218453Z"
-    },
-    {
       "id": "7fd6647a4679",
       "text": "Circle shares closed Friday at $44.08, and I don't get why the token spent the weekend above it.\n\nThe token printed $45.99 while shares were shut, days after Circle became Palantir and Quicknode's first design partner.\n\nHead start on Monday, or a premium with nowhere to land when shares reopen?\n\nMonday's open settles it: near the token, head start; back at the close, stranded premium.\n\nHead start or stranded premium: which side are you on, and why? Tell me.\n\n$CRCLB #Circle",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-641.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T07:07:58.278446Z"
+    },
+    {
+      "id": "dbe7b1f412d8",
+      "text": "Tether destroyed 474.3 million USDT, then the same amount left its treasury minutes later, so what exactly got destroyed?\n\nA court let the US Marshals liquidate Iran central bank wallets for judgment creditors, yet no public filing confirms a sale or payment.\n\nI call that proof of issuer power, not proof the victims recovered anything.\n\nIf a filing names the buyer and the payout, I will call it recovery; until then, defend calling it a seizure.\n\n$USDT #Tether #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance976dec20.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-20T07:29:45.661916Z"
     }
   ]
 }
