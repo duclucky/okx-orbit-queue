@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "32d3c9b7c3a3",
-      "text": "Bitwise plans to sell Italian retail the same Bitcoin exposure at 0.08% a year and 2% a year, and I don't get why the expensive one survives.\n\nWait, is the pricier ETP a legacy product waiting to empty out, or do buyers really not compare fees on the same shelf?\n\nIf January trading shows money choosing the cheap line, the expensive fee was inertia; if it keeps buyers, convenience beats maths, so explain which side wins.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-710.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398870742692231?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T18:09:20.188391Z"
-    },
-    {
       "id": "8d78be466a70",
       "text": "Kraken lets a holder borrow up to 84% of their BTC value in USDC, and I don't get how that is keeping the position.\n\nLiquidation can start at 87% loan-to-value, so is the maximum a real choice or a trap waiting for a small dip?\n\nInterest adds to the debt, so time alone pushes a maxed loan toward the edge; early liquidations would prove the trap, while borrowing far below the cap would prove liquidity.\n\nMaximum as freedom or maximum as trap, explain which one I am missing.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-711.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T18:04:26.998734Z"
+    },
+    {
+      "id": "5d30cebef843",
+      "text": "About $655,152 in USDC drained from SynFutures markets on Base after flash loans moved their prices.\n\nOne loan was about $168.4 million, so the attacker rented the price before taking the money.\n\nShould a market price be that easy to rent, or did a tiny pool meet borrowed size?\n\nIf more drains land before SynFutures pauses or speaks, broken pricing wins.\n\nBroken pricing or tiny pool, defend one side in a reply.\n\n$USDC #Base #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1046.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T18:36:12.587329Z"
     }
   ]
 }
