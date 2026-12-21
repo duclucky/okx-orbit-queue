@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "916a2038df5d",
-      "text": "Up to 15,000 Ethereum contracts could run out of gas under Glamsterdam, and I don't get why that rule ships unchanged tomorrow.\n\nWait, brave scaling, or app teams paying for a gas rule developers would not soften?\n\nHoodi, the final test, activates December 15, same day critical fixes are due.\n\nIf contracts break there, ship-it loses; if they pass, the warning was the expensive part.\n\nShip unchanged or fix contracts first, which side are you on, and why? Tell me in the comments.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-686.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398692976608255?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T06:08:24.451257Z"
-    },
-    {
       "id": "ba65f79381e5",
       "text": "SK hynix has bought back 94.17% of its planned shares, and I don't get why today's rebound makes anyone calm.\n\nWait, if only 870,000 shares are left, isn't the biggest buyer about to leave the room?\n\nI think this rebound is renting a bid that expires this week, unless a new buyback is announced.\n\nIf no new program appears when this one ends, rebound renters lose: real demand or rented bid, defend one.\n\n$SKHYB #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-687.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T06:08:08.753095Z"
+    },
+    {
+      "id": "c826b6e30067",
+      "text": "Kinexys moves about $10 billion a day, and JPMorgan will open its blockchain deposit accounts to Japanese banks.\n\nOne bank agreed to adopt, name undisclosed.\n\nWhy does a bank need second rails to move dollars and yen between its own branches?\n\nJPMorgan calls it backup for cyberattacks and system failures.\n\nI read resilience being sold, not crypto exposure.\n\nBackup rails or blockchain theatre, the first named bank sending live transfers settles it.\n\n#JPMorgan #Kinexys",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1022-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T06:35:39.190486Z"
     }
   ]
 }
