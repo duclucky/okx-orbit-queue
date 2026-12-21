@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6ad2d95e2034",
-      "text": "Validator support for XRP's lending upgrade fell from 30 to 9, and I don't get why this reads as a delay.\n\nWait, late audits found bugs, so is dropping support safety working, or validators walking away?\n\nI think the second read is scarier: a postponed feature can return, a validator set that stopped voting yes must be won back.\n\nIf support climbs back, I was wrong; if it stays in single digits, the delay story loses.\n\nSafety pause or quiet rejection, defend one, explain it to me.\n\n$XRP #XRPL",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-690.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398721443843458?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T08:01:53.260794Z"
-    },
-    {
       "id": "2569543ca513",
       "text": "GameStop sold its bitcoin at about $85,200 a coin, and I don't get why that still reads like a dumb exit.\n\nWait, bitcoin is near $47,100 now, so did GameStop lose money, or escape a much bigger loss by leaving early?\n\nIf bitcoin stays below that sale price, the embarrassing exit was the smart trade; a reclaim makes the treasury quitters look early.\n\nBad treasury trade or lucky escape, which is it, someone explain it to me.\n\n$BTC #Bitcoin #GameStop",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-691.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T07:33:10.518158Z"
+    },
+    {
+      "id": "3736ec03a077",
+      "text": "Grayscale raised Hyperliquid's next-year earnings estimate 50% to about $1.5 billion, so is HYPE a cheap stock now?\n\nThe earnings are annualized buybacks, and holders get no legal claim on assets or dividends.\n\nAm I buying a business, or just renting its buyback bid?\n\nIf the next monthly revenue print cools and buybacks shrink with it, the cheap-stock story breaks.\n\nCheap business or rented buyback, which one survives a quiet month?\n\n$HYPE #Hyperliquid #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1025-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T08:10:20.857089Z"
     }
   ]
 }
