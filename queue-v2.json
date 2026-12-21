@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cb6531ce8d35",
-      "text": "Anthropic's unlock tomorrow is only 2.2% of the company, and I don't get how the same shares are about 25% of the float.\n\nWait, is the small percentage real, or is the float the only pool that can trade?\n\nLocked shares cannot sell tomorrow, so the float denominator feels like the scary one.\n\nHeavy volume and a weak close tomorrow means the float mattered; a quiet session means holders sat still.\n\nSmall slice or a quarter of tradable shares, explain which one I should fear.\n\n$ANTB #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-704.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T15:10:51.792796Z"
-    },
-    {
-      "id": "7baa9a51822d",
-      "text": "A Cayman court handed BitMart customer assets to three provisional liquidators, and I don't get why users should call that protection.\n\nWait, if withdrawals stay frozen and claims are not open, what got protected today?\n\nNobody has said whether customers get coins back or queue with unsecured creditors, so control changed before ownership got answered.\n\nJan. 6 findings settle it: a clear customer pool means protection, a mixed creditor pool means the freeze got a court stamp.\n\n#BitMart #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-705.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T15:36:50.083463Z"
-    },
-    {
       "id": "69b0a83bdf03",
       "text": "Abstract still has about 4,133 ETH in its bridge ledger and shuts down at midnight UTC, and I don't get how late users are supposed to leave.\n\nWait, its own docs say native withdrawals can take up to 24 hours, so is the deadline an exit window or a trap for anyone starting now?\n\nIf in-flight withdrawals still get executed tomorrow, the deadline was soft; if they freeze, the clock was the whole story, so which side are you on?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-706.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T15:04:29.949200Z"
+    },
+    {
+      "id": "a2881aca923c",
+      "text": "$411.1 million net short sits in Hyperliquid's 600 largest addresses, bear costume or hedge?.\n\nRetail accounts there are 68.5% long.\n\nAm I supposed to believe the small accounts saw something the big wallets missed?\n\nEvery long liquidation pays the other side, so one crowd is funding the other's confidence.\n\nIf that net short shrinks while retail stays long, hedge wins and my bear read was lazy.\n\nWhale conviction or hedge costume, the next tracker print settles it.\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1040-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T15:38:22.035291Z"
     }
   ]
 }
