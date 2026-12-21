@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c1d111f36398",
-      "text": "More than 65% of Dogecoin derivatives traders are long, and I don't get why that reads as confidence after a fall of nearly 60%.\n\nWait, open interest tops $100 million while spot volume stays low, so are longs buying the bottom or renting a bounce nobody spot-bought?\n\nIf spot volume stays quiet while longs crowd in, the bounce side loses and my confusion was the tell.\n\nCrowded bottom or rented bounce: the next spot-volume print settles it, pick your side first.\n\n$DOGE #Dogecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-694.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398750450973229?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T09:59:57.754696Z"
-    },
-    {
       "id": "1997f5399464",
       "text": "Japan is expected to raise rates to 1.5% on Friday, yet the yen ended last week at 161.56 per dollar, and I do not get it.\n\nI thought higher rates made a currency stronger, not weaker.\n\nMaybe everyone already expected this hike, so only a surprise about the next one moves bitcoin and yen-funded trades.\n\nIs the danger the hike itself, or everyone repaying cheap yen at once?\n\nIf the yen jumps Friday, it was not priced in; if it stays weak, nobody believed the hike would bite.\n\n$BTC #Bitcoin #BOJ",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-695.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T09:38:27.517798Z"
+    },
+    {
+      "id": "f8e4209530d6",
+      "text": "XRP whales sent only about 159 million tokens to Binance in a month, so selling pressure should be gone, right?\n\nSellers still initiated 53.2% of XRP spot volume there.\n\nAm I watching whales hold back, or old balances already on the exchange doing the selling?\n\nA deposit chart cannot see coins that arrived months earlier.\n\nIf sellers keep leading while whale deposits stay this low, the quiet-whale story loses.\n\nQuiet whales or old balances selling, which one is setting the price?\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1029-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T10:09:24.205377Z"
     }
   ]
 }
