@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5fef42fa2eb5",
-      "text": "The biggest ADA wallets added 280 million tokens while mid-sized holders shed 70 million, and I don't get the dip-buying celebration.\n\nWait, if large wallets absorb what smaller large wallets sell, is this a bottom forming or coins moving up the ladder?\n\nA green weekly close with big wallets still adding helps the bottom side, another red week helps the ladder side.\n\nBottom forming or coins moving up the ladder: defend one side before that close prints.\n\n$ADA #Cardano",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-698.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T12:02:24.872021Z"
-    },
-    {
       "id": "ab9abc9c2316",
       "text": "Bitcoin just packed 11,423 transactions into one block and paid about $80 in fees, and I don't get how both can be true.\n\nWait, almost every transaction was an automated mint of the same collectible token, so is the network busy or just full of bots copying each other?\n\nIf the next crowded blocks still pay near zero in fees, the bot side wins and my confusion was the tell.\n\nBusy network or bot traffic: which one explains a record block that pays almost nothing?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-699.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T11:32:51.385324Z"
+    },
+    {
+      "id": "fa6fe53b3765",
+      "text": "Grayscale's Zcash ETF took in $1.58 million last week for a second straight inflow week.\n\nSpot and futures markets sent out $283.82 million in the same stretch.\n\nHow can institutions be arriving when the trading crowd is leaving through a door that much bigger?\n\nNext week's flows settle it: ETF inflows rising with outflows shrinking supports accumulation, another outflow wave supports drowning.\n\nIs the ETF bid early accumulation, or a small bid getting drowned by sellers?\n\n$ZEC #Zcash #Privacy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1033-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T12:14:35.764881Z"
     }
   ]
 }
