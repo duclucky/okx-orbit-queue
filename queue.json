@@ -2679,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T08:10:20.857089Z"
+    },
+    {
+      "id": "c6250882d151",
+      "text": "Nine hours after losing 777,349 USDT, the MYTH vault held more stablecoins than before the attack, so did it recover or sell the hole to its own pool?\n\nHow is that a rescue if the pool ended 109,969 USDT poorer than before the attack?\n\nRecovery if the project refills the pool, loss-shifting if liquidity providers keep the cheaper token.\n\n$MYTH #BNBChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1026-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T08:31:09.106442Z"
     }
   ]
 }
