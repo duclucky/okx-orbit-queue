@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "553ecdeef005",
-      "text": "HEI longs are paying +0.2330% funding while the contract gets force-settled today, and I don't get why anyone pays rent on a room being demolished.\n\nWait, if every position closes at 09:00 UTC anyway, is that funding a bet or just a fee for leaving last?\n\nI think the delisting clock, not the chart, is trading this coin now: last squeeze or forced exit, pick the side the settlement price will embarrass.\n\n$HEI #Heima",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-674.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398605563501408?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T00:11:02.329074Z"
-    },
-    {
       "id": "ccad58b56228",
       "text": "One CFG for one Centrifuge share sounds equal until you ask what a share is worth, and nobody has published that.\n\nWait, Coinbase stops CFG trading December 18 and will not run the conversion, so who holds the door?\n\nI think the ratio is easy and the missing valuation is the price: an unpriced share is not automatically worth more than a tradable token.\n\nIf conversion opens with valuation and rights, upgrade; if only a deadline, locked door: which side?\n\n$CFG #Centrifuge #RWA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-675.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T00:08:21.684653Z"
+    },
+    {
+      "id": "ca8a0b3cc1d6",
+      "text": "Robinhood already holds $37.9 billion of customer crypto and wants a bank charter to hold it under a new supervisor.\n\nThe proposed trust bank would take no deposits, make no loans and carry no FDIC insurance for the coins.\n\nSo what gets safer for customers, the vault or just the nameplate on the vault?\n\nI read this as a custody label race, with Robinhood one of 15 applicants in the OCC queue.\n\nSafer custody or a fancier label, defend your side.\n\n#Robinhood #CryptoCustody",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1010-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T00:32:58.183635Z"
     }
   ]
 }
