@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1f4bc3030662",
-      "text": "BNB Chain targets 100,000 transactions a second on its new chain and I don't get why holders should cheer before the fee rules exist.\n\nWait, no new token sounds kind, but if the new fees do not feed the burn, is BNB the coin of the chain or just its logo?\n\nIf the fee rules publish a burn share, I worried for nothing; if they stay silent, speed was the whole gift.\n\nSpeed with a burn, or speed without one: which one are holders actually being promised?\n\n$BNB #BNB",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-718.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T22:05:37.317017Z"
-    },
-    {
-      "id": "cf5b5d49e43b",
-      "text": "$194 million of longs got liquidated in 24 hours, and I don't get why 70.2% of Binance BTC accounts are still long.\n\nWait, if the flush already happened, why is the crowd still leaning the same way it got flushed?\n\nA flush that leaves the lean untouched was not a reset, it was a refill.\n\nFlush finished or flush refilled, the next long-share print settles it, so name your side before it prints.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-719.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T22:30:53.369659Z"
-    },
-    {
       "id": "6369d5224ee9",
       "text": "Wells Fargo cut its Meta target to $900, kept Overweight, and I don't get how both are the calm answer.\n\nWait, if Ads Manager itself had high disruptions on Sunday, is this a one-night glitch or a crack in the machine that sells the ads?\n\nA target cut with a buy rating says cheaper, not broken.\n\nIf ad tools break again on a weekday, the glitch story dies; if they never do, I worried over one bad night.\n\nOne bad night or a fragile ad machine: tell me which one you are pricing.\n\n$METAB #Meta",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-720.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T22:05:29.469948Z"
+    },
+    {
+      "id": "cb3b91037841",
+      "text": "A treasury company sold 70,000 SOL for debt and closed its share-sale program on the same day, which leaves the coin as the only tap.\n\nAm I missing a third door, or does every next payment now come out of the same 302,000 SOL?\n\nManagement calls it strengthening the balance sheet, and shareholders dodge dilution while SOL holders absorb the supply.\n\nIs this discipline that protects shareholders, or a forced seller with a cleaner label?\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1054-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T22:31:29.615451Z"
     }
   ]
 }
