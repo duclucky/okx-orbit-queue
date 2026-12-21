@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d82bab5d832f",
-      "text": "Hayes named four stallions, but trackers only found about $3.85 million of buying in HYPE, ENA and UNI, and I don't get where ZEC is hiding.\n\nWait, is ZEC sitting on an exchange, or is the loudest name the one with no wallet behind it?\n\nI think a list is not a position until the missing coin shows up somewhere checkable.\n\nIf a ZEC transfer lands in a Hayes-tied wallet, the four-name story wins; until then, exchange stash or empty stall, which side are you on?\n\n$HYPE $UNI $ENA #ArthurHayes",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-680.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398648069369959?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T03:03:34.790175Z"
-    },
-    {
       "id": "432751d9c253",
       "text": "Bitcoin finally closed a week green after nine red weeks and a 46% slide, and I don't get why one small gain gets called a bottom.\n\nWait, if the week only rose about 2.5% to $47,587, is that buyers returning or sellers just taking a week off?\n\nI think a streak ending is not the same as demand returning, because the candle is tiny next to the fall before it.\n\nBottom or breather: which one does next Sunday prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-681.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T02:34:15.780013Z"
+    },
+    {
+      "id": "2dee1f7f87b6",
+      "text": "Armstrong calls tokenized stocks part of \"what actually works\" in crypto.\n\nThen why is the whole sector only $2.8 billion across 250 tokens, am I early or is \"works\" doing heavy lifting?\n\nI read that as a distribution pitch running ahead of demand.\n\nIf sector value jumps after Monday's US session, early wins; if it stays tiny, the pitch was the product.\n\nEarly or oversold?\n\n#TokenizedStocks #Coinbase",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1015-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T03:05:23.855945Z"
     }
   ]
 }
