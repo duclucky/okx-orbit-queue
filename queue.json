@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2759a933dad5",
-      "text": "Microsoft's Azure outage cancelled over 270 IndiGo flights, and I don't get why that reads as a one-day glitch.\n\nWait, storage software kept crashing for about 11 hours across regions, so is this one bad update or the reliability bill for building fast?\n\nIt is the second major outage in about a month, so if its own review calls this systemic, the shrug side loses.\n\nOne bad update or reliability bill due, which side and why, explain it to me in the comments.\n\n$MSFTON #Microsoft #Azure",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-696.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T11:10:55.103493Z"
-    },
-    {
-      "id": "19ed84b57f70",
-      "text": "Wait, WBTC is backed 1-to-1, so why did its best bid on Crypto.com sit 5.9% below bitcoin this morning, I genuinely don't get it.\n\nWithdrawals are already off and trading ends this week, so is that discount about doubting the backing or about being trapped on one exchange?\n\nTrapped or backing, pick before Crypto.com names its conversion rate: 1-to-1 proves trapped, pricing off that book proves the discount was the exit fee.\n\n$WBTC $BTC #WBTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-697.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T11:32:31.935563Z"
-    },
-    {
       "id": "5fef42fa2eb5",
       "text": "The biggest ADA wallets added 280 million tokens while mid-sized holders shed 70 million, and I don't get the dip-buying celebration.\n\nWait, if large wallets absorb what smaller large wallets sell, is this a bottom forming or coins moving up the ladder?\n\nA green weekly close with big wallets still adding helps the bottom side, another red week helps the ladder side.\n\nBottom forming or coins moving up the ladder: defend one side before that close prints.\n\n$ADA #Cardano",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-698.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T11:09:23.287209Z"
+    },
+    {
+      "id": "b4c2db4ee9ba",
+      "text": "A $500 minimum on the XRP Ledger sounds like a retail door, so why is Franklin's stablecoin reserve fund institutional only?\n\nThe same filing puts Ethereum at $5 million, makes Stellar the default, and bars the fund from holding XRP at all.\n\nIf the final prospectus keeps that bracket, cheap recordkeeping wins; if it rises, the XRP headline was just a placeholder.\n\n$XRP #XRP #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1032-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T11:32:51.385324Z"
     }
   ]
 }
