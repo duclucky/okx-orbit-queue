@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "92b3e30bf934",
-      "text": "BlackRock's ETHA took in $243 million last week while Ether ETFs still lost money overall, and I don't get how both headlines are true.\n\nWait, if Fidelity lost $156 million in the same week, are institutions leaving Ether or just changing the name on the door?\n\nIf ETHA keeps taking money while the total stays red, rotation wins; if ETHA turns red too, the exit story was right all along, so pick rotation or exit before the next weekly print.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-721.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T23:32:26.548269Z"
-    },
-    {
       "id": "d25b11e569ca",
       "text": "AshCrypto: \"BREAKING: Ethereum has launched a testnet for quantum-safe transactions, with a mainnet launch in Q1 2027.\"\n\nWait, why did a developer devnet become a launch date in my feed?\n\nThe new signature is 5,646 bytes, today's is 65, and no Hegotá date is confirmed.\n\nIs safety just expensive, or is this still lab plumbing?\n\nIf January's review slips the target, certainty was the product.\n\nQuantum safety arriving, or a devnet dressed as a launch?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-722.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T23:15:05.951281Z"
+    },
+    {
+      "id": "4ee8f6666128",
+      "text": "312 days after conditional approval, Bridge won final OCC approval to issue dollar stablecoins as a federal trust bank.\n\nStablecoins just became bank plumbing, so why is no first coin named to move?\n\nIs the charter the product, or permission still waiting for one?\n\nExisting issuance moves in coming weeks, with no token or cutoff named.\n\nNamed issuer terms at migration would make boring plumbing real.\n\nCharter as product or permission without product: reply with your side.\n\n#Stablecoins #Stripe",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1056-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T23:34:12.715635Z"
     }
   ]
 }
