@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ccad58b56228",
-      "text": "One CFG for one Centrifuge share sounds equal until you ask what a share is worth, and nobody has published that.\n\nWait, Coinbase stops CFG trading December 18 and will not run the conversion, so who holds the door?\n\nI think the ratio is easy and the missing valuation is the price: an unpriced share is not automatically worth more than a tradable token.\n\nIf conversion opens with valuation and rights, upgrade; if only a deadline, locked door: which side?\n\n$CFG #Centrifuge #RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-675.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398612295705501?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T00:37:51.929523Z"
-    },
-    {
-      "id": "461bb0059cf2",
-      "text": "Waves says about 57% of WAVES sits on Korean exchanges, and I don't get how delisting there is just a listing decision.\n\nWait, if the November incident is resolved like Waves says, why do Upbit and Bithumb still call it unresolved?\n\nBoth end trading January 11.\n\nI think the rollback fixed the chain, but not the trust, and trust is what an exchange lists.\n\nIf either reverses before that date, resolved wins; if both hold it, unresolved was the verdict that mattered.\n\n$WAVES #Waves",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-676.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398619047973720?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T01:05:13.775799Z"
-    },
-    {
       "id": "0fe5d2af98f3",
       "text": "HBIT had about $1.2 million left, and I don't get how a hedged Bitcoin ETF dies while ETF demand is supposedly back.\n\nWait, did the hedge fail, or did almost nobody show up to use it?\n\nThe filing blames costs and a subsidy ending, not Bitcoin demand, so I think this is scale failure wearing a market headline.\n\nIf holders sit trapped after December 21 with no market, tiny-fund risk was the product: scale failure or demand failure, which side are you on and why? Share it below.\n\n$BTC #Bitcoin #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-677.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T00:32:58.183635Z"
+    },
+    {
+      "id": "0d4a6aaca5b9",
+      "text": "Disney took an estimated $975 million worldwide in one weekend from Avengers: Doomsday, a record opening with the lowest CinemaScore grade of any Avengers film.\n\nHow does the biggest opening get the weakest audience grade, front-loaded fans or a film people keep recommending?\n\nChristmas week settles it: strong holds mean word of mouth survived the grade, a steep drop means fans arrived first and left.\n\nFront-loaded fans or lasting legs, which side are you picking?\n\n$DISON #Disney #BoxOffice",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1011-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T01:09:48.664541Z"
     }
   ]
 }
