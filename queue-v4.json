@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "685a95124cf7",
-      "text": "Christmas-expiry puts at $45,000 outnumber calls 19 to 1, and I don't get why that automatically reads as fear.\n\nWait, is this traders expecting a drop, or holders paying for insurance so they can keep their coins through expiry?\n\nExpecting a drop or insuring a hold: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-689.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398714101745466?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T07:31:56.680061Z"
-    },
-    {
       "id": "6ad2d95e2034",
       "text": "Validator support for XRP's lending upgrade fell from 30 to 9, and I don't get why this reads as a delay.\n\nWait, late audits found bugs, so is dropping support safety working, or validators walking away?\n\nI think the second read is scarier: a postponed feature can return, a validator set that stopped voting yes must be won back.\n\nIf support climbs back, I was wrong; if it stays in single digits, the delay story loses.\n\nSafety pause or quiet rejection, defend one, explain it to me.\n\n$XRP #XRPL",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-690.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T07:09:38.622919Z"
+    },
+    {
+      "id": "00551e35d5a7",
+      "text": "Two funds supplied about 92% of the $902.4 million that left US spot Bitcoin ETFs last week.\n\nHow is that institutional adoption if the exit door is basically IBIT and FBTC?\n\nI call it rented flow until a weekly inflow survives without those two funds carrying it.\n\nSticky allocation or rented flow, pick the side the next print will embarrass.\n\n$BTC #Bitcoin #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1024-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T07:33:10.518158Z"
     }
   ]
 }
