@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7db9cd761cea",
-      "text": "Upgrade 22 is due today, and a proven withdrawal can lose its proof, which I don't get calling progress.\n\nWait, shared plumbing, or a restarted clock for people leaving?\n\nPending proofs stop counting when OP Mainnet and Unichain share settlement contracts.\n\nProve again, pay gas again, restart the 7-day wait.\n\nFunds safe is not cost zero when withdrawers lose the week.\n\nShared plumbing or restarted clock: migration settles it, defend one.\n\n$OP #Optimism",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-685.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398685851910751?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T05:37:40.538663Z"
-    },
-    {
       "id": "916a2038df5d",
       "text": "Up to 15,000 Ethereum contracts could run out of gas under Glamsterdam, and I don't get why that rule ships unchanged tomorrow.\n\nWait, brave scaling, or app teams paying for a gas rule developers would not soften?\n\nHoodi, the final test, activates December 15, same day critical fixes are due.\n\nIf contracts break there, ship-it loses; if they pass, the warning was the expensive part.\n\nShip unchanged or fix contracts first, which side are you on, and why? Tell me in the comments.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-686.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T05:34:51.797024Z"
+    },
+    {
+      "id": "dbaa4a6d2f86",
+      "text": "Adam Back wrote: \"i think he'll move them :) let's see...\"\n\nHe gave no date and no evidence, and the stash attributed to Satoshi is about 1.1 million BTC.\n\nHow can a prediction with no date settle whether those keys are lost or just patient?\n\nA Patoshi spend proves him right, and continued silence proves neither side.\n\nLost keys or patient keys, which side gets your vote?\n\n$BTC #Bitcoin #Satoshi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1021-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T06:08:08.753095Z"
     }
   ]
 }
