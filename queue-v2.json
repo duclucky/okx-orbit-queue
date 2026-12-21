@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0fe5d2af98f3",
-      "text": "HBIT had about $1.2 million left, and I don't get how a hedged Bitcoin ETF dies while ETF demand is supposedly back.\n\nWait, did the hedge fail, or did almost nobody show up to use it?\n\nThe filing blames costs and a subsidy ending, not Bitcoin demand, so I think this is scale failure wearing a market headline.\n\nIf holders sit trapped after December 21 with no market, tiny-fund risk was the product: scale failure or demand failure, which side are you on and why? Share it below.\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-677.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398626807764217?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T01:36:53.594654Z"
-    },
-    {
       "id": "b985d1b4bf47",
       "text": "About 1.47 million ETH is waiting to leave staking, and I don't get why the exit line is now the long one.\n\nWait, only about 405,000 ETH is waiting to get in, so I think control is beating rewards: nobody queues to leave unless staying feels worse.\n\nYield trade or lockup people regret: which side are you on?\n\n$ETH #Ethereum #Staking",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-678.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T01:33:02.344622Z"
+    },
+    {
+      "id": "015badcb8e38",
+      "text": "A court gave Kathleen Allman the CEO title and ONDO fell almost 17%.\n\nHow can winning control hurt the token, is it the winner or her tax bill?\n\nIan De Bode was declared removed, yet still runs daily operations.\n\nThe estate she administers owes about $400 million in tax in February.\n\nI read this as holders pricing a possible forced seller.\n\nIf it borrows or sells shares, dip buyers win; if tokens pay, holders fund the win.\n\n$ONDO #Ondo #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1013-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T02:02:59.489596Z"
     }
   ]
 }
