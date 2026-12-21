@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6369d5224ee9",
-      "text": "Wells Fargo cut its Meta target to $900, kept Overweight, and I don't get how both are the calm answer.\n\nWait, if Ads Manager itself had high disruptions on Sunday, is this a one-night glitch or a crack in the machine that sells the ads?\n\nA target cut with a buy rating says cheaper, not broken.\n\nIf ad tools break again on a weekday, the glitch story dies; if they never do, I worried over one bad night.\n\nOne bad night or a fragile ad machine: tell me which one you are pricing.\n\n$METAB #Meta",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-720.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T23:02:16.201043Z"
-    },
-    {
       "id": "92b3e30bf934",
       "text": "BlackRock's ETHA took in $243 million last week while Ether ETFs still lost money overall, and I don't get how both headlines are true.\n\nWait, if Fidelity lost $156 million in the same week, are institutions leaving Ether or just changing the name on the door?\n\nIf ETHA keeps taking money while the total stays red, rotation wins; if ETHA turns red too, the exit story was right all along, so pick rotation or exit before the next weekly print.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-721.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T22:31:29.615451Z"
+    },
+    {
+      "id": "024691c02eb4",
+      "text": "Anthropic joined the Nasdaq-100 and closed down 4.2% Monday, so the forced index bid looked optional.\n\nAm I dumb for thinking index funds had to buy, or did Friday buyers use that bid as an exit door?\n\nShares recovered much of the intraday drop, so a bid existed below Friday's record price.\n\nIf Tuesday cannot reclaim $155.07, Friday buyers paid for a calendar event, not a floor.\n\nCalendar bid or exit door: Tuesday's close makes one side eat the other's story.\n\n$ANTB #Anthropic",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1055-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T23:15:05.951281Z"
     }
   ]
 }
