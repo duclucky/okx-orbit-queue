@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1cb19684c631",
-      "text": "The OCC opened stablecoin license applications 35 days before January 18, and I don't get why that is called open for business.\n\nWait, if existing issuers need a waiver just to keep issuing while approval is pending, is this a door opening or a deadline with paperwork?\n\nA bridge you must apply for is not the same as a right to issue.\n\nIf waivers land by January 18, the bridge worked; if an issuer misses it, explain how permissionless dollars survive a permission slip.\n\n#Stablecoin #GENIUSAct",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-717.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398920687734937?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T21:32:36.451832Z"
-    },
-    {
       "id": "1f4bc3030662",
       "text": "BNB Chain targets 100,000 transactions a second on its new chain and I don't get why holders should cheer before the fee rules exist.\n\nWait, no new token sounds kind, but if the new fees do not feed the burn, is BNB the coin of the chain or just its logo?\n\nIf the fee rules publish a burn share, I worried for nothing; if they stay silent, speed was the whole gift.\n\nSpeed with a burn, or speed without one: which one are holders actually being promised?\n\n$BNB #BNB",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-718.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T21:07:25.307730Z"
+    },
+    {
+      "id": "c0410b2b919a",
+      "text": "Solana skipped 4,239 slots in one epoch after a project inscribed an AI model on chain.\n\nWas that an accident, or cheap storage doing exactly what the fee schedule invited?\n\nThe whole campaign reportedly cost about 27 SOL, and the fix was smaller blocks, not bigger fees.\n\nPick one: storage priced right, or bandwidth priced too low to defend.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1052-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T21:32:44.056400Z"
     }
   ]
 }
