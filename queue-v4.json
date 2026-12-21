@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1dff0a26642b",
-      "text": "A wallet slept for years, then moved all 3,901 BTC at once, and I don't get why a transfer gets read as a sale.\n\nWait, it received those coins near $9,170, so is this cashing out or just changing custody?\n\nI think destination decides: an exchange deposit is exit pressure, a fresh cold wallet is housekeeping, so which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-683.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398670143915852?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T04:33:04.833722Z"
-    },
-    {
-      "id": "800fa99b6ced",
-      "text": "A 200 BTC short got liquidated when Bitcoin touched $48,700, and I don't get why that counts as buyers winning.\n\nWait, if price closed back near where the day started, was that demand, or just shorts being forced to buy?\n\nI think forced buying ends when the liquidation ends, so the next push has to come from real bids, not trapped shorts.\n\nIf Bitcoin cannot hold above that high next, the squeeze side loses: forced buying or real demand, defend one.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-684.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398678242003815?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T05:07:48.590566Z"
-    },
-    {
       "id": "7db9cd761cea",
       "text": "Upgrade 22 is due today, and a proven withdrawal can lose its proof, which I don't get calling progress.\n\nWait, shared plumbing, or a restarted clock for people leaving?\n\nPending proofs stop counting when OP Mainnet and Unichain share settlement contracts.\n\nProve again, pay gas again, restart the 7-day wait.\n\nFunds safe is not cost zero when withdrawers lose the week.\n\nShared plumbing or restarted clock: migration settles it, defend one.\n\n$OP #Optimism",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-685.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T04:32:47.821573Z"
+    },
+    {
+      "id": "ab0abbb0a5b5",
+      "text": "Alphabet paid $362 million in EU income tax outside Ireland in 2025, on about $100 billion of European sales.\n\nEuropean sales channel through Ireland, while most profit is reported in the United States.\n\nSo does tax follow where customers spend, or where profit gets booked?\n\nI read this first filing as a map of booking, not a map of demand.\n\nIf regulators act on it, the booking map loses; if they shrug, the customer map was never the tax map.\n\n$GOOGLX #Alphabet #Tax",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1019-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T05:08:41.563331Z"
     }
   ]
 }
