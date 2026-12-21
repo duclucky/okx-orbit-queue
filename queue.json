@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ba65f79381e5",
-      "text": "SK hynix has bought back 94.17% of its planned shares, and I don't get why today's rebound makes anyone calm.\n\nWait, if only 870,000 shares are left, isn't the biggest buyer about to leave the room?\n\nI think this rebound is renting a bid that expires this week, unless a new buyback is announced.\n\nIf no new program appears when this one ends, rebound renters lose: real demand or rented bid, defend one.\n\n$SKHYB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-687.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398704590192354?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T06:53:21.947686Z"
-    },
-    {
-      "id": "563a547bf1ce",
-      "text": "PNUT moves 1:1 to Robinhood Chain tomorrow, and I don't get how the same coin can be right on one exchange and lost on another.\n\nWait, Robinhood migrates balances automatically, but Kraken only supports Solana PNUT until January, so which PNUT is the real one?\n\nSend the new-chain coin to Kraken early and it will be lost, not credited late.\n\nIf January arrives with two PNUTs still trading, the clean migration side loses: one coin or two coins wearing one ticker, defend one.\n\n$PNUT #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-688.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398707984050283?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T07:07:06.082514Z"
-    },
-    {
       "id": "685a95124cf7",
       "text": "Christmas-expiry puts at $45,000 outnumber calls 19 to 1, and I don't get why that automatically reads as fear.\n\nWait, is this traders expecting a drop, or holders paying for insurance so they can keep their coins through expiry?\n\nExpecting a drop or insuring a hold: which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-689.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T06:35:39.190486Z"
+    },
+    {
+      "id": "209c07d00618",
+      "text": "JPMorgan added Microsoft to its focus list while forecasting capital spending up 63% this fiscal year.\n\nFree cash flow already fell 27% in the September quarter.\n\nHow is a cash machine still a cash machine when the machines eat the cash first?\n\nJanuary earnings show whether Azure growth pays the construction bill.\n\nCheap growth if Azure holds its guide, construction site if capex grows faster again.\n\n$MSFTB #Microsoft #Azure",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1023-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T07:09:38.622919Z"
     }
   ]
 }
