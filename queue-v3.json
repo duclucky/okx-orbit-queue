@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "306d298fdb0e",
-      "text": "Strategy bought 500 BTC last week and spent $307.2 million buying back its own preferred stock, and I don't get which one is the real headline.\n\nWait, is this a bitcoin buyer defending its credit, or a credit story using a small bitcoin buy as the cover?\n\nNext filing settles it: if buybacks still dwarf the bitcoin buys, credit defense wins, so tell me which side you are on.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-702.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398811004015709?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T14:06:29.319725Z"
-    },
-    {
       "id": "20208a1dca9b",
       "text": "Binance says it spent over $6.3 billion of company money covering the October hack, and I don't get why that should make me trust the vault more.\n\nWait, is paying every loss proof the exchange is strong, or proof one hot wallet could cost that much?\n\nIts reserve snapshot covers 198 tokens, so the next snapshot is the print that settles it.\n\nStrong vault or expensive warning, which one do you see?\n\n#ProofOfReserves",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-703.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/401280937312287?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-21T13:36:54.438727Z"
+    },
+    {
+      "id": "714791ea5c65",
+      "text": "Friday's agreement would switch off conflicting-vote slashing from Jan. 26 because one forged proof could punish 131,072 validators at once.\n\nThe penalty meant to keep validators honest is now described as a weapon against them, and that flip is the part I keep rereading.\n\nIs Ethereum removing protection, or taking away a loaded penalty before someone else fires it?\n\nTuesday's formal confirmation settles which side developers chose, protection or disarmament.\n\n$ETH #Ethereum #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1037-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T14:13:17.224009Z"
     }
   ]
 }
