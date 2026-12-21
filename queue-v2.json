@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5153944312d8",
-      "text": "Kashkari said crypto has no actual use case, and I don't get how that survives $36 trillion of USDC on-chain in half a year.\n\nWait, is moving dollars not a use, or does the use pay Circle, not token holders?\n\n94.6% of Circle's first-half revenue was reserve interest, so the rail works and holders get nothing.\n\nIf volume grows and holders still earn nothing, he was wrong on use, right on pay.\n\nDefend one: no use case, or a use case that pays everyone except the holder.\n\n$USDC $BTC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-682.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398664005533486?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T04:09:49.499035Z"
-    },
-    {
       "id": "1dff0a26642b",
       "text": "A wallet slept for years, then moved all 3,901 BTC at once, and I don't get why a transfer gets read as a sale.\n\nWait, it received those coins near $9,170, so is this cashing out or just changing custody?\n\nI think destination decides: an exchange deposit is exit pressure, a fresh cold wallet is housekeeping, so which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-683.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T03:40:22.959976Z"
+    },
+    {
+      "id": "8b551fa6dacd",
+      "text": "Two septillion fake DOGE were minted through a bridge, and somehow Dogecoin itself is getting blamed.\n\nHow does a wrapped copy lose its backing and the native coin take the headline?\n\nThe ticker traveled to other chains, but the backing stayed behind a bridge signing key.\n\nIf the bridge refills reserves and proves that key is safe, wrapped holders recover; if not, they carry the loss.\n\nBridge failure or Dogecoin failure, name the one the evidence actually shows.\n\n$DOGE #Dogecoin #Bridge",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1017-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T04:11:47.985889Z"
     }
   ]
 }
