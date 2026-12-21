@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2569543ca513",
-      "text": "GameStop sold its bitcoin at about $85,200 a coin, and I don't get why that still reads like a dumb exit.\n\nWait, bitcoin is near $47,100 now, so did GameStop lose money, or escape a much bigger loss by leaving early?\n\nIf bitcoin stays below that sale price, the embarrassing exit was the smart trade; a reclaim makes the treasury quitters look early.\n\nBad treasury trade or lucky escape, which is it, someone explain it to me.\n\n$BTC #Bitcoin #GameStop",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-691.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398730238383970?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T08:37:40.126459Z"
-    },
-    {
-      "id": "8252d476479b",
-      "text": "Oracle reports tonight with a $664 billion backlog, and I don't get why a stock with that much signed work trades like it is in trouble.\n\nWait, only about 13% of that backlog becomes revenue in the next year, so is this a gold mine or a very expensive promise?\n\nIf tonight shows the cash still burning while the backlog grows, the promise side wins and my confusion was the tell.\n\nGold mine or expensive promise, which side are you on and why, explain it to me in the comments.\n\n$ORCLON #Oracle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-692.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398736774256098?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T09:04:25.073192Z"
-    },
-    {
       "id": "ad8344785254",
       "text": "A wallet silent since May 2020 just moved 3,900.91 BTC, and I don't get why everyone reads waking up as selling.\n\nWait, the coins went to one fresh address and none reached an exchange, so is this an exit or just moving house?\n\nWaking to sell or moving house: which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-693.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T08:31:09.106442Z"
+    },
+    {
+      "id": "631aef73aaf0",
+      "text": "Baird cut its Nebius target to $110, almost exactly where the shares traded Friday, so is the upside already gone?\n\nWall Street's average target is $215, nearly double that, which makes one camp look silly.\n\nAm I looking at a financing scare at full price, or a builder the bears already marked down?\n\nIf Monday's close clears $110 and holds, the financing-scare camp has explaining to do.\n\nCall it a financing scare only if Monday cannot hold above that target.\n\n$NBISB #Nebius #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1027-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T09:09:07.564558Z"
     }
   ]
 }
