@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "69b0a83bdf03",
-      "text": "Abstract still has about 4,133 ETH in its bridge ledger and shuts down at midnight UTC, and I don't get how late users are supposed to leave.\n\nWait, its own docs say native withdrawals can take up to 24 hours, so is the deadline an exit window or a trap for anyone starting now?\n\nIf in-flight withdrawals still get executed tomorrow, the deadline was soft; if they freeze, the clock was the whole story, so which side are you on?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-706.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T16:04:27.682488Z"
-    },
-    {
       "id": "1ace4f029fca",
       "text": "A 9.8-rated Microsoft flaw got into some Etherscan servers, and I don't get why no funds held means no harm done.\n\nIs the prize phishing users, or watching what explorer users look up?\n\nThey are rotating keys and cannot say what was reached yet.\n\nNo confirmed breach is not the same as nothing happened.\n\nIf the next update names user data or API keys, the harmless story dies.\n\nPhishing setup or deanonymization, which side are you on and why?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-707.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T15:38:22.035291Z"
+    },
+    {
+      "id": "f7757fd78f62",
+      "text": "Bitmine crossed its Ethereum finish line by only 953 ETH, reaching 5% of total supply.\n\nTom Lee called that level a hard cap, so does the weekly buying just stop now?\n\nA buyer that showed up every week was part of the bid, even when the purchases shrank.\n\nIf the next update shows no new ETH, the cap was real and that bid is gone.\n\nFinished buyer or new target, tell me which side you are on and why.\n\n$ETH #Ethereum #Bitmine",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1041-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T16:07:24.676746Z"
     }
   ]
 }
