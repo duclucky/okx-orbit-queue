@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4c3f629e4962",
-      "text": "Tokenized stocks grew about 358 times to $3.58 billion, so why ban the foreign ones in Korea now? I don't get it.\n\nWait, a new report says build a domestic version, because demand may move overseas if Korea says no.\n\nIs that investor protection, or admitting a ban cannot stop this market?\n\nBuild custody-based products and the build side wins; ban first and watch demand leave, and the report was right.\n\nBan them or build at home, which side and why, explain it in the comments.\n\n#TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-700.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T13:08:05.499108Z"
-    },
-    {
-      "id": "95c2fc873b69",
-      "text": "Capital B reports 2.27% BTC Yield, and I don't get how yield rises while its bitcoin reserve sits 50.6% below cost.\n\nWait, does yield here count coins per share instead of euros actually made?\n\nIt bought more bitcoin today anyway, which looks like averaging down or refusing to admit the metric flatters it.\n\nNext release settles it: if coins per share rise again while the euro gap widens, I will call it a hiding metric, not smart averaging.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-701.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T13:31:43.215021Z"
-    },
-    {
       "id": "306d298fdb0e",
       "text": "Strategy bought 500 BTC last week and spent $307.2 million buying back its own preferred stock, and I don't get which one is the real headline.\n\nWait, is this a bitcoin buyer defending its credit, or a credit story using a small bitcoin buy as the cover?\n\nNext filing settles it: if buybacks still dwarf the bitcoin buys, credit defense wins, so tell me which side you are on.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-702.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T13:06:08.121073Z"
+    },
+    {
+      "id": "b0163244616f",
+      "text": "Strategy raised $629.5 million selling its own shares and spent $68.3 million on Bitcoin, so why is the Bitcoin part the headline?\n\nMost of the money went to buying back preferred stock and padding cash, not stacking coins.\n\nI read that as a treasury defending its funding machine first and buying the dip second.\n\nIf next week's filing flips that split, dip-buying wins; if preferred buybacks stay on top, funding defense wins.\n\n$BTC #Bitcoin #Strategy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1036-dec21.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/401280937312287?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-21T13:36:54.438727Z"
     }
   ]
 }
