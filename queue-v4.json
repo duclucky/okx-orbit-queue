@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b985d1b4bf47",
-      "text": "About 1.47 million ETH is waiting to leave staking, and I don't get why the exit line is now the long one.\n\nWait, only about 405,000 ETH is waiting to get in, so I think control is beating rewards: nobody queues to leave unless staying feels worse.\n\nYield trade or lockup people regret: which side are you on?\n\n$ETH #Ethereum #Staking",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-678.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398634005309339?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T02:06:23.733673Z"
-    },
-    {
-      "id": "5d92975ea122",
-      "text": "A wallet tied to Kyle Samani sent 1.159 million SOL to FalconX and Wintermute, and I don't get why only 39.1 million USDC came back.\n\nWait, if he sold it all, where is the rest, and if he borrowed, why does it look like an exit?\n\nI think half the cash back means half an answer: not a clean sale.\n\nIf SOL returns to that wallet, collateral wins; if more USDC leaves, the exit side was right.\n\nCollateral or quiet exit, someone explain which one the missing half proves.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-679.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398640262434832?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T02:31:39.215246Z"
-    },
-    {
       "id": "d82bab5d832f",
       "text": "Hayes named four stallions, but trackers only found about $3.85 million of buying in HYPE, ENA and UNI, and I don't get where ZEC is hiding.\n\nWait, is ZEC sitting on an exchange, or is the loudest name the one with no wallet behind it?\n\nI think a list is not a position until the missing coin shows up somewhere checkable.\n\nIf a ZEC transfer lands in a Hayes-tied wallet, the four-name story wins; until then, exchange stash or empty stall, which side are you on?\n\n$HYPE $UNI $ENA #ArthurHayes",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-680.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T02:02:59.489596Z"
+    },
+    {
+      "id": "1092def5b67f",
+      "text": "0.54 BTC was the entire net spot buying across tracked exchanges in 24 hours, so who exactly bought the rebound?\n\nBinance buyers took about 496 BTC net and every other tracked venue sold it back.\n\nThat is not fresh demand arriving, it is the same coins changing postcode.\n\nI think the bounce ran on positioning, not a spot bid that ever showed up.\n\nReal bid or venue shuffle, Monday's US session settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1014-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T02:34:15.780013Z"
     }
   ]
 }
