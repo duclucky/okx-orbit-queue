@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ad8344785254",
-      "text": "A wallet silent since May 2020 just moved 3,900.91 BTC, and I don't get why everyone reads waking up as selling.\n\nWait, the coins went to one fresh address and none reached an exchange, so is this an exit or just moving house?\n\nWaking to sell or moving house: which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-693.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398743226081019?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T09:30:31.531156Z"
-    },
-    {
       "id": "c1d111f36398",
       "text": "More than 65% of Dogecoin derivatives traders are long, and I don't get why that reads as confidence after a fall of nearly 60%.\n\nWait, open interest tops $100 million while spot volume stays low, so are longs buying the bottom or renting a bounce nobody spot-bought?\n\nIf spot volume stays quiet while longs crowd in, the bounce side loses and my confusion was the tell.\n\nCrowded bottom or rented bounce: the next spot-volume print settles it, pick your side first.\n\n$DOGE #Dogecoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-694.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T09:09:07.564558Z"
+    },
+    {
+      "id": "a31a0afc22f9",
+      "text": "Kakao Pay has 43 million users and a new Coinbase deal for a won stablecoin, so why is there no coin to use?\n\nSouth Korea has not passed the law, and the draft would put banks in majority control of the issuer.\n\nIs this distribution being built early, or a partnership headline running ahead of permission?\n\nName the bank consortium and launch date, and the early-build side wins; another partner announcement first, and the headline side wins.\n\n#Stablecoin #Coinbase",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1028-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T09:38:27.517798Z"
     }
   ]
 }
