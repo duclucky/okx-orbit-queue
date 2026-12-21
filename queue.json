@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1ace4f029fca",
-      "text": "A 9.8-rated Microsoft flaw got into some Etherscan servers, and I don't get why no funds held means no harm done.\n\nIs the prize phishing users, or watching what explorer users look up?\n\nThey are rotating keys and cannot say what was reached yet.\n\nNo confirmed breach is not the same as nothing happened.\n\nIf the next update names user data or API keys, the harmless story dies.\n\nPhishing setup or deanonymization, which side are you on and why?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-707.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T16:32:04.478871Z"
-    },
-    {
       "id": "f6e4b67b16e5",
       "text": "Bank of America cut its Nvidia target to $180, kept a Buy, and I don't get what Buy means after a cut that big.\n\nMorgan Stanley still says Buy at $260, so are they pricing the same company or two different futures?\n\nIf both are Buy, is the label giving direction or hiding how far apart the maths is?\n\nIf the next analyst move cuts again, BofA was early; if targets stop falling, Morgan Stanley survives.\n\nBofA caution or Morgan Stanley faith, explain which Buy is real.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-708.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T16:31:36.446784Z"
+    },
+    {
+      "id": "f9ae8fda2e23",
+      "text": "Nvidia shares rose 3.1% premarket after the Senate unanimously backed tighter chip export controls.\n\nAm I dumb for reading that as buyers pricing the House as a rubber stamp that never lands?\n\nShares are still down more than 40% from early-October highs, but tracking exported chips still costs sales or compliance.\n\nIf the House passes it too, this relief was rented; if the bill stalls, bulls called the bluff.\n\nHouse passes or bill stalls, which side is the bounce betting on?\n\n$NVDAB #Nvidia #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1043-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T17:02:00.635388Z"
     }
   ]
 }
