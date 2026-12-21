@@ -2679,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T04:11:47.985889Z"
+    },
+    {
+      "id": "e9ef6739615d",
+      "text": "NEAR shipped CODE_RED patches 27 hours apart after validators were flooded over the weekend.\n\nHow fragile is the networking if one patched pool then produced 213 of 213 blocks during another attack?\n\nI give the patch speed credit, but the official silence leaves the real question open.\n\nResilient response or fragile networking, which does the post-mortem prove?\n\n$NEAR #NEARProtocol",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1018-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T04:32:47.821573Z"
     }
   ]
 }
