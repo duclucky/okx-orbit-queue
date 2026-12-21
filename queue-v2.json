@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8301ba31f9f1",
-      "text": "Velocity is shutting down and ending a nearly $150 million Drift recovery package, and I don't get why that was sold as rescue money.\n\nWait, exchange revenue put only $1,240 into the pool, so was the rescue real if it needed trading that never came?\n\nVictims can redeem about one cent per dollar lost.\n\nIf stolen funds do not refill the pool, the rescue was a headline with conditions; if they do, explain why victims waited on a dying exchange.\n\n$SOL #Solana #Drift",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-715.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T20:40:12.369619Z"
-    },
-    {
-      "id": "bed858aa1757",
-      "text": "Micron touched $806.34 Monday and still closed at $739.65, and I don't get how it looks that strong and finishes red.\n\nWait, was that buyers believing the story, or sellers using the bounce to leave before Thursday earnings?\n\nA green morning that cannot hold is supply, not confidence.\n\nIf Thursday guidance is strong and shares cannot reclaim the bounce, sellers were the tell; if they surge, I read Monday wrong.\n\nBounce buyers or bounce sellers, explain which side Monday proved.\n\n$MUB #Micron",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-716.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T21:07:08.232341Z"
-    },
-    {
       "id": "1cb19684c631",
       "text": "The OCC opened stablecoin license applications 35 days before January 18, and I don't get why that is called open for business.\n\nWait, if existing issuers need a waiver just to keep issuing while approval is pending, is this a door opening or a deadline with paperwork?\n\nA bridge you must apply for is not the same as a right to issue.\n\nIf waivers land by January 18, the bridge worked; if an issuer misses it, explain how permissionless dollars survive a permission slip.\n\n#Stablecoin #GENIUSAct",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-717.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T20:39:51.597206Z"
+    },
+    {
+      "id": "9fe9346e1ec3",
+      "text": "Monday sellers knocked AMD shares down 2.36% over China curbs aimed at a business AMD calls not material.\n\nAre they pricing a China loss AMD says it does not have?\n\nIts CFO kept next year's growth target above 80%, with China GPU sales set to stay immaterial.\n\nTracking rules could still complicate third-country shipments, so the bill is not nothing.\n\nIf the House passes it and AMD holds that target, curb sellers lose.\n\nSector trade or real exposure?\n\n$AMDB #AMD #Chips",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1051-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T21:07:25.307730Z"
     }
   ]
 }
