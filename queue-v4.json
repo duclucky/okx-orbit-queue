@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "20208a1dca9b",
-      "text": "Binance says it spent over $6.3 billion of company money covering the October hack, and I don't get why that should make me trust the vault more.\n\nWait, is paying every loss proof the exchange is strong, or proof one hot wallet could cost that much?\n\nIts reserve snapshot covers 198 tokens, so the next snapshot is the print that settles it.\n\nStrong vault or expensive warning, which one do you see?\n\n#ProofOfReserves",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-703.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T14:33:39.864551Z"
-    },
-    {
       "id": "cb6531ce8d35",
       "text": "Anthropic's unlock tomorrow is only 2.2% of the company, and I don't get how the same shares are about 25% of the float.\n\nWait, is the small percentage real, or is the float the only pool that can trade?\n\nLocked shares cannot sell tomorrow, so the float denominator feels like the scary one.\n\nHeavy volume and a weak close tomorrow means the float mattered; a quiet session means holders sat still.\n\nSmall slice or a quarter of tradable shares, explain which one I should fear.\n\n$ANTB #Anthropic",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-704.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T14:13:17.224009Z"
+    },
+    {
+      "id": "727f9986ba68",
+      "text": "3,504 BTC became 114,745 ETH through one whale cluster, and nobody needed an exchange account to do it.\n\nIs that conviction in Ethereum, or a Bitcoin holder quietly changing sides?\n\nMy dumb read: fresh money would arrive as dollars, while this money had to leave Bitcoin first.\n\nMore swaps from the same cluster support conviction; ETH moving to exchanges supports a trade already ending.\n\nConviction or changing sides, which one are you calling it in the comments?\n\n$BTC $ETH #Bitcoin #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1038.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T14:36:00.692075Z"
     }
   ]
 }
