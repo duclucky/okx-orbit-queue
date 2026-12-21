@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "03fb50f65937",
-      "text": "Tesla jumped 4.44% on China joining an FSD subscription list, and I don't get how a support page is worth that much.\n\nWait, the Chinese site still sells FSD only for a one-time 64,000 yuan, so is a launch coming or did the English page jump early?\n\nChina customer service got no notice, so the rally is priced on a webpage edit.\n\nA monthly price in China proves launch; a vanished listing proves the page was early.\n\nReal launch or early webpage, which side and why?\n\n$TSLAB #Tesla",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-712.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T19:10:55.695504Z"
-    },
-    {
       "id": "25106dc209e3",
       "text": "Tether has frozen more than $7.2 billion in USDT, and I don't get why that is sold as self-custody working.\n\nWait, only about $1.2 billion has been returned, so is freezing the victory or is getting money back the part that matters?\n\nIf the next review shows returns catching up, the freeze button protected victims; if the gap stays this wide, it mostly proved one company can stop your coins.\n\nCrime-fighting tool or issuer kill switch, which side are you on and why?\n\n$USDT #Tether",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-713.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T19:09:03.335066Z"
+    },
+    {
+      "id": "b28366bdd375",
+      "text": "A dollar coin that counts as 98 cents can now be posted as margin at ICE Futures U.S.\n\nAm I missing something, or is USDC a dollar everywhere except the margin desk?\n\nThe rule only lets brokers accept it, and no opted-in firm has been named yet.\n\nIf a broker names itself and takes USDC this week, real collateral wins; if nobody does, permission on paper wins.\n\n$USDC #Stablecoin #Futures",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1048-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T19:33:58.389778Z"
     }
   ]
 }
