@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1997f5399464",
-      "text": "Japan is expected to raise rates to 1.5% on Friday, yet the yen ended last week at 161.56 per dollar, and I do not get it.\n\nI thought higher rates made a currency stronger, not weaker.\n\nMaybe everyone already expected this hike, so only a surprise about the next one moves bitcoin and yen-funded trades.\n\nIs the danger the hike itself, or everyone repaying cheap yen at once?\n\nIf the yen jumps Friday, it was not priced in; if it stays weak, nobody believed the hike would bite.\n\n$BTC #Bitcoin #BOJ",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-695.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-14T10:32:51.651311Z"
-    },
-    {
       "id": "2759a933dad5",
       "text": "Microsoft's Azure outage cancelled over 270 IndiGo flights, and I don't get why that reads as a one-day glitch.\n\nWait, storage software kept crashing for about 11 hours across regions, so is this one bad update or the reliability bill for building fast?\n\nIt is the second major outage in about a month, so if its own review calls this systemic, the shrug side loses.\n\nOne bad update or reliability bill due, which side and why, explain it to me in the comments.\n\n$MSFTON #Microsoft #Azure",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-696.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T10:09:24.205377Z"
+    },
+    {
+      "id": "3b1f2c36b0eb",
+      "text": "20,155 ETH left Lido staking and landed on Bitget, about $30.6 million in one move.\n\nWhy unstake first if the plan was to keep holding ETH?\n\nRedeeming gives up staking yield before the exchange deposit, so I read this as staged for an exit or collateral, not patient holding.\n\nA withdrawal back to staking would prove the collateral side; no withdrawal keeps the staged-exit read alive.\n\nStaged exit or exchange collateral, the next withdrawal settles it.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1030-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T10:41:33.785730Z"
     }
   ]
 }
