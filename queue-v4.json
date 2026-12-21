@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e1e355a37d08",
-      "text": "Individual NYC traders lost $52.5 million on Kalshi while institutional accounts gained over $340 million, and I don't get why that is called a fair market.\n\nWait, if one side keeps winning that big, is the other side trading or paying for the ads?\n\nI think today's sworn hearing is really about that split, so which side are you on: fair market or house edge?\n\n#PredictionMarkets",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-673.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398598386354643?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-13T23:41:12.701130Z"
-    },
-    {
       "id": "553ecdeef005",
       "text": "HEI longs are paying +0.2330% funding while the contract gets force-settled today, and I don't get why anyone pays rent on a room being demolished.\n\nWait, if every position closes at 09:00 UTC anyway, is that funding a bet or just a fee for leaving last?\n\nI think the delisting clock, not the chart, is trading this coin now: last squeeze or forced exit, pick the side the settlement price will embarrass.\n\n$HEI #Heima",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-674.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-20T23:33:26.842204Z"
+    },
+    {
+      "id": "be060fc1c288",
+      "text": "Mesh cleared 70.32% DRep support for 600,000 ADA and still got paid nothing, so whose vote actually runs Cardano's treasury?\n\nThe Constitutional Committee said no to paying for maintenance already done, turning a passed DRep vote into an expired request.\n\nIf a resubmission with auditors passes, guardrail wins; if it dies again, committee veto wins.\n\n$ADA #Cardano #Governance",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1009-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T00:08:21.684653Z"
     }
   ]
 }
