@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c96f3033ac4f",
-      "text": "Trezor says another 114,133 customers had their names and home addresses leaked, and I don't get why self-custody still needs a shipping list.\n\nWait, 103,964 of those records were mostly from 2021 and should have been anonymized, so is the wallet safe if the address book is not?\n\nIf the next leak comes from another partner, the device worked and privacy failed; if it stops here, explain why this time is different.\n\n$BTC #Bitcoin #SelfCustody",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-714.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398899338427625?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T20:05:46.623429Z"
-    },
-    {
       "id": "8301ba31f9f1",
       "text": "Velocity is shutting down and ending a nearly $150 million Drift recovery package, and I don't get why that was sold as rescue money.\n\nWait, exchange revenue put only $1,240 into the pool, so was the rescue real if it needed trading that never came?\n\nVictims can redeem about one cent per dollar lost.\n\nIf stolen funds do not refill the pool, the rescue was a headline with conditions; if they do, explain why victims waited on a dying exchange.\n\n$SOL #Solana #Drift",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-715.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T20:02:42.731531Z"
+    },
+    {
+      "id": "8c5b6040b7ec",
+      "text": "Ether ETFs added 22,384 ETH in one day, and Bitcoin ETFs added only 140 BTC.\n\nIs the rotation money choosing Ether first, or is one quiet Bitcoin day fooling me?\n\nIf the next print flips the order, my rotation read dies; if Ether leads again, Bitcoin holders are the ones waiting.\n\nEther first or one-day noise, tell me in the comments which side you hold.\n\n$BTC $ETH #ETF #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1050-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T20:39:51.597206Z"
     }
   ]
 }
