@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "432751d9c253",
-      "text": "Bitcoin finally closed a week green after nine red weeks and a 46% slide, and I don't get why one small gain gets called a bottom.\n\nWait, if the week only rose about 2.5% to $47,587, is that buyers returning or sellers just taking a week off?\n\nI think a streak ending is not the same as demand returning, because the candle is tiny next to the fall before it.\n\nBottom or breather: which one does next Sunday prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-681.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/398655042833679?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-14T03:31:46.196580Z"
-    },
-    {
       "id": "5153944312d8",
       "text": "Kashkari said crypto has no actual use case, and I don't get how that survives $36 trillion of USDC on-chain in half a year.\n\nWait, is moving dollars not a use, or does the use pay Circle, not token holders?\n\n94.6% of Circle's first-half revenue was reserve interest, so the rail works and holders get nothing.\n\nIf volume grows and holders still earn nothing, he was wrong on use, right on pay.\n\nDefend one: no use case, or a use case that pays everyone except the holder.\n\n$USDC $BTC #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-682.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-21T03:05:23.855945Z"
+    },
+    {
+      "id": "0bbf62bb78a3",
+      "text": "One whale stacked 13,550.4 ETH since December 12, and 8,813.6 ETH of it came from swapping out of BTC.\n\nHow is that fresh ETH demand if most of the money was already sitting in Bitcoin?\n\nThe coins went into Stakefish staking, so this looks like a relative bet with a lockup, not a quick flip.\n\nIf the next tranche arrives as new stablecoins, fresh demand wins; if BTC funds it again, rotation wins.\n\n$ETH $BTC #Ethereum #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1016-dec21.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-21T03:40:22.959976Z"
     }
   ]
 }
