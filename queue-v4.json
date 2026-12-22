@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "326eda80c523",
-      "text": "Wait, if redemption requests pass 10% of a bank stablecoin in 24 hours, the issuer must call the FDIC immediately, so is that a run alarm or a run brake?\n\nI thought full reserves meant nobody needed to phone a regulator mid-exit.\n\nBut crossing that line does not let the issuer delay payment on its own, right?\n\nSo it pays on the normal clock while asking permission to slow down?\n\nAlarm that protects holders, or paperwork that panics them first, which one is it?\n\n#Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-763.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T20:31:53.611171Z"
-    },
-    {
       "id": "963378176462",
       "text": "Bernstein made Broadcom its top chip pick with a $475 target, and I don't get why 75% of fiscal 2028 AI revenue coming from two model developers is the good part.\n\nWait, is that focus, or is Broadcom one delayed roadmap away from explaining the whole target?\n\nTwo durable labs fund the growth, or two customers hold the off switch, right?\n\nBack focus and you lose if either lab pauses; back the off switch and you lose if both keep spending.\n\n$AVGOB #Broadcom",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-764.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T20:07:40.085674Z"
+    },
+    {
+      "id": "9c7a9febee35",
+      "text": "99.6% of XRP Christmas calls sit above the market, yet the same $1.50 strike is already the biggest March bet.\n\nAm I missing something, or is that not conviction, just the same lottery ticket with a later date?\n\nI think expiry will erase bullish bets without proving spot demand ever showed up.\n\nConviction or habit: the loser is whoever calls March positioning fresh demand before spot confirms it.\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1097-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T20:34:10.665946Z"
     }
   ]
 }
