@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "38275eca7444",
-      "text": "Nebius is down 64% in Q4, and I don't get how Monday gave it a $115 Buy target and a Sell downgrade.\n\nWait, do multiyear contracts make the buildout financeable, or do chips needing replacement every few years eat the cash anyway?\n\nNew Street says contracts secure revenue and financing. The Sell case says replacement bills never stop.\n\nBack contracts funding growth and you lose if the next raise dilutes you; back old chips eating cash and you lose if prepayments cover the build.\n\n$NBISB #Nebius",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-748.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T13:10:09.859814Z"
-    },
-    {
-      "id": "912ea4ec1e38",
-      "text": "He unstaked his ETH a month ago, then sent 8,646 ETH to Binance today, and I don't get what the waiting was for.\n\nWait, if the exit was already prepared, did patience protect him or just let the loss reach $42 million?\n\nA ready exit you refuse to use is not conviction, it is a decision you keep postponing.\n\nIf he sells here, waiting was the mistake; if he pulls it back, tell me which side you back, patience or postponement.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-749.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T13:30:11.951274Z"
-    },
-    {
       "id": "8145a08f1292",
       "text": "NEAR turned on protocol 89 yesterday, and I don't get why no signer, key or nonce reads as simpler.\n\nWait, if the wallet contract now checks signature, replay and expiry itself, did the hard part vanish or move into wallet code?\n\nThe protocol stopped doing those checks here.\n\nNo wallet gets passkey login until its team secures that check.\n\nBack easier wallets and you lose if a check accepts a bad call; back moved risk and you lose if a passkey wallet ships clean.\n\n$NEAR #NEARProtocol",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-750.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T13:01:00.883704Z"
+    },
+    {
+      "id": "7db2df6c758b",
+      "text": "Galaxy must pay BitGo $100 million plus interest for quitting a $1.2 billion merger.\n\nThe judge said BitGo's financials met the deal, and Galaxy hid an SEC letter while trying to dodge that fee.\n\nDid Galaxy escape a bad merger, or rent years of court before paying the exit price?\n\nI side with rented delay, since the fee survived and interest kept running.\n\nIf the final order stacks that interest on top, the escape side loses; if an appeal cuts it, mine does.\n\n#BitGo #GalaxyDigital",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1084-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T13:36:30.890277Z"
     }
   ]
 }
