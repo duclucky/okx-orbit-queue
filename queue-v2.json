@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5f0ddf40f653",
-      "text": "Stablecoin supply grew $2.47 billion last week, and I don't get why everyone calls fresh dollars bullish.\n\nWait, DEX spot volume fell 48.15% in the same week, so did the money arrive to buy or just to hide?\n\nNew dollars that refuse to trade are not demand yet, they are a waiting room with a ticker.\n\nWaiting room or dry powder, which side are you on?\n\n$USDT $USDC #Stablecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-743.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T10:32:48.155424Z"
-    },
-    {
       "id": "ad8ecffb0a77",
       "text": "BofA cut its Intel target to $60 on Monday, and I don't get how that is the bearish number when Citi was at $90 four days earlier.\n\nWait, are they even looking at the same Intel, or is one target just stale?\n\nThe shares fell that day, so the market treated the lower number as the fresh one, not the higher one.\n\nIf the next close turns green, the $90 side gets its turn; if it slides again, the $60 side was the tell.\n\nSay which target you trust, the fresh cut or the higher one.\n\n$INTCB #Intel",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-744.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T10:03:50.469665Z"
+    },
+    {
+      "id": "911085db0982",
+      "text": "The same ZEC deposit is 0.17% of market value and 31% of one day of Binance spot volume, so which denominator is lying?\n\nAm I dumb for reading four separate source clusters as a custodian batch, not one whale running for the exit?\n\nIf those coins leave Binance again, the dump story dies; if reserves keep rising, the overhang is real.\n\nCustody batch or staged exit: which one are you pricing?\n\n$ZEC #Zcash #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1078-crop.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T10:37:02.562719Z"
     }
   ]
 }
