@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c73dc72f6e5a",
-      "text": "SpaceX wants to catch both halves of Starship on December 20, and I don't get why that date sounds fixed when approval is still pending.\n\nWait, if the regulator has not signed yet, is Sunday a launch date or just a wish with a countdown?\n\nIf approval lands and both halves come home, doubters lose; if Sunday slips, the fixed-date crowd does, explain which side you back.\n\n$SPCXB #SpaceX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-732.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399032297645137?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T05:07:02.598310Z"
-    },
-    {
       "id": "7ced609dec6a",
       "text": "WatcherGuru said: \"$145,000,000 liquidated from the crypto market in the past 5 minutes.\"\n\nWait, if that was the shock, why did the count reach $639 million in 24 hours?\n\nI don't get calling that a flush, because the five minutes look more like the door opening and longs kept paying after it.\n\nFlush finished or door still open, which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-733.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T05:04:48.418477Z"
+    },
+    {
+      "id": "aa59ad54368e",
+      "text": "74,832 HYPE went to exchanges while exactly 60,000 stayed behind, and the kept pile looks too round to be an accident.\n\nAm I dumb for reading that as a planned trim instead of the first half of a full exit?\n\nIf the kept pile follows to an exchange next, staged exit wins, and if it gets restaked, planned trim wins.\n\nPlanned trim or staged exit, which one are you calling?\n\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1068-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T05:33:56.528391Z"
     }
   ]
 }
