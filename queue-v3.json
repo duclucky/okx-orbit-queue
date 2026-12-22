@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "03395471354d",
-      "text": "JPMorgan kept a $375 target on Alphabet and named it a top pick, and I don't get why a stock down 14% this year needs that much faith.\n\nWait, is the market missing the AI stack, or are analysts defending a laggard?\n\nA top pick that still slips on the day is not being bought like a top pick.\n\nIf the next earnings print shows AI answers earning less per query, analysts were early; if Cloud carries it, sellers were.\n\nMissed stack or defended laggard, pick before earnings.\n\n$GOOGLB #Alphabet",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-724.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T01:10:08.006212Z"
-    },
-    {
       "id": "71f6da5f7dab",
       "text": "Metaplanet moved 1,410 BTC to Coinbase Prime today, and I don't get why a treasury buyer needs that much coin at an exchange door.\n\nWait, if 32.3% of its reported holdings have gone there since December 3, is this custody housekeeping or a seller getting dressed?\n\nCustody shuffle or quiet exit prep, which one does the next holdings disclosure prove?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-725.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T01:03:02.819512Z"
+    },
+    {
+      "id": "826c4838e9e4",
+      "text": "About $400 million of liquidated shorts, not fresh buyers, carried Bitcoin's rebound to $47,400, Wintermute says.\n\nAm I dumb for thinking a bounce borrowed from shorts has to be repaid once the squeeze ends?\n\nI trust this week's close more than that bounce: borrowed bounce, or real bottom?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/img1060dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T01:31:54.145350Z"
     }
   ]
 }
