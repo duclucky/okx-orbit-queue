@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "33e382cce6a4",
-      "text": "Chainlink can reach more than 600 banks through Bottomline, yet CCIP token value is down to more than $60 billion, and I don't get why the first number is sold as adoption.\n\nWait, if nobody will say how many banks switched it on, is this real usage or just a doorway nobody has walked through?\n\nReal adoption or rented distribution, the first disclosed settlement volume settles it, so pick a side.\n\n$LINK #Chainlink",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-746.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T12:06:42.751344Z"
-    },
-    {
       "id": "77bfb62a7495",
       "text": "Three fake GTA 6 campaigns hit GitHub, and I don't get why two needed a blockchain to find their own server.\n\nWait, is that decentralization protecting users, or is it the same trick protecting the thief from takedowns?\n\nIf the next fake repo dies when GitHub removes it, I was wrong, and if its backup address survives on Ethereum or Polygon, the thief rented the censorship resistance.\n\nCensorship resistance for users or cover for thieves, which side are you on?\n\n$ETH #Ethereum #Polygon",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-747.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T12:03:39.523817Z"
+    },
+    {
+      "id": "61022c16f70c",
+      "text": "Eclipse Labs raised $65 million, and its network now holds near $36,000 in DeFi value as it winds down.\n\nDid the money build a network, or a company that gets to walk away from it?\n\nI side with company survival unless ES gets a migration before deposits close, so which loses: network duty or token holders?\n\n$ES #Eclipse #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1082.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T12:33:15.892537Z"
     }
   ]
 }
