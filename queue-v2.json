@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "71f6da5f7dab",
-      "text": "Metaplanet moved 1,410 BTC to Coinbase Prime today, and I don't get why a treasury buyer needs that much coin at an exchange door.\n\nWait, if 32.3% of its reported holdings have gone there since December 3, is this custody housekeeping or a seller getting dressed?\n\nCustody shuffle or quiet exit prep, which one does the next holdings disclosure prove?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-725.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T01:34:59.010596Z"
-    },
-    {
-      "id": "9abc372afce0",
-      "text": "TRON added $9.5 billion in USDT this year, and I don't get why the victory lap skips the recent shrink.\n\nWait, if the pile is $90.69 billion now, is this dominance still growing or a lead slowly leaking?\n\nA year of winning can hide a month of leaving, and the next supply print tells which clock matters.\n\nGrowing lead or leaking lead, which side are you on, tell me in the comments.\n\n$TRX #TRON",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-726.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T02:06:01.017708Z"
-    },
-    {
       "id": "7908e3f0e7f7",
       "text": "A wallet dormant over 4 years just bought 4,916 ETH, and I don't get why anyone calls that accumulation when it went straight into TornadoCash.\n\nWait, if the buy disappears into a mixer, what exactly are we supposed to follow?\n\nThe purchase is visible, the owner after the deposit is not, so the bullish signal eats itself.\n\nIf that ETH resurfaces on an exchange, it was staging; if it stays dark, privacy was the point.\n\nStaging or privacy, explain which one a mixer deposit proves.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-727.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T01:31:54.145350Z"
+    },
+    {
+      "id": "894753407588",
+      "text": "Litecoin gained 24.97% in two weeks, and Bitcoin ended almost unchanged.\n\nHow is that a breakout when late-November holders are still underwater?\n\nSix closes above $40 defended the reclaim, so my read is repair, not a fresh run.\n\nA daily close under $40 breaks it and leaves late buyers holding the story.\n\n$40 holds, breakout wins; $40 fails, recovery wins. Pick your loser.\n\n$LTC $BTC #Litecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1061-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T02:07:22.075388Z"
     }
   ]
 }
