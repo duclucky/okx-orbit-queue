@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d25b11e569ca",
-      "text": "AshCrypto: \"BREAKING: Ethereum has launched a testnet for quantum-safe transactions, with a mainnet launch in Q1 2027.\"\n\nWait, why did a developer devnet become a launch date in my feed?\n\nThe new signature is 5,646 bytes, today's is 65, and no Hegotá date is confirmed.\n\nIs safety just expensive, or is this still lab plumbing?\n\nIf January's review slips the target, certainty was the product.\n\nQuantum safety arriving, or a devnet dressed as a launch?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-722.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T00:07:00.586171Z"
-    },
-    {
       "id": "d1276b070a11",
       "text": "$750 million in USDC flowed into Binance in four days, and I don't get why that gets called dry powder returning.\n\nThe same exchange's total stablecoin pile had already shrunk by roughly $10 billion after the hack, so is this a refill or a puddle?\n\nIf the next balance print gives it all back, the comeback was just passing traffic.\n\nRefill or puddle, the next stablecoin balance print settles it, so pick before it lands.\n\n$USDC #USDC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-723.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T00:05:26.576694Z"
+    },
+    {
+      "id": "4e6d70b52410",
+      "text": "Wall Street pulled a net $7.46 billion from spot Bitcoin ETFs in 2026 through Dec. 18.\n\nThe same funds took in $35.25 billion in their first year, so is this adoption pausing or reversing?\n\nNovember alone did most of the damage, which makes a calm year-end rescue hard for me to picture.\n\nAdoption pausing or adoption reversing: tell me your side in the comments.\n\n$BTC #Bitcoin #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1058-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T00:34:49.882554Z"
     }
   ]
 }
