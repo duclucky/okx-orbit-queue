@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7908e3f0e7f7",
-      "text": "A wallet dormant over 4 years just bought 4,916 ETH, and I don't get why anyone calls that accumulation when it went straight into TornadoCash.\n\nWait, if the buy disappears into a mixer, what exactly are we supposed to follow?\n\nThe purchase is visible, the owner after the deposit is not, so the bullish signal eats itself.\n\nIf that ETH resurfaces on an exchange, it was staging; if it stays dark, privacy was the point.\n\nStaging or privacy, explain which one a mixer deposit proves.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-727.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T02:34:22.752620Z"
-    },
-    {
-      "id": "55b0c013cf67",
-      "text": "Oracle cloud infrastructure revenue jumped 146%, and I don't get why the stock gave back its pop if the AI story works.\n\nWait, free cash flow was negative $24.4 billion in the same quarter, so is this growth paying for itself or eating the balance sheet?\n\nIf cash burn narrows next half, doubters lose; if it stays deep, the growth crowd does, so self-funding or balance-sheet growth?\n\n$ORCLB #Oracle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-728.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399002987933012?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T03:07:35.949618Z"
-    },
-    {
       "id": "72d975c4803a",
       "text": "24/7 derivatives get their CFTC hearing today, and I don't get why everyone talks about trading hours first.\n\nWait, if margin money still sleeps on weekends, what exactly stays open, the market or just the losses?\n\nCrypto already trades on Sunday, so the hard part is who can post collateral before Monday, not who can click.\n\nIf stablecoin margin wins, crypto plumbing wins; if prefunding wins, balance sheets do, explain which side you back.\n\n$USDC #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-729.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T02:34:05.584181Z"
+    },
+    {
+      "id": "03de64f9b5b2",
+      "text": "20x more Siri AI sits behind Apple's biggest storage plan, with shares closing up 1.26% Monday.\n\nAm I dumb for thinking iCloud just became Apple's AI subscription with a storage label?\n\nServices growth is slowing to single digits, so I read the cap as a toll booth, not a technical limit.\n\nFree glue or paid toll, the free-glue crowd loses if the next Services print shows users paying.\n\n$AAPLB #Apple #SiriAI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1063-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T03:10:19.127917Z"
     }
   ]
 }
