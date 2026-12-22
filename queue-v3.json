@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c2c1b4225a14",
-      "text": "US PPI should fall 0.2% tonight while core rises 0.2%, and I don't get which number to celebrate.\n\nCheap fuel drags the headline down, but core strips fuel out and still climbs.\n\nIs inflation cooling, or just hiding behind cheap energy?\n\nA Fed official said yesterday he still sees a few more hikes through spring.\n\nIf core beats the print, relief was a trap; if core cools, the hike crowd loses its excuse.\n\nRelief or trap, someone explain it to me.\n\n$BTC #Bitcoin #PPI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-737.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399068335778178?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T07:33:32.737158Z"
-    },
-    {
-      "id": "ad20fef5e46c",
-      "text": "$2.09 million entered HYPE ETFs on Monday, all of it into one fund, and I don't get calling that demand.\n\nWait, if the other funds took nothing and the 30-session flow is still $36.7 million out, is this a buyer or a rounding error with a ticker?\n\nIf the next print brings a second fund in, demand wins; if only Bitwise shows up again, the one-buyer crowd was right.\n\n$HYPE #Hyperliquid #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-738.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T08:08:41.648220Z"
-    },
-    {
       "id": "119d93d7d5c6",
       "text": "Fear and Greed is 5 today, tied with its all-time low, and I don't get what worse is supposed to look like.\n\nWait, 33 straight days in Extreme Fear and it has never printed below 5, so is everyone already scared or is the gauge broken?\n\nA thermometer that cannot read colder stops telling you if the room is still freezing.\n\nAlready scared or broken gauge, which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance739dec15-fear-greed.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T07:30:48.056382Z"
+    },
+    {
+      "id": "09f8d1392cc9",
+      "text": "Margin leverage on INIT ends at 09:00 UTC today, and the token is already down more than 26% in a day.\n\nAm I dumb for thinking buyers paid for a frozen chain, since Initia has produced no new block for days?\n\nIf spot holds after forced margin settlement, momentum wins; if it slides again, the frozen-chain read wins.\n\n$INIT #Initia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1073-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T08:15:43.889599Z"
     }
   ]
 }
