@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f4dd37076ca0",
-      "text": "Wait, US victims paid roughly $400 million to Akira and authorities seized about $3 million in USDT, so did the trail catch anyone?\n\nI thought traceable money made ransom stupid, not just slightly taxable at the end.\n\nServers down and victims warned may be the real win, but the money looks like a rounding error.\n\nIf the next seizure is crumbs again, explain the victory lap to me.\n\nReal disruption or expensive rounding error, which side are you on, tell me in the comments.\n\n$USDT #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-759.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T18:39:56.646390Z"
-    },
-    {
-      "id": "dd7447312cbb",
-      "text": "Wait, Circle fell 7% and Coinbase 6% on fear of more rate rises, but higher rates pay them on USDC reserves, so why are they falling hardest?\n\nI thought a rate scare was the one macro headline stablecoin money should like.\n\nIs the market pricing USDC shrinking faster than reserve yield rises, or just dumping every crypto stock together, someone explain?\n\n$CRCLB $COINX #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-760.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T19:03:38.999613Z"
-    },
-    {
       "id": "6065740f0127",
       "text": "7,321.6 ETH got liquidated from one borrower, and I still do not get why that counts as deleveraging.\n\nMost of the collateral is still pledged against the same USDT loan, so the forced seller did not leave, it just got smaller.\n\nWait, if the next liquidation price is $1,359, is the market trading ETH or trading this one wallet's margin call?\n\nCall it cleaned up only if $1,359 passes with no new liquidation print, otherwise the cleanup story was just the first slice.\n\n$ETH $USDT #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-761.png",
@@ -2671,6 +2655,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T18:29:58.336760Z"
+    },
+    {
+      "id": "eecf1d2172f6",
+      "text": "540,000 SOL landed on four exchanges in 14 hours, worth about $30.9 million.\n\nEveryone reads that as a sale queue, but a seller wanting out quietly does not need four doors.\n\nSplitting venues fits collateral, lending or staged selling better than one market dump.\n\nI side with staged, not sold: a deposit proves intent to use the coins, not that they changed hands.\n\nSale side needs price damage next; collateral side wins if SOL just sits there.\n\n$SOL #Solana #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1093dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T19:13:18.424219Z"
     }
   ]
 }
