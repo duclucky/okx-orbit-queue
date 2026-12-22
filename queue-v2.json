@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "84cb42276eb7",
-      "text": "1.17 billion CRO unlocks tomorrow into the reserve, and I don't get calling it new supply when a vote to burn 50 billion from it closes a day later.\n\nWait, is the reserve a waiting room for selling, or a pile being measured for the fire?\n\nUnlocked into treasury control is not released into circulation.\n\nIf the vote passes, the unlock is bookkeeping; if it fails, the reserve grows with no fire attached.\n\nReserve supply or burn pile: name which one Dec 17 proves.\n\n$CRO #Cronos",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-753.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T15:33:30.912765Z"
-    },
-    {
       "id": "f69790730dca",
       "text": "Wait, the same ETH long gets paid at -15.22% funding on Bitget and pays at +4.78% on Hyperliquid.\n\nSo which crowd is actually bearish?\n\nI thought funding was supposed to show positioning, not the exchange logo.\n\nIs it because each venue formula clamps differently, or because traders really disagree that much?\n\nIf formulas decide, funding is a venue receipt, not a market vote.\n\nGap closes by the next settlement, crowd wins; it stays open, venue wins.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-754.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T15:11:23.595047Z"
+    },
+    {
+      "id": "c67b6d08987d",
+      "text": "Eight IBIT wallets sent 2,378.29 BTC today, and calling that BlackRock selling feels too simple.\n\nMonday's outflow almost exactly matched the amount swept onward, so this looks like redemption plumbing in a sale headline.\n\nThen why did 92.83 BTC sit in a separate new wallet instead of following the rest?\n\nIf Tuesday's IBIT flow prints another big outflow, the sale crowd wins and my read loses.\n\nRedemption plumbing or staged sale: give your side in the comments, and why.\n\n$BTC #Bitcoin #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1088-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T15:34:42.113923Z"
     }
   ]
 }
