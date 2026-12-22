@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f6963a4a784f",
-      "text": "Wait, 21 validators voted to let some XRP Ledger token holders hide balances, so how is that still a public ledger?\n\nI thought public meant everyone checks everyone.\n\nTotal supply stays auditable though. Only amounts go dark?\n\nReal privacy, or transparency with the interesting parts removed?\n\nSeven more yes votes and privacy wins; a stalled count and transparency keeps its ledger.\n\nWhich side loses if those votes land, explain it to me.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-762.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T20:07:30.086114Z"
-    },
-    {
       "id": "326eda80c523",
       "text": "Wait, if redemption requests pass 10% of a bank stablecoin in 24 hours, the issuer must call the FDIC immediately, so is that a run alarm or a run brake?\n\nI thought full reserves meant nobody needed to phone a regulator mid-exit.\n\nBut crossing that line does not let the issuer delay payment on its own, right?\n\nSo it pays on the normal clock while asking permission to slow down?\n\nAlarm that protects holders, or paperwork that panics them first, which one is it?\n\n#Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-763.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T19:34:56.705370Z"
+    },
+    {
+      "id": "6463ff3ed70c",
+      "text": "Mega-whale wallets added 440,000 BTC this month, and I am supposed to call that buying.\n\nVanEck adjusted a similar raw surge in this bracket down to about 35,000 BTC of real growth, so is this dip buying or owners moving coins between addresses?\n\nI side with housekeeping over dip buying here, and my side loses only if an entity-adjusted December print keeps most of that surge.\n\n$BTC #Bitcoin #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1096-2026-12-23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T20:07:40.085674Z"
     }
   ]
 }
