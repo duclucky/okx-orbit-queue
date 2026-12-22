@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6065740f0127",
-      "text": "7,321.6 ETH got liquidated from one borrower, and I still do not get why that counts as deleveraging.\n\nMost of the collateral is still pledged against the same USDT loan, so the forced seller did not leave, it just got smaller.\n\nWait, if the next liquidation price is $1,359, is the market trading ETH or trading this one wallet's margin call?\n\nCall it cleaned up only if $1,359 passes with no new liquidation print, otherwise the cleanup story was just the first slice.\n\n$ETH $USDT #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-761.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T19:31:27.748653Z"
-    },
-    {
       "id": "f6963a4a784f",
       "text": "Wait, 21 validators voted to let some XRP Ledger token holders hide balances, so how is that still a public ledger?\n\nI thought public meant everyone checks everyone.\n\nTotal supply stays auditable though. Only amounts go dark?\n\nReal privacy, or transparency with the interesting parts removed?\n\nSeven more yes votes and privacy wins; a stalled count and transparency keeps its ledger.\n\nWhich side loses if those votes land, explain it to me.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-762.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T19:25:32.955232Z"
+    },
+    {
+      "id": "f8ffc0d43ff8",
+      "text": "92% of the Bitcoin Coinbase stores is already resistant to quantum attacks, Coinbase says.\n\nKBW cut its Coinbase target to $104 over cryptographic uncertainty anyway.\n\nHow can the vault be nearly fixed while the target falls that far?\n\nMy read: KBW is pricing quieter trading in 2027, not a broken vault, and January migration will not settle that.\n\nVault fixed or activity broken: if trading stays quiet after January, KBW wins; if it returns, the cut looks panicked.\n\n$COINX #Coinbase #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1095dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T19:34:56.705370Z"
     }
   ]
 }
