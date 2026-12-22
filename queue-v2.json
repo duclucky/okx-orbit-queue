@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "119d93d7d5c6",
-      "text": "Fear and Greed is 5 today, tied with its all-time low, and I don't get what worse is supposed to look like.\n\nWait, 33 straight days in Extreme Fear and it has never printed below 5, so is everyone already scared or is the gauge broken?\n\nA thermometer that cannot read colder stops telling you if the room is still freezing.\n\nAlready scared or broken gauge, which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance739dec15-fear-greed.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T08:31:10.953417Z"
-    },
-    {
       "id": "19e459b1700c",
       "text": "AMD was up 3.5% on Monday and still closed down 2.8%, and I don't get how both headlines are true.\n\nWait, if Stifel kept its Buy and Broadcom rose too, was the morning rally real demand or just Nvidia money looking for a new home?\n\nIf AMD holds the next session green, the demand side wins; if it fades again by the close, the borrowed-money crowd was right.\n\nIf you back real demand, say so; if not, say it was borrowed money.\n\n$AMDB $AVGOB #AMD #Broadcom",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-740.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T08:15:43.889599Z"
+    },
+    {
+      "id": "cec008107147",
+      "text": "366,060 votes back a rule letting Aave borrow caps rise once every 30 minutes, and I am stuck on why safety needs a clock.\n\nIs the danger an attacker draining unused room in one block, or honest borrowers hitting a slow ceiling?\n\nI read the clock as buying the guardian time after a bad draw, paid for by the growth crowd.\n\nIf execution slips past today, the safety story loses its teeth.\n\nSafety clock or growth brake, today's execution settles it.\n\n$AAVE #Aave #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1074-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T08:44:01.665411Z"
     }
   ]
 }
