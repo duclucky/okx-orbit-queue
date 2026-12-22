@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "92387153db5e",
-      "text": "Wait, $1.05 billion of BTC moved in three hours, so why did exchanges end up only $60 million ahead?\n\nI thought transfers that big meant coins lining up to be sold, not passing between unknown wallets.\n\nMaybe the size is scary and the unknown owner is the boring part nobody can price.\n\nIf those wallets deposit to exchanges next, panic wins; if they sit still, it was shuffling.\n\nWhale panic, or wallet shuffling, which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-767.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T22:36:46.236704Z"
-    },
-    {
-      "id": "d72dc42d7085",
-      "text": "Wait, up to 303 million Anthropic shares became sellable Tuesday and the stock still closed at a record $129.22, so where were the sellers?\n\nI thought an unlock that big meant early holders rushing for the door, not a record close the same day.\n\nMaybe nobody wanted to sell, or new Buy ratings brought buyers to swallow whoever did.\n\nIf the next sessions stay calm, holders were never rushing; if volume jumps and the record breaks, Tuesday was just the bid arriving first.\n\n$ANTB #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-768.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T23:04:49.073037Z"
-    },
-    {
       "id": "57f38ad3e77f",
       "text": "Wait, headlines open a $16 trillion ETF market onchain, so why only a proposed WisdomTree fund?\n\nI thought tokenized shares could move to any wallet, like a coin.\n\nThen the catch: wallets need WisdomTree approval, and token shares skip the listing exchange.\n\nMaybe it is the real share on a new rail, or a brokerage account in a token costume.\n\nIf Jan. 10, 2027 arrives with transfers locked to approved wallets, costume wins; if any wallet can receive it, rail wins.\n\n#TokenizedETF #WisdomTree",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-769.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T22:34:45.220177Z"
+    },
+    {
+      "id": "cfb3de197fa9",
+      "text": "Anthropic is up about 67% from its IPO price, and Amazon plus Alphabet own 28% of it without selling a share.\n\nIs their possible Q4 gain real earnings, or spreadsheet weather?\n\nThey mark the stakes to market, so the year-end close can shrink that gain before cash arrives.\n\nI side with spreadsheet weather: the first lockup expiry freed only a small slice to sell.\n\nPaper profit or real earnings, that close settles which side was fooling itself.\n\n$AMZNX $GOOGLB #Anthropic",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1102-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T23:13:29.419444Z"
     }
   ]
 }
