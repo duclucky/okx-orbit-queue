@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "19aa7c11fcce",
-      "text": "Wells Fargo raised Amazon to $360 on Monday while free cash flow was a $42.4 billion outflow, and I don't get how spending more makes the target go up.\n\nWait, is AWS capacity already earning its keep, or are buyers just paying today for cash that has not shown up yet?\n\nIf February guidance lands in the top half, capacity wins; if cash stays negative, explain why the target rose anyway.\n\n$AMZNX #Amazon",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-756.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T17:07:33.274087Z"
-    },
-    {
-      "id": "0d82b94f08b1",
-      "text": "Wait, Franklin Templeton went from about $900 million to $3.2 billion in tokenized Treasuries this year and now leads Ondo and Circle?\n\nI thought crypto-native firms would win the onchain version of a boring product.\n\nIs the token the advantage, or the old distribution list wearing a token?\n\nNo new product, no fresh approval, just money into BENJI, explain that to me.\n\nNext snapshot: incumbency keeps taking share, or crypto-native distribution fights back.\n\n#TokenizedTreasuries #RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-757.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T17:36:16.020833Z"
-    },
-    {
       "id": "8f45c5f78e2d",
       "text": "Wait, Solana's post-quantum prototype did about 18,000 transactions a second, so is it already quantum-safe or not?\n\nI thought stronger signatures would slow everything down, that was the whole worry.\n\nBut this was a private test with simple transfers, not mainnet traffic, right?\n\nIf March 31, 2027 asset security ships on time, early movers win; if it slips, explain why the speed headline came first.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-758.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T16:37:29.912418Z"
+    },
+    {
+      "id": "93281b58c52f",
+      "text": "Circle is committing $300 million to move a derivatives venue onto Arc.\n\nThe venue is expected to bring more than $200 million in USDC deposits with it.\n\nWhy pay more than the deposits expected to arrive?\n\nOmni already settles in USDC, so Circle is buying where that settlement happens.\n\nI side with buying activity over renting balances.\n\nIf deposits land light and trading stays put, overpaid wins; if activity follows onto Arc, my side wins.\n\n$CRCLB #Circle #USDC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1091.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T17:37:24.094843Z"
     }
   ]
 }
