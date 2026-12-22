@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "963378176462",
-      "text": "Bernstein made Broadcom its top chip pick with a $475 target, and I don't get why 75% of fiscal 2028 AI revenue coming from two model developers is the good part.\n\nWait, is that focus, or is Broadcom one delayed roadmap away from explaining the whole target?\n\nTwo durable labs fund the growth, or two customers hold the off switch, right?\n\nBack focus and you lose if either lab pauses; back the off switch and you lose if both keep spending.\n\n$AVGOB #Broadcom",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-764.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T21:03:00.795498Z"
-    },
-    {
       "id": "73eb93f0983d",
       "text": "CertiK counted $9.62 billion in gross crypto losses this year, and I don't get how security improves while the record keeps breaking.\n\nWait, even removing each year's biggest breach, losses still rose 33.9%, so is it one giant vault or the whole street getting robbed more?\n\nIf next year has no giant breach and losses still rise, the safer story dies; if they collapse, it was mostly concentration.\n\nSafer for most users, or robbed more everywhere, which side are you on?\n\n#CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-765.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T20:34:10.665946Z"
+    },
+    {
+      "id": "907c6e116247",
+      "text": "Serving KeyBanc's team on Muse got about sevenfold pricier, and it still only trimmed Meta's target.\n\nThe firm now sees Meta spending $229 billion next year as heavier agent use raises serving costs.\n\nIs a pricier agent proof people rely on it, or proof every happy user burns margin?\n\nMy read: reliance wins for now, because a trained agent is harder to leave than a cheap chatbot.\n\nAdoption signal or margin leak: which side are you on before Meta guides expenses?\n\n$METAB #Meta #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1098-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T21:10:35.928062Z"
     }
   ]
 }
