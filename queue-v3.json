@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7213cb481da1",
-      "text": "Wait, Susquehanna cut its Sandisk target to $275 on Monday and that is still more than triple the $86.20 close, so is the target brave or just late?\n\nRecent notes only cut or kept targets, nobody raised, yet almost every analyst still says Buy.\n\nI don't get how a cut can promise a triple unless the old price is doing the talking.\n\nIf the next note cuts again, late targets win; if one finally raises, brave targets win.\n\n$SNDKB #Sandisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-752.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T15:07:02.866441Z"
-    },
-    {
       "id": "84cb42276eb7",
       "text": "1.17 billion CRO unlocks tomorrow into the reserve, and I don't get calling it new supply when a vote to burn 50 billion from it closes a day later.\n\nWait, is the reserve a waiting room for selling, or a pile being measured for the fire?\n\nUnlocked into treasury control is not released into circulation.\n\nIf the vote passes, the unlock is bookkeeping; if it fails, the reserve grows with no fire attached.\n\nReserve supply or burn pile: name which one Dec 17 proves.\n\n$CRO #Cronos",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-753.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T14:40:52.351845Z"
+    },
+    {
+      "id": "f8ec38874d3c",
+      "text": "One of 3 new margin tokens is a 2x Nvidia fund, so leverage can now back more leverage.\n\nWhy does a leveraged Nvidia fund belong as collateral, next to Kuaishou and Meituan tokens?\n\nIf Nvidia drops, the token falls faster and the margin cushion shrinks at the same moment.\n\nI side with stacked risk: if the first stress day forces sales, convenience side loses; if haircuts hold, mine does.\n\n$NVDLB $KUAISHOUB $MEITUANB #bStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1087-20261222.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T15:11:23.595047Z"
     }
   ]
 }
