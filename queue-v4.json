@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f3770f3e49b0",
-      "text": "ZEC fell about 12% in a day, and I don't get why a quantum upgrade due Thursday is not holding it up.\n\nWait, if Zebra nodes must upgrade before block 3,685,000, why was their release still not out yesterday?\n\nThe date is fixed, the software was still missing, so the countdown is real and the tool is not.\n\nIf the release lands and nodes move, doubters lose; if Thursday arrives first, the upgrade crowd does.\n\nFixed date or missing software, explain which one a holder should fear.\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-730.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T04:05:21.131430Z"
-    },
-    {
-      "id": "0479084178de",
-      "text": "A wallet labelled as Trump Media's sent 750 BTC to Binance, 150 at a time, and I don't get the schedule.\n\nWait, cash plan, or loan pressure forcing the pace?\n\nIt said unencumbered bitcoin would become cash, so deposits fit its words.\n\nEqual batches after a margin-call report do not look like choosing a moment.\n\nAnother batch today and pressure wins; a stop after the merger vote and planning does.\n\nCash plan or loan pressure, which side are you on, explain in the comments?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-731.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399024368694673?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T04:34:33.269604Z"
-    },
-    {
       "id": "c73dc72f6e5a",
       "text": "SpaceX wants to catch both halves of Starship on December 20, and I don't get why that date sounds fixed when approval is still pending.\n\nWait, if the regulator has not signed yet, is Sunday a launch date or just a wish with a countdown?\n\nIf approval lands and both halves come home, doubters lose; if Sunday slips, the fixed-date crowd does, explain which side you back.\n\n$SPCXB #SpaceX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-732.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T04:03:33.064676Z"
+    },
+    {
+      "id": "7de171f8796e",
+      "text": "Bitmax will sell all 551.5 BTC, and its shares jumped 29.98% to the daily limit.\n\nAm I dumb for asking which news got paid, the Bitcoin exit or a raise worth about 3.5 times its market value?\n\nA treasury built on holding Bitcoin just chose Tether over waiting for a rebound.\n\nIf quitting Bitcoin was the prize, the next exit should not need a giant raise beside it.\n\nThat next clean exit will show whether quitting alone earns a limit-up.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1066dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T04:35:01.137440Z"
     }
   ]
 }
