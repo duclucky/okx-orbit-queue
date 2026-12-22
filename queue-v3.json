@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8f45c5f78e2d",
-      "text": "Wait, Solana's post-quantum prototype did about 18,000 transactions a second, so is it already quantum-safe or not?\n\nI thought stronger signatures would slow everything down, that was the whole worry.\n\nBut this was a private test with simple transfers, not mainnet traffic, right?\n\nIf March 31, 2027 asset security ships on time, early movers win; if it slips, explain why the speed headline came first.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-758.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T18:03:31.881088Z"
-    },
-    {
       "id": "f4dd37076ca0",
       "text": "Wait, US victims paid roughly $400 million to Akira and authorities seized about $3 million in USDT, so did the trail catch anyone?\n\nI thought traceable money made ransom stupid, not just slightly taxable at the end.\n\nServers down and victims warned may be the real win, but the money looks like a rounding error.\n\nIf the next seizure is crumbs again, explain the victory lap to me.\n\nReal disruption or expensive rounding error, which side are you on, tell me in the comments.\n\n$USDT #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-759.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T17:37:24.094843Z"
+    },
+    {
+      "id": "3cdab704228a",
+      "text": "A Binance-linked cluster put 1.23 million ETH into larger validators against 1.26 million ETH exiting old ones.\n\nHow is that an exodus if both sides nearly match?\n\nI side with validator replacement, because timing made housekeeping look like flight.\n\nReplacement or quiet exit: which side loses if the next batch has no matching deposit?\n\n$ETH #Ethereum #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1092dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T18:29:58.336760Z"
     }
   ]
 }
