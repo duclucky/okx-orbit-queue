@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9747299298be",
-      "text": "Wait, Aave earns about $10,200 a year from $4.05 million of LINK, WAVAX, WBNB and GNO debt outside E-Mode, so why keep the borrow button on at all?\n\nI thought more borrowable tokens meant a bigger lending market, not a tiny fee for a liquidation that has to buy the rally.\n\nIf the vote passes, boring risk control wins; if it fails, keeping every button wins, right?\n\n$AAVE $LINK #Aave",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-766.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T22:09:38.320490Z"
-    },
-    {
       "id": "92387153db5e",
       "text": "Wait, $1.05 billion of BTC moved in three hours, so why did exchanges end up only $60 million ahead?\n\nI thought transfers that big meant coins lining up to be sold, not passing between unknown wallets.\n\nMaybe the size is scary and the unknown owner is the boring part nobody can price.\n\nIf those wallets deposit to exchanges next, panic wins; if they sit still, it was shuffling.\n\nWhale panic, or wallet shuffling, which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-767.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T22:08:53.492133Z"
+    },
+    {
+      "id": "603fda40a696",
+      "text": "Paribu paused deposits and withdrawals after an estimated $13.18 million left a tied wallet in 11.5 minutes, so why call it limited?\n\nThe CEO says customer funds are safe and the hot-wallet incident is contained, with no loss figure or reopening time, while ETH and fan tokens moved.\n\nI side with contained for now, because a full pause also stops a second drain before the first is counted.\n\nContained incident or a bigger hole: tell me your side and the reason in one reply.\n\n$ETH $CHZ #Paribu",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1101-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T22:34:45.220177Z"
     }
   ]
 }
