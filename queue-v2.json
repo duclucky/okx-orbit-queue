@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "44750cec1412",
-      "text": "The dollar just hit a 21-month high before three expected hikes land Thursday and Friday, and I don't get why everyone catching up leaves the leader stronger.\n\nIs it because those hikes only erase the lead the Fed opened last week, or because guidance for next year matters more than the hike itself?\n\nIf the dollar finally falls after Thursday and Friday, was it the hikes or the guidance, someone explain it to me.\n\n#Macro #Dollar",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-751.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399172899119301?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T14:39:09.307926Z"
-    },
-    {
       "id": "7213cb481da1",
       "text": "Wait, Susquehanna cut its Sandisk target to $275 on Monday and that is still more than triple the $86.20 close, so is the target brave or just late?\n\nRecent notes only cut or kept targets, nobody raised, yet almost every analyst still says Buy.\n\nI don't get how a cut can promise a triple unless the old price is doing the talking.\n\nIf the next note cuts again, late targets win; if one finally raises, brave targets win.\n\n$SNDKB #Sandisk",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-752.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T14:04:49.628462Z"
+    },
+    {
+      "id": "65b9e1a5c133",
+      "text": "Russia estimates about 50,000 crypto miners, with only 1,489 registered, and now unregistered mining can bring prison.\n\nIs the registry a legalization door, or a list that turns everyone outside it into a suspect?\n\nI side with suspect list, since exempt home miners blur that denominator: legalization door or suspect list, the upper-house vote settles the threat.\n\n#BitcoinMining #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1086.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T14:40:52.351845Z"
     }
   ]
 }
