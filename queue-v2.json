@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8145a08f1292",
-      "text": "NEAR turned on protocol 89 yesterday, and I don't get why no signer, key or nonce reads as simpler.\n\nWait, if the wallet contract now checks signature, replay and expiry itself, did the hard part vanish or move into wallet code?\n\nThe protocol stopped doing those checks here.\n\nNo wallet gets passkey login until its team secures that check.\n\nBack easier wallets and you lose if a check accepts a bad call; back moved risk and you lose if a passkey wallet ships clean.\n\n$NEAR #NEARProtocol",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-750.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399164325989075?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T14:04:22.855175Z"
-    },
-    {
       "id": "44750cec1412",
       "text": "The dollar just hit a 21-month high before three expected hikes land Thursday and Friday, and I don't get why everyone catching up leaves the leader stronger.\n\nIs it because those hikes only erase the lead the Fed opened last week, or because guidance for next year matters more than the hike itself?\n\nIf the dollar finally falls after Thursday and Friday, was it the hikes or the guidance, someone explain it to me.\n\n#Macro #Dollar",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-751.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T13:36:30.890277Z"
+    },
+    {
+      "id": "6823440a314b",
+      "text": "MMT shorts pay 103% a year, and price is basically flat over 24 hours.\n\nIf that is squeeze fuel, why has nobody been forced to buy?\n\nOpen interest is rising into that flat price, so new shorts keep paying longs to wait.\n\nI side with paid-to-wait, since a flat tape gives shorts no reason to run.\n\nIf funding stays this negative while price breaks upward, squeeze wins and I lose.\n\nSqueeze fuel or paid-to-wait: give your side in the comments, and why.\n\n$MMT #Momentum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1085-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T14:04:49.628462Z"
     }
   ]
 }
