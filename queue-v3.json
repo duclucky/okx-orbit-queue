@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "19e459b1700c",
-      "text": "AMD was up 3.5% on Monday and still closed down 2.8%, and I don't get how both headlines are true.\n\nWait, if Stifel kept its Buy and Broadcom rose too, was the morning rally real demand or just Nvidia money looking for a new home?\n\nIf AMD holds the next session green, the demand side wins; if it fades again by the close, the borrowed-money crowd was right.\n\nIf you back real demand, say so; if not, say it was borrowed money.\n\n$AMDB $AVGOB #AMD #Broadcom",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-740.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T09:04:57.387001Z"
-    },
-    {
       "id": "e24bdedef87b",
       "text": "The Binance hacker sold 26,487 ETH in a day, and I don't get why the next batch just moved into another flagged wallet.\n\nWait, 11,898.76 ETH landed there and slices already started leaving, so is this hiding or just speed?\n\nIf hiding mattered, a fresh unlabelled wallet was the obvious move, not stacking two watched batches in one place.\n\nIf the slices keep leaving today, speed wins; if that wallet goes quiet, I was wrong about the rush.\n\nHiding or speed, say which side you back.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-741.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T09:01:11.114690Z"
+    },
+    {
+      "id": "60d92c309776",
+      "text": "Binance ETH open interest rose 20.1% since Dec 5, and I am supposed to call that fresh demand.\n\nPart is just a pricier coin, so contracts grew far less.\n\nAggressive buyers erased only 3.2% of the selling gap.\n\nWho carries this recovery, spot buyers or futures renting it?\n\nI think exposure rebuilt faster than buying, so recovery bulls hold the weaker receipt.\n\nIf CVD lags while open interest climbs, call it rented; erase the gap and I drop the charge.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1076-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T09:33:00.638283Z"
     }
   ]
 }
