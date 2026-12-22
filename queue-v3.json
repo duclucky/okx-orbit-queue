@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f69790730dca",
-      "text": "Wait, the same ETH long gets paid at -15.22% funding on Bitget and pays at +4.78% on Hyperliquid.\n\nSo which crowd is actually bearish?\n\nI thought funding was supposed to show positioning, not the exchange logo.\n\nIs it because each venue formula clamps differently, or because traders really disagree that much?\n\nIf formulas decide, funding is a venue receipt, not a market vote.\n\nGap closes by the next settlement, crowd wins; it stays open, venue wins.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-754.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T16:01:57.954673Z"
-    },
-    {
-      "id": "f25225a51aa6",
-      "text": "Wait, Britain capped each big sterling stablecoin at £40 billion and made issuers park 30% at the central bank earning nothing, so who is this helping?\n\nI thought stablecoins were meant to move money cheaper, not copy a bank with worse income.\n\nAnd the final Code still cannot be formally made until Parliament passes the trust powers, so what does final mean here?\n\nIs the cap protecting bank lending, or just protecting banks from competition, someone explain it to me.\n\n#Stablecoin #UK",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-755.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399201051412578?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T16:33:26.482265Z"
-    },
-    {
       "id": "19aa7c11fcce",
       "text": "Wells Fargo raised Amazon to $360 on Monday while free cash flow was a $42.4 billion outflow, and I don't get how spending more makes the target go up.\n\nWait, is AWS capacity already earning its keep, or are buyers just paying today for cash that has not shown up yet?\n\nIf February guidance lands in the top half, capacity wins; if cash stays negative, explain why the target rose anyway.\n\n$AMZNX #Amazon",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-756.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T16:01:01.264228Z"
+    },
+    {
+      "id": "3750270e7464",
+      "text": "Fear & Greed spent 15 straight days at its floor, a record run.\n\nBitcoin made its low close early, so what was fear measuring for the other 13 days?\n\nI side with numbness, not capitulation: a gauge pinned at the floor stops timing anything.\n\nCapitulation side needs a fresh low while fear stays pinned; numbness side wins if price keeps refusing one.\n\n$BTC #Bitcoin #FearAndGreed",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1090-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T16:37:29.912418Z"
     }
   ]
 }
