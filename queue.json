@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ad8ecffb0a77",
-      "text": "BofA cut its Intel target to $60 on Monday, and I don't get how that is the bearish number when Citi was at $90 four days earlier.\n\nWait, are they even looking at the same Intel, or is one target just stale?\n\nThe shares fell that day, so the market treated the lower number as the fresh one, not the higher one.\n\nIf the next close turns green, the $90 side gets its turn; if it slides again, the $60 side was the tell.\n\nSay which target you trust, the fresh cut or the higher one.\n\n$INTCB #Intel",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-744.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T11:05:26.915609Z"
-    },
-    {
-      "id": "53a07c79f2e7",
-      "text": "He paid $2.82 million to quit his long, and I don't get why flipping short right after counts as learning the lesson.\n\nWait, he had already cancelled his stop during the crash, so was the exit a decision or the market deciding for him?\n\nNow the short dies at $46,148.8, which means one bounce turns the revenge trade into the next loss.\n\nIf that line holds, he read the turn; if it breaks, tell me which side you back, lesson learned or revenge trade.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-745.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T11:36:38.045265Z"
-    },
-    {
       "id": "33e382cce6a4",
       "text": "Chainlink can reach more than 600 banks through Bottomline, yet CCIP token value is down to more than $60 billion, and I don't get why the first number is sold as adoption.\n\nWait, if nobody will say how many banks switched it on, is this real usage or just a doorway nobody has walked through?\n\nReal adoption or rented distribution, the first disclosed settlement volume settles it, so pick a side.\n\n$LINK #Chainlink",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-746.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T11:04:45.135506Z"
+    },
+    {
+      "id": "31425c2b3157",
+      "text": "Darkfost says stablecoins total about $250B; DefiLlama prints about $277.6B today.\n\nAm I dumb for asking which bucket vanished from the count?\n\nTotals depend on issuers and chains counted, so coverage can fake missing money.\n\nI side with denominator mismatch until the excluded bucket is named.\n\nIf same-universe data confirms the fall, drain wins; if coverage explains it, denominator wins.\n\nDrain or denominator: give your side in the comments, and why.\n\n#Stablecoins #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1080-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T11:37:03.940503Z"
     }
   ]
 }
