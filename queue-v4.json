@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d1276b070a11",
-      "text": "$750 million in USDC flowed into Binance in four days, and I don't get why that gets called dry powder returning.\n\nThe same exchange's total stablecoin pile had already shrunk by roughly $10 billion after the hack, so is this a refill or a puddle?\n\nIf the next balance print gives it all back, the comeback was just passing traffic.\n\nRefill or puddle, the next stablecoin balance print settles it, so pick before it lands.\n\n$USDC #USDC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-723.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T00:38:40.154320Z"
-    },
-    {
       "id": "03395471354d",
       "text": "JPMorgan kept a $375 target on Alphabet and named it a top pick, and I don't get why a stock down 14% this year needs that much faith.\n\nWait, is the market missing the AI stack, or are analysts defending a laggard?\n\nA top pick that still slips on the day is not being bought like a top pick.\n\nIf the next earnings print shows AI answers earning less per query, analysts were early; if Cloud carries it, sellers were.\n\nMissed stack or defended laggard, pick before earnings.\n\n$GOOGLB #Alphabet",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-724.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T00:34:49.882554Z"
+    },
+    {
+      "id": "fc7c3f16f621",
+      "text": "Amazon shares closed up 1.98% on the day it let an outside AI assistant into the store.\n\nInstinct can recommend products, but checkout still sends shoppers back to Amazon and Alexa.\n\nSo did Amazon open the store, or just rent out the doorway while keeping the register?\n\nI lean doorway rental: the rival agent gets the question, Amazon keeps the account, the payment and the ads.\n\nDoor opened or doorway rented, the next outside agent Amazon admits settles it.\n\n$AMZNX #Amazon #AI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1059-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T01:03:02.819512Z"
     }
   ]
 }
