@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "73eb93f0983d",
-      "text": "CertiK counted $9.62 billion in gross crypto losses this year, and I don't get how security improves while the record keeps breaking.\n\nWait, even removing each year's biggest breach, losses still rose 33.9%, so is it one giant vault or the whole street getting robbed more?\n\nIf next year has no giant breach and losses still rise, the safer story dies; if they collapse, it was mostly concentration.\n\nSafer for most users, or robbed more everywhere, which side are you on?\n\n#CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-765.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T21:36:35.554912Z"
-    },
-    {
       "id": "9747299298be",
       "text": "Wait, Aave earns about $10,200 a year from $4.05 million of LINK, WAVAX, WBNB and GNO debt outside E-Mode, so why keep the borrow button on at all?\n\nI thought more borrowable tokens meant a bigger lending market, not a tiny fee for a liquidation that has to buy the rally.\n\nIf the vote passes, boring risk control wins; if it fails, keeping every button wins, right?\n\n$AAVE $LINK #Aave",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-766.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T21:10:35.928062Z"
+    },
+    {
+      "id": "6e18cb4239a3",
+      "text": "A bridge with one voter is not a consensus, and TAC lost about 63% of its circulating supply proving it.\n\nGoPlus says that voter approved fake messages behind an estimated $4.97 million drain.\n\nIs the bounty recovery, or rent paid to the person who drained the bridge?\n\nI side with rent until the coins return, because an attacker promise is not a reserve.\n\nNoon UTC settles which one it was.\n\nRecovery or rent: funds back by then and I lose, silence by then and the bounty side does.\n\n$TAC #TON",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1099-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T21:38:17.114710Z"
     }
   ]
 }
