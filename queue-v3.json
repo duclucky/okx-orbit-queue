@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "65fc669a1f3b",
-      "text": "$289 million left US Bitcoin ETFs on Monday, and I don't get how last week's $571 million inflow was called a comeback.\n\nWait, if the comeback money leaves this fast, was it demand or just a short visit?\n\nIf the next flow print is green, I will admit the visit became demand, and if it is red again, the comeback story is dead.\n\nDemand or short visit, which side are you on, tell me in the comments?\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-735.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399055040847465?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T06:39:21.390647Z"
-    },
-    {
-      "id": "b846140de928",
-      "text": "Citi raised the Apple target to $400, and I don't get it when the phone market shrinks 6% next year.\n\nIs Apple growing because rivals got expensive, or is Citi paying for a story?\n\nCiti expects iPhone shipments to grow while shipments fall, yet shares closed lower Monday.\n\nIf iPhone shipments grow while the market shrinks, Citi wins; if Apple shrinks too, the $400 crowd loses.\n\nIf you back Citi, say rivals are feeding Apple; if not, say the multiple is hunting an excuse.\n\n$AAPLX #Apple",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-736.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T07:05:51.869100Z"
-    },
-    {
       "id": "c2c1b4225a14",
       "text": "US PPI should fall 0.2% tonight while core rises 0.2%, and I don't get which number to celebrate.\n\nCheap fuel drags the headline down, but core strips fuel out and still climbs.\n\nIs inflation cooling, or just hiding behind cheap energy?\n\nA Fed official said yesterday he still sees a few more hikes through spring.\n\nIf core beats the print, relief was a trap; if core cools, the hike crowd loses its excuse.\n\nRelief or trap, someone explain it to me.\n\n$BTC #Bitcoin #PPI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-737.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T06:33:21.070110Z"
+    },
+    {
+      "id": "d729c92acf8e",
+      "text": "Bitget says tokenized stocks, Nvidia included, passed $10 billion, with nearly 52% of the earlier tally outside US hours.\n\nSo is the product the stock, or the clock?\n\nOvernight, market makers reference the last close, liquidity thins, and tokens can drift from the share.\n\nI lean clock: buyers pay for hours the exchange refuses to serve.\n\nIf the after-hours share falls next update, access was a launch trick.\n\nClock or stock: give your side in the comments, and why.\n\n$RNVDA #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1071.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T07:07:20.999719Z"
     }
   ]
 }
