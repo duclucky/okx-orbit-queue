@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "72d975c4803a",
-      "text": "24/7 derivatives get their CFTC hearing today, and I don't get why everyone talks about trading hours first.\n\nWait, if margin money still sleeps on weekends, what exactly stays open, the market or just the losses?\n\nCrypto already trades on Sunday, so the hard part is who can post collateral before Monday, not who can click.\n\nIf stablecoin margin wins, crypto plumbing wins; if prefunding wins, balance sheets do, explain which side you back.\n\n$USDC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-729.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399008953143039?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-15T03:31:51.545002Z"
-    },
-    {
       "id": "f3770f3e49b0",
       "text": "ZEC fell about 12% in a day, and I don't get why a quantum upgrade due Thursday is not holding it up.\n\nWait, if Zebra nodes must upgrade before block 3,685,000, why was their release still not out yesterday?\n\nThe date is fixed, the software was still missing, so the countdown is real and the tool is not.\n\nIf the release lands and nodes move, doubters lose; if Thursday arrives first, the upgrade crowd does.\n\nFixed date or missing software, explain which one a holder should fear.\n\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-730.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T03:10:19.127917Z"
+    },
+    {
+      "id": "266df464b07c",
+      "text": "Genesis Trading's largest ETH payout recipient moved 29,850 ETH to Coinbase Prime in six days.\n\nWhy call that a finished exit when it equals only 26.07% of the original holdings?\n\nThe total splits into three equal lots, which reads like a schedule to me, not a panic.\n\nA cleanup ends, a drip keeps arriving on the calendar.\n\nScheduled drip or one-off cleanup: does another equal deposit show up?\n\n$ETH #Ethereum #Genesis",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1064-dec22.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-22T03:35:44.528611Z"
     }
   ]
 }
