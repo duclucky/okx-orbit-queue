@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7a0e8f45df13",
-      "text": "Wait, xStocks passed $25 billion in volume, so why would anyone hide a Nvidia position now?\n\nShield encrypts balances and counterparties, but leaves every trade price and size public, right?\n\nSo the market sees the footprint, just not whose foot it is, and US persons cannot use it anyway.\n\nIf Tesla and Apple follow and size stays tiny, privacy was a feature nobody needed. If real portfolios move in, public wallets lose their free signal. Which side are you defending?\n\n#TokenizedStocks #xStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-816.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T23:09:20.597553Z"
-    },
-    {
       "id": "af3db4560190",
       "text": "Wait, a stranger moved about $37 million in Kaspa from Bitpanda, unasked, and got thanked, so rescue or theft with good branding?\n\nI thought a hardware wallet meant nobody could touch the key, right?\n\nLedger says old signatures leaked key clues across eight apps, and updating does not un-leak them.\n\nIf the coins come back after checks, rescue wins; if they sit with the rescuer, the thank-you was premature.\n\nRescue or theft with good branding, which side are you on?\n\n$KAS #Kaspa #Ledger",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-817.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402128419756122?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T23:05:24.142711Z"
+    },
+    {
+      "id": "c7889c2549d7",
+      "text": "Stablecoin issuers must park 12 months of expenses beside their reserves, so why is the OCC already offering case-by-case relief?\n\nMarketing and revenue-sharing count as expenses, so growing faster means locking up more cash to prove you can shut down.\n\nThat is not a wind-down buffer, it is a tax on distribution wearing a safety label.\n\nJan. 18 arrives with the full 12 months intact and small issuers lose; relief lands first and the safety rule was negotiable all along.\n\n#Stablecoins #GENIUSAct",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1151-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402135014921336?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T23:31:47.346912Z"
     }
   ]
 }
