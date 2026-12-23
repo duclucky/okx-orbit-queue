@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3db845eb3d29",
-      "text": "Wait, Jabil raised its outlook to $50.4 billion, and almost all of the raise is AI, so is it still a broad manufacturer?\n\nI don't get it: AI revenue is expected up 92%, while the rest of the business barely moved in the new outlook.\n\nMaybe that is focus, or maybe one spending cycle now carries the story and everyone else is decoration.\n\nIf AI orders pause and the rest cannot fill the hole, I will know which one it was.\n\nAI factory or one-cycle bet, which side are you on?\n\n$JBLON #Jabil #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-808.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T19:08:37.278134Z"
-    },
-    {
       "id": "6f132efb4cbb",
       "text": "853.78 million ZK voted to end yes votes on upgrades, and I don't get if that keeps control or gives it away politely.\n\nWait, the 630 million ZK that used to approve an upgrade is now needed to block one, so silence counts as consent?\n\nI think a veto matters only if holders can gather it against something they hate, not just for something they like.\n\nIf an unpopular upgrade sails through because blockers never show up, it was decoration: real veto or polite goodbye, defend one.\n\n$ZK #ZKsync",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-809.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402061509294168?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T18:32:43.555607Z"
+    },
+    {
+      "id": "c041e46c41b2",
+      "text": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, and neither company has confirmed it.\n\nThe filed lease behind the buildout covers up to about $51.3 billion of GPU equipment, so is the rest booked demand or a borrowed headline?\n\nIf the next SpaceX filing shows commitments anywhere near the reported size, the concentration story is real.\n\nIf it does not, the cheering ran ahead of the paperwork, and that gap is the whole story.\n\n$SPCXB $NVDAB #SpaceX #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1142-dec24.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-23T19:13:33.125478Z"
     }
   ]
 }
