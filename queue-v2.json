@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c723fb5941f1",
-      "text": "Wait, 53.28 million UNI voted yes and none voted no, so why did one 15 million vote decide it?\n\nI don't get calling that broad consent when removing that single Monday vote leaves the fee overhaul short of quorum, with higher v4 fees for some traders waiting behind it.\n\nIf one key opening the fee door is still governance, defend it; if consent needs more than a whale, say the unanimous headline is rented.\n\n$UNI #Uniswap",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-794.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T12:07:23.074249Z"
-    },
-    {
-      "id": "09f610d21fde",
-      "text": "Wait, the SEC expects 270 brokers to touch crypto, so why would only about 35 hold it for customers?\n\nI don't get calling that a custody opening if most firms want activity without the keys.\n\nBitcoin can sit beside shares, but customer crypto still lacks SIPC protection if a broker fails.\n\nThat is a trading door with a weaker safety net, not the same account.\n\nIf custody stays rare after comments open, activity wins; if firms line up for keys, custody wins.\n\n$BTC #Bitcoin #SEC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-795.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T12:32:17.011436Z"
-    },
-    {
       "id": "f6b2f316fa94",
       "text": "Wait, Barclays upgraded Caterpillar to Overweight and cut the target from $900 to $625, so is that good news or bad news?\n\nI don't get it: the rating went up only because the price fell harder than the target did.\n\nThat is not a braver forecast, that is the same shrinking story finally looking cheap enough to praise.\n\nSo which headline is honest: upgrade, or target cut? Pick one.\n\n$CATON #Caterpillar",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-796.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T12:04:09.815721Z"
+    },
+    {
+      "id": "f59a53db0d39",
+      "text": "A UAE-backed investor donated its 49% World Liberty stake, agreed at $500 million in January 2025, to a US charitable trust.\n\nHow does half a company leave for no payment: charity, or an exit before the Jan. 4 Senate records deadline?\n\nIf the trust later sells for real money, charity wins, and if Jan. 4 passes with no records, the timing was the message.\n\nCharity or timed exit, pick the side the January print will embarrass.\n\n$WLFI #WorldLibertyFinancial",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1129dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T12:36:19.664205Z"
     }
   ]
 }
