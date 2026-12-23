@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ed505c4e6764",
-      "text": "Wait, Franklin was the only XRP fund taking money in last month, so how did 19.5 million XRP leave its ETF in December?\n\nI thought being the last fund with inflows meant demand was holding, not that the tokens were already heading for the door.\n\nNobody can say if that 6% was sold or just handed over, so tell me: demand leaving or paperwork moving, which side are you on?\n\n$XRP #XRP #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-778.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T04:04:41.496141Z"
-    },
-    {
-      "id": "d1a54b5114c3",
-      "text": "Wait, one whale swapped 516.42 BTC into ETH, so why did another send 6,245 BTC to an exchange?\n\nI thought whales agreed on direction, not split into rotation and exit prep.\n\nMaybe the second is just parking coins, but twelve times bigger is hard to call parking.\n\nIf those coins stay put, rotation wins; if they move into trades, the quiet whale was the loud one.\n\nRotating into ETH or preparing an exit, which side are you on?\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-779.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T04:31:13.956439Z"
-    },
-    {
       "id": "8148ad1f4bc3",
       "text": "UnitedHealth guides 2027 revenue above $457B, below the $463.3B analysts expected, and I don't get how profit still beats if the top line shrinks from plan.\n\nIs this a smaller, cleaner insurer fixing margins, or a turnaround story borrowing profit from cuts?\n\nToday's investor event settles it if management shows where growth returns, not just what got cut.\n\nIf growth stays missing, margin repair loses; if the smaller book earns more, shrinking wins. Pick your loser.\n\n$UNHON #UnitedHealth",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-780.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T04:02:22.294293Z"
+    },
+    {
+      "id": "6b54b47fd481",
+      "text": "Two Ethereum layer 2s announced shutdowns on the same day, and only one gave separate exit deadlines.\n\nEclipse split deposits, withdrawal starts and claims across three dates, so why did Boba give stakers one date, Feb. 21?\n\nBoba unstaking opens only 2 days in every 16, then the bridge needs 7 more, so I side with a hidden earlier deadline.\n\nIf Boba publishes separate cutoffs, orderly wind-down wins; if Feb. 21 stays the only date, trapped staker wins.\n\n$BOBA $ETH #Layer2 #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1113dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T04:32:59.710327Z"
     }
   ]
 }
