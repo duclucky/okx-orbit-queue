@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "db4194f4aaf1",
-      "text": "Wait, Ark bought about $16.2 million of Coinbase and Circle at one-year lows, so why does that headline feel bigger than the trade?\n\nSame day it sold about $42.2 million of Nvidia, right?\n\nI don't get calling that a brave dip buy if each crypto add was a small top-up to positions Ark already held.\n\nIs this conviction, or portfolio housekeeping wearing a dip-buy headline, and which side are you defending?\n\n#ArkInvest #Coinbase #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-815.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T22:34:04.672110Z"
-    },
-    {
       "id": "7a0e8f45df13",
       "text": "Wait, xStocks passed $25 billion in volume, so why would anyone hide a Nvidia position now?\n\nShield encrypts balances and counterparties, but leaves every trade price and size public, right?\n\nSo the market sees the footprint, just not whose foot it is, and US persons cannot use it anyway.\n\nIf Tesla and Apple follow and size stays tiny, privacy was a feature nobody needed. If real portfolios move in, public wallets lose their free signal. Which side are you defending?\n\n#TokenizedStocks #xStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-816.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402120799789761?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T22:34:00.858738Z"
+    },
+    {
+      "id": "54d6025568d7",
+      "text": "Apple is up about 26% in 2026, best of the Magnificent Seven, so why are memory bills suddenly the story?\n\nEvery iPhone needs memory from suppliers selling everything they make to AI data centers, and December-quarter margin guidance is only 45% to 46%.\n\nJanuary margin lands inside guidance and demand wins; below it, the year's safest winner was renting AI's leftovers.\n\n$AAPLB #Apple #MagnificentSeven",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1150-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402128419756122?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T23:05:24.142711Z"
     }
   ]
 }
