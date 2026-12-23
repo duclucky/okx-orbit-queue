@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8f2ae2a3fb3e",
-      "text": "Wait, TRON at $3.786 billion just passed Solana at $3.761 billion in DeFi TVL, so is that winning?\n\nBoth piles shrank over the past month, Solana just shrank faster, right?\n\nI think second place by falling slower is not money choosing TRON, especially with most counted TVL in one lending market.\n\nIf the daily close flips back, the headline was intraday noise.\n\nFalling slower or really taking the crown, defend one side.\n\n$TRX $SOL #TRON #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-810.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T20:08:44.631920Z"
-    },
-    {
       "id": "6b3b56063183",
       "text": "Wait, wallets labelled Strategy moved 26,967 BTC, about $1.18 billion, into fresh addresses and not to a known exchange, and I don't get why a never-sell treasury needs new pockets.\n\nIs this quantum-proof housekeeping, or an exit being staged quietly?\n\nIf the next filing shows the same stack, housekeeping wins, and if the coins reach an exchange, exit wins, so which side are you on and why?\n\n$BTC #Bitcoin #Strategy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-811.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402083446957241?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T20:01:55.893909Z"
+    },
+    {
+      "id": "ce53134d8fbd",
+      "text": "California is the 13th state the CFTC sued over prediction markets, and I do not get who licenses Kalshi.\n\nIf Washington approved the venue, how can one state call the same contract illegal gambling at $2,500 per violation?\n\nPer the CFTC, that could reach hundreds of millions, against fees of $0.07 to $1.75 per 100 contracts.\n\nPetitions hit the Supreme Court conference January 8: take a case and state bans lose their free run, pass and California keeps swinging.\n\n#Kalshi #PredictionMarkets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1145-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402090617191519?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T20:31:04.256640Z"
     }
   ]
 }
