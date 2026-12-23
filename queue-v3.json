@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ddd5e5aa0820",
-      "text": "Wait, a Genesis creditor quiet for over a year sent 9,950 ETH to Coinbase Prime, and I don't get why now.\n\nIts bankruptcy coins averaged $3,136, so moving near half that looks like giving up, or needing cash.\n\nBut Prime also does custody and financing, so this is not proof of a sale, right?\n\nIf more ETH follows, it is an exit; if this sits there, I was fooled by a shuffle.\n\nExit or custody, the next transfer settles it, which side are you on?\n\n$ETH #Ethereum #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-805.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T17:35:35.075654Z"
-    },
-    {
       "id": "43f15faa22be",
       "text": "Wait, Bittensor cut the minimum subnet short from 10 TAO to 0.25 TAO in one evening, and I don't get if that is listening or panic.\n\nShorting just went live on mainnet, longs are still off, and members already say the interest formula can be gamed.\n\nMaybe tiny shorts finally give weak subnets a real price check, or the pool drain warning was the real launch note.\n\nPrice discovery or pool drain, the first parameter tweak after launch tells me which one I am looking at, right?\n\n$TAO #Bittensor",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-806.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402042022583540?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T17:13:32.772635Z"
+    },
+    {
+      "id": "02da44f93b21",
+      "text": "RM14.37 million left Hata's trust account without authorization, covered from the RM30 million Hata raised this year.\n\nSo the safeguard needed a bailout from the exchange it was safeguarding, right?\n\nMonths later, Hata says its former trustee still has no forensic report.\n\nIf it names an outside attacker, the trustee failed once, and if an inside approval, the trust label failed first.\n\nTrustee failure or trust-label failure, pick the side that report will embarrass.\n\n#Hata #Custody",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1139-dec24.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-23T17:36:12.759831Z"
     }
   ]
 }
