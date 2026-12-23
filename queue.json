@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e03cf1535f73",
-      "text": "Wait, Pfizer says its launched and acquired products should grow about 20% next year, so why is total revenue still going down?\n\nI thought growth in the new drugs was supposed to replace the old ones, not just slow the fall.\n\nPatent losses take about $5 billion back out, and shares fell anyway.\n\nIf the new products outgrow that hole, the panic was early; if they only fill part of it, tell me which side you are on, replacement or slow decline.\n\n$PFEON #Pfizer",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-776.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T03:05:54.615746Z"
-    },
-    {
       "id": "d314f9701912",
       "text": "Wait, US Bitcoin ETFs took in $809.3 million in three days, then handed back $527 million in the next three, so was that demand or just a visit?\n\nI thought ETF money was the patient kind, not money that changes its mind before the week is out.\n\nIf the next flow print is red again, they were renting exposure; if it flips green, they were only scared for three days.\n\nTell me which one they are, because I clearly cannot tell patient money from tourists.\n\n$BTC #Bitcoin #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-777.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T02:38:00.596037Z"
+    },
+    {
+      "id": "987e7eaf32a6",
+      "text": "Both halves of an orbital rocket came home intact, and SpaceX shares still closed down 0.94%.\n\nWas the catch already priced in, or did sellers miss what full recovery means?\n\nThe space segment lost $7 million last quarter, so the rocket still has to prove it can earn, not just return.\n\nI side with already priced in, because no recovered ship has flown again.\n\nIf the first refly lands early next year, my side loses; if it slips, milestone buyers were early.\n\n$SPCXB #SpaceX #Starship",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1110.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T03:07:20.242781Z"
     }
   ]
 }
