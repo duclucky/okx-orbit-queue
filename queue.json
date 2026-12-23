@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2bec8e71983c",
-      "text": "Wait, tokenised stocks traded at a median 0.79% discount to the real shares today, so is the token just the same share on sale?\n\nI thought cheaper meant bargain, then saw Ondo pools holding $2,400 or less while xStocks prices sit in public pools.\n\nMaybe the discount is not a gift, it is the exit toll nobody can arbitrage from a wallet.\n\nBargain or toll booth, which side are you on?\n\n$MSTRX #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-804.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T17:06:27.955476Z"
-    },
-    {
       "id": "ddd5e5aa0820",
       "text": "Wait, a Genesis creditor quiet for over a year sent 9,950 ETH to Coinbase Prime, and I don't get why now.\n\nIts bankruptcy coins averaged $3,136, so moving near half that looks like giving up, or needing cash.\n\nBut Prime also does custody and financing, so this is not proof of a sale, right?\n\nIf more ETH follows, it is an exit; if this sits there, I was fooled by a shuffle.\n\nExit or custody, the next transfer settles it, which side are you on?\n\n$ETH #Ethereum #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-805.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T16:34:12.368746Z"
+    },
+    {
+      "id": "683ee9736a6e",
+      "text": "S&P cut Nvidia to AA-, negative outlook, yet $NVDAB is up 13.24% in seven days. What got downgraded?\n\nS&P said financial strength stayed strong. The failure was oversight: concerns never reached the right executives.\n\nIf cash is fine and bosses are the problem, why price this like a chip story only?\n\nA second cut inside two years, or one violation finding, and scandal-is-noise loses.\n\nNoise or warning shot, defend one. The next investigation headline grades both.\n\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1138-dec23.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402042022583540?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T17:13:32.772635Z"
     }
   ]
 }
