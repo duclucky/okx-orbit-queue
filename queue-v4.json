@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0b21ad0e9f69",
-      "text": "Wait, 60.7% of Bitcoin supply is held at a loss, so why are big buy orders waiting lower?\n\nI thought record pain meant sellers were finished, not buyers wanted one more discount.\n\nMore than $250 million in bids sits below the December low, and bids can be pulled before catching anything.\n\nThat looks less like a floor and more like a price tag on other people's panic.\n\nBottom already in or buyers waiting lower, which side are you on, tell me in the comments.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-775.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T02:32:58.272830Z"
-    },
-    {
       "id": "e03cf1535f73",
       "text": "Wait, Pfizer says its launched and acquired products should grow about 20% next year, so why is total revenue still going down?\n\nI thought growth in the new drugs was supposed to replace the old ones, not just slow the fall.\n\nPatent losses take about $5 billion back out, and shares fell anyway.\n\nIf the new products outgrow that hole, the panic was early; if they only fill part of it, tell me which side you are on, replacement or slow decline.\n\n$PFEON #Pfizer",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-776.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T02:13:43.339285Z"
+    },
+    {
+      "id": "27812f44695e",
+      "text": "3,914 BTC for 127,232 ETH is being sold as one clean rotation, and the USDT trail is the part I cannot square.\n\nIf some ether was bought with bridged USDT, is this really Bitcoin paying for ether, or mixed buying wearing a swap label?\n\nI side with mixed buying until the next cluster update separates BTC-funded ether from USDT-funded ether.\n\nIf Bitcoin funded nearly all of it, clean rotation wins; if USDT did the heavy lifting, mixed buying wins.\n\n$BTC $ETH #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1109.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T02:38:00.596037Z"
     }
   ]
 }
