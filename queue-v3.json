@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6f132efb4cbb",
-      "text": "853.78 million ZK voted to end yes votes on upgrades, and I don't get if that keeps control or gives it away politely.\n\nWait, the 630 million ZK that used to approve an upgrade is now needed to block one, so silence counts as consent?\n\nI think a veto matters only if holders can gather it against something they hate, not just for something they like.\n\nIf an unpopular upgrade sails through because blockers never show up, it was decoration: real veto or polite goodbye, defend one.\n\n$ZK #ZKsync",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-809.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399599266500345?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-16T19:33:56.197355Z"
-    },
-    {
       "id": "8f2ae2a3fb3e",
       "text": "Wait, TRON at $3.786 billion just passed Solana at $3.761 billion in DeFi TVL, so is that winning?\n\nBoth piles shrank over the past month, Solana just shrank faster, right?\n\nI think second place by falling slower is not money choosing TRON, especially with most counted TVL in one lending market.\n\nIf the daily close flips back, the headline was intraday noise.\n\nFalling slower or really taking the crown, defend one side.\n\n$TRX $SOL #TRON #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-810.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-23T19:13:33.125478Z"
+    },
+    {
+      "id": "b6d4f2c2b65e",
+      "text": "40,000 BTC left a wallet trackers label as Gemini's hot wallet, split into identical slices, then merged again 31 minutes later.\n\nIdentical slices do not look like separate buyers arriving by chance.\n\nSo is this a giant withdrawal, or the exchange rearranging its own furniture?\n\nIf that receiving address sits still, the whale-exit story loses its best evidence.\n\nIf it sends coins to another exchange next, the plumbing story is in trouble.\n\n$BTC #Bitcoin #Whale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1143-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402076842551159?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T19:35:12.936365Z"
     }
   ]
 }
