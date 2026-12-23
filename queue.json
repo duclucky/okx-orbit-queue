@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6816478b5c5d",
-      "text": "Wait, Ethereum is testing exits four times faster, but people already waiting still face about 26 days, so who does the fix help today?\n\nI thought a faster door means the line moves, not that the line watches a test door open elsewhere.\n\nThe exit line still dwarfs the entry line, and no mainnet date is set.\n\nIf the fix lands before the queue clears, trapped validators win, and if the queue clears first, the test helped nobody in line, name your side.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-774.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T02:01:48.210672Z"
-    },
-    {
       "id": "0b21ad0e9f69",
       "text": "Wait, 60.7% of Bitcoin supply is held at a loss, so why are big buy orders waiting lower?\n\nI thought record pain meant sellers were finished, not buyers wanted one more discount.\n\nMore than $250 million in bids sits below the December low, and bids can be pulled before catching anything.\n\nThat looks less like a floor and more like a price tag on other people's panic.\n\nBottom already in or buyers waiting lower, which side are you on, tell me in the comments.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-775.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T01:34:55.339592Z"
+    },
+    {
+      "id": "d09b5bf903ee",
+      "text": "Avalanche's short-stake reward floor landed at 7.5% on Monday, and validators can now stake for 48 hours.\n\nIs that network flexibility, or flexibility only for validators who fund a node?\n\nDelegations must fit inside the validator cycle, so the shortest validators take none at all, and I side with validator-only flexibility.\n\nIf the delegator minimum gets cut next, my read loses.\n\nValidator flexibility or delegator lockout: tell me your side and why in one reply.\n\n$AVAX #Avalanche #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1108-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T02:13:43.339285Z"
     }
   ]
 }
