@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "626ff2b4f910",
-      "text": "Wait, one suspected whale swapped $23 million of BTC into ETH, so why did Ether ETFs only take in $13.99 million?\n\nI don't get the institutional comeback story: nine linked wallets rotated more into ETH than every US Ether ETF netted in the latest session.\n\nWhale rotation or fund comeback, which side are you defending?\n\n$BTC $ETH #Ethereum #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-789.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T09:30:35.599163Z"
-    },
-    {
-      "id": "936740f576d8",
-      "text": "Wait, Zcash cut the post-quantum fee by 80%, so why do the new safe addresses have to be transparent?\n\nI don't get calling it protection if holders must move coins into addresses where amounts and links stay visible.\n\nSapling stops taking new value tomorrow, yet another mandatory upgrade is due before January 12, so this looks like a doorway, not a destination.\n\nIf wallets move coins smoothly after activation, ready wins; if users wait for the January upgrade, doorway wins.\n\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-790.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T10:02:15.597297Z"
-    },
-    {
       "id": "602612c04c10",
       "text": "Wait, Superplanet lined up $210 million of new-stock sales for Bitcoin, so why does its stock only trade about $220,500 a day?\n\nI don't get calling that buying power when daily sales are capped by that thin volume.\n\nApproval is no real check when Metaplanet controls the votes, so volume is the gate, not permission.\n\nA ceiling is not cash.\n\nDefend it as real firepower or call it a ceiling waiting for volume, but pick a side before the first draw does.\n\n$BTC #Bitcoin #Superplanet",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-791.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T09:30:20.198305Z"
+    },
+    {
+      "id": "8de2dae3ce43",
+      "text": "95% of Uniswap volume came through outside interfaces, so is Uniswap a destination or just plumbing inside other apps?\n\nAdams puts 2026 volume over $690 billion, second only to Binance, and no independent full-year ranking has checked him yet.\n\nDecember volume settles it: plumbing that won, or a founder grading his own finish line, pick one.\n\n$UNI #Uniswap #DEX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1124.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T10:06:25.011488Z"
     }
   ]
 }
