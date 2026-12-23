@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f01bedf59506",
-      "text": "Wait, Bitcoin options expiring December 25 have max pain at $62,000, so is price supposed to climb there by Christmas?\n\nI thought max pain was a magnet, not a museum of where old bets were placed when Bitcoin was far higher.\n\nIf that $9.75 billion expiry still sits far above spot next week, magnet loses; if open interest migrates down, the museum is closing. Which side are you on?\n\n$BTC #Bitcoin #Options",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-781.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T05:33:41.468655Z"
-    },
-    {
       "id": "de5b7f5eb82e",
       "text": "Wait, HYPE's fully diluted value hit $58.465 billion, past BNB's $56.5731 billion, so is HYPE the bigger token now?\n\nI don't get it: that count prices HYPE coins not yet unlocked, while BNB is close to fully issued.\n\nSo the ranking is part demand, part calendar, and every unlock asks buyers to absorb supply the headline already counted.\n\nHold the lead through the next unlocks and demand wins; lose it to dilution and the calendar was champion. Defend your side.\n\n$HYPE $BNB #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-782.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T05:10:40.782594Z"
+    },
+    {
+      "id": "e20f364a5f9f",
+      "text": "Bitcoin ETFs lost $77.3 million Tuesday, so how did BlackRock's fund take in $8.3 million?\n\nBitwise and ARK did the leaving, and all $32.5 million of Ether ETF outflows came from BlackRock's own ETHA.\n\nI side with rotation between wrappers, not fresh conviction, until IBIT inflows survive a day when the others stop bleeding.\n\nIf IBIT turns red next print, wrapper rotation wins; if it stays green alone, BlackRock buyers were the real bid.\n\n$BTC $ETH #BitcoinETF #EthereumETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1115-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T05:38:04.824744Z"
     }
   ]
 }
