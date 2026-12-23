@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6b3b56063183",
-      "text": "Wait, wallets labelled Strategy moved 26,967 BTC, about $1.18 billion, into fresh addresses and not to a known exchange, and I don't get why a never-sell treasury needs new pockets.\n\nIs this quantum-proof housekeeping, or an exit being staged quietly?\n\nIf the next filing shows the same stack, housekeeping wins, and if the coins reach an exchange, exit wins, so which side are you on and why?\n\n$BTC #Bitcoin #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-811.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T20:32:48.980125Z"
-    },
-    {
       "id": "d3d5897f8218",
       "text": "Wait, CoreWeave jumped about 14% Wednesday, days before Nasdaq-100 funds must sell it, and I don't get who blinks first.\n\nIs that relief financing covers the buildout, or buyers borrowing a rally before forced selling?\n\nI think the index exit is the small problem, because interest still costs more than the business earns before paying it.\n\nIf it holds the jump through removal, relief wins; if forced selling takes it back, it was borrowed. Pick relief or borrowed rally.\n\n$CRWVON #CoreWeave",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-812.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402090617191519?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T20:31:04.256640Z"
+    },
+    {
+      "id": "18ca47ae6f5a",
+      "text": "Tesla sold a $29,990 car with no steering wheel, and its buyer cannot take it outside Tesla's mapped zones.\n\nOwnership means paying $299 a month for permission to use what you bought.\n\nRegulators still ask how Tesla certified a car with no pedals or mirrors.\n\nA trickle in the January delivery report makes ownership a demo; fast zone growth kills the rental joke.\n\nOwned car or rented permission, which side are you on, and why? Tell me in the comments.\n\n$TSLAB #Tesla #Cybercab",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1146-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402098148295533?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T21:02:10.482351Z"
     }
   ]
 }
