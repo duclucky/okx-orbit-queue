@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "734e918c13e1",
-      "text": "Wait, Cloudflare signed over $8.6 billion with a customer it will not name, so who takes the risk?\n\nI thought a deal that big means cash in, not spending about $2.3 billion first to build capacity.\n\nThen the catch: the buyer pays each tranche only after delivery, so the unnamed side risks less than the seller.\n\nIf capacity turns into cash, believers win, and if spending shows up first, skeptics do, name your side before the first tranche settles.\n\n$NETON #Cloudflare",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-772.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T01:04:48.781071Z"
-    },
-    {
-      "id": "d066a17d013a",
-      "text": "Wait, Omnipair says about $165,000 was taken and offers the attacker a bounty to return 90% by Friday, but CertiK counts a smaller loss in more pools, so 90% of what exactly?\n\nI thought a rescue deal needs both sides to agree what was stolen before anyone can call the returned pile complete.\n\nIf the multisig gets the team's full share by Friday, the deal worked, and if it gets CertiK's smaller share, explain who eats the gap, pick rescue or rounding error.\n\n#Solana #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-773.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399333419623517?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-16T01:32:02.341991Z"
-    },
-    {
       "id": "6816478b5c5d",
       "text": "Wait, Ethereum is testing exits four times faster, but people already waiting still face about 26 days, so who does the fix help today?\n\nI thought a faster door means the line moves, not that the line watches a test door open elsewhere.\n\nThe exit line still dwarfs the entry line, and no mainnet date is set.\n\nIf the fix lands before the queue clears, trapped validators win, and if the queue clears first, the test helped nobody in line, name your side.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-774.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T01:04:23.158550Z"
+    },
+    {
+      "id": "ab7a5da766d1",
+      "text": "Tom Lee's Bitmine pay is $188.08 million for fiscal 2026, more than the company took in as revenue.\n\nDumb question: is he paid for owning more ether, or for owning it well?\n\nMost of that pay is stock valued at grant, and the ether pile was worth less than half its cost this week.\n\nI side with quantity pay, because crossing 5% of all ether earns more shares even underwater.\n\nQuantity or value: pick one, and the next filing shows which scoreboard Bitmine uses.\n\n$ETH #BitMine #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1107-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T01:34:55.339592Z"
     }
   ]
 }
