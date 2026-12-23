@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "eab3a8c6b6c8",
-      "text": "Remixpoint bought 9.47 BTC over two days, and I don't get the victory lap when 1,200 BTC cannot come back until late May.\n\nWait, if most of the treasury is lent out and locked, is the tiny dip buy conviction or just the only part still free to move?\n\nI read it as a locked loan book with a small free hand, not a treasury that can react.\n\nSmart yield on coins it meant to hold, or a treasury that gave away its steering wheel?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-783.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T06:35:13.272233Z"
-    },
-    {
       "id": "62f22ed20bda",
       "text": "Wait, BofA upgraded Marvell to Buy at a $200 target, and I don't get the bullish part when the average target is $266.66.\n\nBrave call, or the last skeptic giving up?\n\nI read it as a skeptic renting a Buy label: days earlier BofA called the Lumentum synergies aggressive.\n\nIf networking grows without the deal carrying it, brave wins; if synergies carry the story, the skeptic never left.\n\nBrave upgrade or rented label, defend your side in one reply.\n\n$MRVLB #Marvell",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-784.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T06:34:56.696044Z"
+    },
+    {
+      "id": "33ad22695c25",
+      "text": "4.5 Marvell shares per Lumentum share sounds fixed, yet the offer is worth 37% less than in October.\n\nMarvell fell hard Tuesday after the 331-0 export vote, and no cash or collar stops the deal shrinking with it.\n\nSo who absorbs a bad week, buyer or seller?\n\nI side with the seller: Lumentum holders fund Marvell's bad days until the vote.\n\nRecover by Feb. 9 and the ratio looks smart; slide again and Lumentum sold for a moving target.\n\n$MRVLB $LITEB #Marvell #Lumentum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1118-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T07:04:23.275974Z"
     }
   ]
 }
