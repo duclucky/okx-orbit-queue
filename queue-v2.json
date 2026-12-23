@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "483798d3f32a",
-      "text": "Wait, Strategy spent $3.71 billion buying back STRC, so why call the issuance a mistake now?\n\nI don't get the victory lap: Jain admitted they over-issued in the enthusiasm and spent the cash on Bitcoin at once.\n\nThat makes the buyback a repair bill, not proof the preferred machine works.\n\nCommon shareholders fund the exit for a product built for $100 par and still below it.\n\nDefend it as discipline, or admit the buyback is the apology.\n\n$BTC #Strategy #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-787.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399437984069669?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-16T08:37:32.796773Z"
-    },
-    {
-      "id": "07e42341dd98",
-      "text": "Wait, Nvidia reportedly lent Oracle $15.7 billion to buy Nvidia chips, so who is the customer here?\n\nI don't get it: Oracle gets the funding, Nvidia books the sale, and the collateral is the same equipment.\n\nIf Oracle draws and pays, smart vendor financing wins; if it draws because cash runs thin, Nvidia bought its own revenue.\n\nSmart financing or circular demand, defend your side before the next filing does.\n\n$NVDAB $ORCLB #Nvidia #Oracle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-788.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T09:09:41.700239Z"
-    },
-    {
       "id": "626ff2b4f910",
       "text": "Wait, one suspected whale swapped $23 million of BTC into ETH, so why did Ether ETFs only take in $13.99 million?\n\nI don't get the institutional comeback story: nine linked wallets rotated more into ETH than every US Ether ETF netted in the latest session.\n\nWhale rotation or fund comeback, which side are you defending?\n\n$BTC $ETH #Ethereum #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-789.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T08:34:00.919901Z"
+    },
+    {
+      "id": "7608a7ecabd1",
+      "text": "BNB Standard shares closed up 18.37% Tuesday, and I cannot find the buyer being priced in.\n\nYZi Labs could buy up to 487,744 more shares, with no minimum and no filing naming it as a buyer.\n\nEven a purchase pays selling shareholders, not the company, and leaves the BNB behind each share unchanged.\n\nThe next filing settles it: added shares mean a bid existed, none mean permission was the whole trade.\n\nPermission dressed as demand, or a real bid in the volume?\n\n$BNCB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1122-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T09:11:14.068789Z"
     }
   ]
 }
