@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "62f22ed20bda",
-      "text": "Wait, BofA upgraded Marvell to Buy at a $200 target, and I don't get the bullish part when the average target is $266.66.\n\nBrave call, or the last skeptic giving up?\n\nI read it as a skeptic renting a Buy label: days earlier BofA called the Lumentum synergies aggressive.\n\nIf networking grows without the deal carrying it, brave wins; if synergies carry the story, the skeptic never left.\n\nBrave upgrade or rented label, defend your side in one reply.\n\n$MRVLB #Marvell",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-784.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T07:10:30.416882Z"
-    },
-    {
-      "id": "fedfc77f2a38",
-      "text": "Wait, STON.fi put over 19,000 GRAM of its own money into seven attacked pools, so is the exploit fixed now?\n\nI don't get calling it a full reopening when pools on 18 upgraded routers can swap but can never take new liquidity again.\n\nIf the new pools pull providers back, recovery wins; if liquidity stays only in the replacements, the old pools are exhibits. Defend your side.\n\n$GRAM #TON #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-785.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T07:31:41.293139Z"
-    },
-    {
       "id": "3147944c16f2",
       "text": "Wait, Litecoin open interest reached 8.34 million LTC and longs lead 1.17 to 1, so is this rally real demand?\n\nI don't get it: spot LTC ETFs stayed muted for three weeks while derivatives did the pushing.\n\nLeverage can lift price without a spot buyer underneath, and that crowd has to keep paying to stay.\n\nReal demand arriving late, or borrowed conviction renting the chart? Defend your side.\n\n$LTC #Litecoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-786.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T07:04:23.275974Z"
+    },
+    {
+      "id": "323ad738cc3a",
+      "text": "$10.588 million underwater and it bought more ETH, so is that conviction or averaging into a hole?\n\nThe mixer-linked wallet sold near the peak once, then rebuilt its position at a $2,074.61 average cost.\n\nI lean hole: the latest buy barely dented that average, so break-even still sits far above its newest entry.\n\nReclaim that average and conviction wins; stall below it and this was just a richer bagholder.\n\n$ETH #Ethereum #WhaleWatch",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1119-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T07:37:58.918879Z"
     }
   ]
 }
