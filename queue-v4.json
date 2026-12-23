@@ -2671,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402076842551159?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T19:35:12.936365Z"
+    },
+    {
+      "id": "fd0009fb7aa7",
+      "text": "Solana wants validator handoffs cut from 36.2 milliseconds to 17, using locations nobody can verify.\n\nThe draft stores self-reported coordinates onchain, and a later switch could shut unregistered validators out of consensus.\n\nSo is this a speed upgrade, or an honor system with a ban attached?\n\nIf fake coordinates start clustering for better turns, speed side loses; if lying gains nothing, honor-system critics lose their best argument.\n\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1144-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402083446957241?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T20:01:55.893909Z"
     }
   ]
 }
