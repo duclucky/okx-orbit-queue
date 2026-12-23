@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1c9bd3669b9f",
-      "text": "36,000 ETH hit a Galaxy-labeled wallet and left for OKX and Bybit within minutes, and I don't get why that is already called a sale.\n\nThe split was perfectly even.\n\nPanic rarely needs two venues and a clean half-and-half route.\n\nThat looks like client routing or staged collateral, not a firm dumping its own bag.\n\nIf the coins move onward, the sale story loses; if they vanish into the books, I doubted too fast.\n\nDefend one side: staged routing, or a sale in a neat suit.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-797.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T13:36:33.653948Z"
-    },
-    {
       "id": "de9e8525dcc6",
       "text": "Traditional remittance fees average over 6% and USDsui on GCash carries zero gas fees, and I don't get why that is called a free trip home.\n\nWait, if the sender abroad cannot use GCrypto and must buy elsewhere first, did the fee die or just move to the spread and peso conversion?\n\nIf published usage shows families keep more pesos, the saving is real; if only the network leg is free, the headline is doing the work, so pick one.\n\n$SUI #Sui",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-798.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T13:33:05.263811Z"
+    },
+    {
+      "id": "483e0874275e",
+      "text": "bitFlyer was about 79% of the 11,699 BTC drop in tracked exchange balances on Dec. 22.\n\nHow is that market-wide accumulation: broad buying, or one custody reshuffle?\n\nBinance added coins that day, so venues moved in opposite directions.\n\nFalling balances across big venues next would earn the accumulation headline.\n\nA bitFlyer-only rebound would expose a reshuffle.\n\nBroad accumulation or one-venue reshuffle, which side do you hold and why?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1132dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T14:04:21.720865Z"
     }
   ]
 }
