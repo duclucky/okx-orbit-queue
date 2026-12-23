@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d314f9701912",
-      "text": "Wait, US Bitcoin ETFs took in $809.3 million in three days, then handed back $527 million in the next three, so was that demand or just a visit?\n\nI thought ETF money was the patient kind, not money that changes its mind before the week is out.\n\nIf the next flow print is red again, they were renting exposure; if it flips green, they were only scared for three days.\n\nTell me which one they are, because I clearly cannot tell patient money from tourists.\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-777.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T03:32:11.496116Z"
-    },
-    {
       "id": "ed505c4e6764",
       "text": "Wait, Franklin was the only XRP fund taking money in last month, so how did 19.5 million XRP leave its ETF in December?\n\nI thought being the last fund with inflows meant demand was holding, not that the tokens were already heading for the door.\n\nNobody can say if that 6% was sold or just handed over, so tell me: demand leaving or paperwork moving, which side are you on?\n\n$XRP #XRP #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-778.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T03:32:02.547925Z"
+    },
+    {
+      "id": "4b9a934a8811",
+      "text": "Hut 8 sent 1,623 BTC to FalconX, the same firm behind its $200 million bitcoin-backed loan.\n\nIs that a miner dumping coins, or collateral going home to the lender?\n\nI side with lender traffic, and my side loses if the next filing shows the loan still open with the pledged pile unchanged, so defend miner dump or lender round trip.\n\n$BTC #Bitcoin #Hut8",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1112-20261223.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T04:02:22.294293Z"
     }
   ]
 }
