@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "43f15faa22be",
-      "text": "Wait, Bittensor cut the minimum subnet short from 10 TAO to 0.25 TAO in one evening, and I don't get if that is listening or panic.\n\nShorting just went live on mainnet, longs are still off, and members already say the interest formula can be gamed.\n\nMaybe tiny shorts finally give weak subnets a real price check, or the pool drain warning was the real launch note.\n\nPrice discovery or pool drain, the first parameter tweak after launch tells me which one I am looking at, right?\n\n$TAO #Bittensor",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-806.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T18:06:32.818195Z"
-    },
-    {
-      "id": "9dd7af4a36fa",
-      "text": "Wait, Ukraine sold over 8.3 million seized USDT for over €7.2 million, but nobody disclosed the rate, fees or sale date, so how do I know the state got a fair price?\n\nMaybe wartime speed matters more than receipts, yet a private exchange just became the cash register before the crypto law even takes effect.\n\nIf the next seized-coin sale publishes its price, it is a system; if not, it is trust-me finance, which side are you on?\n\n$USDT #Ukraine",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-807.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T18:31:29.032673Z"
-    },
-    {
       "id": "3db845eb3d29",
       "text": "Wait, Jabil raised its outlook to $50.4 billion, and almost all of the raise is AI, so is it still a broad manufacturer?\n\nI don't get it: AI revenue is expected up 92%, while the rest of the business barely moved in the new outlook.\n\nMaybe that is focus, or maybe one spending cycle now carries the story and everyone else is decoration.\n\nIf AI orders pause and the rest cannot fill the hole, I will know which one it was.\n\nAI factory or one-cycle bet, which side are you on?\n\n$JBLON #Jabil #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-808.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402054306151493?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T18:03:20.179007Z"
+    },
+    {
+      "id": "b4d0caccc86f",
+      "text": "About 1,694 BTC sit in Remixpoint's reported holdings, and 1,200 of them are lent out beyond recall during the loan term.\n\nIs the headline number the coins it owns, or the coins it can actually reach?\n\nIf the next disclosure still shows that loan parked with SBI, is this a treasury or a loan book?\n\n$BTC #Bitcoin #Treasury",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1141-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402061509294168?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T18:32:43.555607Z"
     }
   ]
 }
