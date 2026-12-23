@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f1388074141f",
-      "text": "Wait, Gemini wants $50 million from retail to fund margin loans, and if borrowers pay late it may sell Bitcoin to repay them, so who takes the leverage risk?\n\nI thought yield meant my money sits safe, not that it funds someone else's leveraged trade.\n\nThe notes are unsecured, and getting out takes 30 days.\n\nMaybe callable loans make that safe, or the exit clock is there because the money is already out the door.\n\nSafe yield or retail funding leverage, which side are you on?\n\n$BTC #Gemini",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-771.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399319183334733?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-16T00:34:12.591283Z"
-    },
-    {
       "id": "734e918c13e1",
       "text": "Wait, Cloudflare signed over $8.6 billion with a customer it will not name, so who takes the risk?\n\nI thought a deal that big means cash in, not spending about $2.3 billion first to build capacity.\n\nThen the catch: the buyer pays each tranche only after delivery, so the unnamed side risks less than the seller.\n\nIf capacity turns into cash, believers win, and if spending shows up first, skeptics do, name your side before the first tranche settles.\n\n$NETON #Cloudflare",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-772.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T00:31:44.328698Z"
+    },
+    {
+      "id": "633183c8d762",
+      "text": "Chinese buyers committed to more than 2 million Intel AI chips, and Intel shares still closed down on Tuesday.\n\nIs that a real order book, or a pledge nobody has signed as a firm order yet?\n\nIntel targets output of 1 million chips a year, so even the good version needs about two years to fill.\n\nI side with pledge until a firm order shows up in print.\n\nPledge side loses that day; order-book side loses if production slips: pick the loser.\n\n$INTCB #Intel #AIChips",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1106-intel-china-20261223.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T01:04:23.158550Z"
     }
   ]
 }
