@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "70e74bc5bbe1",
-      "text": "Wait, longs pay shorts in 73% of tracked markets, so why did Binance's long account ratio peak at 2.80 while price was falling?\n\nI don't get it: retail kept adding into the decline while top-trader positioning barely moved.\n\nThat is not a market that capitulated, that is small accounts paying rent to defend a bounce big accounts never joined.\n\nEarly conviction wins if price reclaims ground, rented courage wins if the flush comes first. Defend your side.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-793.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T11:31:15.607529Z"
-    },
-    {
       "id": "c723fb5941f1",
       "text": "Wait, 53.28 million UNI voted yes and none voted no, so why did one 15 million vote decide it?\n\nI don't get calling that broad consent when removing that single Monday vote leaves the fee overhaul short of quorum, with higher v4 fees for some traders waiting behind it.\n\nIf one key opening the fee door is still governance, defend it; if consent needs more than a whale, say the unanimous headline is rented.\n\n$UNI #Uniswap",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-794.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T11:30:04.638069Z"
+    },
+    {
+      "id": "91ac7e800167",
+      "text": "18,734 more wallets sent XRP to Binance than withdrew it in seven days, and reserves rose only 1.2% in the week to Dec. 20.\n\nHow does a deposit gap double without the vault filling up: did sellers arrive, or did withdrawers stop showing up?\n\nThe next reserve reading separates them: staged selling needs coins to pile up, missing exits need almost no new XRP.\n\nMissing exits or staged selling, tell me which you believe and what print changes your mind.\n\n$XRP #XRP #CryptoFlows",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1128dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T12:04:09.815721Z"
     }
   ]
 }
