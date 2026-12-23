@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3147944c16f2",
-      "text": "Wait, Litecoin open interest reached 8.34 million LTC and longs lead 1.17 to 1, so is this rally real demand?\n\nI don't get it: spot LTC ETFs stayed muted for three weeks while derivatives did the pushing.\n\nLeverage can lift price without a spot buyer underneath, and that crowd has to keep paying to stay.\n\nReal demand arriving late, or borrowed conviction renting the chart? Defend your side.\n\n$LTC #Litecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-786.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T08:14:27.796698Z"
-    },
-    {
       "id": "483798d3f32a",
       "text": "Wait, Strategy spent $3.71 billion buying back STRC, so why call the issuance a mistake now?\n\nI don't get the victory lap: Jain admitted they over-issued in the enthusiasm and spent the cash on Bitcoin at once.\n\nThat makes the buyback a repair bill, not proof the preferred machine works.\n\nCommon shareholders fund the exit for a product built for $100 par and still below it.\n\nDefend it as discipline, or admit the buyback is the apology.\n\n$BTC #Strategy #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-787.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T08:03:26.142395Z"
+    },
+    {
+      "id": "f00ca6b41c97",
+      "text": "Bitcoin closed up 6.6% on Tuesday, and coins moved by short-term holders still lost money for the 48th straight day.\n\nHow can a rally that big leave the movers underwater: are recent buyers trapped, or is the streak only counting the coins that moved?\n\nThe next SOPR print above break-even ends the streak, and a profit print on a down day would prove the recovery is real.\n\nTrapped buyers or counting trick, one side gets embarrassed by that print.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1121-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T08:34:00.919901Z"
     }
   ]
 }
