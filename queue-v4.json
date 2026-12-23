@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "57f38ad3e77f",
-      "text": "Wait, headlines open a $16 trillion ETF market onchain, so why only a proposed WisdomTree fund?\n\nI thought tokenized shares could move to any wallet, like a coin.\n\nThen the catch: wallets need WisdomTree approval, and token shares skip the listing exchange.\n\nMaybe it is the real share on a new rail, or a brokerage account in a token costume.\n\nIf Jan. 10, 2027 arrives with transfers locked to approved wallets, costume wins; if any wallet can receive it, rail wins.\n\n#TokenizedETF #WisdomTree",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-769.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-15T23:41:16.686601Z"
-    },
-    {
-      "id": "44567c6ac70e",
-      "text": "Wait, Avalanche just landed Superstate and about $1 billion in tokenized funds, so how much of that money is actually on Avalanche?\n\nI thought landing the platform meant the funds arrived, not that no fund or launch date has been named yet.\n\nA billion landing, or a door opening with nothing through it yet, which side are you on and why, explain it to me?\n\n$AVAX #Avalanche",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-770.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T00:07:17.143518Z"
-    },
-    {
       "id": "f1388074141f",
       "text": "Wait, Gemini wants $50 million from retail to fund margin loans, and if borrowers pay late it may sell Bitcoin to repay them, so who takes the leverage risk?\n\nI thought yield meant my money sits safe, not that it funds someone else's leveraged trade.\n\nThe notes are unsecured, and getting out takes 30 days.\n\nMaybe callable loans make that safe, or the exit clock is there because the money is already out the door.\n\nSafe yield or retail funding leverage, which side are you on?\n\n$BTC #Gemini",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-771.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-22T23:33:28.099917Z"
+    },
+    {
+      "id": "1ab83d713a05",
+      "text": "18,150,112 BNB sit in a dead address nobody can spend from, so why does the burn feel invisible day to day?\n\nIs it a daily bid under the price, or quarterly accounting with a tiny gas-fee drip between prints?\n\nReal-time burn added only about 860 BNB in nearly two weeks; the dead pile mostly landed in quarterly chunks.\n\nI side with accounting, and January's auto-burn print settles it: daily bid or quarterly accounting, tell me which one you hold and why.\n\n$BNB #BNBChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1104-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T00:08:55.072211Z"
     }
   ]
 }
