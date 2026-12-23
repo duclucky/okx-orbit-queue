@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "de9e8525dcc6",
-      "text": "Traditional remittance fees average over 6% and USDsui on GCash carries zero gas fees, and I don't get why that is called a free trip home.\n\nWait, if the sender abroad cannot use GCrypto and must buy elsewhere first, did the fee die or just move to the spread and peso conversion?\n\nIf published usage shows families keep more pesos, the saving is real; if only the network leg is free, the headline is doing the work, so pick one.\n\n$SUI #Sui",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-798.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T14:12:11.163223Z"
-    },
-    {
       "id": "453b4bd4a588",
       "text": "SEC waived a 30-day wait for 3x Bitcoin and Ether ETFs, and I don't get why that reads as approval to trade.\n\nWait, shares still cannot trade until registration is effective, with no ticker, fee or launch date.\n\nThat is Nasdaq racing Cboe for shelf space, not a product launch.\n\nIf a launch date lands soon, the race was real; if the filing sits quiet, the headline was the product.\n\nShelf race or real launch, which side are you on, tell me in the comments.\n\n$BTC $ETH #BitcoinETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-799.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T14:04:21.720865Z"
+    },
+    {
+      "id": "beca63876f17",
+      "text": "A $300 million commitment where only $100 million is named cash is not the same signal.\n\nCircle can fund the rest of its Variational joint venture with shares, cash, or both.\n\nThat still buys Arc a flagship derivatives venue, but shareholders may carry part of the bill.\n\nHeadline size or cash committed, which one deserves the applause?\n\n$USDC #Circle #Arc",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1133-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T14:32:33.493838Z"
     }
   ]
 }
