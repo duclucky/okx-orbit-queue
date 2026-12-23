@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f6b2f316fa94",
-      "text": "Wait, Barclays upgraded Caterpillar to Overweight and cut the target from $900 to $625, so is that good news or bad news?\n\nI don't get it: the rating went up only because the price fell harder than the target did.\n\nThat is not a braver forecast, that is the same shrinking story finally looking cheap enough to praise.\n\nSo which headline is honest: upgrade, or target cut? Pick one.\n\n$CATON #Caterpillar",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-796.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T13:03:32.475758Z"
-    },
-    {
       "id": "1c9bd3669b9f",
       "text": "36,000 ETH hit a Galaxy-labeled wallet and left for OKX and Bybit within minutes, and I don't get why that is already called a sale.\n\nThe split was perfectly even.\n\nPanic rarely needs two venues and a clean half-and-half route.\n\nThat looks like client routing or staged collateral, not a firm dumping its own bag.\n\nIf the coins move onward, the sale story loses; if they vanish into the books, I doubted too fast.\n\nDefend one side: staged routing, or a sale in a neat suit.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-797.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T12:36:19.664205Z"
+    },
+    {
+      "id": "437017f13d44",
+      "text": "Tuesday's close gave Gilead a 3.76% gain after Zenddmya won accelerated FDA approval.\n\nHow is approval the finish line when Arcellx holders only get paid again at $6 billion in sales through 2029?\n\nThat milestone needs launch speed, not just a label, and rival Legend reaches patients earlier in treatment.\n\nIf Jan. 11 brings no launch pace or sales guide, the approval party was early.\n\nShow real uptake then and I drop the doubt, hide behind the label and the clock is the story.\n\n$GILDX #Gilead",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1130dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T13:10:38.212190Z"
     }
   ]
 }
