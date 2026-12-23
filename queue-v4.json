@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8148ad1f4bc3",
-      "text": "UnitedHealth guides 2027 revenue above $457B, below the $463.3B analysts expected, and I don't get how profit still beats if the top line shrinks from plan.\n\nIs this a smaller, cleaner insurer fixing margins, or a turnaround story borrowing profit from cuts?\n\nToday's investor event settles it if management shows where growth returns, not just what got cut.\n\nIf growth stays missing, margin repair loses; if the smaller book earns more, shrinking wins. Pick your loser.\n\n$UNHON #UnitedHealth",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-780.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T05:07:19.710035Z"
-    },
-    {
       "id": "f01bedf59506",
       "text": "Wait, Bitcoin options expiring December 25 have max pain at $62,000, so is price supposed to climb there by Christmas?\n\nI thought max pain was a magnet, not a museum of where old bets were placed when Bitcoin was far higher.\n\nIf that $9.75 billion expiry still sits far above spot next week, magnet loses; if open interest migrates down, the museum is closing. Which side are you on?\n\n$BTC #Bitcoin #Options",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-781.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T04:32:59.710327Z"
+    },
+    {
+      "id": "883daf33940d",
+      "text": "Broadcom made seven of 11 favorite lists for 2027, so why did shares close down 2.71% Tuesday?\n\nJPMorgan targets $600, Bank of America $425: same favorite, very different price.\n\nI side with $425 until custom-chip revenue proves $600, because a list is not an order book.\n\nReclaim the Dec. 21 close while peers lag and buyers were early; keep sliding and they were crowded.\n\nCrowded favorite or early winner, which side are you on and why?\n\n$AVGOB #Broadcom #AIChips",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1114-broadcom-2026-12-23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T05:10:40.782594Z"
     }
   ]
 }
