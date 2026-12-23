@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "453b4bd4a588",
-      "text": "SEC waived a 30-day wait for 3x Bitcoin and Ether ETFs, and I don't get why that reads as approval to trade.\n\nWait, shares still cannot trade until registration is effective, with no ticker, fee or launch date.\n\nThat is Nasdaq racing Cboe for shelf space, not a product launch.\n\nIf a launch date lands soon, the race was real; if the filing sits quiet, the headline was the product.\n\nShelf race or real launch, which side are you on, tell me in the comments.\n\n$BTC $ETH #BitcoinETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-799.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399526222641177?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-16T14:36:51.050497Z"
-    },
-    {
-      "id": "3a8bddd4b12c",
-      "text": "88 Hong Kong stocks just went onchain, and I don't get why that is borderless when only eligible customers can touch them.\n\nWait, Tencent, Xiaomi and Pop Mart still trade only in Hong Kong hours, so did the token remove the broker or just add a new shelf?\n\nIf volume shows up outside those hours, borderless wins; if they sit quiet until the local bell, the catalogue grew and the border stayed.\n\nCatalogue or borderless market, the first quiet week settles it.\n\n#TokenizedStocks #xStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-800.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T15:03:53.350104Z"
-    },
-    {
       "id": "3fbfb77fcbff",
       "text": "About 3.5 million USDC left Initia today, and I don't get how an audited chain is robbed by its own governance address.\n\nWait, the attacker spoofed governance.\n\nThen he lifted the transfer cap on his own exit route.\n\nWas that cap a lock, or a door for whoever looks official?\n\nIf the DAI is frozen or returned, something worked; if it walks, the limit only slowed honest users.\n\nSecurity, or theatre in a governance costume?\n\n$INIT #Initia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-801.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T14:32:33.493838Z"
+    },
+    {
+      "id": "bd66965a5786",
+      "text": "Core PCE at 3.4% with GDP growing 4.3% is not a Fed that needs to rescue anyone, is it?\n\nGrowth that strong removes the emergency, and inflation that sticky removes the excuse.\n\nYet S&P futures barely blinked before the open, so what am I missing?\n\nRate-cut hope looks like the expensive side of this trade to me.\n\nHold rate-cut hope or higher-for-longer patience: January data grades the side you drop.\n\n$SPYX #SP500 #PCE",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1134-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T15:09:55.880615Z"
     }
   ]
 }
