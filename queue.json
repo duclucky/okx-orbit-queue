@@ -2671,6 +2671,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T15:09:55.880615Z"
+    },
+    {
+      "id": "14aa105e1d94",
+      "text": "USDS fell 58% on Upbit while the global price sat at $0.999, and I am supposed to call that a depeg.\n\nDeposits were shut since Nov. 23, so cheap USDS could not enter Korea and kill the local premium.\n\nWas the dollar broken, or was trapped Korean inventory finally repriced when the warning lifted?\n\nIf deposits reopen and the gap stays shut, premium funeral wins; if the gap returns, access never really healed.\n\n$USDS #Stablecoin #Upbit",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1135-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T15:32:51.332868Z"
     }
   ]
 }
