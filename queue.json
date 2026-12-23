@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d3d5897f8218",
-      "text": "Wait, CoreWeave jumped about 14% Wednesday, days before Nasdaq-100 funds must sell it, and I don't get who blinks first.\n\nIs that relief financing covers the buildout, or buyers borrowing a rally before forced selling?\n\nI think the index exit is the small problem, because interest still costs more than the business earns before paying it.\n\nIf it holds the jump through removal, relief wins; if forced selling takes it back, it was borrowed. Pick relief or borrowed rally.\n\n$CRWVON #CoreWeave",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-812.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T21:08:45.182775Z"
-    },
-    {
       "id": "3379ab903666",
       "text": "Wait, Bitcoin fell about 26% since December 2 and finished last among large tokens, so when did the safe seat become the riskiest chair?\n\nEven Dogecoin fell less, while Ether lifted its ratio against Bitcoin about 11%, right?\n\nI don't get calling that altcoin strength when almost everything still fell hard.\n\nMaybe this is not rotation into alts, just Bitcoin charged extra for a slower quantum upgrade.\n\nRotation or Bitcoin discount, which one are you defending?\n\n$BTC $ETH $DOGE #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-813.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402098148295533?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T21:02:10.482351Z"
+    },
+    {
+      "id": "a372dba6f07d",
+      "text": "104,046 Bitcoin calls need $60,000 or more by Christmas morning, and I cannot tell if max pain is a magnet or a tombstone.\n\nThe calls were bought for a higher market, the puts underneath are insurance, and only one side is already in the money.\n\nIf settlement lands far under that strike, max pain was a tombstone, not a magnet, so defend your side: magnet or tombstone.\n\n$BTC #Bitcoin #Options",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1147-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402105989405709?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-23T21:33:41.311917Z"
     }
   ]
 }
