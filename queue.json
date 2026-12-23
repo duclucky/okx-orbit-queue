@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "51dcafc30a8c",
-      "text": "ETH futures buying on Binance fell about 50% in a week, and I don't get why that alone is called capitulation.\n\nWait, sellers went quiet too and open interest barely moved, so did traders leave, or just stop crossing the spread?\n\nIf positions stay open while buying stays dead, nobody capitulated; if open interest finally cracks, the exit was only delayed, so that is the side I am watching.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-802.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T16:10:11.916360Z"
-    },
-    {
-      "id": "111624e14664",
-      "text": "Wait, headlines say a €300 billion debt market just went tokenised, so why is the first issue only €25 million?\n\nI thought tokenised meant the whole market moved onchain.\n\nThen the catch: three banks issue this week on Euroclear's private ledger, settled in central bank money.\n\nMaybe the plumbing is the breakthrough, or the headline borrowed a market barely moved.\n\nIf issuance stays a rounding error, headline wins; if ordinary issuers keep coming back, plumbing wins.\n\n#Tokenisation #Euroclear",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-803.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T16:33:04.244481Z"
-    },
-    {
       "id": "2bec8e71983c",
       "text": "Wait, tokenised stocks traded at a median 0.79% discount to the real shares today, so is the token just the same share on sale?\n\nI thought cheaper meant bargain, then saw Ondo pools holding $2,400 or less while xStocks prices sit in public pools.\n\nMaybe the discount is not a gift, it is the exit toll nobody can arbitrage from a wallet.\n\nBargain or toll booth, which side are you on?\n\n$MSTRX #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-804.png",
@@ -2679,6 +2663,14 @@
       "square_url": "orbit-only:below-8",
       "status": "pending",
       "queued_at": "2026-12-23T16:02:21.157842Z"
+    },
+    {
+      "id": "470841c9a599",
+      "text": "992.42 million MON unlock tomorrow on one calendar and 492.71 million on another, and I am meant to price both.\n\nThat gap is not price noise, it is two trackers counting the same vesting day differently.\n\nCalendar error or double-counted tranche: tomorrow's circulating-supply print picks the loser.\n\n$MON #Monad #TokenUnlock",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1137-dec23.png",
+      "square_url": "orbit-only:below-8",
+      "status": "pending",
+      "queued_at": "2026-12-23T16:34:12.368746Z"
     }
   ]
 }
