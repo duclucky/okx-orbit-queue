@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "712acc7cc57e",
-      "text": "Wait, the XRP deposit gap on Binance narrowed 95.2% in 21 days, so is the selling finally over?\n\nI thought yes, then saw it only counts transactions, not how much XRP actually moved.\n\nOne big withdrawal can outweigh many small deposits, and coins already sitting on the exchange can sell with no deposit at all.\n\nIf balances keep falling while the gap stays even, relief wins; if price keeps sliding, it was just quieter plumbing.\n\nRelief or quieter plumbing, tell me which one you see.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-834.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T08:25:46.363448Z"
-    },
-    {
       "id": "1d8a9caa5e15",
       "text": "Wait, fear is 8 out of 100 but 72.7% of Binance BTC accounts are long, so who is scared?\n\nI thought extreme fear meant everyone gave up, then saw the index reads price and volatility, not positions.\n\nAccounts count heads, not money, so one big short can outweigh many small longs.\n\nIf the next dip liquidates longs again, the crowd was fuel; if price holds, fear was just weather.\n\nCapitulation or crowded long, which are you seeing?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-835.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402262194739151?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T08:09:23.268636Z"
+    },
+    {
+      "id": "0d6e61ab8f14",
+      "text": "Sanctioned crypto inflows fell 32%, so why did they rise 3% once one ruble token is removed?\n\nRecord designations landed, yet listed exchanges rotated wallets within hours and the money kept arriving after the listing.\n\nThat is not a network being cut off, it is one token shrinking while the pipes learn new addresses.\n\nDid sanctions shrink the network, or only teach it to change wallets?\n\n#Crypto #Sanctions",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1169-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402268033561749?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T08:33:02.540380Z"
     }
   ]
 }
