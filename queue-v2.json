@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "af3db4560190",
-      "text": "Wait, a stranger moved about $37 million in Kaspa from Bitpanda, unasked, and got thanked, so rescue or theft with good branding?\n\nI thought a hardware wallet meant nobody could touch the key, right?\n\nLedger says old signatures leaked key clues across eight apps, and updating does not un-leak them.\n\nIf the coins come back after checks, rescue wins; if they sit with the rescuer, the thank-you was premature.\n\nRescue or theft with good branding, which side are you on?\n\n$KAS #Kaspa #Ledger",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-817.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-16T23:36:50.942526Z"
-    },
-    {
       "id": "16d82c1b837d",
       "text": "Wait, Aave takes 15 stock tokens as loan collateral, but their price feed freezes all weekend, so always-on finance or a loan with office hours?\n\nI thought onchain meant never sleeps, yet positions can still be liquidated at Friday's frozen price while the risk keeps moving.\n\nOffice-hours loan or always-on finance, defend one side, and whether the unchanged 21 million USDC borrowing cap fills or sits empty settles it.\n\n$AAVE #Aave #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-818.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402135014921336?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-23T23:31:47.346912Z"
+    },
+    {
+      "id": "faceb6edf30e",
+      "text": "6,144 largest Ethereum validators would decide finality under draft PQ Orbit.\n\nQuantum-safe signatures are too bulky to bundle, so smaller validators get paid to vote without finalizing blocks.\n\nBitmine could hold about 640 core seats, roughly a tenth of that room.\n\nWiden the core or cap one operator at the next call, and decentralization survives; leave it, and size is the shortcut.\n\nQuantum survival or big-staker club, which side are you on, and why? Tell me in the comments.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1152-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402142906557275?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T00:04:54.078185Z"
     }
   ]
 }
