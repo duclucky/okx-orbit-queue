@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8e1b5156a670",
-      "text": "Wait, 401,000 old BTC moved in the crash, so why were the whale alerts screaming dump?\n\nI thought moving coins meant selling them, then saw at most 41,000 may actually have been sold.\n\nOne address change can trip coin-age, holder-supply and exchange-balance alarms at once, right?\n\nIf the next owner-grouped print shows those coins landing on exchanges, I will call it a dump.\n\nUntil then, panic side, your alert counted footsteps and called them exits.\n\n$BTC #Bitcoin #WhaleAlert",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-841.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T11:35:17.328895Z"
-    },
-    {
-      "id": "1eaf858b1c67",
-      "text": "NOT rose 140% before Korean buyers were allowed to buy, and I do not get who that listing was really for.\n\nI thought a listing brings new demand, then saw the first Upbit buyers are already down roughly 32%.\n\nIf NOT holds its post-opening low while Upbit volume stays heavy, demand was real; if it keeps sliding, those buyers were the exit.\n\nKorean demand or exit liquidity for earlier holders, which side are you on and why?\n\n$NOT #Notcoin #Upbit",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-842.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T12:03:30.113837Z"
-    },
-    {
       "id": "8a81575608d4",
       "text": "Wait, 63 more institutions got an EU transaction ban, and KuCoin is on the crypto list, so is offshore still offshore?\n\nI thought sanctions named bad actors one by one, then Kyrgyzstan got the first countrywide crypto anti-circumvention tool.\n\nSo the EU is deciding which places count as clean plumbing, right?\n\nKuCoin calls it unfounded; no EU cut-off by Friday means paper, broken access means jurisdiction was the product.\n\nPaper ban or real border?\n\n#KuCoin #CryptoRegulation",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-843.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402312125905429?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T11:32:53.526826Z"
+    },
+    {
+      "id": "3f0d0dba92a1",
+      "text": "Whales added 80,000 BTC in a week, so why did the biggest wallets shrink by about the same amount?\n\nOne block split 35,833 BTC from three giant addresses into smaller pieces, enough to dress storage shuffling up as buying.\n\nSo is the accumulation chart counting purchases, or just coins changing pockets?\n\nAccumulation wins if the cohort keeps rising after that split washes out, bottom callers lose if it reverses into a wallet reorganization.\n\n$BTC #Bitcoin #WhaleAlert",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1176-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402320025513472?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T12:06:38.233449Z"
     }
   ]
 }
