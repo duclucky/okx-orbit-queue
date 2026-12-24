@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3f115f64fce6",
-      "text": "Wait, large holders added 45,931 BTC, so why is Bitcoin still stuck near $44,000?\n\nI thought whale buying was supposed to move price, not just move coins between wallets.\n\nMaybe balances grew without fresh demand, and the rebound story is counting custody as courage.\n\nDefend one side: real dip buying if price reclaims ground, wallet reshuffle if it stays stuck.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-826.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T04:00:13.235454Z"
-    },
-    {
       "id": "bc1924d2524b",
       "text": "Wait, 500 million EURCV landed in one wallet, so is Societe Generale really moving treasury money on Ethereum?\n\nI thought a bank using its own stablecoin would announce it, right?\n\nReports say internal transfers, but the mints do not name the wallet owner or prove the rollout.\n\nMaybe the supply jump is plumbing, not outside demand, and those are very different headlines.\n\nIf the wallet starts paying group entities, adoption wins; if it just sits there, mint theatre wins.\n\n$EURCV #Stablecoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-827.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402194881943655?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T03:36:22.336093Z"
+    },
+    {
+      "id": "df9893eb7873",
+      "text": "ETH longs pay 0.01% every 8 hours, near the top of the month range, and longs took 65% of ETH liquidations.\n\nSo is this an early crowd leaning in, or exit fuel paying rent while the door narrows?\n\nIf funding cools and price holds, early wins; one more long flush first and the rent was the tell.\n\nEarly crowd or rent-paying exit fuel, tell me which side you hold in the comments.\n\n$ETH #Ethereum #Funding",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1160-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402201769248743?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T04:03:26.932954Z"
     }
   ]
 }
