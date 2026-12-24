@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f7cf7ab3b9fe",
-      "text": "Wait, 40,887 BTC left a Deribit-tagged cold wallet for a new address, so did the vault move or did the coins leave?\n\nI thought cold storage was the quiet part, right?\n\nBut the wallet emptied in one transaction and split 440 BTC to its working address.\n\nMaybe that split is the tell: a reshuffle leaves a working slice, a rushed exit does not tidy up.\n\nIf the coins later hit an exchange, the calm reading dies; if they sit still, the panic side loses, defend your side.\n\n$BTC #Bitcoin #WhaleAlert",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-855.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T18:36:10.427338Z"
-    },
-    {
-      "id": "de80a6b246c2",
-      "text": "Wait, Accenture earned $4.06 a share and beat estimates, so why are its shares down instead of up?\n\nI thought a beat was supposed to be good news, right, but it cut full-year EPS guidance and guided next quarter revenue below estimates.\n\nMaybe the cut is only foreign exchange, or maybe the beat already told us demand is slowing.\n\nIf the shares close green today, the beat won; if they stay red, guidance did, defend your side.\n\n$ACNX #Accenture #Earnings",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-856.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T19:02:43.166554Z"
-    },
-    {
       "id": "59f1a5f5f874",
       "text": "Wait, 478 wallets were drained without signing anything that day, so who gave permission?\n\nI thought approvals died with the old product, but about 1,460 are still live and someone already tested moving tokens through them.\n\nIs an approval a one-time click or a standing key, which side are you on?\n\n$USDC $DAI #PoolTogether #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-857.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402416152293708?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T18:35:45.671416Z"
+    },
+    {
+      "id": "00044caee648",
+      "text": "BNB Chain puts quantum-safe signatures at about 700 TPS in its testnet estimate, against about 8,000 TPS today.\n\nMigration stays opt-in after the Hooke mainnet upgrade, so the old speed survives only while old signatures do.\n\nSo is this quantum protection, or a slower lane nobody has to enter?\n\nThe mainnet opt-in share settles it: wallets move, or the safe lane stays empty.\n\nQuantum shield, or empty slow lane: adoption decides.\n\n$BNB #BNBChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1190-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402424024127437?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T19:08:15.837669Z"
     }
   ]
 }
