@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b6466a683df3",
-      "text": "Wait, Raydium says $10 billion of tokenized stocks traded there, so is Wall Street open all night?\n\nI thought that meant buying stocks, then saw about 60% traded outside US hours and some volume is coins paired with them. The clock may be real, the headline may count the casino around it.\n\nIf direct trades still dominate the next breakdown, real market wins; if paired coins carry it, counting trick wins.\n\nAll-night market or counting trick, which one, explain it to me?\n\n#TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-828.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T05:07:40.161373Z"
-    },
-    {
-      "id": "ad1a91ce8e07",
-      "text": "Wait, Initia got hacked again for about $3.5 million, so is audited code supposed to mean safe or just read once?\n\nI thought governance meant only governance could lift withdrawal limits, right?\n\nThe flaw let the attacker impersonate any address, so he became governance first and opened the door himself, taking reported losses to about $6.8 million.\n\nCall it bad luck only if the restart explains the hole; call it broken defence if audited stays the whole answer.\n\n$INIT #Initia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-829.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T05:32:38.342430Z"
-    },
-    {
       "id": "3155b40ef698",
       "text": "Wait, cracking one Bitcoin key takes about 279 trillion years with a million GPUs, so how is a slower attack a breakthrough?\n\nFaster, right?\n\nThe AI paper's method costs millions of times more work than known attacks, and nobody has fully checked it.\n\nMaybe the scare is bigger keys adding less safety than assumed, not today's key.\n\nIf a checked version beats the old cost, crack wins; if it stays slower, panic wins.\n\nPanic headline or real crack, pick one and tell me why.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-830.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402216981669203?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T05:05:31.179636Z"
+    },
+    {
+      "id": "6e3c207077a9",
+      "text": "8.18 million SCR voted to evict DeFi from Scroll, zero voted against, so where did the opposition go?\n\nThe first ballot drew more against than for and missed quorum, then the treasury and token terms were stripped out.\n\nIs this consensus, or did narrowing the question until only supporters showed up do the work?\n\n$SCR #Scroll #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1163-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402226168570233?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T05:42:58.238446Z"
     }
   ]
 }
