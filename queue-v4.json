@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3b794c0ac7f2",
-      "text": "Wait, 4,403 BTC moved onto exchanges, so is that whales dumping?\n\nI thought yes, then saw about half came from FalconX, a prime broker moving client coins, in just nine hours.\n\nThe rest came from one unnamed whale over a full day, so the headline adds two clocks and calls it one seller.\n\nIf the coins leave again, parking wins; if they stay and exchange balances rise, dumping wins.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-833.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T07:35:00.612881Z"
-    },
-    {
       "id": "712acc7cc57e",
       "text": "Wait, the XRP deposit gap on Binance narrowed 95.2% in 21 days, so is the selling finally over?\n\nI thought yes, then saw it only counts transactions, not how much XRP actually moved.\n\nOne big withdrawal can outweigh many small deposits, and coins already sitting on the exchange can sell with no deposit at all.\n\nIf balances keep falling while the gap stays even, relief wins; if price keeps sliding, it was just quieter plumbing.\n\nRelief or quieter plumbing, tell me which one you see.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-834.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402247390428283?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T07:10:11.550723Z"
+    },
+    {
+      "id": "4640387909f7",
+      "text": "Tom Lee's $188.08 million Bitmine package landed while the stock roughly halved, so is he paid for owning ether or buying it well?\n\nAbout $33 million came as cash, while much of the rest waits on targets for owning a bigger share of ether supply.\n\nIf shareholders bless it in February, scale wins; if they balk, buying price finally gets a vote.\n\n$ETH #Bitmine #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1167-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402253907330434?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T07:35:38.810756Z"
     }
   ]
 }
