@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "68d3195d283e",
-      "text": "Wait, Robinhood is the newest of 17 pending crypto charter filings, so is my crypto about to live in a bank?\n\nI thought bank meant deposits and insurance, then this filing only asks for custody and says nothing about moving existing coins.\n\nSo the word bank is doing the marketing while the permission is still just Receipt, right?\n\nIf comments close January 7 with no approval, call it a queue ticket, not a bank: real custody upgrade or borrowed bank label, pick one.\n\n#Robinhood #CryptoCustody",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-845.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T13:32:06.380426Z"
-    },
-    {
       "id": "95762494d1f6",
       "text": "A whale woke after a year of silence and staked 4,235.05 ETH, and I do not get locking coins up now.\n\nWait, if you wanted out, would you not send them to an exchange instead of the Beacon Chain?\n\nOr is staking just getting paid to wait before selling later?\n\nIf that wallet queues an exit and the ETH lands on an exchange, I will call it delayed selling, not conviction.\n\nConviction lock-up or paid waiting room, which side are you on and why? Tell me below.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-846.png",
@@ -2671,6 +2663,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-24T13:10:35.855048Z"
+    },
+    {
+      "id": "f616d48ae2f1",
+      "text": "1,548 wallets got drained through an old Butter approval, and nobody had to click anything new.\n\nSo who failed here, users who left permission open, or docs still pointing at a legacy router with no warning?\n\nAbout $1.42 million sits in tokens issuers can freeze, so the next move tells us whether this was recoverable or just well documented.\n\nTell me your side in the comments: forgotten approvals or stale docs?\n\n#ButterNetwork #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1179-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402342427952632?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T13:35:49.682198Z"
     }
   ]
 }
