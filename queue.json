@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "59f1a5f5f874",
-      "text": "Wait, 478 wallets were drained without signing anything that day, so who gave permission?\n\nI thought approvals died with the old product, but about 1,460 are still live and someone already tested moving tokens through them.\n\nIs an approval a one-time click or a standing key, which side are you on?\n\n$USDC $DAI #PoolTogether #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-857.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T19:34:54.968142Z"
-    },
-    {
       "id": "bc576a48cc8a",
       "text": "Wait, ENA jumped 12.6% the day six-month card locks opened, so did card users really buy that much?\n\nI thought locking for a card tier was a small perk, not a market event, right?\n\nBut nobody has published how much ENA actually got locked, while open interest climbed with the price.\n\nMaybe the lock story is real demand, or leverage just rented the headline for a day.\n\nCall it lock demand only if the first locked total is big; until then I am calling it a rented headline.\n\n$ENA #Ethena",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-858.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402424024127437?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T19:08:15.837669Z"
+    },
+    {
+      "id": "2dee397661f9",
+      "text": "An 84% premium to buy back its own shares says DDC thinks the market price is the mistake.\n\nIt suspended 13.5% preferred shares and says cash, not Bitcoin sales, funds the tender.\n\nSo is the treasury undervalued, or is the company paying up to defend its own story?\n\nIf holders tender in size, the discount was real; if they stay away, the premium was only a headline.\n\n$BTC #BitcoinTreasury",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1191-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402431792628847?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T19:39:57.797356Z"
     }
   ]
 }
