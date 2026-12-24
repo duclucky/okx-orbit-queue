@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6ad1a20ff5b4",
-      "text": "I genuinely do not get how whale accumulation drops from 517,000 BTC to about 35,000 BTC just because VanEck removes address migrations.\n\nWere whales quietly buying the dip, or were the same owners moving coins to newer addresses and fooling the dashboards, including me?\n\nReal buying or moving day: if the next entity-adjusted print stays small, the accumulation bulls lose their best chart, so tell me which side you are on.\n\n$BTC #Bitcoin #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-861.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T21:35:23.286193Z"
-    },
-    {
       "id": "89d6aca48a99",
       "text": "Wait, Ether jumped 13.3% and took back second place, so who actually bought it?\n\nI thought a move like that needs fresh fund money, right?\n\nBut shorts lost $99.8 million closing bets, while US spot Ether ETFs still had outflows this week.\n\nSo was that new demand, or trapped sellers forced to become buyers?\n\nReal bottom or short squeeze, which side are you defending?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-862.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402454645391804?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T21:14:00.189549Z"
+    },
+    {
+      "id": "6e476b556a34",
+      "text": "Ten miners sold an estimated 17,021 BTC in 22 days, a monthly record since 2018.\n\nThat outran new supply, so reserves, not fresh coins, paid the bills.\n\nNow difficulty is projected to fall another 5.54% around Dec. 26, the second cut in two weeks.\n\nAm I misreading this, or did relief arrive after the vault already paid?\n\nIf the cut lands and January selling stays hot, relief was too small; if selling cools, the squeeze did the work.\n\n$BTC #Bitcoin #Mining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1195-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402461167678819?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T21:38:58.698636Z"
     }
   ]
 }
