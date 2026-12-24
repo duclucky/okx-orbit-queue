@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c3c743bc37ce",
-      "text": "Wait, seven tokenized stocks open on OKX today and tomorrow, trading 24/7, so why does the price guess when America sleeps?\n\nI thought 24/7 meant a market that never closes, right?\n\nOutside US hours the price is last close plus a market estimate, with no ownership or voting rights.\n\nMaybe the shelf never closes, but the share keeps office hours.\n\nShelf or share, defend one: if weekend prints track Monday opens, shelf wins; if they gap, the estimate was the product.\n\n#TokenizedStocks #xStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-820.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T01:00:14.261035Z"
-    },
-    {
       "id": "763b384b08b0",
       "text": "Wait, USDT is now worth $171.5 billion and Ethereum $165.5 billion, so did the stablecoin win or did ETH just fall under it?\n\nI thought number two meant people rushed into dollars, right?\n\nBut USDT itself shrank while ETH fell faster, so the trophy moved because the floor dropped.\n\nMaybe this is not money hiding for the next trade, it is money leaving risk and forgetting to come back.\n\nHiding or leaving, which one are you calling it?\n\n$USDT $ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-821.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402150833841697?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T00:36:13.690176Z"
+    },
+    {
+      "id": "6bd9db084339",
+      "text": "GameStop rose 4.2% on Wednesday, and eBay fell 2.8% after Erste downgraded it over GameStop's stake.\n\nErste says a merger likely fails, and failure could force GameStop to sell its eBay stake for liquidity.\n\nSo is that stake a takeover weapon, or an overhang eBay holders pay for either way?\n\nIf GameStop sells new shares without raising its rejected bid, dilution funds a shut door.\n\nTakeover weapon or forced-sale overhang, the next GameStop filing settles it.\n\n$GMEB #GameStop #eBay",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1154-dec24.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-24T01:05:29.702410Z"
     }
   ]
 }
