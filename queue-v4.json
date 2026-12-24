@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ae910d46eae0",
-      "text": "Wait, CleanSpark sold 7,442 BTC for data centers, so is it still a miner?\n\nI thought miners hoard what they mine, right?\n\nBut it sold more than it mined last fiscal year and insured most of the stack it kept.\n\nTexas power is approved, but customers and live power are still ahead.\n\nMaybe coin became construction cash and electricity became the treasury asset.\n\nSmart pivot or selling the treasury before a tenant signs, which side are you on and why?\n\n$BTC #Bitcoin #CleanSpark",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-851.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399908353806475?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-17T16:31:25.910997Z"
-    },
-    {
       "id": "a18e94e98824",
       "text": "Wait, General Mills EPS jumped 101% while sales fell, so did the cereal suddenly get twice as profitable?\n\nI thought profit comes from selling food, right, but a one-time tax benefit did the heavy lifting while adjusted EPS fell.\n\nIf next quarter has no tax gift and profit still jumps, real turnaround wins; if not, accounting did it, defend your side.\n\n$GISX #GeneralMills #Earnings",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-852.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402379876736117?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T16:08:30.033358Z"
+    },
+    {
+      "id": "7f8241224ed5",
+      "text": "A $17 million exploit that extracted about $29,200 is a headline counting coins that never left.\n\nSo did the attacker steal the vault, or only rattle it loud enough for everyone to hear?\n\nBridge limits trapped the rest inside, and contained only counts when stakers get their coins back.\n\n$XCN #Onyx",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1185-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402386546380225?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T16:35:15.987793Z"
     }
   ]
 }
