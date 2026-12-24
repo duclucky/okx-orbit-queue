@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "48f74ea2afa4",
-      "text": "Wait, CZ swapped $2 billion of USD1 into Bitcoin and other assets, so was that a vote for Bitcoin or against USD1?\n\nI thought the MGX payment was the stablecoin's big endorsement, right?\n\nBut USD1 supply is down 63% from its February peak, and nobody gave the swap dates or the Bitcoin share.\n\nMaybe the endorsement was just the payment rail, and the exit is the real review.\n\nDefend one: Bitcoin conviction or quiet USD1 rejection?\n\n$BTC $USD1 #Bitcoin #USD1",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-854.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T18:02:52.556175Z"
-    },
-    {
       "id": "f7cf7ab3b9fe",
       "text": "Wait, 40,887 BTC left a Deribit-tagged cold wallet for a new address, so did the vault move or did the coins leave?\n\nI thought cold storage was the quiet part, right?\n\nBut the wallet emptied in one transaction and split 440 BTC to its working address.\n\nMaybe that split is the tell: a reshuffle leaves a working slice, a rushed exit does not tidy up.\n\nIf the coins later hit an exchange, the calm reading dies; if they sit still, the panic side loses, defend your side.\n\n$BTC #Bitcoin #WhaleAlert",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-855.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402400936341185?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T17:33:50.063610Z"
+    },
+    {
+      "id": "05c2d3f20001",
+      "text": "Strategy shares are up 23% in a week, and Bitcoin is up 11%.\n\nDebt and preferred claims get paid before common holders, so the stock magnifies every Bitcoin move.\n\nSo is this a Bitcoin shortcut, or leverage that only looks clever while Bitcoin climbs?\n\nThe Monday filing shows how many new shares were sold to keep buying.\n\nTell me which side you are on: shortcut, or lever with a bill attached.\n\n$MSTRB #Strategy #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1188-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402408648899097?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T18:05:35.246226Z"
     }
   ]
 }
