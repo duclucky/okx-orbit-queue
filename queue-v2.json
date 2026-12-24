@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b772666c9ccd",
-      "text": "Wait, Coinbase put 11 iShares ETFs on Base, including a token backed by IBIT shares that already hold Bitcoin?\n\nI thought onchain meant fewer middlemen, then read BlackRock did not issue it and US persons cannot buy it.\n\nIf the wrapper trades while US markets sleep, access wins; if it just tracks a closed fund, layers win.\n\n$BTC #TokenizedETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-825.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T03:30:38.458607Z"
-    },
-    {
       "id": "3f115f64fce6",
       "text": "Wait, large holders added 45,931 BTC, so why is Bitcoin still stuck near $44,000?\n\nI thought whale buying was supposed to move price, not just move coins between wallets.\n\nMaybe balances grew without fresh demand, and the rebound story is counting custody as courage.\n\nDefend one side: real dip buying if price reclaims ground, wallet reshuffle if it stays stuck.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-826.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402188207764317?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T03:08:31.892990Z"
+    },
+    {
+      "id": "14198397153e",
+      "text": "Santiment calls it whale accumulation: over 80,000 BTC added to mid-size wallets in a week.\n\nOne split sent 35,833 BTC from giant wallets into neat smaller lots, so how much buying was storage chopped into bucket-sized pieces?\n\nIf the next snapshot keeps rising, accumulation wins; if it fades, rally callers were cheering a wallet reshuffle.\n\n$BTC #Bitcoin #Whales",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1159-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402194881943655?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T03:36:22.336093Z"
     }
   ]
 }
