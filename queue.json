@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "18fc8ae4d978",
-      "text": "Wait, $30 trillion of stocks just went onchain, so did the stocks actually move?\n\nI thought onchain meant the shares moved, right?\n\nBut Chainlink only put NYSE price feeds on 70+ chains, and NYSE keeps its licensing controls.\n\nSo the price tag travelled, the shares stayed home, and the paywall came with it.\n\nIf tokenized volume does not follow the feed, that headline loses: real tokenization or a licensed price ticker, defend your side.\n\n$LINK #Chainlink #NYSE",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-850.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T16:06:35.885387Z"
-    },
-    {
       "id": "ae910d46eae0",
       "text": "Wait, CleanSpark sold 7,442 BTC for data centers, so is it still a miner?\n\nI thought miners hoard what they mine, right?\n\nBut it sold more than it mined last fiscal year and insured most of the stack it kept.\n\nTexas power is approved, but customers and live power are still ahead.\n\nMaybe coin became construction cash and electricity became the treasury asset.\n\nSmart pivot or selling the treasury before a tenant signs, which side are you on and why?\n\n$BTC #Bitcoin #CleanSpark",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-851.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402372487587779?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T15:38:26.174518Z"
+    },
+    {
+      "id": "410d74408861",
+      "text": "Four rival Korean brokerages just agreed to share tokenized-securities rails.\n\nThey may even sell each other's products through their own sales channels.\n\nIf a customer buys a rival's product without leaving their own brokerage, who owns the client, the shelf or the issuer?\n\nGovernance, first assets and the timetable still need a separate agreement.\n\nThat agreement, before the February 2027 framework, is the print that settles it.\n\nShelf wins, or issuer wins?\n\n#TokenizedSecurities #SouthKorea",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1184dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402379876736117?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T16:08:30.033358Z"
     }
   ]
 }
