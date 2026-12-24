@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2d907a749814",
-      "text": "Wait, Nike pays a $0.41 quarterly dividend while guiding full-year EPS of only $1.15 to $1.35, so who is funding the payout?\n\nI thought dividends came out of earnings, right, but four payments add up to more than the whole year is expected to earn.\n\nTonight's report settles it: cash machine or payout borrowed from the turnaround, which side are you on?\n\n$NKEON #Nike",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-832.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T07:06:38.890078Z"
-    },
-    {
       "id": "3b794c0ac7f2",
       "text": "Wait, 4,403 BTC moved onto exchanges, so is that whales dumping?\n\nI thought yes, then saw about half came from FalconX, a prime broker moving client coins, in just nine hours.\n\nThe rest came from one unnamed whale over a full day, so the headline adds two clocks and calls it one seller.\n\nIf the coins leave again, parking wins; if they stay and exchange balances rise, dumping wins.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-833.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402239223564640?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T06:35:52.528012Z"
+    },
+    {
+      "id": "54e6f7ae47a4",
+      "text": "Every fresh Nvidia token trades below the share, the biggest version 0.64% under the close, so why is nobody closing that gap?\n\nTokens trade around the clock and the share market does not, and most holders cannot redeem for the share itself.\n\nIf shares open down near the tokens after the holiday, the discount was an early warning; if shares hold and tokens snap back, it was a bargain.\n\nEarly warning or holiday bargain, which one would you defend in the replies?\n\n$NVDAB #Nvidia #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1166-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402247390428283?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T07:10:11.550723Z"
     }
   ]
 }
