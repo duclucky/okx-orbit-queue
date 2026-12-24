@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fd30d1af4cff",
-      "text": "Wait, CarMax earned $0.76 adjusted when analysts expected about $0.42, and I do not get how that is a beat.\n\nI thought selling more cars at thinner profit per car would squeeze earnings, right?\n\nBut volume jumped, protection plans paid more, and the adjusted number leaves out pension and restructuring charges.\n\nIf next quarter needs another price cut to keep volume, the turnaround was rented, not earned.\n\nReal turnaround or bought volume with adjusted math, defend your side.\n\n$KMXX #CarMax",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-848.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T15:04:21.802543Z"
-    },
-    {
       "id": "40807d2cbff4",
       "text": "Wait, one dollar stablecoin gets a 2% haircut and another gets 100%, so are they both still one dollar?\n\nI thought the peg was the whole point, right?\n\nBut the SEC proposal counts the GENIUS label, not just the reserves, so the wrong badge makes a dollar worth zero for capital.\n\nIf comments soften that cliff, plumbing wins; if 100% survives, the label was the product.\n\n#Stablecoins #SEC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-849.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402358375403352?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T14:40:58.341016Z"
+    },
+    {
+      "id": "583826f23755",
+      "text": "Ethereum issued nearly 93 ETH for every 1 ETH it burned this week, and supply still hit a record.\n\nCheap rollup blobs cut the mainnet fees that used to feed the burn, so usage can grow while scarcity shrinks.\n\nIs ultrasound money dead, or is this just what a quiet week looks like?\n\nHolders who bought the scarcity story are the ones paying for the gap.\n\nIf the next weekly print shows the same gap, the deflation pitch loses; if burns jump back, the quiet-week side wins.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1182-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402365547127898?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T15:09:55.306930Z"
     }
   ]
 }
