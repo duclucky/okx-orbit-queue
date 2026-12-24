@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ae0194889d3b",
-      "text": "Wait, 1.52 million ETH is waiting to leave staking and only about 300,600 ETH is waiting to enter, so why do people say staking is holding firm?\n\nI thought a queue that lopsided meant holders were running, right?\n\nMaybe the door is just narrow and a few big holders are squeezing through it, which is not the same as everyone leaving.\n\nDoor or stampede: the staked share after this queue clears settles it, and the losing side stops calling this firm.\n\n$ETH #Ethereum #Staking",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-822.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T02:06:59.296697Z"
-    },
-    {
-      "id": "5a925ff75c0a",
-      "text": "Wait, one wallet lost 143,308 ETH to liquidations in December, so why borrow another $11 million minutes after the latest seizure?\n\nI thought liquidation was the market saying stop, not a refill button.\n\nMaybe conviction looks exactly like refusing to learn, until the next trigger decides.\n\nConviction or addiction, which side are you on?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-823.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T02:31:56.128227Z"
-    },
-    {
       "id": "3fff1b8ae143",
       "text": "Wait, Goldman raised TSMC's US target to $700 and kept Buy, so is this cheap growth or just expensive faith?\n\nI thought a target that far away needed calm spending, right?\n\nBut the same model has capex reaching $123 billion, so the bargain only works if AI buyers keep paying up for years.\n\nMaybe the discount is not on the stock, it is on how much doubt you are willing to carry.\n\nDefend one side: bargain if hyperscaler budgets hold, faith if they blink first.\n\n$TSMB #TSMC #Semiconductors",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-824.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402172982395418?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T02:06:46.042932Z"
+    },
+    {
+      "id": "2feeae16868d",
+      "text": "Six 21shares ETFs held about $31.9 million combined on Sept. 30, so was this routine review or fee math with a polite name?\n\nThree are 2x daily HYPE, Sui and Dogecoin funds, and trading stops Jan. 4 before cash lands Jan. 8.\n\nHolders who wait cannot sell on exchange in between, so the wrapper chooses their exit date for them.\n\nRoutine cleanup or tiny funds that could not pay their own bills, which side loses if more closures follow?\n\n$HYPE $SUI $DOGE #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1157-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402179751705558?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T02:33:48.513442Z"
     }
   ]
 }
