@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9d854bb2fcf2",
-      "text": "Wait, Lennar earned just $0.06 a share, so is housing at the bottom or still falling through it?\n\nI thought the write-downs explained it, then saw next quarter gross margin and overhead are both guided near 11%.\n\nThat leaves the core homebuilding business near break-even before finance income, right?\n\nTrough or still falling, defend your side before today's call settles it.\n\n$LENX #Lennar #Housing",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-840.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T11:10:51.578520Z"
-    },
-    {
       "id": "8e1b5156a670",
       "text": "Wait, 401,000 old BTC moved in the crash, so why were the whale alerts screaming dump?\n\nI thought moving coins meant selling them, then saw at most 41,000 may actually have been sold.\n\nOne address change can trip coin-age, holder-supply and exchange-balance alarms at once, right?\n\nIf the next owner-grouped print shows those coins landing on exchanges, I will call it a dump.\n\nUntil then, panic side, your alert counted footsteps and called them exits.\n\n$BTC #Bitcoin #WhaleAlert",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-841.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402306413259026?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T11:09:33.654315Z"
+    },
+    {
+      "id": "7112c174a5e9",
+      "text": "26,138 BTC moved from one unknown wallet to another, so how did that become a dormant whale selling?\n\nBlackRock's 2,285 BTC to Coinbase Prime got the same treatment, even though the sweep matched IBIT redemption plumbing.\n\nIf those coins reach an exchange, the scare story wins, and if they sit still, the dump headline was just a transfer wearing a costume.\n\n$BTC #Bitcoin #WhaleAlert",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1175-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402312125905429?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T11:32:53.526826Z"
     }
   ]
 }
