@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "067d4628abc2",
-      "text": "Wait, Micron printed a record $63.61 billion and the shares still fell after hours, and I do not get what else buyers wanted.\n\nIt beat estimates, guided to about $68 billion next, and said HBM is sold out for next year.\n\nSo was the record already in the price, or is memory topping out at the record print?\n\nIf Friday buyers step in, perfection was the problem; if sellers keep hitting it, peak cycle wins.\n\nPriced for perfection or peak cycle, defend your side.\n\n$MUB #Micron #Earnings",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-864.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T23:06:35.734265Z"
-    },
-    {
       "id": "abc0bc082709",
       "text": "Wait, Mercado Bitcoin reopened withdrawals for 188 currencies, but only 43 assets can trade, so what exactly recovered?\n\nI don't get calling that normal when the exit door is open and most of the shop is still dark.\n\nIs that recovery, or just permission to leave?\n\n$BTC #Bitcoin #MercadoBitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-865.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402475255429490?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T22:36:30.942241Z"
+    },
+    {
+      "id": "7a0846871cc7",
+      "text": "STRK rose 41.3% in a week for a quantum-proof chain that is not live yet.\n\nThe biggest jump came Dec. 20, before the Dec. 22 merged-mining plan, and stablecoin value rose just 3.79%.\n\nSo did buyers find the future early, or is price dressing up as adoption?\n\nIf stablecoins keep barely moving after the Dec. 29 vote, narrative buyers own the gap; real deposits would prove demand arrived.\n\nQuantum future, or price first and users later?\n$STRK $BTC #Starknet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1198-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402483327458595?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T23:10:17.502414Z"
     }
   ]
 }
