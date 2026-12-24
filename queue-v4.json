@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "40807d2cbff4",
-      "text": "Wait, one dollar stablecoin gets a 2% haircut and another gets 100%, so are they both still one dollar?\n\nI thought the peg was the whole point, right?\n\nBut the SEC proposal counts the GENIUS label, not just the reserves, so the wrong badge makes a dollar worth zero for capital.\n\nIf comments soften that cliff, plumbing wins; if 100% survives, the label was the product.\n\n#Stablecoins #SEC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-849.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399894321224964?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-17T15:34:22.843391Z"
-    },
-    {
       "id": "18fc8ae4d978",
       "text": "Wait, $30 trillion of stocks just went onchain, so did the stocks actually move?\n\nI thought onchain meant the shares moved, right?\n\nBut Chainlink only put NYSE price feeds on 70+ chains, and NYSE keeps its licensing controls.\n\nSo the price tag travelled, the shares stayed home, and the paywall came with it.\n\nIf tokenized volume does not follow the feed, that headline loses: real tokenization or a licensed price ticker, defend your side.\n\n$LINK #Chainlink #NYSE",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-850.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402365547127898?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T15:09:55.306930Z"
+    },
+    {
+      "id": "bbd1ddcf0ea0",
+      "text": "Paulo Guedes's firm could earn up to R$4 million a month from OnilX growth, with no duty to audit the returns behind that growth.\n\nPolice say the former minister helped sell trust in products Brazil's regulator never authorized, and his lawyers call it consulting.\n\nI am dumb here: if the bonus paid for more customers, who was paid to check the yield?\n\nIf prosecutors file charges, the consulting defense loses; if they close it, police turned a contract into a headline.\n\n#Crypto #Brazil",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1183-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402372487587779?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T15:38:26.174518Z"
     }
   ]
 }
