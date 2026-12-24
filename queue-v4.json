@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "94acc7d83bc2",
-      "text": "Wait, the Bank of England held at 4% by a 5-4 vote while the ECB hiked, so why did Bitcoin barely blink?\n\nI thought one surprise pause was supposed to loosen the global tightening story.\n\nMaybe traders read the four hike votes and February warning as a delayed hike, not a dovish turn.\n\nIf Japan hikes tonight and Bitcoin still holds its bounce, relief was real; if it rolls over, the pause changed nothing, which side are you on?\n\n$BTC #Bitcoin #Macro",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-853.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399923043752501?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-17T17:31:40.184827Z"
-    },
-    {
       "id": "48f74ea2afa4",
       "text": "Wait, CZ swapped $2 billion of USD1 into Bitcoin and other assets, so was that a vote for Bitcoin or against USD1?\n\nI thought the MGX payment was the stablecoin's big endorsement, right?\n\nBut USD1 supply is down 63% from its February peak, and nobody gave the swap dates or the Bitcoin share.\n\nMaybe the endorsement was just the payment rail, and the exit is the real review.\n\nDefend one: Bitcoin conviction or quiet USD1 rejection?\n\n$BTC $USD1 #Bitcoin #USD1",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-854.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402396222957298?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T17:15:18.779155Z"
+    },
+    {
+      "id": "3111fb91d128",
+      "text": "China's draft lists 8 machine activities as mining, and repairing a rig is one of them.\n\nSo is Beijing banning mining again, or banning the toolbox that keeps foreign miners running?\n\nBitmain, MicroBT and Canaan supplied over 99% of SHA-256 hardware in a 2024 snapshot, and the draft says nothing about exports.\n\nIf the final text after Jan. 21 covers export factories, rig makers lose; if exports stay silent, this is a domestic cleanup.\n\n$BTC #BitcoinMining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1187-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402400936341185?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T17:33:50.063610Z"
     }
   ]
 }
