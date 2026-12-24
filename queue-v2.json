@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a18e94e98824",
-      "text": "Wait, General Mills EPS jumped 101% while sales fell, so did the cereal suddenly get twice as profitable?\n\nI thought profit comes from selling food, right, but a one-time tax benefit did the heavy lifting while adjusted EPS fell.\n\nIf next quarter has no tax gift and profit still jumps, real turnaround wins; if not, accounting did it, defend your side.\n\n$GISX #GeneralMills #Earnings",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-852.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T17:11:59.476178Z"
-    },
-    {
       "id": "94acc7d83bc2",
       "text": "Wait, the Bank of England held at 4% by a 5-4 vote while the ECB hiked, so why did Bitcoin barely blink?\n\nI thought one surprise pause was supposed to loosen the global tightening story.\n\nMaybe traders read the four hike votes and February warning as a delayed hike, not a dovish turn.\n\nIf Japan hikes tonight and Bitcoin still holds its bounce, relief was real; if it rolls over, the pause changed nothing, which side are you on?\n\n$BTC #Bitcoin #Macro",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-853.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402386546380225?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T16:35:15.987793Z"
+    },
+    {
+      "id": "004a982d1aa0",
+      "text": "Bitcoin open interest hit 402,100 BTC, highest since early August, and that looks like conviction until you check who pays whom.\n\nFunding stayed positive for 321 straight hours, so longs keep paying shorts to stay in.\n\nFresh money leaning in, or leverage refusing to leave thin Christmas books?\n\nOpen interest falling as funding resets means the crowd cleaned up, while a price slip first means forced selling does it.\n\nConviction, or a crowded exit door: the next flush settles it.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1186-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402396222957298?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T17:15:18.779155Z"
     }
   ]
 }
