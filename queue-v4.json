@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bc576a48cc8a",
-      "text": "Wait, ENA jumped 12.6% the day six-month card locks opened, so did card users really buy that much?\n\nI thought locking for a card tier was a small perk, not a market event, right?\n\nBut nobody has published how much ENA actually got locked, while open interest climbed with the price.\n\nMaybe the lock story is real demand, or leverage just rented the headline for a day.\n\nCall it lock demand only if the first locked total is big; until then I am calling it a rented headline.\n\n$ENA #Ethena",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-858.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T20:06:33.070635Z"
-    },
-    {
       "id": "922924137400",
       "text": "Wait, 3 private firms want over $1 billion in January from tokens with no ownership and no vote, and I genuinely don't get what I would own.\n\nIs that pre-IPO access, or just renting a price chart until someone else bids?\n\nIf the first tokens trade thin after launch, the exit was the product all along.\n\nReal access or price-only ticket, the first secondary trades settle it, defend your side.\n\n#TokenizedStocks #PrivateMarkets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-859.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402431792628847?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T19:39:57.797356Z"
+    },
+    {
+      "id": "72e04444e455",
+      "text": "Coinbase will suspend 5 more tokens on Jan. 22, for 16 in January.\n\nAll five books are already limit-only, so holders can name a price but cannot take the market price.\n\nCoinbase gave no token-level reason for any of them.\n\nSo is this listing standards doing their job, or a quieter exit door dressed as a review?\n\nFilled limit orders before the cutoff prove the door works; empty books prove it only looks open.\n\nYour side: standards, or exit door.\n\n$COINB $PNUT $BLUR #Coinbase",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1192-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402439714280317?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T20:11:38.981865Z"
     }
   ]
 }
