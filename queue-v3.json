@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1d8a9caa5e15",
-      "text": "Wait, fear is 8 out of 100 but 72.7% of Binance BTC accounts are long, so who is scared?\n\nI thought extreme fear meant everyone gave up, then saw the index reads price and volatility, not positions.\n\nAccounts count heads, not money, so one big short can outweigh many small longs.\n\nIf the next dip liquidates longs again, the crowd was fuel; if price holds, fear was just weather.\n\nCapitulation or crowded long, which are you seeing?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-835.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T08:48:08.458616Z"
-    },
-    {
       "id": "ae74d4d5ba93",
       "text": "Wait, HBM prices may jump 96% next year, but SK hynix US shares sit nearly 14% below IPO price, so what am I missing?\n\nI thought a years-long shortage meant an expensive stock, then saw ordinary memory prices may peak early next year.\n\nThe scarce chip gets pricier while the rest can still turn down, and one stock must price both.\n\nIf Micron tonight talks pricing up, shortage wins; if it warns, peak was right.\n\nShortage or peak, tell me which this stock is pricing.\n\n$SKHYB #SKHynix",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-836.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402268033561749?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T08:33:02.540380Z"
+    },
+    {
+      "id": "13fdcdbabb05",
+      "text": "105 tokenized stocks just became VIP loan collateral, so why is the door shut below VIP 3?\n\nWall Street shuts early today and stays shut tomorrow, yet crypto loans watch collateral around the clock.\n\nOn holidays that price comes from the lender's own order book, smoothed and capped.\n\nSame group issues the token, lends against it and supplies the price. Holders do not own the share.\n\nReal liquidity or a closed loop in a stock costume, the first holiday stress test decides.\n\n#TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1170-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402274947286830?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T09:01:10.721686Z"
     }
   ]
 }
