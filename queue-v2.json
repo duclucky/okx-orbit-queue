@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "763b384b08b0",
-      "text": "Wait, USDT is now worth $171.5 billion and Ethereum $165.5 billion, so did the stablecoin win or did ETH just fall under it?\n\nI thought number two meant people rushed into dollars, right?\n\nBut USDT itself shrank while ETH fell faster, so the trophy moved because the floor dropped.\n\nMaybe this is not money hiding for the next trade, it is money leaving risk and forgetting to come back.\n\nHiding or leaving, which one are you calling it?\n\n$USDT $ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-821.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T01:35:17.005413Z"
-    },
-    {
       "id": "ae0194889d3b",
       "text": "Wait, 1.52 million ETH is waiting to leave staking and only about 300,600 ETH is waiting to enter, so why do people say staking is holding firm?\n\nI thought a queue that lopsided meant holders were running, right?\n\nMaybe the door is just narrow and a few big holders are squeezing through it, which is not the same as everyone leaving.\n\nDoor or stampede: the staked share after this queue clears settles it, and the losing side stops calling this firm.\n\n$ETH #Ethereum #Staking",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-822.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-24T01:34:01.941244Z"
+    },
+    {
+      "id": "9c8a2bb066db",
+      "text": "Evernode needs over five days of voting to change hooks an attacker uses, so am I dumb for calling that a locked door, not decentralization?\n\nStolen host keys drained Xahau accounts, the same seeds sign on XRP Ledger, and the registry paid out 2.68 million EVR.\n\nShutdown plus a new token from a pre-attack snapshot rescues old balances and makes new buyers the losers.\n\nIf piloted_mode fails before everdrain passes, governance scheduled the argument after the drain.\n\n$XRP #Evernode",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1156-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402172982395418?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T02:06:46.042932Z"
     }
   ]
 }
