@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "50a58e522e6b",
-      "text": "Wait, the US wants 1.167 billion USDC forfeited, but Nest says 342.3 million never left its own wallets, so whose money is it seizing?\n\nI don't get how frozen means stolen if hackers never possessed that part.\n\nNest says never possessed, prosecutors say control was already lost.\n\nIf that slice comes back, possession won, if it is forfeited, lost control won without a transfer.\n\nInnocent owner if possession decides, government if control decides, which rule would you pick?\n\n$USDC #Stablecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-831.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T06:34:21.562691Z"
-    },
-    {
       "id": "2d907a749814",
       "text": "Wait, Nike pays a $0.41 quarterly dividend while guiding full-year EPS of only $1.15 to $1.35, so who is funding the payout?\n\nI thought dividends came out of earnings, right, but four payments add up to more than the whole year is expected to earn.\n\nTonight's report settles it: cash machine or payout borrowed from the turnaround, which side are you on?\n\n$NKEON #Nike",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-832.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402233928601268?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T06:14:38.322226Z"
+    },
+    {
+      "id": "e3dbee9f7102",
+      "text": "Eight tokens kept trading after getting a Monitoring Tag today, so is that a warning label or a delisting countdown with no date?\n\nBB fell about 8% fast, JOE and MANTRA fell too, and holders heard the second one.\n\nNo token got its own reason, so nobody can tell which flaw to fix.\n\nIf a tag gets lifted at the next review, warning wins; if delisting lands first, countdown was the honest name.\n\nWarning label or slow countdown, defend the side your bag is on.\n\n$BB $JOE $MANTRA #Altcoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1165-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402239223564640?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T06:35:52.528012Z"
     }
   ]
 }
