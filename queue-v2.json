@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "95762494d1f6",
-      "text": "A whale woke after a year of silence and staked 4,235.05 ETH, and I do not get locking coins up now.\n\nWait, if you wanted out, would you not send them to an exchange instead of the Beacon Chain?\n\nOr is staking just getting paid to wait before selling later?\n\nIf that wallet queues an exit and the ETH lands on an exchange, I will call it delayed selling, not conviction.\n\nConviction lock-up or paid waiting room, which side are you on and why? Tell me below.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-846.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T14:09:53.889404Z"
-    },
-    {
-      "id": "8e696d0049c6",
-      "text": "Wait, 474,308,844 USDT just landed on Bitfinex from an unknown wallet, so is a whale about to go shopping?\n\nI thought unknown meant a mystery buyer, then the exact same amount left Tether Treasury for a brand new wallet minutes earlier.\n\nIf that money sits still or goes back to Treasury, it was plumbing, not buying: fresh whale money or issuer plumbing in a whale costume, which one is it?\n\n$USDT #USDT #Bitfinex",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-847.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T14:33:18.181113Z"
-    },
-    {
       "id": "fd30d1af4cff",
       "text": "Wait, CarMax earned $0.76 adjusted when analysts expected about $0.42, and I do not get how that is a beat.\n\nI thought selling more cars at thinner profit per car would squeeze earnings, right?\n\nBut volume jumped, protection plans paid more, and the adjusted number leaves out pension and restructuring charges.\n\nIf next quarter needs another price cut to keep volume, the turnaround was rented, not earned.\n\nReal turnaround or bought volume with adjusted math, defend your side.\n\n$KMXX #CarMax",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-848.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402349397239304?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T14:04:11.451553Z"
+    },
+    {
+      "id": "43c1f4227854",
+      "text": "Russia's largest bank took 40,000 crypto wallet applications, and a non-qualified customer can buy only $3,600 a year.\n\nExternal wallet transfers come later, so for now the bitcoin and ether stay inside the bank app.\n\nIs that adoption, or a display window with a test at the door?\n\nReal access or display window, the first cap increase settles it.\n\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1181-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402358375403352?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T14:40:58.341016Z"
     }
   ]
 }
