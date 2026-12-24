@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ae74d4d5ba93",
-      "text": "Wait, HBM prices may jump 96% next year, but SK hynix US shares sit nearly 14% below IPO price, so what am I missing?\n\nI thought a years-long shortage meant an expensive stock, then saw ordinary memory prices may peak early next year.\n\nThe scarce chip gets pricier while the rest can still turn down, and one stock must price both.\n\nIf Micron tonight talks pricing up, shortage wins; if it warns, peak was right.\n\nShortage or peak, tell me which this stock is pricing.\n\n$SKHYB #SKHynix",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-836.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T09:06:15.030566Z"
-    },
-    {
-      "id": "912ea5e773d2",
-      "text": "Wait, DeFi lending holds $37.53 billion and the SEC called some pools not securities, so who actually won?\n\nI thought Aave won, then saw governance changing rates and loan limits can push a pool outside the covered set.\n\nMaybe clarity went to pools nobody can steer, while the biggest lender must argue its votes are only administration.\n\nIf Aave fits, clarity wins; if it needs a case-by-case answer, the exception ate the headline, so which side?\n\n$AAVE #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-837.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T09:34:18.007493Z"
-    },
-    {
       "id": "a9cb9736d4f0",
       "text": "Wait, Bitcoin ETFs lost $281.6 million while BTC climbed back near $45,000, so who is buying?\n\nI thought five red sessions meant no bid was left, then saw redemptions are only the fund door, not every spot buyer.\n\nFunds can keep leaving while someone catches the dip, and each side can call the other trapped.\n\nIf the next print stays red and BTC loses the bounce, exit wins; if flows turn green, the floor was real.\n\nETF exit or spot floor, which side are you on and why?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-838.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402274947286830?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T09:01:10.721686Z"
+    },
+    {
+      "id": "c2d0aa68be48",
+      "text": "A wallet pulled 6,779 BTC off OKX in two months, so why is everyone calling it a $128 million loss?\n\nThat loss uses the price on withdrawal day, not the price anyone paid, and none of the coins has moved back out.\n\nIf those coins stay put through the next rally, the loss headline was fiction, and if they rush back to an exchange, the pain was real.\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1171-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402283166890101?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T09:34:40.487937Z"
     }
   ]
 }
