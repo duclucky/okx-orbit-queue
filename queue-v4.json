@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a9cb9736d4f0",
-      "text": "Wait, Bitcoin ETFs lost $281.6 million while BTC climbed back near $45,000, so who is buying?\n\nI thought five red sessions meant no bid was left, then saw redemptions are only the fund door, not every spot buyer.\n\nFunds can keep leaving while someone catches the dip, and each side can call the other trapped.\n\nIf the next print stays red and BTC loses the bounce, exit wins; if flows turn green, the floor was real.\n\nETF exit or spot floor, which side are you on and why?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-838.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T10:06:48.050950Z"
-    },
-    {
       "id": "2281815f6c17",
       "text": "Coinbase listed 57 stock perps in the US, and I do not get how a contract with no expiry can still have a December 31 deadline.\n\nWait, is the product permanent, or is its permission slip temporary?\n\nA Cboe and Citadel backed group is suing, and the SEC can set the rules aside by December 31.\n\nIf the SEC lets that date pass, permanent wins.\n\nIf it steps in, temporary was the honest label all along.\n\nPermanent product or temporary permission, which one did traders get?\n\n#Coinbase #StockPerps",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-839.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402290225326432?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T10:03:25.831476Z"
+    },
+    {
+      "id": "004b6abb1851",
+      "text": "Smarter Web sold 805 BTC to clear its Coinbase debt, then bought back 11.41 BTC at a higher price, so was the debt the danger or was the exit?\n\nThat is not a treasury rebuilding, that is a receipt for how expensive safety got.\n\nThe lender is gone, but almost all of that sold batch is still missing.\n\nDid removing the loan save shareholders, or did it just lock in the loss before the buyback started?\n\n$BTC #Bitcoin #Treasury",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1173-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402297460640109?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T10:33:02.404113Z"
     }
   ]
 }
