@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bc1924d2524b",
-      "text": "Wait, 500 million EURCV landed in one wallet, so is Societe Generale really moving treasury money on Ethereum?\n\nI thought a bank using its own stablecoin would announce it, right?\n\nReports say internal transfers, but the mints do not name the wallet owner or prove the rollout.\n\nMaybe the supply jump is plumbing, not outside demand, and those are very different headlines.\n\nIf the wallet starts paying group entities, adoption wins; if it just sits there, mint theatre wins.\n\n$EURCV #Stablecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-827.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T04:35:29.124301Z"
-    },
-    {
       "id": "b6466a683df3",
       "text": "Wait, Raydium says $10 billion of tokenized stocks traded there, so is Wall Street open all night?\n\nI thought that meant buying stocks, then saw about 60% traded outside US hours and some volume is coins paired with them. The clock may be real, the headline may count the casino around it.\n\nIf direct trades still dominate the next breakdown, real market wins; if paired coins carry it, counting trick wins.\n\nAll-night market or counting trick, which one, explain it to me?\n\n#TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-828.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402209339704963?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T04:34:38.121860Z"
+    },
+    {
+      "id": "87808364af7a",
+      "text": "MP Materials rose 11.2% on a China rare-earth threat and closed down 1.8%, and nobody cancelled the rare-earth rules.\n\nWashington extended the trade truce, but the statement never mentions rare earths and Beijing has not confirmed the new date.\n\nSo was that a dead scarcity trade being dumped, or a live one sold on a headline?\n\nIf Beijing confirms the rare-earth pause, scarcity was dead; if silence holds, panic sold the headline.\n\n$MPON #RareEarths #TradeTruce",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1162-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402216981669203?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T05:05:31.179636Z"
     }
   ]
 }
