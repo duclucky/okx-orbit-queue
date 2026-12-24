@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2281815f6c17",
-      "text": "Coinbase listed 57 stock perps in the US, and I do not get how a contract with no expiry can still have a December 31 deadline.\n\nWait, is the product permanent, or is its permission slip temporary?\n\nA Cboe and Citadel backed group is suing, and the SEC can set the rules aside by December 31.\n\nIf the SEC lets that date pass, permanent wins.\n\nIf it steps in, temporary was the honest label all along.\n\nPermanent product or temporary permission, which one did traders get?\n\n#Coinbase #StockPerps",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-839.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/399820388613473?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-17T10:33:35.370616Z"
-    },
-    {
       "id": "9d854bb2fcf2",
       "text": "Wait, Lennar earned just $0.06 a share, so is housing at the bottom or still falling through it?\n\nI thought the write-downs explained it, then saw next quarter gross margin and overhead are both guided near 11%.\n\nThat leaves the core homebuilding business near break-even before finance income, right?\n\nTrough or still falling, defend your side before today's call settles it.\n\n$LENX #Lennar #Housing",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-840.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402297460640109?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T10:33:02.404113Z"
+    },
+    {
+      "id": "393a09e5be66",
+      "text": "A $554 billion Japanese manager wants its ETFs onchain, just not for anyone in Japan or the US.\n\nOndo and Asset Management One signed an MoU to explore it.\n\nNo fund, no blockchain and no launch date was named.\n\nHow is that opening Japan's ETF market instead of renting its label to sell access everywhere else?\n\nName a fund and a date and the bridge is real, keep signing MoUs and the press release was the product.\n\n$ONDO #TokenizedStocks #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1174-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402306413259026?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T11:09:33.654315Z"
     }
   ]
 }
