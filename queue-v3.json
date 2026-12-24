@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ec7fea791c27",
-      "text": "Wait, Moderna soared 40.8% premarket on a cancer trial with no data shown, and I do not get it.\n\nI thought investors needed patient numbers, then the companies shared none at all.\n\nThe interim look only had to clear a preset bar, with no formal test yet, right?\n\nSo buyers priced a pass mark, not how well it worked.\n\nIf the final survival gap is tiny, that jump bought a threshold, not a magnitude.\n\nPass mark or breakthrough, defend your side before numbers arrive.\n\n$MRNAON #Moderna",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-844.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T13:08:22.577052Z"
-    },
-    {
       "id": "68d3195d283e",
       "text": "Wait, Robinhood is the newest of 17 pending crypto charter filings, so is my crypto about to live in a bank?\n\nI thought bank meant deposits and insurance, then this filing only asks for custody and says nothing about moving existing coins.\n\nSo the word bank is doing the marketing while the permission is still just Receipt, right?\n\nIf comments close January 7 with no approval, call it a queue ticket, not a bank: real custody upgrade or borrowed bank label, pick one.\n\n#Robinhood #CryptoCustody",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-845.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402327149797495?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T12:33:36.123411Z"
+    },
+    {
+      "id": "d36d4ff4e218",
+      "text": "GCSA says it sampled 30 OKX production tables holding KYC and fund records, and OKX says no personal data was affected.\n\nHow can both be true unless sampled means looked but never touched?\n\nOKX also says most of the 10 high-severity flaws cite code that is not even its own.\n\nPublish the report or publish the attack logs, one side's evidence ends this.\n\nReal access or wrong code, the first published document settles it.\n\n#OKX #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1178-dec24.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-24T13:10:35.855048Z"
     }
   ]
 }
