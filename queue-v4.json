@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "89d6aca48a99",
-      "text": "Wait, Ether jumped 13.3% and took back second place, so who actually bought it?\n\nI thought a move like that needs fresh fund money, right?\n\nBut shorts lost $99.8 million closing bets, while US spot Ether ETFs still had outflows this week.\n\nSo was that new demand, or trapped sellers forced to become buyers?\n\nReal bottom or short squeeze, which side are you defending?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-862.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T22:10:49.397764Z"
-    },
-    {
-      "id": "9052f424550f",
-      "text": "Bullish calls Equiniti a $4.2 billion deal, and I don't get why that headline stays frozen while its share price moved.\n\nWait, the stock part was priced months ago, so at this week's close the deal looks closer to $3.13 billion, right?\n\nI read that as buying the shareholder register cheap, not paying the May price for digital shares.\n\nIf issuers move registers onchain after closing, bargain wins; if they stay on paper, it was a cheaper ledger, defend your side.\n\n#TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-863.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T22:34:15.157903Z"
-    },
-    {
       "id": "067d4628abc2",
       "text": "Wait, Micron printed a record $63.61 billion and the shares still fell after hours, and I do not get what else buyers wanted.\n\nIt beat estimates, guided to about $68 billion next, and said HBM is sold out for next year.\n\nSo was the record already in the price, or is memory topping out at the record print?\n\nIf Friday buyers step in, perfection was the problem; if sellers keep hitting it, peak cycle wins.\n\nPriced for perfection or peak cycle, defend your side.\n\n$MUB #Micron #Earnings",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-864.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402467415722367?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T22:04:47.010822Z"
+    },
+    {
+      "id": "16c4a8718df7",
+      "text": "Bitcoin ETFs took in $68.85 million in a day and are still down $449.91 million over seven days.\n\nEther ETFs did the mirror trick, red on the day and green on the week, so why does one print get called a turn?\n\nA daily flow that flips sign against its own week is a coin toss wearing a suit.\n\nIf Monday's print flips red again, rebound callers paid for a label; another green day and the week starts healing.\n$BTC $ETH #BitcoinETF #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1197-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402475255429490?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T22:36:30.942241Z"
     }
   ]
 }
