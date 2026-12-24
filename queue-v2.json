@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3155b40ef698",
-      "text": "Wait, cracking one Bitcoin key takes about 279 trillion years with a million GPUs, so how is a slower attack a breakthrough?\n\nFaster, right?\n\nThe AI paper's method costs millions of times more work than known attacks, and nobody has fully checked it.\n\nMaybe the scare is bigger keys adding less safety than assumed, not today's key.\n\nIf a checked version beats the old cost, crack wins; if it stays slower, panic wins.\n\nPanic headline or real crack, pick one and tell me why.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-830.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T06:09:54.867333Z"
-    },
-    {
       "id": "50a58e522e6b",
       "text": "Wait, the US wants 1.167 billion USDC forfeited, but Nest says 342.3 million never left its own wallets, so whose money is it seizing?\n\nI don't get how frozen means stolen if hackers never possessed that part.\n\nNest says never possessed, prosecutors say control was already lost.\n\nIf that slice comes back, possession won, if it is forfeited, lost control won without a transfer.\n\nInnocent owner if possession decides, government if control decides, which rule would you pick?\n\n$USDC #Stablecoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-831.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402226168570233?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T05:42:58.238446Z"
+    },
+    {
+      "id": "0cb8e1b5fe80",
+      "text": "Ripple wants XRP quantum-safe signatures ready for a validator vote by March, so why is the signature itself still undecided?\n\nFour methods survived AlphaNet tests, yet mainnet still signs the old way and no algorithm has been picked.\n\nActivation needs more than 80% of trusted validators holding yes for two straight weeks, and one slip restarts the clock.\n\nFast roadmap or deadline first, engineering later, January's detailed plan will expose which one.\n\n$XRP #XRP #XRPL",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1164-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402233928601268?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T06:14:38.322226Z"
     }
   ]
 }
