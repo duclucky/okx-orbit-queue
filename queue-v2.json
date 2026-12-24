@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3fff1b8ae143",
-      "text": "Wait, Goldman raised TSMC's US target to $700 and kept Buy, so is this cheap growth or just expensive faith?\n\nI thought a target that far away needed calm spending, right?\n\nBut the same model has capex reaching $123 billion, so the bargain only works if AI buyers keep paying up for years.\n\nMaybe the discount is not on the stock, it is on how much doubt you are willing to carry.\n\nDefend one side: bargain if hyperscaler budgets hold, faith if they blink first.\n\n$TSMB #TSMC #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-824.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T03:03:15.075418Z"
-    },
-    {
       "id": "b772666c9ccd",
       "text": "Wait, Coinbase put 11 iShares ETFs on Base, including a token backed by IBIT shares that already hold Bitcoin?\n\nI thought onchain meant fewer middlemen, then read BlackRock did not issue it and US persons cannot buy it.\n\nIf the wrapper trades while US markets sleep, access wins; if it just tracks a closed fund, layers win.\n\n$BTC #TokenizedETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-825.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402179751705558?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T02:33:48.513442Z"
+    },
+    {
+      "id": "426c4866e5a1",
+      "text": "Anthropic jumped 10.9% Wednesday while Michael Burry says a large short is getting close, so who reads it right?\n\nJefferies kept it a top pick and Citi kept a buy rating after Claude models shipped with no price rise.\n\nThe rebound only erased most of a two-day slide, and a thin float makes a rush look like a verdict.\n\nOn Jan. 5, up to 303 million more shares can be sold, so early holders get the next vote.\n\nDefend the top pick through that supply, or Burry before he shorts it.\n\n$ANTB #Anthropic",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1158-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402188207764317?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T03:08:31.892990Z"
     }
   ]
 }
