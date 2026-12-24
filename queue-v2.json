@@ -2671,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402483327458595?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T23:10:17.502414Z"
+    },
+    {
+      "id": "467624b58af8",
+      "text": "The minimum wind-down fee is 10 USDC, even on EU accounts being closed after the MiCA transition ended.\n\nSo why does the customer pay to leave through a door the platform could not keep open?\n\nThe cutoff moved from Dec. 24 to Dec. 22, so withdrawing on Dec. 23 was already too late to shrink the fee.\n\nOrderly wind-down or exit toll: the Dec. 31 closure settles the name, based on who paid to leave.\n\n#MiCA #CryptoRegulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1199-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402490021388668?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T23:36:32.552869Z"
     }
   ]
 }
