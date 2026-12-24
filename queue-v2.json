@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "16d82c1b837d",
-      "text": "Wait, Aave takes 15 stock tokens as loan collateral, but their price feed freezes all weekend, so always-on finance or a loan with office hours?\n\nI thought onchain meant never sleeps, yet positions can still be liquidated at Friday's frozen price while the risk keeps moving.\n\nOffice-hours loan or always-on finance, defend one side, and whether the unchanged 21 million USDC borrowing cap fills or sits empty settles it.\n\n$AAVE #Aave #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-818.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T00:13:52.218415Z"
-    },
-    {
-      "id": "42f62e150363",
-      "text": "$22.9 million left US spot Bitcoin ETFs on Dec 16, all of it GBTC, and I am confused: is the selling dying or just hiding?\n\nWait, that was the fifth red day in a row, but the smallest one, right?\n\nBlackRock IBIT has not reported yet, so the biggest fund could still flip this tiny print either way.\n\nIf IBIT lands near zero, the exit is fading; if it lands deep red, the streak was never small.\n\n$BTC #BitcoinETF #GBTC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post819-etf.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T00:32:34.341387Z"
-    },
-    {
       "id": "c3c743bc37ce",
       "text": "Wait, seven tokenized stocks open on OKX today and tomorrow, trading 24/7, so why does the price guess when America sleeps?\n\nI thought 24/7 meant a market that never closes, right?\n\nOutside US hours the price is last close plus a market estimate, with no ownership or voting rights.\n\nMaybe the shelf never closes, but the share keeps office hours.\n\nShelf or share, defend one: if weekend prints track Monday opens, shelf wins; if they gap, the estimate was the product.\n\n#TokenizedStocks #xStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-820.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402142906557275?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T00:04:54.078185Z"
+    },
+    {
+      "id": "451a27ec0008",
+      "text": "Eclipse raised $65 million and collected $47.12 in fees in 30 days, so was the chain ever the product?\n\nUsers must start ETH withdrawals by Feb. 15, and some tokens may have no route off at all.\n\nIf a network can raise that much and still leave holders racing a bridge, L2 count was never demand.\n\nHealthy shakeout or venture-funded ghost town, which side are you on?\n\n$ETH #Ethereum #Layer2",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1153-dec24.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402150833841697?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-24T00:36:13.690176Z"
     }
   ]
 }
