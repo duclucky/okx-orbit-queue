@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "292d6e640e2f",
-      "text": "Wait, Tornado Cash outflows fell from nearly 43,000 ETH in three days to just over 10,000 in the next seven, so why did the exit warning shrink from weeks to days?\n\nI thought slower exits meant safer, but Drake says a very bad attack on its hardcoded curve is now plausible, so did the calm crowd leave first or did the danger move closer?\n\nIf the balance drops fast now, late listeners win; if it barely moves, stuck money wins, defend your side.\n\n$ETH #Ethereum #TornadoCash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-874.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T04:07:44.879208Z"
-    },
-    {
-      "id": "b6348144b8c3",
-      "text": "Wait, UBS reserve shares need $1,000,000 for a first onchain purchase, so who is this door for?\n\nI thought onchain meant opening access, not copying the institutional gate onto Ethereum.\n\nMaybe issuers need settlement beside their coins, or UBS just wants reserve fees while small holders stay out.\n\nIf issuers move real money in after launch, settlement wins; if the class stays nearly empty, fee capture wins.\n\nSettlement tool or fee brochure, which side are you on?\n\n#Stablecoins #Tokenization",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-875.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/400085214448532?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-18T04:31:07.429341Z"
-    },
-    {
       "id": "6dc53a892ad9",
       "text": "Wait, Cintas raised its full-year guidance while leaving the UniFirst deal outside the numbers, so is that confidence or just a cleaner spreadsheet?\n\nRevenue grew 9.5%, yet the new outlook excludes the deal's impact and the funding needed to close it.\n\nMeanwhile it still bought back $498.2 million of its own shares before that bill arrives.\n\nClean raise wins or missing bill wins, defend your side before regulators settle it.\n\n$CTASX #Cintas #Earnings",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-876.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402556582635261?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T04:07:42.450037Z"
+    },
+    {
+      "id": "86e4c492553e",
+      "text": "WalletConnect links over 700 wallets to 80,000 apps, yet one breach reached people who never signed up with it.\n\nPrivy auto-created a project ID per developer app, so developer emails sat in a database they never chose.\n\nNo private keys were there to take, so am I dumb for thinking the phishing script is the real loot?\n\nIf WalletConnect names the fields and count first, contained; if fake messages quote real details first, the database was the product.\n#WalletConnect #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1209-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402563164660563?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T04:34:03.115480Z"
     }
   ]
 }
