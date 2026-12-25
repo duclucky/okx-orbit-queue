@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dcec1e9dca94",
-      "text": "Wait, 41 attacks took 86% of stolen crypto value, so why talk like every door broke at once?\n\nI genuinely do not get it: hundreds of hacks happened, but the money left through a few big ones.\n\nMaybe security fails everywhere, or a few giant doors matter more than hundreds of small locks.\n\nIf the full-year share stays near the top, concentration wins; if December spreads losses out, breadth wins.\n\nEvery door broken or a few big doors, which side are you on, tell me below?\n\n#CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-873.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T03:39:23.294058Z"
-    },
-    {
       "id": "292d6e640e2f",
       "text": "Wait, Tornado Cash outflows fell from nearly 43,000 ETH in three days to just over 10,000 in the next seven, so why did the exit warning shrink from weeks to days?\n\nI thought slower exits meant safer, but Drake says a very bad attack on its hardcoded curve is now plausible, so did the calm crowd leave first or did the danger move closer?\n\nIf the balance drops fast now, late listeners win; if it barely moves, stuck money wins, defend your side.\n\n$ETH #Ethereum #TornadoCash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-874.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402549217463416?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T03:37:13.391317Z"
+    },
+    {
+      "id": "4b7d1e1488b1",
+      "text": "Robinhood handed its CEO a $17.3 billion award that its own filing books at zero expense today.\n\nSo is that pay, or a lottery ticket shareholders fund only if it wins?\n\nNo tranche is probable, nothing vests before Dec. 2031, and even tranche one needs a sustained $278 share price.\n\nIf a future filing calls a tranche probable and books the expense, the ticket has a price; until then the headline is free.\n\nShare your read: alignment, or a free headline?\n$HOODB #Robinhood",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1208-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402556582635261?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T04:07:42.450037Z"
     }
   ]
 }
