@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e493c7056a97",
-      "text": "Wait, Japan raised rates to 1.5%, so why is the yen still near 161 like nothing happened?\n\nI thought a hike was supposed to make borrowing yen scary, right?\n\nBut Bitcoin barely blinked, because the scary part is not the hike, it is a yen jump that forces carry trades to repay.\n\nIf the yen stays weak, the unwind crowd loses its trigger; if it rips, they get proof fast.\n\nCarry trade still comfy or unwind just loading, which side are you on and why?\n\n$BTC #Bitcoin #BOJ",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-891.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T13:11:35.917136Z"
-    },
-    {
-      "id": "f0abfb22ae3a",
-      "text": "Wait, Ether ETFs took in $49.2 million in their biggest day in weeks, so is demand back?\n\nI thought biggest meant lots of buyers, but BlackRock's fund took about 98% and eight funds took nothing.\n\nMaybe one big buyer can dress up as a whole market turning.\n\nIf the next print spreads beyond BlackRock, demand is back; if only BlackRock shows up again, was it ever really back?\n\n$ETH #Ethereum #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-892.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/400218524034636?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-18T13:33:44.334964Z"
-    },
-    {
       "id": "34fdd6653131",
       "text": "Wait, about $7.6 trillion of options expire today, so is that all about to be sold?\n\nI thought expiry meant everyone dumps shares at the close, right?\n\nBut that number is notional, not cash changing hands, and long and short sides mostly offset.\n\nThe scary part is dealers re-hedging into a thin close, not the size.\n\nIf the close passes calm, the crash crowd loses its record number; if it whipsaws, they get proof.\n\nRecord expiry or nothing-burger, defend yours.\n\n$QQQB #TripleWitching #Options",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-893.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402689201615382?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T13:07:06.800932Z"
+    },
+    {
+      "id": "0d5c9c42a689",
+      "text": "USD1 lost about 31% of its market cap in 30 days, far beyond the stablecoin market's 0.76% slip.\n\nSo is that adoption leaving, or rented supply going home after the early yield faded?\n\nThe peg held, so holders redeemed at par instead of dumping in panic, which makes the exit look like a yield decision, not a trust run.\n\nIf DefiLlama still shows supply shrinking on Jan. 8, rented demand wins; if it has stabilized without richer incentives, adoption does.\n$USD1 #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1227-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402695982987309?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T13:34:33.858735Z"
     }
   ]
 }
