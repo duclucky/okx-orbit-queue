@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "100bc4b9e21b",
-      "text": "Wait, a wallet tagged Abraxas sent 22,590 ETH to Binance after its hedge short closed, so is this just leftover inventory now?\n\nI thought spot ETH beside a short was protection, but with the hedge gone, that same pile is plain exposure, right?\n\nIf it sits on Binance, it was staging; if a fresh short appears, the hedge story lives, so which side are you taking?\n\n$ETH #Ethereum #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post902-abraxas.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T18:34:15.594986Z"
-    },
-    {
       "id": "9e8d3a0f9e17",
       "text": "Wait, I do not get this: RLUSD has $2.15 billion on Ethereum and only $710 million on the XRP Ledger.\n\nI thought a Ripple dollar growing meant XRP was getting used more, but most of it never touches XRP at all, right?\n\nIf the XRP Ledger share keeps shrinking while RLUSD grows, the XRP story gets weaker, not stronger.\n\nSmart distribution where the liquidity is, or XRP left out of its own company's win, defend your side.\n\n$XRP $ETH #Ripple #RLUSD",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-903.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402763720481683?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T18:10:44.321371Z"
+    },
+    {
+      "id": "e2af90aca903",
+      "text": "903,736 HYPE entered a seven-day unstaking queue while 1,818,045 HYPE from the same five wallets stayed staked.\n\nHow is that an exit already when the queued coins cannot move until year-end?\n\nA queue built in rounds looks like a planned trim, not a panic door slam.\n\nIf the coins reach an exchange after unlocking, exit wins; if they sit still or restake, trim wins.\n\nWhich side are you on, exit or trim? $HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1237-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402770145568968?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T18:36:59.566324Z"
     }
   ]
 }
