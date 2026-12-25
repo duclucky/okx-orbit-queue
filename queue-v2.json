@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6c849d0f39bd",
-      "text": "Wait, Saylor says a $100 trillion system could buy all newly mined Bitcoin forever, so who supplies the credit?\n\nHis loop sells credit, buys BTC, then counts on price and Strategy's premium rising together.\n\nIf rising prices fund the buying that lifts prices, is that a flywheel or a circle?\n\nNo credit buyers, terms or start date were disclosed.\n\nIf named terms appear, flywheel wins; if only the number repeats, circle wins, defend your side.\n\n$BTC #Bitcoin #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-887.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T11:05:23.551741Z"
-    },
-    {
       "id": "f8793f8f5032",
       "text": "Wait, Drift closed this vault years ago, so how did someone drain about $540,000 from it this week?\n\nI thought closed meant nobody could touch the money, but new accounts could still join the refund list and claim again and again.\n\nThe refunds sat unclaimed for four and a half years while the old program stayed switched on.\n\nSo was this a hack of a live protocol, or a dead one nobody remembered to bury?\n\n$USDC $SOL #Drift #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-888.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402651648205935?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T10:34:04.785213Z"
+    },
+    {
+      "id": "27c67086cf32",
+      "text": "Reality lists 3,322 tokenized stocks, yet its slice of market value is only $231M.\n\nSo am I dumb for calling the biggest catalog the winner?\n\nListings are shelf space, market value is funded demand, and shelves can be printed faster than depth.\n\nIf the January issuer print lifts Reality toward the leaders, breadth paid; if value stays thin, the catalog was decoration.\n\nBiggest catalog or funded market, defend one.\n#TokenizedStocks #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1222-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402659395880362?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T11:05:35.618749Z"
     }
   ]
 }
