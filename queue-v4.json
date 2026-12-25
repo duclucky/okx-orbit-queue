@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d3d310209d74",
-      "text": "Wait, an ID vendor found unauthorized access 23 days before Coinbase told customers, so what was the wait for?\n\nCoinbase says funds, logins, bank details and Social Security numbers were safe, but not how many people or which records were exposed.\n\nI thought dropping the vendor was the fix, but the missing count feels like the real story, right?\n\nCall it a contained vendor mess if the count stays small; call it late disclosure if the exposed fields keep growing.\n\n#Coinbase #CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-906.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T20:31:54.269228Z"
-    },
-    {
       "id": "3f7cdf1864e0",
       "text": "Wait, how can a company make money in its final quarter and still lose $548 million for the year?\n\nI thought a treasury company just holds coins and waits, right?\n\nBut Forward kept almost all its SOL, swapped a margin loan for capped loans, and still watched net asset value fall nearly 65%.\n\nSo the coins stayed, the debt stayed, and part of the upside got sold to avoid a forced sale.\n\nIf SOL recovers, capped safety loses; if it falls again, holding every coin does.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-907.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402792880733310?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T20:09:33.887499Z"
+    },
+    {
+      "id": "9838f7d7947b",
+      "text": "Bitcoin touched $50,200 on Christmas, its highest since Dec 10, and a weekly death cross still looms for January.\n\nWhy cheer a two-week high sitting far under the $68,707 200-week average?\n\nThe last weekly death cross printed in February 2023, three months after the bear low, so this signal stamps old damage more than it predicts new damage.\n\nDoes January confirm fresh weakness, or bury a rally that already happened?\n\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1241-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402799169401450?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T20:34:13.776360Z"
     }
   ]
 }
