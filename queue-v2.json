@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6dc53a892ad9",
-      "text": "Wait, Cintas raised its full-year guidance while leaving the UniFirst deal outside the numbers, so is that confidence or just a cleaner spreadsheet?\n\nRevenue grew 9.5%, yet the new outlook excludes the deal's impact and the funding needed to close it.\n\nMeanwhile it still bought back $498.2 million of its own shares before that bill arrives.\n\nClean raise wins or missing bill wins, defend your side before regulators settle it.\n\n$CTASX #Cintas #Earnings",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-876.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T05:04:12.897747Z"
-    },
-    {
       "id": "093c243f30d2",
       "text": "Wait, Japan raised rates to 1.5%, a 31-year high, so why is the yen still near its weakest since July?\n\nI thought higher rates strengthen a currency, did I learn that backwards?\n\nMaybe everyone expected the hike, so nobody rushed to buy yen.\n\nOr US rates still pay so much more that the gap beats the hike.\n\nIf the yen stays weak, the gap side wins; if it strengthens, the hike side wins.\n\nTell me which one I am misunderstanding.\n\n#BOJ #Yen",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-877.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402563164660563?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T04:34:03.115480Z"
+    },
+    {
+      "id": "05caedbefc54",
+      "text": "Base leads Solana in DeFi deposits, $4.181 billion to $4.097 billion.\n\nAm I dumb for calling that a chain win, when most of Base sits in one lending market?\n\nSolana spreads deposits across Jupiter, Kamino and Raydium, so one app cooling hurts its rank less.\n\nTomorrow's DefiLlama close settles it: Base ahead after Morpho cools means breadth, Solana back ahead means concentration wore the crown.\n\nChain strength, or one app wearing a chain badge?\n$SOL #Solana #Base",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1210-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402572407325122?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T05:11:36.824532Z"
     }
   ]
 }
