@@ -2679,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-25T15:42:19.013693Z"
+    },
+    {
+      "id": "c77a9baead93",
+      "text": "ETH liquidations hit longs for $45.7M and shorts for $32.2M in 24 hours, the reverse of Bitcoin.\n\nAm I dumb for calling that a short squeeze when ETH bulls paid more than the bears?\n\nA rolling window can flush longs on the dip before the bounce, so the green tape hides who entered late with leverage.\n\nIf tomorrow's same-time print flips shorts above longs, timing did it; if longs still lead, crowded bulls are the fuel.\n$ETH $BTC #Ethereum #Liquidations",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1232-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402732316503970?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T16:02:08.531822Z"
     }
   ]
 }
