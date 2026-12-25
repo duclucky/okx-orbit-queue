@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9e8d3a0f9e17",
-      "text": "Wait, I do not get this: RLUSD has $2.15 billion on Ethereum and only $710 million on the XRP Ledger.\n\nI thought a Ripple dollar growing meant XRP was getting used more, but most of it never touches XRP at all, right?\n\nIf the XRP Ledger share keeps shrinking while RLUSD grows, the XRP story gets weaker, not stronger.\n\nSmart distribution where the liquidity is, or XRP left out of its own company's win, defend your side.\n\n$XRP $ETH #Ripple #RLUSD",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-903.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T19:05:24.846394Z"
-    },
-    {
       "id": "0eae168e998a",
       "text": "Wait, Bitcoin fell 65.5% from its peak, but USDT supply is only 1.3% lower, so did the money leave?\n\nI thought a crash this deep meant cash went back to banks, but it mostly changed costume into dollars on exchanges.\n\nAnd most of those dollars sit on one exchange, so the dry powder is also one venue's risk, right?\n\nIf that pile shrinks, the exit was only delayed; if it holds, the bounce fuel is real.\n\nDelayed exit or bounce fuel, which side are you on?\n\n$BTC $USDT #Bitcoin #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-904.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402770145568968?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T18:36:59.566324Z"
+    },
+    {
+      "id": "335ae5cae0f0",
+      "text": "More than $8.96 billion was stolen from crypto services in 2026, yet one October hack supplied roughly 71%.\n\nHow dumb am I for reading a tripled record as every exchange getting three times worse?\n\nRemove that breach and the remainder sits near last year's total, while attack count nearly tripled.\n\nChainalysis lifting the ex-largest-hack total above last year in its final revision would break my read.\n\nTell me which side you are on, broad collapse or one giant breach. $BTC $ETH #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1238-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402778814118476?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T19:11:26.741583Z"
     }
   ]
 }
