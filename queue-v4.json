@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3b887b1c7886",
-      "text": "Wait, a THORChain attacker split an Ethereum double spend into about 86 withdrawals of roughly $80 each, so was he stealing or just buying lunch slowly?\n\nI thought exploits grab everything at once, but bigger withdrawals risk a slash big enough to halt the network by itself.\n\nHe ended up depositing more than he took out, yet the bug had probably lived for years and ETH swaps still pause.\n\nSo is that security working, or luck wearing a helmet?\n\n$RUNE $ETH #THORChain",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-885.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T10:09:39.240494Z"
-    },
-    {
-      "id": "676dd10ec0ea",
-      "text": "Wait, a HYPE staking ETF registration takes effect today, so can people buy it today or not?\n\nI thought effective meant trading, but the filing is one of 21 funds and gives no first trading day, ticker or fee.\n\nIf shares trade soon with real assets, access wins; if the date passes quietly, calendar headline wins, which side are you defending?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-886.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T10:30:38.911308Z"
-    },
-    {
       "id": "6c849d0f39bd",
       "text": "Wait, Saylor says a $100 trillion system could buy all newly mined Bitcoin forever, so who supplies the credit?\n\nHis loop sells credit, buys BTC, then counts on price and Strategy's premium rising together.\n\nIf rising prices fund the buying that lifts prices, is that a flywheel or a circle?\n\nNo credit buyers, terms or start date were disclosed.\n\nIf named terms appear, flywheel wins; if only the number repeats, circle wins, defend your side.\n\n$BTC #Bitcoin #Strategy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-887.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402643555630957?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T10:01:05.711944Z"
+    },
+    {
+      "id": "7c26771a8e2d",
+      "text": "94,056 NFTs left 2,454 Kaia wallets through old Pala approvals, and the warning came four hours after the last one.\n\nSo am I dumb for thinking disconnecting from a dead marketplace closed the door?\n\nIt did not: approvals stay live until revoked, so Pala could be inactive while its permission kept working.\n\nMore Pala transfers after the Dec. 25 warning means revoke lag, a return from the receiving wallet means cleanup: which print comes first?\n#Kaia #WalletSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1221-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402651648205935?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T10:34:04.785213Z"
     }
   ]
 }
