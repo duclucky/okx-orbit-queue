@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "34fdd6653131",
-      "text": "Wait, about $7.6 trillion of options expire today, so is that all about to be sold?\n\nI thought expiry meant everyone dumps shares at the close, right?\n\nBut that number is notional, not cash changing hands, and long and short sides mostly offset.\n\nThe scary part is dealers re-hedging into a thin close, not the size.\n\nIf the close passes calm, the crash crowd loses its record number; if it whipsaws, they get proof.\n\nRecord expiry or nothing-burger, defend yours.\n\n$QQQB #TripleWitching #Options",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-893.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T14:04:50.542681Z"
-    },
-    {
       "id": "36fb068ec383",
       "text": "Wait, Chainflip reopened deposits and withdrawals after a $12.3 million hack, so did everyone get their money back?\n\nI thought reopened meant repaired, but claims open in January, token distributions start at the end of May 2027, and other claims carry a 60% target, not a guarantee.\n\nIf the doors work before the money returns, call it recovery; if users fund the wait, call it a schedule, defend yours.\n\n$FLIP #Chainflip #CryptoHack",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-894.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402695982987309?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T13:34:33.858735Z"
+    },
+    {
+      "id": "04839bd46c4c",
+      "text": "9.5 times as much ETH is queued to leave staking as to enter it, and that ratio is lying by omission.\n\nThe exit backlog shrank since Dec. 16. The entry queue fell about 55%.\n\nWhy call it a stampede out when the entrance emptied faster, and newcomers vanishing widened the gap?\n\nMonday's ValidatorQueue print settles it: entry rebounds, or the missing-newcomer read wins.\n\nDefend the stampede headline or the empty entrance, only one fits both queues.\n$ETH #Ethereum #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1228-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402703854932980?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T14:06:20.346500Z"
     }
   ]
 }
