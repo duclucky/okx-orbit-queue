@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b1e39f332089",
-      "text": "Wait, Reddit got only 120 more days on its Google data deal, so why did shares jump, not panic?\n\nI thought final period means the money ends, but Google keeps paying while they talk, about $60 million a year by Citi's estimate.\n\nMaybe the market heard a countdown, or it heard Google cannot walk away.\n\nIf a longer deal lands in time, countdown was fear; if it expires empty, the jump was the mistake.\n\nCountdown or cannot-walk-away, defend your side.\n\n$RDDTB $GOOGLB #Reddit #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-901.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T18:07:30.185677Z"
-    },
-    {
       "id": "100bc4b9e21b",
       "text": "Wait, a wallet tagged Abraxas sent 22,590 ETH to Binance after its hedge short closed, so is this just leftover inventory now?\n\nI thought spot ETH beside a short was protection, but with the hedge gone, that same pile is plain exposure, right?\n\nIf it sits on Binance, it was staging; if a fresh short appears, the hedge story lives, so which side are you taking?\n\n$ETH #Ethereum #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post902-abraxas.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402754933380333?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T17:34:26.895990Z"
+    },
+    {
+      "id": "94e0dcdbf8da",
+      "text": "$1.96 billion left USDT in seven days, yet the whole stablecoin market only shrank about $1.25 billion.\n\nAm I dumb, or is that not money leaving crypto dollars, it is money changing dollar landlords while USDe and RLUSD added $532.7 million?\n\nIf USDT falls again next week while rivals grow, rotation wins; if rivals stall, the exit story takes it back.\n\n$USDT $RLUSD #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1236-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402763720481683?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T18:10:44.321371Z"
     }
   ]
 }
