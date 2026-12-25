@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "93e0f9a6c9ed",
-      "text": "Wait, Carnival just posted record $27.7 billion revenue and raised its dividend, so why is next year's profit guide below what analysts wanted?\n\nI thought record bookings meant pricing power, but management guides adjusted EPS to about $2.50 while currency and loyalty accounting eat the gain.\n\nIf the ships are full at record prices, call it pricing power; if the guide still trails, call it a full ship with a leak, defend yours.\n\n$CCLX #Carnival #Earnings",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-897.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T16:08:50.752387Z"
-    },
-    {
-      "id": "3e30fe6eeda6",
-      "text": "Wait, a Solana treasury company sold 69,000 SOL to cut $3.81 million of Kamino debt, so is the treasury the asset or the exit liquidity?\n\nI thought treasury firms exist to hold the coin, then it warned more SOL sales may follow.\n\nMaybe paying the loan early is discipline, or maybe the loan was the real boss all along.\n\nIf the next filing shows no more sales, discipline wins, if another sale lands, the boss wins, so which one are you picking?\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post898-sol-strategies.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T16:32:18.168663Z"
-    },
-    {
       "id": "baefc91a7b0e",
       "text": "Wait, Bitcoin booked a record $9.6 billion loss in one day, so why did price not make a new low?\n\nI thought a loss that big means everyone sold, right?\n\nBut only 0.6% of the coins behind most of it reached exchanges, so most just changed wallets.\n\nMaybe capitulation is real, or maybe the chart is counting housekeeping as panic.\n\nIf those coins stay off exchanges, panic loses, if they arrive next, housekeeping does.\n\n$BTC #Bitcoin #OnChain",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-899.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402732316503970?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T16:02:08.531822Z"
+    },
+    {
+      "id": "158555e1ba0d",
+      "text": "18367 ETH bought back at $1633 turns a November sale into a bigger stack, not an exit.\n\nThe same ICO wallet sold fewer coins six weeks ago for more money, so how dumb is calling the first move distribution?\n\nTwo CoW swaps minutes apart say the size was deliberate, and a sale from this wallet before Jan 1 breaks the reset read.\n\nDistribution or reload, one side has to explain why an exiting whale came back larger.\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1233-dec25-crop.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402740217283556?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T16:34:18.547528Z"
     }
   ]
 }
