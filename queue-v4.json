@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6a8b2bd595f8",
-      "text": "Wait, future quantum machines could crack a Bitcoin key in about 21 seconds, so why make the backup optional?\n\nI thought emergency protection meant forcing everyone onto the safer path, right?\n\nBut Waystone drops the Tripwire shutoff because a migration nobody adopts protects nobody.\n\nIf wallets default to the backup, choice wins; if they bury it, compulsion was right.\n\nSmart consensus or a seatbelt left unbuckled, which side are you on and why?\n\n$BTC #Bitcoin #Quantum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-911.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T23:11:27.471674Z"
-    },
-    {
       "id": "ca6b2030de9e",
       "text": "Wait, the GALA bridge mint is either about 7.5% of supply or about 2.7%, so which supply are holders supposed to trust?\n\nI thought total supply was the easy number, right?\n\nBut tokens reportedly came through the bridge in batches while other assets left too.\n\nAnd this follows earlier breaches, with no company statement yet.\n\nSo the scary part is not only the mint, it is not knowing the denominator.\n\nIs this a contained bridge incident, or a supply nobody can audit?\n\n$GALA #GalaGames",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-912.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402837433505550?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T23:10:48.438230Z"
+    },
+    {
+      "id": "06a405bd5390",
+      "text": "$208.6 million USDT returned to Tether Treasury about five hours after $160 million left it for Bitfinex, and neither leg proves new demand.\n\nAm I dumb for reading that as a revolving door between sister firms, not buyers arriving?\n\nThe net back is only about $48.6 million, so the gross headline overstates any exit by more than four times.\n\nIf the next treasury leg sends it straight back out, plumbing wins; if supply actually shrinks, redemption wins.\n$USDT #Tether #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1247-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402842861320276?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T23:32:16.635104Z"
     }
   ]
 }
