@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "09b43c3f10a1",
-      "text": "Wait, Tony G called Bitcoin a natural anchor, then sold 36.06 BTC a week later, so how heavy was that anchor?\n\nI thought a treasury anchor was the part you do not move, right?\n\nBut it sold half its stack about 11% below what it paid and gave no reason.\n\nA small slice of the cash went into a copper explorer instead.\n\nSo the anchor held for a week, and copper got the spare change.\n\nWas that risk control, or a treasury label on a quick trade?\n\n$BTC #Bitcoin #CryptoTreasury",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-908.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T21:33:33.864223Z"
-    },
-    {
       "id": "412f504a0e52",
       "text": "Wait, AMD jumped about 22% this week because Trump reportedly wants to sell more chips to China, but Washington says policy has not changed, so what exactly did buyers buy?\n\nI thought a rally needed a licence, yet the shares still closed Friday at $512.84, so the headline is doing the work of a rule that does not exist yet.\n\nBet on early words if you trust the rule is coming, or on a locked door if you think Washington already answered.\n\n$AMDB #AMD #Semiconductors",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-909.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402808865090104?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T21:14:08.032203Z"
+    },
+    {
+      "id": "52816081ed97",
+      "text": "Nebius booked $980.8 million in third-quarter revenue, and about $325 million of it will not repeat.\n\nAm I dumb, or does the growth headline shrink once that one-time fee leaves?\n\nCapacity delays already forced a downgrade, so the next quarter must replace a fee with real delivered compute.\n\nIf February misses the low end of guidance, contracted demand loses; clear it, and the delay bears lose.\n$NBISB #Nebius #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1243-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402814395727082?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T21:36:24.635371Z"
     }
   ]
 }
