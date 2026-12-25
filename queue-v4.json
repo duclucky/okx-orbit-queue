@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "abc0bc082709",
-      "text": "Wait, Mercado Bitcoin reopened withdrawals for 188 currencies, but only 43 assets can trade, so what exactly recovered?\n\nI don't get calling that normal when the exit door is open and most of the shop is still dark.\n\nIs that recovery, or just permission to leave?\n\n$BTC #Bitcoin #MercadoBitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-865.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-17T23:37:27.758532Z"
-    },
-    {
-      "id": "4b40a41b64eb",
-      "text": "Wait, Solana ETFs already hold $749 million but took in $0 on Dec. 16, so why would BlackRock need another one?\n\nI don't get the excitement when Mitchnick calls XRP and Solana a \"high bar\" test of client demand, not a filing.\n\nMaybe \"high bar\" is just a polite no until buyers show up somewhere first.\n\nIf BlackRock files, demand was real; if evaluation drags on, polite no wins, defend your side.\n\n$SOL $XRP #Solana #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-866.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T00:05:02.332982Z"
-    },
-    {
       "id": "5616d92ca0ed",
       "text": "Wait, Ethereum got a 1 from S&P and that is best, so lower means safer?\n\nI thought top grades were big numbers, not the smallest, right?\n\nBut it was low risk in all 12 categories, while Solana was flagged and Base came last.\n\nThen S&P says this is not a rating action, only one piece of a vault grade.\n\nInstitutions may pick Ethereum for a reason, or nobody can spend the report card.\n\nIf vault grades follow this order, edge wins; if not, report card wins, defend your side.\n\n$ETH $SOL #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-867.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402490021388668?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-24T23:36:32.552869Z"
+    },
+    {
+      "id": "ea4ebaa61bad",
+      "text": "AMD shares fell 1.34% after Trump said he will sign the chip export bill, while Nvidia shares rose 0.72%.\n\nSame bill, same China risk on paper, so why did one chip name pay and the other keep its gain?\n\nMaybe the market is pricing who can replace China sales, not who loses them first.\n\nMonday's open settles the first read: AMD recovering says knee-jerk, another slide says the bill found its target.\n\nTell me your side: knee-jerk selloff, or AMD is the exposed name.\n$AMDB $NVDAB #AMD #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1200-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402498935587021?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T00:13:07.473840Z"
     }
   ]
 }
