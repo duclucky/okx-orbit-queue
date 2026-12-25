@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402622912847301?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T08:37:16.169223Z"
+    },
+    {
+      "id": "0ed2b47cdb0b",
+      "text": "41.67 ETH is what the Dec. 23 Curve attacker lost, without borrowing any crvUSD.\n\nDid arbitrageurs defend Curve, or did emergency governance arrive after the attacker had already paid them?\n\nIf borrowing caps return before the oracle update, the lesson was ignored; if they wait for it, the plumbing bought Curve time.\n\nPlumbing or governance, defend one: the oracle vote grades both.\n$CRV $ETH #CurveFinance",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/curve-1218-crop.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402629328761362?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T09:03:12.559064Z"
     }
   ]
 }
