@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3f7cdf1864e0",
-      "text": "Wait, how can a company make money in its final quarter and still lose $548 million for the year?\n\nI thought a treasury company just holds coins and waits, right?\n\nBut Forward kept almost all its SOL, swapped a margin loan for capped loans, and still watched net asset value fall nearly 65%.\n\nSo the coins stayed, the debt stayed, and part of the upside got sold to avoid a forced sale.\n\nIf SOL recovers, capped safety loses; if it falls again, holding every coin does.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-907.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T21:01:50.773226Z"
-    },
-    {
       "id": "09b43c3f10a1",
       "text": "Wait, Tony G called Bitcoin a natural anchor, then sold 36.06 BTC a week later, so how heavy was that anchor?\n\nI thought a treasury anchor was the part you do not move, right?\n\nBut it sold half its stack about 11% below what it paid and gave no reason.\n\nA small slice of the cash went into a copper explorer instead.\n\nSo the anchor held for a week, and copper got the spare change.\n\nWas that risk control, or a treasury label on a quick trade?\n\n$BTC #Bitcoin #CryptoTreasury",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-908.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402799169401450?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T20:34:13.776360Z"
+    },
+    {
+      "id": "f0cb957b27a7",
+      "text": "Bitdeer's $65.6 million profit became a $179.2 million loss, with no coin mined less.\n\nAm I dumb, or did that same switch turn a working-capital deficit into a surplus?\n\nThe profit was a convertible-note valuation gain, not mining; the notes leaving current liabilities repaired the balance sheet.\n\nMonday closing under Thursday's print backs the loss headline; holding above backs the repair.\n\nTell me which side you are on, loss headline or balance-sheet repair.\n$BTC #BitcoinMining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1242-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402808865090104?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T21:14:08.032203Z"
     }
   ]
 }
