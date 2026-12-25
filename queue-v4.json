@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3021fd3f7f8d",
-      "text": "Wait, a fake firm posted jobs on 8 platforms, so why break into a wallet when a hiring test opens the door?\n\nI thought code tests were harmless, but CITA Lab's installed malware when DevOps staff ran it.\n\nThen credentials were stolen, access raised, and company crypto became the target.\n\nThe FBI lists 4 domains, offline since October, so is the danger over or unreported?\n\nIf more firms report compromises, quiet ending loses; if none do, clean shutdown wins, defend your side.\n\n#CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-871.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T02:33:40.861602Z"
-    },
-    {
       "id": "356dc2f81bcf",
       "text": "Wait, BlackBerry QNX revenue jumped 35% to a record, so why guide next quarter lower?\n\nI thought records mean the next step is higher, right, but the next QNX guide sits below $92.7 million.\n\nMaybe car royalties arrived in a lump, or the record quarter borrowed from the next one.\n\nIf QNX beats that guide, lump wins; if it lands inside, borrowed wins, defend your side.\n\n$BBB #BlackBerry #QNX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-872.png",
@@ -2671,6 +2663,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-25T02:04:58.124031Z"
+    },
+    {
+      "id": "f33e0927413d",
+      "text": "Strategy raised $629.5 million selling common stock, and only 11% bought Bitcoin.\n\nAm I dumb for calling this a Bitcoin treasury, when most money repaired the capital stack?\n\nThe rest bought back preferred stock and sat in cash, so new holders funded senior claims before coins.\n\nIf next week's filing sends most proceeds to Bitcoin, this was repair; if buybacks keep winning, the label is marketing.\n\nBitcoin buyer, or financing machine with a Bitcoin logo?\n\n$BTC #Strategy #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1205-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402534495669478?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T02:37:29.058120Z"
     }
   ]
 }
