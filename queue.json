@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5616d92ca0ed",
-      "text": "Wait, Ethereum got a 1 from S&P and that is best, so lower means safer?\n\nI thought top grades were big numbers, not the smallest, right?\n\nBut it was low risk in all 12 categories, while Solana was flagged and Base came last.\n\nThen S&P says this is not a rating action, only one piece of a vault grade.\n\nInstitutions may pick Ethereum for a reason, or nobody can spend the report card.\n\nIf vault grades follow this order, edge wins; if not, report card wins, defend your side.\n\n$ETH $SOL #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-867.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T00:32:39.657218Z"
-    },
-    {
       "id": "4f702fb5bd43",
       "text": "Wait, Arm jumped about 24% since Monday for a standard with no price tag, did I miss the money?\n\nI thought Anthropic and Arm were selling robot brains, not co-developing a research preview.\n\nBut it only lets agents ask machines to act, with details due next year.\n\nMaybe buyers paid for a real physical-AI door, or rented the AI rally for a week.\n\nIf device makers adopt it, door wins; if the rally fades first, rental wins, defend your side.\n\n$ARMB #ArmHoldings",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-868.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402498935587021?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T00:13:07.473840Z"
+    },
+    {
+      "id": "545e06db1980",
+      "text": "Hyperliquid whales are net short $578M, but five wallets carry the whole net short.\n\nSo am I reading a crowd, or just a group chat with leverage?\n\nAnother tracker counting only the biggest accounts puts the net short at $278M, less than half, so maybe the label changes the story before price moves.\n\nIf those five wallets cover, does the bearish whale headline die with them, or was it real all along?\n\n$HYPE $BTC #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1201-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402504059657703?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T00:33:28.036855Z"
     }
   ]
 }
