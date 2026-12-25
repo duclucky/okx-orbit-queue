@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8bfc2f7c572f",
-      "text": "Wait, Circle signs 70,000 transactions a day, so why ask Ethereum to change its quantum plan?\n\nI thought developers pick the safest lock and everyone uses it, right?\n\nBut their pick has no NIST stamp, Circle needs one for compliance, and new hardware for it could take three to five years.\n\nIf Hegota ships without ML-DSA, Circle loses; if it gets added, the one-lock side does.\n\nSafety first or compliance first, which side are you on, explain it to me.\n\n$ETH $USDC #Ethereum #Quantum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-895.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T15:11:14.832653Z"
-    },
-    {
-      "id": "9b748b9c56ff",
-      "text": "$46.52 million of HYPE just landed in brand-new wallets, so why is everyone calling it selling?\n\nWait, if FalconX sends coins out, is that not usually someone taking delivery?\n\nThe ETFs only took in $1.86 million the day before, so regulated demand is tiny next to that pile.\n\nIs this quiet accumulation, or distribution wearing a fresh wallet?\n\n$HYPE #Hyperliquid #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-896.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T15:30:28.177762Z"
-    },
-    {
       "id": "93e0f9a6c9ed",
       "text": "Wait, Carnival just posted record $27.7 billion revenue and raised its dividend, so why is next year's profit guide below what analysts wanted?\n\nI thought record bookings meant pricing power, but management guides adjusted EPS to about $2.50 while currency and loyalty accounting eat the gain.\n\nIf the ships are full at record prices, call it pricing power; if the guide still trails, call it a full ship with a leak, defend yours.\n\n$CCLX #Carnival #Earnings",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-897.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402719069569411?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T15:08:49.215694Z"
+    },
+    {
+      "id": "6d8066f518c2",
+      "text": "ETHE needs 5.45% staking yield to match ETH supply growth, but Grayscale reported 2.81%.\n\nAm I dumb for calling that income when the wrapper fee still leaves holders diluted?\n\nMini clears its bar on similar staking because less reward leaks to fees, so the product decides who keeps up.\n\nIf the next print nears break-even or the fee falls, dilution was temporary; if neither moves, the fee is the yield.\n\nFee drag or staking income, tell me your side.\n$ETH #Ethereum #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1231-dec25.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-25T15:42:19.013693Z"
     }
   ]
 }
