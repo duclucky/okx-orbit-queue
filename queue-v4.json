@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0eae168e998a",
-      "text": "Wait, Bitcoin fell 65.5% from its peak, but USDT supply is only 1.3% lower, so did the money leave?\n\nI thought a crash this deep meant cash went back to banks, but it mostly changed costume into dollars on exchanges.\n\nAnd most of those dollars sit on one exchange, so the dry powder is also one venue's risk, right?\n\nIf that pile shrinks, the exit was only delayed; if it holds, the bounce fuel is real.\n\nDelayed exit or bounce fuel, which side are you on?\n\n$BTC $USDT #Bitcoin #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-904.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T19:36:36.190701Z"
-    },
-    {
-      "id": "f874851b15df",
-      "text": "Wait, Micron revenue jumped 366%, its AI memory is sold out for all of next year, and shares still fell about 6%, so what did I miss?\n\nI thought sold out meant pricing power, but maybe the market only heard growth getting slower from here, right?\n\nIf the next guide speeds up again, the sellers panicked; if it slows again, sold out was already in the price, so I am watching that guide, not the record.\n\n$MUB #Micron #HBM",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-905.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T20:06:58.644394Z"
-    },
-    {
       "id": "d3d310209d74",
       "text": "Wait, an ID vendor found unauthorized access 23 days before Coinbase told customers, so what was the wait for?\n\nCoinbase says funds, logins, bank details and Social Security numbers were safe, but not how many people or which records were exposed.\n\nI thought dropping the vendor was the fix, but the missing count feels like the real story, right?\n\nCall it a contained vendor mess if the count stays small; call it late disclosure if the exposed fields keep growing.\n\n#Coinbase #CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-906.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402783957676127?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T19:32:21.872472Z"
+    },
+    {
+      "id": "2ed85f2aaf48",
+      "text": "Korea paid a 4.81% premium for Bitcoin at the crash low, yet the rebound there kept less than the headline.\n\nAm I dumb, or did the premium eat the recovery before price even moved?\n\nThat premium averaged 0.96% week to Dec 23 as Upbit volume collapsed and bids stopped leading.\n\nA print under zero proves Korean demand left; a jump back to the crash markup proves it only rested.\n\nPremium chasers lose if demand is gone, dip buyers lose if it returns: defend your side.\n$BTC #Bitcoin #KimchiPremium",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1240-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402792880733310?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T20:09:33.887499Z"
     }
   ]
 }
