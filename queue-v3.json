@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "654a9f7ce1e0",
-      "text": "Wait, Novo's Glemway shows 22.7% weight loss and also 20.4%, so which number do I believe?\n\nI thought one drug gets one result, did I miss something dumb here?\n\nThe bigger number assumes everyone stayed on treatment for the full trial.\n\nI think the smaller number is honest, because it counts people whether they stayed or quit.\n\nIf January buyers stay on it, the headline wins; if they quit early, real life wins.\n\nHeadline number or real-life number, defend your side.\n\n$NVOON #NovoNordisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-884.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T09:35:14.942964Z"
-    },
-    {
       "id": "3b887b1c7886",
       "text": "Wait, a THORChain attacker split an Ethereum double spend into about 86 withdrawals of roughly $80 each, so was he stealing or just buying lunch slowly?\n\nI thought exploits grab everything at once, but bigger withdrawals risk a slash big enough to halt the network by itself.\n\nHe ended up depositing more than he took out, yet the bug had probably lived for years and ETH swaps still pause.\n\nSo is that security working, or luck wearing a helmet?\n\n$RUNE $ETH #THORChain",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-885.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402636312231327?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T09:31:32.423724Z"
+    },
+    {
+      "id": "0cf069f29fa5",
+      "text": "71.6% of XRP accounts are long, yet only 44.3% of taker flow is buying long.\n\nSo who pushes price up, crowded accounts or sellers hitting bids?\n\nAccounts show the stock of bets, takers show marginal aggression, and aggression is selling into this rally.\n\nIf next flow flips taker buying above half while open interest holds, distribution was wrong; if not, crowded longs are exit liquidity.\n\nCrowded longs or quiet distribution, defend one.\n$XRP #XRP #CryptoDerivatives",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1220-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402643555630957?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T10:01:05.711944Z"
     }
   ]
 }
