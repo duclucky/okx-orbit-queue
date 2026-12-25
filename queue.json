@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "356dc2f81bcf",
-      "text": "Wait, BlackBerry QNX revenue jumped 35% to a record, so why guide next quarter lower?\n\nI thought records mean the next step is higher, right, but the next QNX guide sits below $92.7 million.\n\nMaybe car royalties arrived in a lump, or the record quarter borrowed from the next one.\n\nIf QNX beats that guide, lump wins; if it lands inside, borrowed wins, defend your side.\n\n$BBB #BlackBerry #QNX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-872.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T03:02:59.749531Z"
-    },
-    {
       "id": "dcec1e9dca94",
       "text": "Wait, 41 attacks took 86% of stolen crypto value, so why talk like every door broke at once?\n\nI genuinely do not get it: hundreds of hacks happened, but the money left through a few big ones.\n\nMaybe security fails everywhere, or a few giant doors matter more than hundreds of small locks.\n\nIf the full-year share stays near the top, concentration wins; if December spreads losses out, breadth wins.\n\nEvery door broken or a few big doors, which side are you on, tell me below?\n\n#CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-873.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402534495669478?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T02:37:29.058120Z"
+    },
+    {
+      "id": "d15004643c74",
+      "text": "Nine XRPI shares can turn into cash at the reverse split, while ten stay invested as one share.\n\nAm I dumb for thinking a split changes the wrapper, not who gets evicted from the fund?\n\nXRPI holds futures, not spot XRP, so redeeming a fraction needs no token sale and leaves the exit to broker plumbing.\n\nIf brokers keep fractions invested, this was housekeeping; if small accounts wake up in cash, the split chose who stays.\n$XRP #XRP #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1206-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402540994070543?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T03:03:50.847027Z"
     }
   ]
 }
