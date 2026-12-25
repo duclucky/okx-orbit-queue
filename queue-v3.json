@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "baefc91a7b0e",
-      "text": "Wait, Bitcoin booked a record $9.6 billion loss in one day, so why did price not make a new low?\n\nI thought a loss that big means everyone sold, right?\n\nBut only 0.6% of the coins behind most of it reached exchanges, so most just changed wallets.\n\nMaybe capitulation is real, or maybe the chart is counting housekeeping as panic.\n\nIf those coins stay off exchanges, panic loses, if they arrive next, housekeeping does.\n\n$BTC #Bitcoin #OnChain",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-899.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T17:09:01.957424Z"
-    },
-    {
-      "id": "eb1609c40b27",
-      "text": "Wait, the EU banned KuCoin on Dec. 18, so why is KuCoin's Austrian arm not on the list?\n\nI thought a ban meant the whole brand, but it names the offshore operator, and existing ties only get until Jan. 7 to end.\n\nThat same day, every Kyrgyz crypto platform gets cut off, named or not, so the map matters more than the logo.\n\nIs this sanctions finally biting, or just teaching money which door to use?\n\n#KuCoin #EUSanctions",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-900.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T17:33:16.882063Z"
-    },
-    {
       "id": "b1e39f332089",
       "text": "Wait, Reddit got only 120 more days on its Google data deal, so why did shares jump, not panic?\n\nI thought final period means the money ends, but Google keeps paying while they talk, about $60 million a year by Citi's estimate.\n\nMaybe the market heard a countdown, or it heard Google cannot walk away.\n\nIf a longer deal lands in time, countdown was fear; if it expires empty, the jump was the mistake.\n\nCountdown or cannot-walk-away, defend your side.\n\n$RDDTB $GOOGLB #Reddit #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-901.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402746818044989?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T17:01:11.429107Z"
+    },
+    {
+      "id": "fa8ced65b432",
+      "text": "$10.83 billion of Bitcoin and Ether options expired with Bitcoin settling at $49,697, far from the max pain level the expiry crowd kept quoting.\n\nAm I dumb, or did removing that pin matter less than the bullish book dying quietly above spot?\n\nMonday's US session settles it for me: a close back above that settlement print supports release, another rejection supports ceiling.\n\nTell me which side you are on, expiry release or ceiling.\n$BTC $ETH #Bitcoin #Options",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1235-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402754933380333?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T17:34:26.895990Z"
     }
   ]
 }
