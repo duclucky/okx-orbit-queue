@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "412f504a0e52",
-      "text": "Wait, AMD jumped about 22% this week because Trump reportedly wants to sell more chips to China, but Washington says policy has not changed, so what exactly did buyers buy?\n\nI thought a rally needed a licence, yet the shares still closed Friday at $512.84, so the headline is doing the work of a rule that does not exist yet.\n\nBet on early words if you trust the rule is coming, or on a locked door if you think Washington already answered.\n\n$AMDB #AMD #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-909.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T22:05:16.723611Z"
-    },
-    {
-      "id": "58dfc5b0b4ca",
-      "text": "Wait, AMD jumped about 22% this week because Trump reportedly wants to sell more chips to China, but Washington says policy has not changed, so what exactly did buyers buy?\n\nI thought a rally needed a licence, yet the shares still closed Friday at $512.84, so the headline is doing the work of a rule that does not exist yet.\n\nBet on early words if you trust the rule is coming, or on a locked door if you think Washington already answered.\n\n$AMDB #AMD #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-909.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T22:05:52.202436Z"
-    },
-    {
       "id": "e014db78c5d9",
       "text": "Wait, Bitcoin ETFs lost about $236 million in a day while Ether ETFs gained $33.98 million, so is money rotating, right?\n\nI thought rotation meant the week should show it, but Ether funds are still about $8.38 million negative over seven days.\n\nMaybe one green day is just the smaller leak, not a new home for the money.\n\nRotation or smaller leak, defend your side.\n\n$BTC $ETH #Bitcoin #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-910.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402814395727082?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T21:36:24.635371Z"
+    },
+    {
+      "id": "38a983ca4135",
+      "text": "Bitcoin's nearest short liquidation wall sits at $52,306, just 4.15% above the post-expiry print.\n\nThe nearest long wall sits far below, so forced buyers are parked much closer than forced sellers.\n\nWhy would shorts leave their exit door nearer than the longs leave theirs?\n\nTag that level first and short covering funds the next leg; roll over under it and the squeeze story runs out of fuel.\n\nSqueeze fuel or dead rally, the first wall tagged settles it.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1244-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402822960826122?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T22:11:04.331410Z"
     }
   ]
 }
