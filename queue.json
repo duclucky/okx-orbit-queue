@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "334b54770fa0",
-      "text": "Wait, Uphold says XRP Earn withdrawals usually take up to 24 hours, so why can getting my own coins back take days?\n\nI thought yield meant my XRP stays XRP, not wrapped, pledged for loans, then queued while the vault unwinds.\n\nIf exits stay inside a day in a hard selloff, convenience wins; if redemptions pause, exit queue wins, which side are you on and why?\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-878.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T06:10:06.273394Z"
-    },
-    {
       "id": "4322700c72cd",
       "text": "Wait, three new wallets took 4,986 BTC, about $223 million, out of Binance, so whales are buying, right?\n\nI don't get how a new wallet proves a new buyer when nobody knows who controls them.\n\nA withdrawal shows coins left, not that anyone bought them today.\n\nBinance also plans single-use cold-wallet addresses by end-March, so fresh addresses are literally the plan.\n\nIf these coins get labelled Binance's own, housekeeping wins; if they sit untouched unlabelled, accumulation wins.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-879.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402586366481531?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T06:08:39.707833Z"
+    },
+    {
+      "id": "bfa6b55a7305",
+      "text": "53 wallets and about $6 million got a seizure order, but only providers under Israeli law must close and seize.\n\nSo am I dumb for asking who holds the keys on the rest?\n\nAn order can blacklist an address at compliant exchanges and stablecoin issuers, yet it cannot sign a transaction by itself.\n\nProviders confirming most of it seized by New Year means enforcement wins, addresses still moving means blacklist only: which print comes first?\n#Crypto #WalletSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/poster-1213.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402592886764251?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T06:34:58.526967Z"
     }
   ]
 }
