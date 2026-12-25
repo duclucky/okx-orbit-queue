@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a94b74ec85fc",
-      "text": "Wait, 83.6% of USDC reserves sit in one BlackRock fund, but the new cap is 40%, so is that a safety problem or a pay raise waiting?\n\nI thought forced diversification costs money, yet direct Treasuries yielded more than the fund, so compliance could raise Circle's reserve income.\n\nIf income rises after the shift, the safety rule paid Circle; if it falls, safety charged its price.\n\n$USDC #Stablecoins #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-881.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T08:09:21.260192Z"
-    },
-    {
-      "id": "cdbf73f57ef6",
-      "text": "Wait, Glamsterdam targets 200 million gas per block on Jan 26, so why does a first send to a new address need about 204,600 gas?\n\nI thought bigger blocks mean cheaper transfers, not a ten-times bill just to create one fresh address.\n\nMaybe capacity is getting cheaper while permanent state starts paying rent, and the smallest user feels it first.\n\nIs that smart housekeeping, or an upgrade taxing newcomers to clean the house?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-882.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T08:35:31.489015Z"
-    },
-    {
       "id": "d4ab82d3fcc8",
       "text": "Wait, $37.5 billion sits in DeFi lending pools and SEC staff say covered pools are not securities sales, so why does covered mean pools nobody can tune?\n\nI thought Aave calling it a big win meant Aave was cleared, yet its $11.88 billion markets tune risk by vote.\n\nMaybe locked code won, governed pools got hope.\n\nIf a governed pool is named covered, big win wins; if the line stays locked code, fine print wins.\n\nLocked code or governed pools, the first named pool settles it.\n\n$ETH $BTC #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-883.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402615613895491?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T08:07:44.626759Z"
+    },
+    {
+      "id": "2d30b6714733",
+      "text": "Strategy jumped 7.31% on Christmas Eve and is still down 56.6% this year.\n\nI get confused because $MSTRB kept trading above the share close while the stock market sat shut.\n\nMaybe the token voted early, and Monday's open must ratify a premium share buyers never approved.\n\nIf Dec. 28 opens below that close, the holiday vote failed; if it holds above the token, the token read it first.\n\nHoliday premium or Monday rejection, which side are you defending?\n$MSTRB #Strategy #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1217-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402622912847301?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T08:37:16.169223Z"
     }
   ]
 }
