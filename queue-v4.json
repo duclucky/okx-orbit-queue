@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f8793f8f5032",
-      "text": "Wait, Drift closed this vault years ago, so how did someone drain about $540,000 from it this week?\n\nI thought closed meant nobody could touch the money, but new accounts could still join the refund list and claim again and again.\n\nThe refunds sat unclaimed for four and a half years while the old program stayed switched on.\n\nSo was this a hack of a live protocol, or a dead one nobody remembered to bury?\n\n$USDC $SOL #Drift #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-888.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T11:38:57.199647Z"
-    },
-    {
       "id": "acf313fd6aff",
       "text": "Wait, Steel Dynamics guides EPS to $5.51-$5.55 and the stock still falls?\n\nI thought earning far more than last year was good news, but that still misses the $5.98 the Street expected.\n\nSo profit can triple and disappoint everyone at the same time.\n\nIt even bought back shares this quarter while saying the bar was too high.\n\nMaybe the miss is not in the steel. Maybe it is in the model.\n\nDefend the model: the guide is strong, or the Street priced a fantasy.\n\n$STLDX #SteelDynamics #Earnings",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-889.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402666194577789?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T11:33:17.037159Z"
+    },
+    {
+      "id": "c2dca21f886f",
+      "text": "2500 BTC went back to the exchange at a paper loss, and Bitcoin then crossed $50K.\n\nSo was that a realised loss, or just a deposit wearing a loss headline?\n\nTransfers show coins leaving and returning, not a sale, so if the whale still holds them the loss never happened.\n\nIf the coins leave again unsold, the headline dies; if a sale print appears near the deposit, capitulation was real.\n\nDefend one: realised loss, or deposit theatre?\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1224-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402673629140265?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T12:04:39.967663Z"
     }
   ]
 }
