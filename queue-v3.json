@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "36fb068ec383",
-      "text": "Wait, Chainflip reopened deposits and withdrawals after a $12.3 million hack, so did everyone get their money back?\n\nI thought reopened meant repaired, but claims open in January, token distributions start at the end of May 2027, and other claims carry a 60% target, not a guarantee.\n\nIf the doors work before the money returns, call it recovery; if users fund the wait, call it a schedule, defend yours.\n\n$FLIP #Chainflip #CryptoHack",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-894.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T14:31:52.324411Z"
-    },
-    {
       "id": "8bfc2f7c572f",
       "text": "Wait, Circle signs 70,000 transactions a day, so why ask Ethereum to change its quantum plan?\n\nI thought developers pick the safest lock and everyone uses it, right?\n\nBut their pick has no NIST stamp, Circle needs one for compliance, and new hardware for it could take three to five years.\n\nIf Hegota ships without ML-DSA, Circle loses; if it gets added, the one-lock side does.\n\nSafety first or compliance first, which side are you on, explain it to me.\n\n$ETH $USDC #Ethereum #Quantum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-895.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402703854932980?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T14:06:20.346500Z"
+    },
+    {
+      "id": "51ff55184fe7",
+      "text": "SBI and FPT eye a combined 49% of VIXEX, an exchange with no operating license yet.\n\nSo am I dumb for reading 49% as control when nothing is bought and no split is disclosed?\n\nAn investor can back just one licensed platform, so this memorandum buys an option on a scarce slot before capital moves.\n\nIf the ministry filing names price, split and fresh capital, commitment is real; if none follows, the headline bought the ceiling first.\n\nLicense funding or headline first?\n#Vietnam #CryptoExchange",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1229-dec25.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402710118958889?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-25T14:31:58.093396Z"
     }
   ]
 }
