@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403005376903947?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T10:33:22.806961Z"
+    },
+    {
+      "id": "fc2f80968bcd",
+      "text": "A whale sat through a $2.736 million unrealized loss, then sold all 11,990 ETH for $808,000 profit.\n\nDumb question: was that conviction, or relief at the first green exit?\n\nIf ETH closes Sunday above that exit, relief sold too early; if it fades below, patience finally paid.\n\nTell me your side: smart profit-taking, or a tired holder handing supply to the bounce?\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1270-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403013564534780?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T11:06:51.050582Z"
     }
   ]
 }
