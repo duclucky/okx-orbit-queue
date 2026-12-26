@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "75c6164be864",
-      "text": "Wait, Render emissions fall to 4.56 million today, but node rewards rise 20%, so who pays the difference?\n\nI thought a smaller pie meant everyone gets less, right?\n\nBut operations take the cut while grants grow, so the headline cut is really a budget reshuffle.\n\nReal cut or reshuffle: if node payouts rise while the pie shrinks, the cut crowd loses, so tell me your side.\n\n$RENDER #RenderNetwork",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance958dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T22:33:06.105997Z"
-    },
-    {
       "id": "d16c9572685c",
       "text": "Wait, CoreWeave leaves the Nasdaq-100 on Monday, but shares rose 36.2% in five days, so who was forced to sell to whom?\n\nIndex funds sold into Friday's close, buyers absorbed it, and the token still holds a 1.5% premium to that close.\n\nI do not get paying extra once the forced seller is done, unless the loan does all the work.\n\nIf Monday's open kills the premium, the exit crowd was early, not wrong.\n\nLoan repricing or exit bounce, which side are you on and why?\n\n$CRWVB #CoreWeave #Nasdaq100",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance959dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-26T22:13:27.211540Z"
+    },
+    {
+      "id": "fec937e91011",
+      "text": "6,718 ETH sat untouched past Paribu's return deadline, and the 20% bounty bought exactly nothing.\n\nHow dumb is a recovery plan that needs the thief to cooperate?\n\nParibu's Dec 26 report blames a vendor flaw and a stolen GitHub cookie, while its AI claim rests on speed, not published traces.\n\nIf those wallets move to an exchange next, tracing gets its test; if they stay still, stillness is not recovery.\n$ETH #Paribu",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1293-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403182551509368?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T22:34:20.320115Z"
     }
   ]
 }
