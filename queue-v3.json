@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ca6b2030de9e",
-      "text": "Wait, the GALA bridge mint is either about 7.5% of supply or about 2.7%, so which supply are holders supposed to trust?\n\nI thought total supply was the easy number, right?\n\nBut tokens reportedly came through the bridge in batches while other assets left too.\n\nAnd this follows earlier breaches, with no company statement yet.\n\nSo the scary part is not only the mint, it is not knowing the denominator.\n\nIs this a contained bridge incident, or a supply nobody can audit?\n\n$GALA #GalaGames",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-912.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-18T23:36:47.435905Z"
-    },
-    {
-      "id": "b0e3f846f688",
-      "text": "Wait, Darden earned $2.21 a share when analysts expected $2.26, so why did the shares jump like it beat, right?\n\nI thought missing profit was the bad part, but sales beat and management lifted the sales guide to the top of its range.\n\nThen why did the profit guide only move at the bottom, is the traffic real or are costs eating the extra sales?\n\nIf the next quarter misses profit again, sales-only loses, if profit catches the sales, the miss was noise.\n\n$DRIX #Darden #Stocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-913.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T00:05:00.436795Z"
-    },
-    {
       "id": "a370c089b8ec",
       "text": "Wait, crypto added $840.1 billion in Q3 and lost over $1.2 trillion in Q4, so where did the extra money go?\n\nI thought a record loss means that much cash left, right?\n\nBut market cap reprices every coin at once, so this quarter erased the comeback and then kept going.\n\nCall it a mark or call it an exit, the comeback is already gone.\n\n#Crypto #MarketCap",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-914.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402842861320276?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-25T23:32:16.635104Z"
+    },
+    {
+      "id": "166b17059bfa",
+      "text": "GUN rose 4.8% in a day while its mainnet made no blocks for about 36 hours.\n\nWho prices recovery before the chain can move a token?\n\nThe game and testnet returned, but mainnet items stay frozen and the release window opens tomorrow.\n\nThat makes the playable game the headline and the halted chain the bill nobody has dated.\n\nIf mainnet restarts inside the release window, recovery wins; if the window slips, frozen wins.\n$GUN #Gaming",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1248-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402852228445808?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T00:10:44.614370Z"
     }
   ]
 }
