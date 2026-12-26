@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "03c761add8ba",
-      "text": "Wait, Citi raised Apple's target to $400 while iPhone 18 Pro waits fell to 1-2 days, so is demand strong or just easy to supply?\n\nI thought a higher target meant faster phone sales, but Citi kept shipments flat and raised the multiple instead.\n\nIf waits stay near zero while shipments stay flat, premium resilience is multiple expansion; if waits rebuild, demand was real.\n\n$AAPLB #Apple",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-943.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T15:05:19.821722Z"
-    },
-    {
-      "id": "8aa25f7fc866",
-      "text": "Wait, Binance blocked transfers involving KuCoin and 15 other providers, so an EU ban now travels through every exchange, right?\n\nI thought sanctions stopped at the border.\n\nBut Binance may hold attempted transfers for compliance review, and eligible users only get until Jan. 7 to end existing relationships.\n\nWait, does that mean KuCoin can call this EU-only while its users lose the Binance door anyway?\n\nIs this sanctions enforcement, or exchanges becoming the border?\n\n#KuCoin #Regulation",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance944dec19.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T15:39:50.553602Z"
-    },
-    {
       "id": "e6096894e8dd",
       "text": "Wait, over 550 million ADA in voting power loses its two representatives on Dec. 21, so Cardano just got more decentralized, right?\n\nI thought big founders leaving automatically spreads power out.\n\nBut delegators who do nothing cannot withdraw staking rewards until they pick again, so the exit forces a choice, not a spread.\n\nIf that power piles into a few big DReps or Always Abstain, decentralization lost; if it spreads wide, I am wrong.\n\n$ADA #Cardano #Governance",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance945dec19.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403071929989657?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T15:04:10.146837Z"
+    },
+    {
+      "id": "1c6def6353c1",
+      "text": "At 12:24 UTC, Antarctic Wallet promised full compensation for a hack its own site still calls a technical issue.\n\nDumb question: is a reserve pledge protection, if users cannot check the reserve, the loss, or move their balances?\n\nIts custodial USDT QR wallet is offline, so that unverifiable promise is currently the only exit users have.\n\nWhen service returns, does a published loss figure make the pledge real, or does silence expose it?\n$USDT #AntarcticWallet #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1279-dec26.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-26T15:41:35.639528Z"
     }
   ]
 }
