@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c03bd2c14f7a",
-      "text": "Wait, XRP Ledger servers spent 85% less time on some hashes in a test, so payments just got that much faster, right?\n\nBut the code only remembers answers it already worked out, it still awaits approval, and balances and results do not change.\n\nI genuinely do not get why cheaper server homework gets sold as a faster payment, and if it merges with no faster settlement, the speed headline was wrong.\n\nReal speed upgrade or remembered homework, which side are you defending?\n\n$XRP #XRP #XRPLedger",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance957dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T22:05:39.272091Z"
-    },
-    {
       "id": "75c6164be864",
       "text": "Wait, Render emissions fall to 4.56 million today, but node rewards rise 20%, so who pays the difference?\n\nI thought a smaller pie meant everyone gets less, right?\n\nBut operations take the cut while grants grow, so the headline cut is really a budget reshuffle.\n\nReal cut or reshuffle: if node payouts rise while the pie shrinks, the cut crowd loses, so tell me your side.\n\n$RENDER #RenderNetwork",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance958dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403167959298963?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T21:35:00.501413Z"
+    },
+    {
+      "id": "7aca63676090",
+      "text": "About 50,000 may mine crypto in Russia, only 1,489 are registered, and lawmakers just backed prison for large unregistered mining.\n\nShadow industry, or denominator trick?\n\nSmall household miners under the power cap need no registration, so the gap is not a criminal headcount.\n\nIf the registry jumps after publication, fear worked; if it barely moves, the target was far smaller.\n\nShare your read: shadow-farm crackdown, or scary headline?\n$BTC #BitcoinMining #Russia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1292-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-26T22:13:27.211540Z"
     }
   ]
 }
