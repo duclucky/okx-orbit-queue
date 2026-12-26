@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "97b2fcbff806",
-      "text": "Wait, USDT supply fell $1.51 billion in one day while Bitcoin rose, so where did the bounce money come from?\n\nI thought stablecoins sitting on exchanges were dry powder waiting to buy, right?\n\nBitfinex alone sent $940.5 million back to Tether's treasury in three days, so this looks like one big door closing, not a crowd running.\n\nIs the powder still waiting, or is it quietly leaving?\n\n$USDT $BTC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance934-usdt-supply.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T10:32:52.124010Z"
-    },
-    {
       "id": "1a3776128f9f",
       "text": "Wait, Broadcom's AI rack guarantee exposure was $1.5 billion in November and is expected to reach about $50 billion by late fiscal 2027, so is it just selling chips?\n\nI thought a chip seller gets paid and walks away, right?\n\nIf a customer defaults and used racks do not cover the lease, Broadcom pays the gap.\n\nIf exposure climbs with no payments, the backstop works; if a payment appears, the chip story changes.\n\nChip seller or guarantor, which side are you on, and why?\n\n$AVGOB #Broadcom #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-935.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402999600562685?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T10:09:46.389683Z"
+    },
+    {
+      "id": "6100759ab847",
+      "text": "$0.0652 on HTX is 29% below CC everywhere else, and that gap is the warning.\n\nDumb question: is that a bargain, or a price tag on coins that cannot leave?\n\nHTX withdrawals are suspended while other exchange rails stay open, so arbitrage has no road home.\n\nIf HTX reopens withdrawals and the gap closes, it was trapped supply; if the discount survives reopening, something else is broken.\n\nBargain, or trapped discount?\n$CC #CantonNetwork",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1269-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403005376903947?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T10:33:22.806961Z"
     }
   ]
 }
