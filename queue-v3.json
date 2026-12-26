@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "456e094b5c19",
-      "text": "Wait, Alphabet and Meta stopped buybacks while AI-linked firms cut repurchases 26%, so they are too profitable to support their own shares, right?\n\nI thought buybacks stop when cash is overflowing, not when free cash flow turns negative.\n\nBut both Alphabet and Meta had negative free cash flow, and Meta's was its first since 2012.\n\nCash machine pausing or cash machine feeding data centers, the next buyback print settles it, defend yours.\n\n$GOOGLB $METAB #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-939.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T13:10:40.459679Z"
-    },
-    {
-      "id": "5a0bf3b5def1",
-      "text": "Wait, a wallet tied to the Orbit Chain theft bought 3,216 ETH, so part of the ETH bid is stolen money?\n\nEmberCN says much recent ETH buying may have come from hacker funds, right?\n\nI thought steady buying meant fresh demand, but this buyer spends a finite pile, not new money.\n\nWith 15 million DAI left, that bid can repeat only a few more times before it runs dry.\n\nIf buying stops when the DAI does, demand was borrowed; if fresh buyers replace it, demand was real.\n\n$ETH $DAI #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-940.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T13:32:00.128238Z"
-    },
-    {
       "id": "3cbb481a046a",
       "text": "Wait, Texas miners switch off to help the grid, but new sites pay at least 85% of peak demand for 15 years even if idle?\n\nI thought flexibility was the product miners sold Texas, right?\n\nBut the floor means curtailing no longer cancels most of the bill, so the off switch stops being a discount.\n\nIf new mines still sign, access was worth it; if they build elsewhere, Texas taxed its own shock absorber.\n\nFair share for households, or killing the flexible load, which side are you on?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-941.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403043570823226?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T13:08:45.976326Z"
+    },
+    {
+      "id": "b29b8d216f3b",
+      "text": "Total stablecoin value is $277.463 billion and rose 0.05% in seven days, even as USDT shrank.\n\nHow is that money leaving crypto, if the dollar pool grew while Tether lost share?\n\nEthena and Sky issuance offset Tether redemptions, so the headline is share loss, not liquidity loss.\n\nIf next week's total falls with USDT, exit wins; if rivals keep offsetting, rotation wins.\n$USDT #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1275-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403049622734201?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T13:33:36.020753Z"
     }
   ]
 }
