@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1a3776128f9f",
-      "text": "Wait, Broadcom's AI rack guarantee exposure was $1.5 billion in November and is expected to reach about $50 billion by late fiscal 2027, so is it just selling chips?\n\nI thought a chip seller gets paid and walks away, right?\n\nIf a customer defaults and used racks do not cover the lease, Broadcom pays the gap.\n\nIf exposure climbs with no payments, the backstop works; if a payment appears, the chip story changes.\n\nChip seller or guarantor, which side are you on, and why?\n\n$AVGOB #Broadcom #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-935.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T11:09:41.293356Z"
-    },
-    {
-      "id": "59a64d284763",
-      "text": "Wait, Binance and CME shed about $23 billion in Bitcoin open interest, so institutions all left, right?\n\nI thought a smaller dollar book meant the same share of contracts vanished.\n\nBut CME open interest in coins fell only about 27%, so much of the shrink is Bitcoin's lower price repricing the same risk.\n\nEmpty room or cheaper room: I back cheaper until coin counts collapse too.\n\n$BTC #Bitcoin #OpenInterest",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-936.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T11:30:00.871486Z"
-    },
-    {
       "id": "e5e59daf30bd",
       "text": "Wait, a Chainlink team wallet sent about $30.96 million of LINK to Coinbase, so fresh supply is arriving, right?\n\nI thought whales pulling LINK off exchanges was the bullish part.\n\nBut tracked whales took out only $13.1 million net in 24 hours, less than half that one team deposit.\n\nIf the deposit sits or returns, it was plumbing; if more follows, the supply side wins.\n\nTeam supply or whale exit, which flow matters more?\n\n$LINK #Chainlink",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-937.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403013564534780?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T11:06:51.050582Z"
+    },
+    {
+      "id": "88dcd8e30fb3",
+      "text": "CoreWeave leases 913 MW from Bitcoin miners, 73% of disclosed AI hosting load.\n\nHow is that a diversified pivot, when one tenant decides if the rent story survives?\n\nMiners supply power and shells, CoreWeave brings servers: landlord income tied to one customer.\n\nThat makes miner AI revenue a counterparty bet before a compute business.\n\nIf that share drops next quarter, diversification is arriving; if it stays near today, one tenant wears the miner logos.\n\n$BTC #BitcoinMining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1271-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403020390975021?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T11:34:37.563226Z"
     }
   ]
 }
