@@ -2671,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402858547903066?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T00:36:18.509834Z"
+    },
+    {
+      "id": "34e285d31262",
+      "text": "Bithumb priced INIT 32.6% below Binance, and holders cannot move a token to close the gap.\n\nDumb question: is a Jan. 25 sell deadline protection when withdrawals have no date?\n\nThe halted chain breaks arbitrage, so this discount is trapped inventory, not a bargain signal.\n\nIf Initia restarts and withdrawals reopen before Jan. 25, the gap can close; if trading ends first, both exits shut.\n\nTell me your side: orderly delisting, or trapped discount with a deadline?\n$INIT #Initia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1250-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402865295792463?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T01:03:28.580741Z"
     }
   ]
 }
