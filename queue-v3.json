@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402881247385570?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T02:08:36.733697Z"
+    },
+    {
+      "id": "0561b0bf2753",
+      "text": "About 1.6 million ETH is queued to leave staking, while only 176,393 ETH waits to enter.\n\nAm I dumb, or is the exit door now nine times wider than the entry door?\n\nOne whale rotating from Bitcoin makes a nice headline, but validators are voting with a much bigger stack.\n\nRotation bulls lose if those exits reach exchanges in January, and exit bears lose if the coins simply restake.\n\nIs this distribution, or just operators reshuffling?\n\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1253-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402887426694802?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T02:33:25.259002Z"
     }
   ]
 }
