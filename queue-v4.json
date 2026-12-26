@@ -2679,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-26T15:41:35.639528Z"
+    },
+    {
+      "id": "0da686e4be35",
+      "text": "11,125 Boss Info share tokens left in 50 purchases for one real payment today.\n\nDumb question: who actually lost, if the share register can still refuse the thief?\n\nAktionariat's PaymentHub kept checking the same starting balance, so SHIB crumbs passed as payment.\n\nA lending market then turned the pledged shares into ETH before any register could matter.\n\nRegister saves ownership or lending already cashed it out, Sunday's collateral move picks one.\n$ETH #TokenizedStocks #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1280-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403087094620148?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T16:06:34.569120Z"
     }
   ]
 }
