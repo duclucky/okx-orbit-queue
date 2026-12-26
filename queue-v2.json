@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e6096894e8dd",
-      "text": "Wait, over 550 million ADA in voting power loses its two representatives on Dec. 21, so Cardano just got more decentralized, right?\n\nI thought big founders leaving automatically spreads power out.\n\nBut delegators who do nothing cannot withdraw staking rewards until they pick again, so the exit forces a choice, not a spread.\n\nIf that power piles into a few big DReps or Always Abstain, decentralization lost; if it spreads wide, I am wrong.\n\n$ADA #Cardano #Governance",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance945dec19.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T16:07:39.150477Z"
-    },
-    {
       "id": "75859ceb325e",
       "text": "Wait, Circle's USYC just became the largest tokenized T-bill fund at $2.52 billion, so institutions are piling in, right?\n\nBut 99% of it sits in one unidentified wallet, which may be one firm or a custodian for many clients.\n\nIs that broad adoption, or one address wearing the crown?\n\n$USYC #TokenizedTreasuries #RWA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance946dec19.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403087094620148?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T16:06:34.569120Z"
+    },
+    {
+      "id": "d718f760c835",
+      "text": "The Gelephu register lists 15 active firms, and Binance Asia is not one of them, yet its new terms call it licensed.\n\nHow is a user supposed to verify that claim before staying past January 1 counts as accepting the switch?\n\nContracts and data move to Bhutan while execution stays in Abu Dhabi, so the paper counterparty changes before the plumbing does.\n\nIf Binance Asia appears in the register by January 1, paperwork lag wins; if not, consent by use wins.\n#CryptoRegulation #Bhutan",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1281-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403094018578407?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T16:34:06.619751Z"
     }
   ]
 }
