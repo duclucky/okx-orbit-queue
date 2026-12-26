@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4ccc3b71ae58",
-      "text": "Wait, a Hayes-linked wallet bought $7.58 million of HYPE, ENA and UNI, and all three rose double digits in a week, so genius timing, right?\n\nI thought copy-trading a famous wallet was the signal.\n\nBut he sold roughly the same $7.7 million in October, and most large altcoins rose too.\n\nI read this as buying back cheaper into a broad bounce, not picking winners.\n\nSmart re-entry or beta wearing a famous name: I back beta until these three keep beating the rebound.\n\n$HYPE $ENA $UNI #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-921.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T04:11:27.742151Z"
-    },
-    {
       "id": "1a74feb2aece",
       "text": "Wait, about $7 of collateral let an attacker keep about $2.23 million from Hydration, so was one price feed the whole security system?\n\nI thought no user losses meant the exploit failed, right?\n\nBut the treasury absorbed the bad debt depositors did not: clean rescue or socialized loss?\n\n#DeFi #Hydration",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-922.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402910229643819?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T04:06:53.272533Z"
+    },
+    {
+      "id": "08f4125c0035",
+      "text": "A $40.2M Bitcoin short was liquidated, and 18 minutes later the same wallet shorted even bigger.\n\nSo was he wrong on Bitcoin, or only wrong on leverage?\n\nHe kept the thesis and moved liquidation far away, which is sizing admitting fault, not the view.\n\nIf Bitcoin reclaims $50,445 and he cuts the short, thesis loses; if he holds through it, leverage was the mistake.\n\nWrong thesis, or wrong leverage?\n$BTC #Bitcoin #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1257-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402916342538779?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T04:31:31.198744Z"
     }
   ]
 }
