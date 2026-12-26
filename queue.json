@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e5e59daf30bd",
-      "text": "Wait, a Chainlink team wallet sent about $30.96 million of LINK to Coinbase, so fresh supply is arriving, right?\n\nI thought whales pulling LINK off exchanges was the bullish part.\n\nBut tracked whales took out only $13.1 million net in 24 hours, less than half that one team deposit.\n\nIf the deposit sits or returns, it was plumbing; if more follows, the supply side wins.\n\nTeam supply or whale exit, which flow matters more?\n\n$LINK #Chainlink",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-937.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T12:01:58.962495Z"
-    },
-    {
       "id": "02a0e3cba47a",
       "text": "Wait, six wallets staked about $128 million of HYPE with a Bitwise validator in the same minute, so institutions are locking up supply, right?\n\nBut Bitwise's own HYPE ETF held less than that stake, and nobody has confirmed who owns the six wallets.\n\nSo is this client conviction, or one coordinated holder wearing six addresses?\n\nIf the stake stays past its one-day lockup, conviction wins; if it undelegates fast, it was just parking.\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-938.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403020390975021?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T11:34:37.563226Z"
+    },
+    {
+      "id": "d5af64b1631c",
+      "text": "Anthropic's token took 92% of the 7-day volume in six new 24/7 stock pools, while Nvidia's took $0.\n\nHow is that a tokenized-equity market, if the listed stocks are the empty shelves?\n\nEach pool was seeded with about $102,000, so liquidity arrived; demand only showed up for the pre-IPO tracker.\n\nThat makes 24/7 access the wrapper, and private-company access the actual product.\n\nListed stocks catch up by Monday, or the wrapper story loses to the tracker story.\n\n$ANTX $NVDAX #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1272-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403028359745813?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T12:07:44.836290Z"
     }
   ]
 }
