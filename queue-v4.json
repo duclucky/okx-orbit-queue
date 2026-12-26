@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1c5baf238c5a",
-      "text": "Wait, the SEC scrapped the 21-year-old ban on trading through a better stock price, so worse fills are legal now, right?\n\nBut exempt tokenized venues were never bound by Rule 611 and face little change, and best execution applies.\n\nI don't get the on-chain victory lap when registered brokers were the chained side.\n\nIf registered venues mix order books with AMMs first, broker freedom was the prize.\n\nOn-chain freedom or broker freedom, which side are you on and why?\n\n#TokenizedStocks #SEC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-928.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/400483426343944?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-19T07:31:39.824528Z"
-    },
-    {
       "id": "f7c0038ae0f2",
       "text": "Wait, Aave may spend up to $53 million on Kelp bad debt, so the hole is closed, right?\n\nI thought paying Ethereum meant the whole exploit bill was gone.\n\nBut Arbitrum's deficit stays outside while frozen attacker funds wait on court.\n\nAfter the maximum payment, only 736 ETH from that pool would remain.\n\nIf delegates approve and Ethereum hits zero before year-end, cleanup wins.\n\nClean cleanup or AAVE holders paying Kelp's bill: I back the second until Arbitrum settles too.\n\n$AAVE #Aave #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-929.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402954807744368?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T07:07:42.840726Z"
+    },
+    {
+      "id": "436ae755f677",
+      "text": "30.8 billion XRP in Ripple escrows could be destroyed, and formal voting has not even started.\n\nDumb question: how does a burn headline beat a Jan. 1 release it cannot touch in time?\n\nThe amendment needs two straight weeks of validator approval, so the next 1 billion XRP becomes eligible first.\n\nIf voting opens before that release finishes, the burn is real politics; if Jan. 1 passes quietly, it was only a headline.\n\n$XRP #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1263-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402963335000630?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T07:42:20.838726Z"
     }
   ]
 }
