@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402963335000630?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T07:42:20.838726Z"
+    },
+    {
+      "id": "39198ccb83fe",
+      "text": "Micron perps traded $114 million in a day while its spot stock tokens traded only $838,800.\n\nDid tokenized stocks win, or did leverage just rent the ticker?\n\nA perp gives price exposure without the share claim, so the busy market is the one holding no stock.\n\nCall it ownership if spot volume catches the perps tomorrow; call it rented exposure if this gap stays.\n$MUB #Micron #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1264-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402969248943681?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T08:06:51.618674Z"
     }
   ]
 }
