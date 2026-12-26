@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bc919eb2dbe0",
-      "text": "Wait, a five-minute brake means \"fully quantum-resistant\" protects my TAO wallet, right?\n\nValidators upgraded, but ordinary wallets still use classical keys by default.\n\nI do not get how fully works when coins sit behind the old lock.\n\nA transfer signed before the brake stays final: a race, not a wall.\n\nThe adoption share due within about a week is the missing receipt.\n\nFully protected or validator layer upgraded, that figure settles it.\n\n$TAO #Bittensor #Quantum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance953dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T20:04:56.456480Z"
-    },
-    {
-      "id": "37895ec7a3d5",
-      "text": "Wait, Morgan Stanley added 57 BTC, so the bank itself is buying the dip, right?\n\nBut it is under 0.5% of what MSBT already held, and ETF coins back investor shares, not the bank's treasury.\n\nI genuinely cannot tell if this is conviction or plumbing, and Monday's MSBT flow is the receipt.\n\nBank conviction or client plumbing, which one am I looking at?\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance954dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T20:35:23.431435Z"
-    },
-    {
       "id": "5ef384e729d1",
       "text": "Wait, the SpaceX token is $156.33 while the shares closed Friday at $154, so Sunday's catch already worked, right?\n\nBut the flight has not flown yet, and it is the first try at catching both stages.\n\nI do not get why weekend buyers pay above the share close before the rocket proves anything.\n\nMonday's open is the receipt: if shares open under the token, the premium buyers paid for a story.\n\nEarly conviction or paying for a catch that has not happened, explain it to me.\n\n$SPCXB #SpaceX #Starship",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance955dec20.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-26T20:01:16.245965Z"
+    },
+    {
+      "id": "9b4da12248d8",
+      "text": "$897,300 of AAPLx traded on Kraken while Nasdaq was shut, 2.45 times NVDAx and TSLAx combined, and Apple supposedly won Christmas.\n\nThen why did 67.5% of it land in the first three hours, before NVDAx led the later window $49,100 to $34,400?\n\nIf AAPLx cannot stay ahead when US markets reopen Monday, that was one holiday burst wearing a crown, not new demand.\n$AAPLX $NVDAX $TSLAX #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1289-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-26T20:38:00.118443Z"
     }
   ]
 }
