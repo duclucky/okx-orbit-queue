@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f2a72e90289f",
-      "text": "Wait, foreign stakers can now skip 30% US withholding, so staking income is officially foreign, right?\n\nI thought the IRS had decided where the income comes from.\n\nBut Notice 2027-4 only lets agents treat it that way until Congress writes a source rule, and each platform may still withhold.\n\nReal relief or a permission slip nobody has to use, which side are you on and why?\n\n#Staking #CryptoTax",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-949.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T18:01:39.536330Z"
-    },
-    {
       "id": "3c4ed652109b",
       "text": "Wait, Ether ETFs took in $47.7 million this week, so institutions are rotating into ETH, right?\n\nBut BlackRock's ETHA alone took in $100.4 million, which means every other Ether fund combined still lost money.\n\nOne fund carrying the headline or real rotation, Monday's print settles it, and I bet the others stay red.\n\n$ETH #Ethereum #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance950dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403108885709103?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T17:34:28.411632Z"
+    },
+    {
+      "id": "801c86f037fd",
+      "text": "$7.45 billion left US spot Bitcoin ETFs this year, and the calendar is nearly out of sessions to undo it.\n\nAm I dumb, or did one month flip the institutional adoption story?\n\nStill positive at the end of October, the funds then lost $6.20 billion in November, their worst month since launch.\n\nA negative final tally after Dec 31 makes the first outflow year real; only a record inflow week escapes it.\n\nDid institutions leave, or just stop overpaying?\n$BTC #BitcoinETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1284-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403116753025287?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T18:06:32.792508Z"
     }
   ]
 }
