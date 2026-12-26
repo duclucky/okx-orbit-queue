@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8fd16ea72077",
-      "text": "Wait, BNB Chain RWA value hit $6.7 billion across 2.37 million holders, so is Wall Street here or just a lot of small wallets?\n\nHolders grew faster than value last month, which sounds like distribution, not one whale dressing up.\n\nI don't get why that gets sold as institutional adoption if the average wallet is tiny.\n\nIf value grows faster than holders next month, I will call it real money arriving.\n\nReal distribution or small-wallet dust, which side are you on and why?\n\n$BNB #RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-915.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T01:04:14.888712Z"
-    },
-    {
-      "id": "59622a3e02b7",
-      "text": "Wait, Tether stopped new USDT on Tezos and Kava over about $55.3 million, so why do holders only get 12 months to leave?\n\nI thought a dollar token stays a dollar wherever it sits, right?\n\nBut minting ended at once, and Tether has not said if leftover coins freeze or keep moving after the deadline.\n\nRoutine cleanup or an exit door with a timer, which side are you on?\n\n$USDT $XTZ $KAVA #Tether",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-916.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T01:31:34.266006Z"
-    },
-    {
       "id": "7f0d61f4499d",
       "text": "Phong Le says: \"BTC is down 64% and MSTR 88%. After winter comes spring.\"\n\nWait, down 88% means MSTR needs about 8.3 times just to revisit its old high, right?\n\nBTC down 64% needs about 2.8 times, so I do not get how both winters are the same winter.\n\nIf MSTR closes that gap faster than BTC, spring wins; if BTC recovers first, the analogy breaks.\n\nSame winter and same spring, or is MSTR on a much longer road back?\n\n$BTC #Bitcoin #Strategy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-918.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402865295792463?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T01:03:28.580741Z"
+    },
+    {
+      "id": "a81182da5de2",
+      "text": "Tokenized Coinbase trades 2.7% below the $101.72 share close it is meant to track.\n\nSo is the token pricing the Christmas theft early, or just drifting in a thin holiday book?\n\nShares cannot reopen until Monday, so arbitrage cannot force the gap shut and token sellers set the only live price.\n\nIf Monday opens near the token, early pricing wins; if shares hold near Thursday's close, holiday drift wins.\n$COINB #Coinbase #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1251-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402873370401398?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T01:36:12.563360Z"
     }
   ]
 }
