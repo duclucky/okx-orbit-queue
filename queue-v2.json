@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f7c0038ae0f2",
-      "text": "Wait, Aave may spend up to $53 million on Kelp bad debt, so the hole is closed, right?\n\nI thought paying Ethereum meant the whole exploit bill was gone.\n\nBut Arbitrum's deficit stays outside while frozen attacker funds wait on court.\n\nAfter the maximum payment, only 736 ETH from that pool would remain.\n\nIf delegates approve and Ethereum hits zero before year-end, cleanup wins.\n\nClean cleanup or AAVE holders paying Kelp's bill: I back the second until Arbitrum settles too.\n\n$AAVE #Aave #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-929.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T08:07:12.332283Z"
-    },
-    {
       "id": "305b77c02aaa",
       "text": "Wait, Bitdeer mined 257 BTC last week and sold all of it, so miners hate Bitcoin now, right?\n\nCleanSpark sold about 7,442 BTC since September 30 to fund data centers.\n\nI thought miners were supposed to be the diamond hands.\n\nIf the next treasury update shows holdings rebuilding, I was wrong.\n\nTreasury asset or construction wallet, which is miner Bitcoin now?\n\n$BTC #Bitcoin #Mining",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-930.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402969248943681?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T08:06:51.618674Z"
+    },
+    {
+      "id": "c182bcb1d286",
+      "text": "$2.98 billion of ZEC perp volume against $307 million of spot volume is leverage, not demand.\n\nDumb question: is the privacy story being bought, or just rented by the hour?\n\nShort liquidations are thinning, so each new high needs real buyers instead of forced ones.\n\nReclaim $825 and the squeeze lives; lose $800 and breakout buyers become the exit.\n\nSqueeze, or rented move?\n$ZEC #Zcash",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1265-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402976045433035?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T08:34:02.636518Z"
     }
   ]
 }
