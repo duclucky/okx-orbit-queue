@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5ef384e729d1",
-      "text": "Wait, the SpaceX token is $156.33 while the shares closed Friday at $154, so Sunday's catch already worked, right?\n\nBut the flight has not flown yet, and it is the first try at catching both stages.\n\nI do not get why weekend buyers pay above the share close before the rocket proves anything.\n\nMonday's open is the receipt: if shares open under the token, the premium buyers paid for a story.\n\nEarly conviction or paying for a catch that has not happened, explain it to me.\n\n$SPCXB #SpaceX #Starship",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance955dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T21:06:28.220249Z"
-    },
-    {
       "id": "ceb5514d096e",
       "text": "Wait, Ethereum dropped 20 Hegotá proposals to focus on post-quantum security, so my wallet is quantum-safe soon, right?\n\nBut only two account-migration changes were scheduled, and Hegotá still has no mainnet date.\n\nCutting scope is not shipping protection, so is this discipline or a smaller promise, explain it to me.\n\n$ETH #Ethereum #PostQuantum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance956dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-26T20:38:00.118443Z"
+    },
+    {
+      "id": "56611ded1d78",
+      "text": "31 BTC landed in El Salvador's reserve in 30 days, taking it to 7,876.37 BTC, and headlines call every coin a buy.\n\nSo who paid, the state, or the private donor the IMF described on Oct 1?\n\nThe IMF said reserve growth came from documented donations, one BTC a day, held in separate wallets.\n\nSigned wallet statements due from late December will list the addresses: state buying or donated stacking, that list decides.\n$BTC #Bitcoin #ElSalvador",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1290-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-26T21:08:37.154294Z"
     }
   ]
 }
