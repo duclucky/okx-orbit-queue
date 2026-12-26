@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "71f4a1b227fc",
-      "text": "Wait, XRP hit a nine-day high while its spot ETFs logged zero net flows on 9 of 13 December days, so Wall Street is back, right?\n\nI thought an ETF rally needed ETF money.\n\nBut no new shares were created on those zero days, and December money mostly left.\n\nBitcoin did the heavy lifting in the same hour, so XRP may just be riding along.\n\nIf Monday brings ETF creations, my borrowed-rally read is wrong.\n\nReal XRP demand or borrowed rally: I back borrowed until creations show up.\n\n$XRP #XRP #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-933.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T10:08:55.236779Z"
-    },
-    {
       "id": "97b2fcbff806",
       "text": "Wait, USDT supply fell $1.51 billion in one day while Bitcoin rose, so where did the bounce money come from?\n\nI thought stablecoins sitting on exchanges were dry powder waiting to buy, right?\n\nBitfinex alone sent $940.5 million back to Tether's treasury in three days, so this looks like one big door closing, not a crowd running.\n\nIs the powder still waiting, or is it quietly leaving?\n\n$USDT $BTC #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance934-usdt-supply.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402991362868261?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T09:36:13.018460Z"
+    },
+    {
+      "id": "9f341c4b85be",
+      "text": "CRCLB at $47.44 sits below Circle's $47.91 Thursday close, and the share market is shut.\n\nIs the weekend token warning Monday, or just charging rent for a thin holiday book?\n\nWith no share trading to pull it back, the discount can sit there until arbitrage returns.\n\nMonday decides: open near the token and it led, reclaim the close and the discount was rent.\n$CRCLB #Circle",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1268-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402999600562685?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T10:09:46.389683Z"
     }
   ]
 }
