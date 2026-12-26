@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ceb5514d096e",
-      "text": "Wait, Ethereum dropped 20 Hegotá proposals to focus on post-quantum security, so my wallet is quantum-safe soon, right?\n\nBut only two account-migration changes were scheduled, and Hegotá still has no mainnet date.\n\nCutting scope is not shipping protection, so is this discipline or a smaller promise, explain it to me.\n\n$ETH #Ethereum #PostQuantum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance956dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T21:31:52.601315Z"
-    },
-    {
       "id": "c03bd2c14f7a",
       "text": "Wait, XRP Ledger servers spent 85% less time on some hashes in a test, so payments just got that much faster, right?\n\nBut the code only remembers answers it already worked out, it still awaits approval, and balances and results do not change.\n\nI genuinely do not get why cheaper server homework gets sold as a faster payment, and if it merges with no faster settlement, the speed headline was wrong.\n\nReal speed upgrade or remembered homework, which side are you defending?\n\n$XRP #XRP #XRPLedger",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance957dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-26T21:08:37.154294Z"
+    },
+    {
+      "id": "3b04529c4947",
+      "text": "Binance TAO open interest jumped 31% in 24 hours, and I do not buy the short-squeeze story.\n\nHow did only $347.2K of liquidated shorts supposedly drag the price this far?\n\nAI coins fell as a group, so new leverage chased one token, it did not rotate into a sector.\n\nIf TAO holds above $180 while open interest stays up, buyers meant it; if both roll over, leverage rented the headline.\n\nReal demand or leveraged chase?\n$TAO #Bittensor",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1291-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403167959298963?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T21:35:00.501413Z"
     }
   ]
 }
