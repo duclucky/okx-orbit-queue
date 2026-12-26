@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5f44ac52de3c",
-      "text": "Wait, USDC transfers jumped 49% in Q3, so Circle must be printing money, right?\n\nI thought busier coins meant a bigger reserve pile earning interest.\n\nBut circulation ended September basically flat year over year, and reserve income fell 8%.\n\nReal payments business or busy tokens earning Circle nothing: I back busy until circulation grows again.\n\n$CRCLB #Circle #USDC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-927.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T07:03:11.571582Z"
-    },
-    {
       "id": "1c5baf238c5a",
       "text": "Wait, the SEC scrapped the 21-year-old ban on trading through a better stock price, so worse fills are legal now, right?\n\nBut exempt tokenized venues were never bound by Rule 611 and face little change, and best execution applies.\n\nI don't get the on-chain victory lap when registered brokers were the chained side.\n\nIf registered venues mix order books with AMMs first, broker freedom was the prize.\n\nOn-chain freedom or broker freedom, which side are you on and why?\n\n#TokenizedStocks #SEC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-928.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402948353524535?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T06:41:24.934398Z"
+    },
+    {
+      "id": "651fc96cff62",
+      "text": "TEPCO built a 350 million yen Bitcoin miner to eat wasted solar power, then quietly sold it.\n\nDumb question: if stranded power needed a buyer, why leave the year Tokyo first curtailed solar?\n\nIts flagship mine is now a cafe demo on hot-spring gas, waiting on capital to expand.\n\nGrow past the cafe and the second founding wins; stay a demo and the exit was the verdict.\n\nShare your read: too small to matter, or proof the buyer thesis failed?\n$BTC #BitcoinMining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1262-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402954807744368?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T07:07:42.840726Z"
     }
   ]
 }
