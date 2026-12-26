@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7f0d61f4499d",
-      "text": "Phong Le says: \"BTC is down 64% and MSTR 88%. After winter comes spring.\"\n\nWait, down 88% means MSTR needs about 8.3 times just to revisit its old high, right?\n\nBTC down 64% needs about 2.8 times, so I do not get how both winters are the same winter.\n\nIf MSTR closes that gap faster than BTC, spring wins; if BTC recovers first, the analogy breaks.\n\nSame winter and same spring, or is MSTR on a much longer road back?\n\n$BTC #Bitcoin #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-918.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T02:38:11.644846Z"
-    },
-    {
-      "id": "0c2c9b0c0725",
-      "text": "Wait, Oracle shares rose 24% in five sessions while quarterly free cash flow was negative $24.4 billion, so which number is lying?\n\nI thought a giant backlog meant the money was already in, right?\n\nBut cash went out first, debt filled the gap, and the backlog still shrank after new contracts.\n\nCheap backlog or borrowed growth: the next report settles it, and I am backing borrowed growth until cash shows up.\n\n$ORCLB #Oracle #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-919.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T03:04:59.706216Z"
-    },
-    {
       "id": "2b3c6045d930",
       "text": "Wait, Anchorage moved 38,000 sats through a post-quantum vault and paid about 137,000 sats in fees, so the lock cost more than the coin, right?\n\nI thought quantum-proof meant Bitcoin was safe now.\n\nBut it is unaudited, on development hardware, and not offered to clients.\n\nThe vault worked, yet ordinary wallets got no new lock.\n\nI read that as a head start wearing demo economics.\n\nIf an audited client vault launches, head start wins; if it stays in the lab, demo wins.\n\n$BTC #Bitcoin #Quantum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-920.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402887426694802?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T02:33:25.259002Z"
+    },
+    {
+      "id": "16ddb0402f1b",
+      "text": "42 zkLink Nova withdrawals are ready to claim, and the oldest start falling off the claim page today.\n\nSo is Nova's Jan. 25 shutdown orderly, or are users losing exits to a calendar?\n\nStarting a withdrawal is not receiving it: the second claim step can vanish from view while some bridge routes stay shut.\n\nShare your read: orderly sunset, or trapped exit?\n$ETH #zkLink #Layer2",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1254-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402895471947282?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T03:06:25.655371Z"
     }
   ]
 }
