@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1ede71d24b52",
-      "text": "Wait, Panoptic paused V2 52 minutes after the drain, so the pause stopped the theft, right?\n\nBut the attacker already held 351,024 USDC by then, and the Tornado Cash deposits came after the pause.\n\nSo did the pause protect users, or only lock the users who were still inside?\n\nPause as protection or pause as a locked door, which one is it, someone explain it to me.\n\n$USDC #Panoptic #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance952dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T19:40:12.357840Z"
-    },
-    {
       "id": "bc919eb2dbe0",
       "text": "Wait, a five-minute brake means \"fully quantum-resistant\" protects my TAO wallet, right?\n\nValidators upgraded, but ordinary wallets still use classical keys by default.\n\nI do not get how fully works when coins sit behind the old lock.\n\nA transfer signed before the brake stays final: a race, not a wall.\n\nThe adoption share due within about a week is the missing receipt.\n\nFully protected or validator layer upgraded, that figure settles it.\n\n$TAO #Bittensor #Quantum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance953dec20.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403137903750995?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T19:32:44.834738Z"
+    },
+    {
+      "id": "53ca1cf55b6f",
+      "text": "$1.74 billion more ETH was sold than bought on Binance spot in three days, then the price rose 19% anyway.\n\nHow does a rally run on only $22 million of net buying over the next 20 days?\n\nThe dump was concentrated Dec 3 to 5, after that sellers thinned out and a slim bid kept lifting thin offers.\n\nIf the next three-day print flips back to heavy net selling and ETH still holds, exhaustion was real.\n\nSeller exhaustion, or a rally with no buyers under it?\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1288-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-26T20:01:16.245965Z"
     }
   ]
 }
