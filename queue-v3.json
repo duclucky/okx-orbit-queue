@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a370c089b8ec",
-      "text": "Wait, crypto added $840.1 billion in Q3 and lost over $1.2 trillion in Q4, so where did the extra money go?\n\nI thought a record loss means that much cash left, right?\n\nBut market cap reprices every coin at once, so this quarter erased the comeback and then kept going.\n\nCall it a mark or call it an exit, the comeback is already gone.\n\n#Crypto #MarketCap",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-914.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T00:33:21.027171Z"
-    },
-    {
       "id": "8fd16ea72077",
       "text": "Wait, BNB Chain RWA value hit $6.7 billion across 2.37 million holders, so is Wall Street here or just a lot of small wallets?\n\nHolders grew faster than value last month, which sounds like distribution, not one whale dressing up.\n\nI don't get why that gets sold as institutional adoption if the average wallet is tiny.\n\nIf value grows faster than holders next month, I will call it real money arriving.\n\nReal distribution or small-wallet dust, which side are you on and why?\n\n$BNB #RWA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-915.png",
@@ -2671,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402852228445808?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T00:10:44.614370Z"
+    },
+    {
+      "id": "b9f4a15a8eca",
+      "text": "An estimated 185,305 ETH stopped attesting two days before Lido disclosed the Launchnodes breach.\n\nDumb question: if no validator keys were touched, why does the exit still take weeks while rewards leak daily?\n\nIf tomorrow's penalty tally grows again with no reimbursement pledge, stakers are paying for the operator's breach.\n\nPrecaution done right, or disclosure two days late?\n$ETH $LDO #Ethereum #Lido",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1249-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402858547903066?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T00:36:18.509834Z"
     }
   ]
 }
