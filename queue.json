@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3cbb481a046a",
-      "text": "Wait, Texas miners switch off to help the grid, but new sites pay at least 85% of peak demand for 15 years even if idle?\n\nI thought flexibility was the product miners sold Texas, right?\n\nBut the floor means curtailing no longer cancels most of the bill, so the off switch stops being a discount.\n\nIf new mines still sign, access was worth it; if they build elsewhere, Texas taxed its own shock absorber.\n\nFair share for households, or killing the flexible load, which side are you on?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-941.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T14:04:33.927269Z"
-    },
-    {
       "id": "0bf2b488b263",
       "text": "Wait, Strategy spent $307 million buying back its own preferred shares and only $23.4 million buying Bitcoin, so which one is the treasury now?\n\nIs this still a Bitcoin treasury, or a preferred-share fund with coins attached?\n\nIf the next filing flips that ratio back toward coins, I am wrong; if buybacks stay bigger, the stack is funding the structure.\n\nStack first or structure first, the next filing settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-942.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403049622734201?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T13:33:36.020753Z"
+    },
+    {
+      "id": "780a7e9cec5f",
+      "text": "Centralized exchanges handled 94.9% of $4.23 trillion in stock perp volume in 2026.\n\nDumb question: are onchain stocks winning, or did old exchanges just rent new tickers?\n\nPerps need margin, not share custody, so the flow pooled where leverage already lives.\n\nJanuary's venue print settles it: DEX share jumps, or CEX keeps the stock casino.\n\nOnchain ownership or exchange leverage, the next print picks one.\n#TokenizedStocks #StockPerps",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1276-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403057946443282?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T14:07:20.225219Z"
     }
   ]
 }
