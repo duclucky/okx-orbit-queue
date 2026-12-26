@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0bf2b488b263",
-      "text": "Wait, Strategy spent $307 million buying back its own preferred shares and only $23.4 million buying Bitcoin, so which one is the treasury now?\n\nIs this still a Bitcoin treasury, or a preferred-share fund with coins attached?\n\nIf the next filing flips that ratio back toward coins, I am wrong; if buybacks stay bigger, the stack is funding the structure.\n\nStack first or structure first, the next filing settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-942.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T14:33:37.241078Z"
-    },
-    {
       "id": "03c761add8ba",
       "text": "Wait, Citi raised Apple's target to $400 while iPhone 18 Pro waits fell to 1-2 days, so is demand strong or just easy to supply?\n\nI thought a higher target meant faster phone sales, but Citi kept shipments flat and raised the multiple instead.\n\nIf waits stay near zero while shipments stay flat, premium resilience is multiple expansion; if waits rebuild, demand was real.\n\n$AAPLB #Apple",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-943.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403057946443282?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T14:07:20.225219Z"
+    },
+    {
+      "id": "f3b82378684a",
+      "text": "79.4 million IBIT shares sat short on Dec 15, yet covering them needs only about 1.0 day of normal trading.\n\nAm I dumb for asking why a record short book sounds trapped when the exit door is that wide?\n\nIBIT still took in $135.7 million on Dec 24, so dip buyers and hedge desks were using the same fund for opposite jobs.\n\nIf the Dec 31 print falls, squeeze talk was rented, if it rises again, inflow headlines were.\n\n$BTC #Bitcoin #IBIT",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1277-dec26.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-26T14:35:52.459369Z"
     }
   ]
 }
