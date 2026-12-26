@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3c4ed652109b",
-      "text": "Wait, Ether ETFs took in $47.7 million this week, so institutions are rotating into ETH, right?\n\nBut BlackRock's ETHA alone took in $100.4 million, which means every other Ether fund combined still lost money.\n\nOne fund carrying the headline or real rotation, Monday's print settles it, and I bet the others stay red.\n\n$ETH #Ethereum #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance950dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T18:38:01.325434Z"
-    },
-    {
-      "id": "d77f54a4353d",
-      "text": "Wait, Anthropic closed above $2 trillion before index funds had to buy, so Monday is a formality, right?\n\nJPMorgan estimates those funds still need roughly $18.7 billion of stock, and they cannot argue about price.\n\nThat is not conviction, that is a calendar forcing a bid into a record close.\n\nIf Monday holds the record after that bid lands, forced flow wins; if it fades, the squeeze was the story.\n\nForced flow or one-day squeeze, which side are you on?\n\n$ANTB #Anthropic #Nasdaq100",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance951dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T19:07:06.727967Z"
-    },
-    {
       "id": "1ede71d24b52",
       "text": "Wait, Panoptic paused V2 52 minutes after the drain, so the pause stopped the theft, right?\n\nBut the attacker already held 351,024 USDC by then, and the Tornado Cash deposits came after the pause.\n\nSo did the pause protect users, or only lock the users who were still inside?\n\nPause as protection or pause as a locked door, which one is it, someone explain it to me.\n\n$USDC #Panoptic #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance952dec20.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403123524268358?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T18:34:05.151771Z"
+    },
+    {
+      "id": "a61e2086dbd0",
+      "text": "MOVE is still up 27.54% in 24 hours, and shorts are paying funding at a -2505% yearly rate to stay in.\n\nHow is that a squeeze when open interest is still piled up instead of cleared out?\n\nKorean buying lifted a tiny token with no announcement, fresh shorts piled in, and price is well off its high.\n\nIf funding flips positive, shorts surrendered; if the rally floor breaks first, they were only early.\n\nShare your read: momentum with fuel, or rent collectors waiting for the drop?\n$MOVE #Movement",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1286-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403136896298147?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T19:28:38.388110Z"
     }
   ]
 }
