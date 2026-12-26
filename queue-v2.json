@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e41d9e875abb",
-      "text": "Wait, Amazon may back small reactors for up to 960 megawatts, so its AI power problem is solved, right?\n\nBut no signed deal is public, and the reactors already running there make about 1,800 megawatts.\n\nI don't get why the unbuilt reactors get the headline when the running ones hold the power.\n\nNew reactors or old reactors, the signed contract settles which one Amazon actually bought.\n\n$AMZNX #Amazon #Nuclear",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-931.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T09:07:31.899549Z"
-    },
-    {
-      "id": "d0738e54a0a4",
-      "text": "Wait, IBIT short interest hit a record about 4.2% of shares, yet IBIT took in $18.6 million on Dec. 18, so which side is Wall Street on?\n\nI thought record shorts meant nobody wanted the fund, right?\n\nBut the other Bitcoin ETFs shed money combined, so IBIT alone flipped the day positive.\n\nI read that as hedged fear, not fresh conviction, until creations repeat.\n\nIf Monday brings IBIT inflow again with shorts near a record, hedged fear wins; if flows flip out, shorts called it.\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-932.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T09:31:31.839929Z"
-    },
-    {
       "id": "71f4a1b227fc",
       "text": "Wait, XRP hit a nine-day high while its spot ETFs logged zero net flows on 9 of 13 December days, so Wall Street is back, right?\n\nI thought an ETF rally needed ETF money.\n\nBut no new shares were created on those zero days, and December money mostly left.\n\nBitcoin did the heavy lifting in the same hour, so XRP may just be riding along.\n\nIf Monday brings ETF creations, my borrowed-rally read is wrong.\n\nReal XRP demand or borrowed rally: I back borrowed until creations show up.\n\n$XRP #XRP #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-933.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402984115278826?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T09:06:44.513140Z"
+    },
+    {
+      "id": "2868f0bf0d16",
+      "text": "142.8 million 0G counted as non-circulating were transferable on Nov 30, by the foundation's own update.\n\nSo was \"locked\" ever a lock, or just a label?\n\nIt admits team and investor tokens had no smart-contract lock, only wallets that had not sold.\n\nThe Oct 2027 delay squeezes the same Sep 2029 end date into 24 months instead of 36.\n\nIf trackers cut circulating supply toward 477 million this week, the label finally matches; if 620 million stays, wording is still doing the locking.\n$0G #0G",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1267-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402991362868261?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T09:36:13.018460Z"
     }
   ]
 }
