@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dca84035dc5e",
-      "text": "Wait, MON is up 45% in a week, but stablecoins on Monad fell 27.4% in a month, so who exactly is bringing the money in?\n\nI do not get how a chain gets more valuable while its dollars quietly walk out, unless the rally lives on exchanges and the chain itself is being emptied.\n\nIf the dollars come back, I was dumb to worry, but if they keep leaving, was that a comeback or just a price with nobody home?\n\n$MON #Monad",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance960dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T23:36:12.313672Z"
-    },
-    {
       "id": "4cc83ff9ebc3",
       "text": "Wait, WLD futures volume was more than six times spot volume, so who actually bought the coin?\n\nShorts were 84% of liquidations, and no confirmed link ties the rally to OpenAI or token demand.\n\nI do not get calling that demand when forced buybacks can do the lifting.\n\nIf spot keeps lagging futures, the squeeze story wins and my dumb question was the tell.\n\nReal buyers or a squeeze wearing a breakout costume, which one is it?\n\n$WLD #Worldcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance961dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403192685884208?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T23:16:08.021053Z"
+    },
+    {
+      "id": "1058888ccdac",
+      "text": "$205 million of buybacks went to six tokens that still fell in 2026, and I cannot find the floor.\n\nDumb question: is beating Bitcoin's 48.6% fall enough to call that protection?\n\nOutside the two biggest buyers, most spending landed on decliners like Uniswap and Aave, so the headline average hides the typical holder.\n\nIf Dec 31 still closes with six down, the floor story fails; four down would rescue it.\n\nShare your read: price floor, or expensive relative defence?\n\n$UNI $AAVE #Buybacks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1295-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-26T23:42:12.799654Z"
     }
   ]
 }
