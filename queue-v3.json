@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1a74feb2aece",
-      "text": "Wait, about $7 of collateral let an attacker keep about $2.23 million from Hydration, so was one price feed the whole security system?\n\nI thought no user losses meant the exploit failed, right?\n\nBut the treasury absorbed the bad debt depositors did not: clean rescue or socialized loss?\n\n#DeFi #Hydration",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-922.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T04:33:28.529573Z"
-    },
-    {
-      "id": "c4f00b98b35d",
-      "text": "Wait, Nvidia shares jumped 11.75% after a Senate hearing, so China is back, right?\n\nI thought a softer export stance meant new chip sales.\n\nBut Nvidia's $130 billion forecast assumes zero China data-center revenue, and it stopped H200 shipments there in November.\n\nRelief rally or reopening: I back relief until the guide puts China back in.\n\n$NVDAB #Nvidia #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-923.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T05:07:53.063823Z"
-    },
-    {
       "id": "8cae14e25d11",
       "text": "$343.63 million just moved from wallets a lawsuit calls abandoned, so I have a dumb question: who signed?\n\nWait, 95.6% came from addresses named in that case, not random old wallets waking up.\n\nIf nobody owns them, nobody can spend them, right?\n\nOr did the lawsuit just wake the owners it says do not exist?\n\nIf the next stop is an exchange, abandoned was wrong and exit was right; if they sit in fresh wallets, control was the point.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-924.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402916342538779?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T04:31:31.198744Z"
+    },
+    {
+      "id": "57b3921ae0c8",
+      "text": "$28,800 was stolen from Gno.land, and every GNOT transfer is still frozen.\n\nSo did the attacker rob one reserve, or did the rescue bill every holder?\n\nThe reserve is 15.7% short, so letting wrapped claims redeem first would pay early exiters with other depositors' coins.\n\nIf the reserve is refilled and transfers reopen, the freeze was a bridge; if it stays short, holders are funding the pause.\n\nShare your read: prudent freeze, or every holder paying for one thief?\n$GNOT #GnoLand #DeFiSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1258-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402925384180606?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T05:07:53.781564Z"
     }
   ]
 }
