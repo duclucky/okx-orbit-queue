@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d16c9572685c",
-      "text": "Wait, CoreWeave leaves the Nasdaq-100 on Monday, but shares rose 36.2% in five days, so who was forced to sell to whom?\n\nIndex funds sold into Friday's close, buyers absorbed it, and the token still holds a 1.5% premium to that close.\n\nI do not get paying extra once the forced seller is done, unless the loan does all the work.\n\nIf Monday's open kills the premium, the exit crowd was early, not wrong.\n\nLoan repricing or exit bounce, which side are you on and why?\n\n$CRWVB #CoreWeave #Nasdaq100",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance959dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T23:10:38.598406Z"
-    },
-    {
       "id": "dca84035dc5e",
       "text": "Wait, MON is up 45% in a week, but stablecoins on Monad fell 27.4% in a month, so who exactly is bringing the money in?\n\nI do not get how a chain gets more valuable while its dollars quietly walk out, unless the rally lives on exchanges and the chain itself is being emptied.\n\nIf the dollars come back, I was dumb to worry, but if they keep leaving, was that a comeback or just a price with nobody home?\n\n$MON #Monad",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance960dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403182551509368?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T22:34:20.320115Z"
+    },
+    {
+      "id": "a90d2f650f49",
+      "text": "99.3% approval sounds unanimous, until you count the 40.6% of Injective votes that abstained.\n\nHow can both be true, dumb me, unless abstentions did the quorum work yes votes could not?\n\nYes alone falls short of quorum, so non-voters are carrying Frontier's post-quantum testnet to passage with no launch date; voting closes Dec 27 at 15:32 UTC, and a dated spec after that refutes the padding read.\n\nQuantum-ready mandate or quorum padding: defend your count.\n$INJ #Injective",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1294-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403192685884208?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T23:16:08.021053Z"
     }
   ]
 }
