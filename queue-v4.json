@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "305b77c02aaa",
-      "text": "Wait, Bitdeer mined 257 BTC last week and sold all of it, so miners hate Bitcoin now, right?\n\nCleanSpark sold about 7,442 BTC since September 30 to fund data centers.\n\nI thought miners were supposed to be the diamond hands.\n\nIf the next treasury update shows holdings rebuilding, I was wrong.\n\nTreasury asset or construction wallet, which is miner Bitcoin now?\n\n$BTC #Bitcoin #Mining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-930.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-19T08:37:51.490084Z"
-    },
-    {
       "id": "e41d9e875abb",
       "text": "Wait, Amazon may back small reactors for up to 960 megawatts, so its AI power problem is solved, right?\n\nBut no signed deal is public, and the reactors already running there make about 1,800 megawatts.\n\nI don't get why the unbuilt reactors get the headline when the running ones hold the power.\n\nNew reactors or old reactors, the signed contract settles which one Amazon actually bought.\n\n$AMZNX #Amazon #Nuclear",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-931.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/402976045433035?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-26T08:34:02.636518Z"
+    },
+    {
+      "id": "0e534d5ea7d5",
+      "text": "$40.35 million of longs were liquidated today, 86% of the total, and open interest still rose.\n\nWas leverage washed out, or did fresh longs just replace the dead ones?\n\nBinance spot showed net selling while perp open interest climbed, so the crowd leaned in as price slipped.\n\nTell me which side you take: a clean reset, or the same crowded long wearing a new face?\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1266-dec26.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/402984115278826?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-26T09:06:44.513140Z"
     }
   ]
 }
