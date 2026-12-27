@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4bae4512f441",
-      "text": "Intel shares climbed about 15% in three sessions with no new Intel numbers behind the move.\n\nDid Intel suddenly get better, or did the whole chip index just drag it uphill?\n\nOutside foundry customers were only about 2.5% of revenue last quarter, and the next report still has to prove margins recover.\n\nIf the gain fades like the last one did, sector lift was the story; if it holds into that report, Intel finally did the lifting.\n\n$INTCB #Intel #Semiconductors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post999-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T19:04:10.137419Z"
-    },
-    {
-      "id": "92f3434097b1",
-      "text": "A bridged DOGE mint created tokens with no backing, then 100 billion of them sold for 1,353 ETH three minutes later.\n\nI thought buying DOGE on Ethereum meant real Dogecoin was sitting somewhere behind it.\n\nNative Dogecoin was not the target; the bridge copy and its minter signature were.\n\nDo you trust the ticker you see, or the bridge signature you never check?\n\n$ETH #Dogecoin #BridgeSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1000-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T19:30:34.533819Z"
-    },
-    {
       "id": "b8456e0137a0",
       "text": "ARB rose 17.52% in seven days after 92.65 million unlocked tokens landed, and I cannot tell what buyers actually loved.\n\nThe quantum plan changes nothing for holders today, and the safer key arrives later.\n\nDid sellers stay home, or did buyers pay early for protection that does not exist yet?\n\nIf the next unlock is absorbed the same way, the stay-home story loses.\n\nSellers stayed home or buyers bought a promise: I back the promise.\n\n$ARB #Arbitrum #Layer2",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1001-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403484446445387?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T19:02:38.147731Z"
+    },
+    {
+      "id": "b463723ee0bd",
+      "text": "One delegate supplied all 5.58 billion SKY behind the No that sank Sky's 50.3 million USDS reserve return.\n\nIs the Dec 28 standalone vote a real second chance, or the same one-address veto wearing a cleaner ballot?\n\nIf that address votes No again, the bundle excuse dies and the reserve refill dies with it.\n\nShare your read: a fair rerun, or one veto with better packaging.\n$SKY $USDS #Sky #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1335-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403493299153697?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T19:38:44.460796Z"
     }
   ]
 }
