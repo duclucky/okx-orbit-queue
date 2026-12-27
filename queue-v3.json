@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f60ad48ce2a7",
-      "text": "Grayscale staked 36,256 HYPE for its ETF, yet a16z asked to unstake 510,230 HYPE the same morning, and the smaller number is somehow the bullish headline.\n\nAm I meant to celebrate the lockup and ignore the far bigger unlock?\n\nUnstaking is not selling, even I know that much, but it is the step before selling becomes possible.\n\nIf those coins reach an exchange next, early profit-taking wins; if they sit still or restake, routine trim wins.\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-972.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T05:38:56.578429Z"
-    },
-    {
-      "id": "6c42129c00f6",
-      "text": "38 straight days of extreme fear, yet 68.6% of counted BTC futures accounts are long, and I cannot tell who is scared.\n\nIs fear measuring headlines while accounts quietly bet against it, or are those longs stuck?\n\nFunding near neutral means staying long is cheap, so conviction and trapped look identical.\n\nIf price slips and longs vanish, stuck wins; if they hold, quiet bet wins.\n\nQuiet bet or stuck longs, which side are you on and why, share it below?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-973.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T06:03:59.797766Z"
-    },
-    {
       "id": "7860a1d15365",
       "text": "One whale trade just made $336,930, yet his whole week is only up $312,470, and that math is bothering me.\n\nHe closed his BTC and ETH longs on Hyperliquid, so the win is banked, not paper.\n\nWas that a smart exit, or was he just digging out of earlier losses?\n\nSmart exit or digging out, his next position settles it.\n\n$BTC $ETH #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-974.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403286529848200?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T05:37:26.882679Z"
+    },
+    {
+      "id": "516f4199f79d",
+      "text": "A wallet pulled 251,000 VVV from Bybit today and staked 241,000, while Arthur Hayes was also buying.\n\nDumb question: is that two buyers agreeing, or one famous name making an anonymous wallet look smarter?\n\nStaking takes most of the withdrawal off the sellable shelf, but nobody has shown the wallet is Hayes.\n\nIf that stake unwinds back to an exchange by Jan. 3, accumulation loses; if it stays put, name-adjacency skeptics lose.\n$VVV #VeniceAI",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1308-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403295224489385?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T06:13:35.964191Z"
     }
   ]
 }
