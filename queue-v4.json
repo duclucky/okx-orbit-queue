@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4b05339520fe",
-      "text": "$1.2 million in LP positions left DexFi vaults across Base, Arbitrum and Robinhood Chain on Sunday night.\n\nThe upgrades came through DexFi's own multisig, signed with valid keys.\n\nI called that a hack in my head, then stopped: a lock opened with its own keys is a different failure.\n\nIf DexFi switches the code back and names how the keys were used, key theft wins; silence leaves admin control as the hole.\n\nOutside attacker with stolen keys, or admin control itself was the hole?\n\n#DeFi #DexFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1004-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T21:38:30.633591Z"
-    },
-    {
       "id": "30e1f9fbc158",
       "text": "STRK jumped 32.99% in a week for a validator rescue that pays about $4,600 a year at the new commission cap.\n\nIs the market buying fewer, stronger validators, or just the big delegation headline while delegators fund the raise?\n\nApplications are not even open and nobody knows how many validators get picked, so the rescue has no size yet.\n\nValidator rescue or headline trade, the selected list and the commission each winner sets will settle it.\n\n$STRK #Starknet",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1005-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403516663878484?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T21:14:18.879784Z"
+    },
+    {
+      "id": "c883db0645d2",
+      "text": "Aave executed Proposal 565 on Dec 27, staging up to 39.6k ETH toward a 53.0k WETH deficit still on its books.\n\nSorry, how is bad debt cleared when the executed payload only wraps funds and grants withdrawal permissions?\n\nThe DAO pays up to 75% and DeFi United at least 25%, but settlement still needs another transaction and the external ETH.\n\nBy Dec 31, does that deficit print zero, or did a 99.18% vote just buy a cleaner headline?\n$AAVE $ETH #Aave #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1339-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403523361083619?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T21:41:14.973922Z"
     }
   ]
 }
