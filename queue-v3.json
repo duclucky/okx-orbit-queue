@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "880866989611",
-      "text": "Palantir revenue nearly doubled at 96% growth, yet new contract value grew only 6%, so why do buyers act like the future is signed?\n\nRevenue is money from deals already won; contract value is the next pile being built.\n\nI read that gap as a great present being priced like a guaranteed future.\n\nIf February signings speed up again, the growth crowd was right; if they stay slow, the price borrowed from tomorrow.\n\nSigned future or borrowed future, February settles it.\n\n$PLTRB #Palantir #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post995-dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T17:04:19.381899Z"
-    },
-    {
-      "id": "c86537782e0a",
-      "text": "73% of the Bitcoin stolen from Coldcard users has never moved, five months after the theft.\n\nWho steals that much Bitcoin and then leaves it sitting in addresses everyone can watch?\n\nThe smaller waves got laundered through CoinJoins; the biggest pile never left its published addresses.\n\nIf those addresses move next, patience was the plan; if they stay frozen, the coins were too hot to spend.\n\n$BTC #Bitcoin #Coldcard",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post996-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T17:33:50.491316Z"
-    },
-    {
       "id": "7fd23b9af4d7",
       "text": "House of Doge missed seven payments, owes $5.82 million, and freed every locked-up holder the day before telling the market.\n\nThe lender may sell collateral, and the filing does not say if the bill was paid or what secures it.\n\nAm I dumb for seeing an exit door opened before the fire was named, or is this dead-listing cleanup?\n\nA payment disclosure or collateral sale settles it, and I back exit door until the money shows.\n\nIn the comments: exit door, or cleanup?\n\n$DOGE #Dogecoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post997-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-27T17:02:11.219888Z"
+    },
+    {
+      "id": "cb16b072b7fb",
+      "text": "USDC holds just 48.64% of Solana stablecoins now, and Circle's majority is gone.\n\nSorry, if Solana's total is still $12.487 billion, am I dumb for calling this rotation between issuers instead of new demand?\n\nTell me your side: a Circle blip, or bank stablecoins taking the shelf.\n$USDC $SOL #Solana #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1331-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403464135201058?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T17:40:18.515818Z"
     }
   ]
 }
