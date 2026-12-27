@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "88cf4d72c9a4",
-      "text": "Hylo lost 78% of its Earn Pool in 12 seconds to a flaw its auditor had already written down, so what exactly did the audit protect?\n\nHylo is unstaking exploit proceeds to reopen its xSOL market, while Earn Pool depositors still have no repayment plan or date.\n\nIf compensation gets a date before xSOL reopens, recovery comes first; if the market reopens first, depositors were the footnote.\n\n$SOL #Solana #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance993dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T16:09:05.352027Z"
-    },
-    {
       "id": "ea82029a406d",
       "text": "About $10 billion of Bitcoin options expire on Christmas Day, with max pain far above where Bitcoin trades.\n\nAm I supposed to read that as a magnet pulling price up, or just old strikes the market left behind?\n\nAt Sunday's price, 97% of those calls expire worthless, and settlement has landed below max pain every Friday since mid-October in one tracker's record.\n\nMagnet or leftover, which side are you on before Christmas?\n\n$BTC #Bitcoin #Options",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post994-dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403433453582967?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T15:36:00.433059Z"
+    },
+    {
+      "id": "91bf0a47eac4",
+      "text": "Owners of 49% of World Liberty gave the stake away instead of selling it.\n\nDumb question: if the exit is clean, why is the recipient of the matching bank stake still unnamed?\n\nOne stake went to a charity trust, the other exit has no named receiver, so ownership left before accountability arrived.\n\nBy Jan. 4, will the records name who took the bank stake, or will clean exit stay a slogan?\n#WorldLibertyFinancial #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1328-dec27.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-27T16:15:22.396011Z"
     }
   ]
 }
