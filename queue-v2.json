@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "60b563e9704a",
-      "text": "Tesla shares gained about 13% in a week on FSD wins, pricing software like it already changed the earnings base.\n\nThe FSD run rate adds only about 8% to 2027 earnings, so are buyers paying for subscriptions or for robotaxis with no revenue line yet?\n\nLate January needs subscription growth near the old pace; slow growth leaves robotaxis carrying the price alone.\n\nSubscriptions or robotaxis, which one is carrying this price?\n\n$TSLAB #Tesla #FSD",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1007-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T23:04:15.320192Z"
-    },
-    {
-      "id": "788b8c886552",
-      "text": "32,094 BTC landed on Binance's books in a week, and I am supposed to read that as coins lining up to sell.\n\nDefiLlama counted only 7,129 BTC added to Binance's published wallets that week.\n\nSame exchange, same week, two counts far apart.\n\nSo which count gets to scare me, the big one or the published-wallet one?\n\nIf the next reading unwinds while price holds, plumbing beat the sale story.\n\nStaged sale or wallet-label mess, tell me which side you are on and why.\n\n$BTC #Bitcoin #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1008-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T23:33:26.842204Z"
-    },
-    {
       "id": "be060fc1c288",
       "text": "Mesh cleared 70.32% DRep support for 600,000 ADA and still got paid nothing, so whose vote actually runs Cardano's treasury?\n\nThe Constitutional Committee said no to paying for maintenance already done, turning a passed DRep vote into an expired request.\n\nIf a resubmission with auditors passes, guardrail wins; if it dies again, committee veto wins.\n\n$ADA #Cardano #Governance",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1009-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403543580759026?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T23:03:36.554376Z"
+    },
+    {
+      "id": "6a2771dcf5d6",
+      "text": "$20.5 million beat the Bitcoin ETFs' whole week net, and I still cannot tell if Zcash won or Bitcoin just showed up empty.\n\nEvery dollar landed on Wednesday, then Thursday went flat again.\n\nAm I dumb for calling one creation day, after two flat sessions, a crown instead of a queue?\n\nIf the next session prints zero again, was that demand or one late buyer?\n\n$ZEC $BTC #Zcash #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1343-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403552724329455?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T23:40:31.955374Z"
     }
   ]
 }
