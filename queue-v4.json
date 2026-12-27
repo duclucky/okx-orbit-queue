@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "84467f2811b8",
-      "text": "About 96% of Bitcoin's net gain yesterday arrived in the first two hours, and the rest of the day mostly just defended it.\n\nSpot buyers paid up first, then short covering did the urgent buying, which sounds less like fresh demand arriving all day and more like a squeeze finishing early.\n\nIf Monday's US session pushes through Saturday's high on spot volume, I will drop the squeeze read.\n\nTwo-hour squeeze or real demand taking a rest, Monday settles it and I am on the squeeze side.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-965.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T02:02:01.043538Z"
-    },
-    {
       "id": "2962b1cb04d3",
       "text": "Bybit INIT longs pay 1.0645% every eight hours while Bitget shorts pay 0.9996%, and that makes no sense to me.\n\nIs one crowd simply wrong, or does funding only measure which room got too full?\n\nEach venue prices its own perpetual, so I think the rent is local and the coin owes nobody a direction.\n\nIf the spread collapses with no big price move, the local-room read wins.\n\nLocal rooms or one crowd is wrong, tell me your side in the comments and why.\n\n$INIT #Initia #FundingRate",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance966dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403227276541546?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T01:36:23.597452Z"
+    },
+    {
+      "id": "063070bb4752",
+      "text": "One Strategy preferred share, three token prices on Dec 26: $98.93, $102.12 and $106.45.\n\nDumb question: which is the real price, or are buyers comparing different amounts of the same share?\n\nOndo says one STRCon stands for 1.0848 STRC shares, so its higher price is mostly a bigger slice, not a premium.\n\nMonday STRC opens near $98.76 and slice math explains the gaps, accounting wins; an adjusted premium remains, arbitrage hunters win. Slice or premium?\n$STRCX $STRCON #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1300-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403235619135648?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T02:10:41.707579Z"
     }
   ]
 }
