@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7860a1d15365",
-      "text": "One whale trade just made $336,930, yet his whole week is only up $312,470, and that math is bothering me.\n\nHe closed his BTC and ETH longs on Hyperliquid, so the win is banked, not paper.\n\nWas that a smart exit, or was he just digging out of earlier losses?\n\nSmart exit or digging out, his next position settles it.\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-974.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T06:36:39.757662Z"
-    },
-    {
       "id": "ee1b5f0bca4d",
       "text": "Alnylam shares are down 56.7% this year, and Monday the Nasdaq-100 removes the stock anyway.\n\nFriday still traded 16.2 million shares and closed green, so somebody was buying the forced exit, not running from it.\n\nCapitulation done or one more leg down, which side are you defending?\n\n$ALNYX #Alnylam",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-975.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403295224489385?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T06:13:35.964191Z"
+    },
+    {
+      "id": "a9c08b880aa0",
+      "text": "182,897 ETH sat offline at Lido while holders were told nothing for two days.\n\nDumb question: is switching validators off on Dec. 23 and disclosing on Dec. 25 containment, or silence with a security label?\n\nLido puts the downtime bill near 421 ETH and says Launchnodes will be asked to reimburse stakers.\n\nAsked is not paid, and that gap is where the trust claim lives or dies.\n\nIf the full bill gets repaid after migration, does containment win, or does the two-day silence still lose?\n$ETH #Lido",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1309-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403302642162452?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T06:43:06.014975Z"
     }
   ]
 }
