@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "30e1f9fbc158",
-      "text": "STRK jumped 32.99% in a week for a validator rescue that pays about $4,600 a year at the new commission cap.\n\nIs the market buying fewer, stronger validators, or just the big delegation headline while delegators fund the raise?\n\nApplications are not even open and nobody knows how many validators get picked, so the rescue has no size yet.\n\nValidator rescue or headline trade, the selected list and the commission each winner sets will settle it.\n\n$STRK #Starknet",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1005-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T22:04:06.434781Z"
-    },
-    {
       "id": "db9d3ef35ef3",
       "text": "USDT supply shrank about $4.9 billion in a month, so why call that dry powder waiting to return?\n\nUSDC added only about $500 million over the same stretch.\n\nThat gap says most redeemed dollars never reappeared as another major stablecoin.\n\nIf total supply falls again on the next print, exit wins; if USDT supply stabilizes, pause wins.\n\nExit or pause, pick the side the next print will embarrass.\n\n$USDT $USDC #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1006-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403523361083619?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T21:41:14.973922Z"
+    },
+    {
+      "id": "939998dd6229",
+      "text": "Truist sees Google selling $120 billion to $130 billion of TPUs to outsiders in 2027, a chip giant on paper.\n\nHow is that a windfall when Alphabet capex already tops operating cash flow?\n\nThat forecast supplies most expected growth next year, so a diversified story now rides on one chip ramp.\n\nFebruary settles it: TPU sales named beside the capex plan, or another bill with no chip line.\n\nShare your read: a real second chip giant, or one forecast carrying the story.\n$GOOGLB $GOOGLX #Alphabet #TPU",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1340-dec28.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-27T22:15:35.868238Z"
     }
   ]
 }
