@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ea82029a406d",
-      "text": "About $10 billion of Bitcoin options expire on Christmas Day, with max pain far above where Bitcoin trades.\n\nAm I supposed to read that as a magnet pulling price up, or just old strikes the market left behind?\n\nAt Sunday's price, 97% of those calls expire worthless, and settlement has landed below max pain every Friday since mid-October in one tracker's record.\n\nMagnet or leftover, which side are you on before Christmas?\n\n$BTC #Bitcoin #Options",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post994-dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T16:31:46.534204Z"
-    },
-    {
       "id": "880866989611",
       "text": "Palantir revenue nearly doubled at 96% growth, yet new contract value grew only 6%, so why do buyers act like the future is signed?\n\nRevenue is money from deals already won; contract value is the next pile being built.\n\nI read that gap as a great present being priced like a guaranteed future.\n\nIf February signings speed up again, the growth crowd was right; if they stay slow, the price borrowed from tomorrow.\n\nSigned future or borrowed future, February settles it.\n\n$PLTRB #Palantir #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post995-dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-27T16:15:22.396011Z"
+    },
+    {
+      "id": "9f7bb1878a54",
+      "text": "Coinbase premium has been negative for 95 straight days, two short of the record.\n\nSorry, where is the US buyer in this bounce if Bitcoin keeps trading cheaper there?\n\nDecember depth near price also thinned while spot volume rose, so the tape got busier as the shelf emptied.\n\nIf premium flips positive before matching the record, the buyer returned; if it sets a new record, the bounce had no US bid.\n\nCall it accumulation only when that premium turns.\n$BTC #Bitcoin #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1329-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403449231110152?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T16:39:24.500843Z"
     }
   ]
 }
