@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a7d8bd73125b",
-      "text": "How does about $90 of collateral borrow $1.21 million, unless the pool stopped counting everyone else?\n\nEVAA says the attacker erased tsTON deposit records again and again, then borrowed against the inflated balance, and admits audits missed the bug.\n\nI read that as the audit badge protecting the brochure, not the depositors.\n\nDefend the badge or defend the depositors: if compensation falls short, only one side was ever covered.\n\n$TON #TON #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance984dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T11:36:32.482450Z"
-    },
-    {
       "id": "8736787e85ee",
       "text": "Ether's futures pile grew 0.71% in coins in Saturday's bounce, while Bitcoin's shrank 1.74%.\n\nBoth rose, so why did only one add new bets?\n\nI thought a rebound means buyers arrived, not sellers carried out.\n\nEther ETFs took fresh money this week; Bitcoin's inflow stayed tiny beside what left.\n\nIs Ether leading, or is Bitcoin the one nobody new showed up for?\n\nIf Monday money follows Ether again, leadership wins; if it rotates to Bitcoin, the weekend fooled me.\n\n$BTC $ETH #Bitcoin #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance985dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T11:12:14.458438Z"
+    },
+    {
+      "id": "525d5fb87391",
+      "text": "800 ETH is already in Tornado Cash, near 88% of the $1.43 million traced across nine chains.\n\nDumb question: if the mixer got paid first, is recovery now just watching 992.85 SOL finish unstaking?\n\nSeven Solana wallets emptied in about 16 seconds across different apps, so dormancy protected nobody once keys were exposed.\n\nIf that SOL moves to a mixer, exposed-key side wins; if investigators name one app flaw first, app-blame side wins.\n$ETH $SOL #WalletSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1319-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403374719226718?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T11:36:40.707805Z"
     }
   ]
 }
