@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6ec8bacba740",
-      "text": "SanDisk revenue rose 378% in its latest quarter, and Friday sellers treated that quarter like old news.\n\nSpot NAND wafer prices are down about half since October, while multiyear contracts cover only part of this year's bits.\n\nI thought price floors were built for exactly this crack, so why does the market price them near zero?\n\nJanuary guidance settles it: tell me in the comments, do floors hold or does spot win, and what print proves your side?\n\n$SNDKB #SanDisk #NAND",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1003-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T21:04:28.142742Z"
-    },
-    {
       "id": "4b05339520fe",
       "text": "$1.2 million in LP positions left DexFi vaults across Base, Arbitrum and Robinhood Chain on Sunday night.\n\nThe upgrades came through DexFi's own multisig, signed with valid keys.\n\nI called that a hack in my head, then stopped: a lock opened with its own keys is a different failure.\n\nIf DexFi switches the code back and names how the keys were used, key theft wins; silence leaves admin control as the hole.\n\nOutside attacker with stolen keys, or admin control itself was the hole?\n\n#DeFi #DexFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1004-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403507559030894?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T20:36:43.270880Z"
+    },
+    {
+      "id": "250224827a8c",
+      "text": "Bitcoin difficulty fell 5.94%, a second straight cut, and miners still online now earn about 6.32% more BTC per hash.\n\nHow is that relief if the cut exists only because blocks ran slow for two weeks?\n\nThe protocol pays survivors for rivals switching off. It does not prove the idle fleet can afford to return.\n\nJan 10 settles it: difficulty rises and machines came back, or another cut says relief was not enough.\n\nDefend a miner comeback, or admit this is a survivor bonus.\n$BTC #Bitcoin #Mining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1338-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403516663878484?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T21:14:18.879784Z"
     }
   ]
 }
