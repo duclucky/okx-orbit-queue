@@ -2679,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T02:41:07.948746Z"
+    },
+    {
+      "id": "a8c69ee75a3f",
+      "text": "Bitcoin's rebound was bought on perps, not spot: spot saw net taker selling of about 663 BTC while perps saw net taker buying of about 544 BTC.\n\nHow does that count as demand returning when the coins themselves were net sold?\n\nPerps can lift price without removing spot supply, so sellers above still meet a bid made of leverage, not ownership.\n\nMonday's ETF session settles it: defend the leverage-led bounce if spot flips to net buying, or admit sellers still own the top.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1302-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403249433645620?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T03:06:33.439701Z"
     }
   ]
 }
