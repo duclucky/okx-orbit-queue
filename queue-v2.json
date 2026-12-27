@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "de708872649f",
-      "text": "Nvidia shares rose 10.7% this week, so why is Congress lining up votes to make China sales harder?\n\nTrump would love to sell lower-level chips to China, yet five bills would narrow that room and deny licenses for the strongest chips.\n\nI read the rally as pricing presidential discretion, not a gate moved to Congress.\n\nThe House alone changes nothing; the Senate must act before this Congress ends.\n\nWhich breaks first, the discretion rally or the bills in the Senate?\n\n$NVDAB #Nvidia #ChipExports",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance991dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T15:03:34.406692Z"
-    },
-    {
       "id": "90f783aaa1a3",
       "text": "Binance took in 32,289 BTC in seven days while all exchanges together gained only 11,815 BTC, and I cannot make that tell one sell story.\n\nThe gap means other exchanges lost coins on net, so this looks less like a rush to sell and more like coins changing venue.\n\nIf the total starts rising with Binance next week, the broad sell story wins and I am wrong.\n\nVenue shuffle or staged selling, the next flow print settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance992dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-27T14:38:27.407060Z"
+    },
+    {
+      "id": "bd60b57686cf",
+      "text": "Wallets collected over $100 million routing Hyperliquid flow in 2026, and none of it reaches the HYPE burn.\n\nHow is this cheaper access when a wallet can charge over double the exchange's own taker fee?\n\nTrust Wallet took $4.14 million on just over half of fomo's volume, so the app is the toll booth, not the venue.\n\nIf January builder fees rise while burn money does not, distribution is eating the token story.\n\nYour side: convenience, or a new toll on old rails?\n$HYPE #Hyperliquid #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1326-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-27T15:09:21.181581Z"
     }
   ]
 }
