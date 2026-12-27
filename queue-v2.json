@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dbe7b1f412d8",
-      "text": "Tether destroyed 474.3 million USDT, then the same amount left its treasury minutes later, so what exactly got destroyed?\n\nA court let the US Marshals liquidate Iran central bank wallets for judgment creditors, yet no public filing confirms a sale or payment.\n\nI call that proof of issuer power, not proof the victims recovered anything.\n\nIf a filing names the buyer and the payout, I will call it recovery; until then, defend calling it a seizure.\n\n$USDT #Tether #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance976dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T07:29:45.661916Z"
-    },
-    {
       "id": "cab3e41d7339",
       "text": "Dogecoin led the six big coins on Saturday, up 4.7% to $0.0502, and somehow the meme coin is the strong one now.\n\nBy Sunday morning it had slipped back under five cents, holding up best while the rest of the board faded harder.\n\nIs that real strength, or just the lightest coin bouncing highest in a short squeeze?\n\nReal strength or lightest bounce, Monday spot buying settles it.\n\n$DOGE #Dogecoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-977.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403309197463441?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T07:09:58.539876Z"
+    },
+    {
+      "id": "76db125ac7a8",
+      "text": "Five entities told the SEC they will run tokenized stock venues, and Rule 611 ends June 21, 2027.\n\nDumb question: if the tokenized benefit is only incidental, why did Citadel call repeal fatally flawed?\n\nAMM pools price from a pool, so a protected quote can move before a blockchain trade executes.\n\nBest execution stays, so price protection moves from hard rule to broker judgment.\n\nCourt blocks it before June 21, Citadel wins; FINRA guidance by March 23, tokenized venues win.\n#TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1311-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-27T07:36:08.964477Z"
     }
   ]
 }
