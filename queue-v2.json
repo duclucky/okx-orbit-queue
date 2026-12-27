@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403275899368342?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T04:54:28.096245Z"
+    },
+    {
+      "id": "d22e2a5331fb",
+      "text": "Curve says the remaining legacy pools are protected, yet Alchemix's same-code pool fell from about $414,000 to about $356,000.\n\nDumb question: if the patch worked, why are users still leaving?\n\nThe drain needed a quiet pool, where a false price sat until the average followed it. A patch can guard code, not confidence.\n\nBalance stabilizes with an Alchemix all-clear, patch wins; another drain, exit-first wins. Share your call: trust the patch, or exit first?\n$CRV #CurveFinance",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1306-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403278393517112?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T05:04:19.673052Z"
     }
   ]
 }
