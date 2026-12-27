@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9235f8b4a36e",
-      "text": "Index funds had to buy Hilton before Monday, yet 21.1 million shares traded Friday for a 0.02% move, and that math confuses me.\n\nWas that forced buying meeting eager sellers, or just a transfer price both sides had already agreed?\n\nMonday's first session without the deadline tells me which story was real, because a drop then means sellers were waiting.\n\nPick eager sellers or agreed transfer and tell me why I am misreading it.\n\n$HLTX #Hilton #Nasdaq100",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-971.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T05:10:36.712095Z"
-    },
-    {
       "id": "f60ad48ce2a7",
       "text": "Grayscale staked 36,256 HYPE for its ETF, yet a16z asked to unstake 510,230 HYPE the same morning, and the smaller number is somehow the bullish headline.\n\nAm I meant to celebrate the lockup and ignore the far bigger unlock?\n\nUnstaking is not selling, even I know that much, but it is the step before selling becomes possible.\n\nIf those coins reach an exchange next, early profit-taking wins; if they sit still or restake, routine trim wins.\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-972.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403278393517112?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T05:04:19.673052Z"
+    },
+    {
+      "id": "381836567426",
+      "text": "Binance's largest ETH accounts are 63.1% long by size.\n\nHyperliquid's biggest tracked accounts are only 32% long by value.\n\nDumb question: when whales point both ways, whose print deserves copying?\n\nEach ratio only sees its own venue's book, so both can be true and neither describes the whole market.\n\nTomorrow's same prints still split, venue label wins; both cohorts land on one side, the split was noise.\n\nDefend one: venue label, or real whale signal?\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1307-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403286529848200?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T05:37:26.882679Z"
     }
   ]
 }
