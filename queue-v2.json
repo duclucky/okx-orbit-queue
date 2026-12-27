@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8c789f9a218e",
-      "text": "Wait, GM traded 75.8 million shares Friday, about nine times Thursday's volume, did a carmaker get nine times more popular overnight?\n\nIndex funds had to buy at Friday's close before GM joins the Nasdaq-100 Monday, so maybe nobody chose this volume, a rulebook did.\n\nMonday settles it: if volume collapses, it was forced flow, and if it stays hot, real buyers showed up.\n\nForced index flow or real demand, which side are you on and why? Explain it to me in the comments.\n\n$GMx #GeneralMotors",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance963dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T01:02:34.828248Z"
-    },
-    {
       "id": "c60034046032",
       "text": "Tokenized funds reached $40.1 billion, but about 62% is Treasury and credit products, so did crypto win or did old finance just change clothes?\n\nCredit is more than half of what actually sits in DeFi, while much Treasury exposure stays whitelist-locked outside it, so the safest asset is the one open finance cannot freely use.\n\nIf that split stays, I will call this record-keeping with a credit side door, not open finance, and defenders of the label can take the other side.\n\n#RWA #TokenizedFunds",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance964dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403212570314289?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T00:36:35.388429Z"
+    },
+    {
+      "id": "86b970969e33",
+      "text": "Bitcoin hashrate is down over 14% from its peak and below 1 ZH/s, yet bulls call the unplugging healthy.\n\nDumb question: do miners leaving make the network stronger, or just cheaper to attack?\n\nDifficulty only rescues margins after machines quit, so the relief proves the stress it is meant to fix.\n\nHashrate reclaims 1 ZH/s after today's adjustment, decentralization wins; another leg down, security bears were right.\n$BTC #Bitcoin #Mining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1298-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403221233256740?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T01:11:45.150888Z"
     }
   ]
 }
