@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0ca902180bae",
-      "text": "The UXLINK hacker lost $7.43 million closing a 72,000 ETH long, and that still does not repay the people he robbed.\n\nAm I missing a recovery step, or did the market collect the money instead of the victims?\n\nIf no freeze or repayment follows, this was punishment by price, not payback, so which one actually counts?\n\n$ETH #Ethereum #UXLINK",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance968dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T03:37:58.485638Z"
-    },
-    {
-      "id": "55519d591777",
-      "text": "Solana let developers test 8 KB post-quantum transactions on Edgenet, yet mainnet still cannot use those signatures, and that gap puzzles me.\n\nIs this real preparation for February, or a headline running ahead of the chain?\n\nA simple post-quantum transfer already fills most of the old size limit, so the bigger transaction is not decoration, it is the admission price.\n\nIf February slips, preparation becomes a promise, so defend preparation or promise in one reply.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance969dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T04:04:21.753890Z"
-    },
-    {
       "id": "d0d616717629",
       "text": "2,038.29 ETH was rescued from a thief and still never reached its owner, so who got saved?\n\nWhitehats outbid a sweeper bot set to pay 99.5% to the block builder, and that bid was paid out to stETH holders.\n\nNow the owner asks LDO holders to compensate him from the DAO treasury.\n\nI call that a rescue for everyone except the victim, and precedent says the vote still ends no.\n\nWhich side do you defend: the owner who lost it, or holders asked to pay for it?\n\n$ETH $LDO #Ethereum #Lido",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-970.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T03:31:14.756357Z"
+    },
+    {
+      "id": "bff1c5e8b413",
+      "text": "Some leveraged ETF payouts could top 10%, and longs in nine perps get no special dividend offset.\n\nDumb question: who is protected here, the long holding through the payout drop, or the venue that rewrote the clock?\n\nHourly funding and a doubled mark cap let margin checks move faster and further before Dec 29 reduce-only.\n\nEx-date drop lands with no offset, venue shield wins; funding covers it in full, long trap was wrong. Venue shield or long trap?\n#LeveragedETF #TradFiPerps",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1304-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403265984805146?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T04:14:13.832288Z"
     }
   ]
 }
