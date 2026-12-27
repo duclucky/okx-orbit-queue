@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9a7512e36cf3",
-      "text": "Twenty-three straight wins, then a $106 million ETH position got liquidated, so how much was skill?\n\nNow the same trader is shorting Bitcoin again. Confidence, or just refusing to sit out?\n\nA streak tells you how often, not what is left when the losing trade arrives.\n\nIf this short closes green, the comeback crowd gets proof; if it gets liquidated, leverage was waiting for a bad day.\n\nCopy the comeback if you believe the wins, fade it if you believe the liquidation.\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance981dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T10:03:30.963612Z"
-    },
-    {
       "id": "7b3dce06fdab",
       "text": "Bitcoin holders are over $400 billion underwater on losers, so why is the net paper loss only $54.3 billion?\n\nAm I supposed to panic at the big number, or calm down because cheap old coins offset most of it?\n\nThe first counts only losers, the second nets winners against them, and long-term holders carry most of the pain.\n\nThat makes the big figure a census of trapped buyers to me, not cash that left.\n\nBottom signal or capitulation fuel, which reading wins before year-end?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance982dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T09:35:24.302877Z"
+    },
+    {
+      "id": "9462e718cd8f",
+      "text": "One Micron token screens at $723.29 today, far below every other Micron token venue.\n\nDumb question: is that a real discount, or an $8 volume print wearing a price tag?\n\nVenue prints cluster near the share reference, so arbitrage has not validated the cheap screen.\n\nMonday's US open settles it: a snap back kills the discount story, a share gap down revives it.\n\nPhantom print, or early warning?\n$MUX #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1316-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403352596935390?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T10:06:11.214664Z"
     }
   ]
 }
