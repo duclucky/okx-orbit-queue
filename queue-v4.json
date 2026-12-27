@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "34dd426f8b18",
-      "text": "$119.8 million of USDf landed in one wallet in three moves, and total supply grew by almost exactly that much the same day.\n\nSo was that fresh demand arriving, or one depositor minting dollars to itself and calling it growth?\n\nNothing left the wallet, and supply is still below last month, so I read one big refill, not a crowd rushing in.\n\nFresh demand or one-wallet refill, the next supply print settles it.\n\n$USDf #FalconFinance",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance980dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T09:35:16.566683Z"
-    },
-    {
       "id": "9a7512e36cf3",
       "text": "Twenty-three straight wins, then a $106 million ETH position got liquidated, so how much was skill?\n\nNow the same trader is shorting Bitcoin again. Confidence, or just refusing to sit out?\n\nA streak tells you how often, not what is left when the losing trade arrives.\n\nIf this short closes green, the comeback crowd gets proof; if it gets liquidated, leverage was waiting for a bad day.\n\nCopy the comeback if you believe the wins, fade it if you believe the liquidation.\n\n$BTC $ETH #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance981dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403339984258903?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T09:15:02.977928Z"
+    },
+    {
+      "id": "755dced76909",
+      "text": "Four Treasury Council votes just approved moving 20 billion TEL, 20% of supply, into a treasury budget.\n\nHow is that not dilution if the cap stays 100 billion but dormant coins start paying bills?\n\nHolders keep one-to-one upgrade rights, so the bet is 20 billion of the 60 billion legacy TEL never shows up.\n\nDec. 31 allocation lands, forecast holds; upgrades run past it, treasury owes the difference.\n$TEL #Telcoin #Governance",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1315-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-27T09:35:24.302877Z"
     }
   ]
 }
