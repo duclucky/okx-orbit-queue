@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4cc83ff9ebc3",
-      "text": "Wait, WLD futures volume was more than six times spot volume, so who actually bought the coin?\n\nShorts were 84% of liquidations, and no confirmed link ties the rally to OpenAI or token demand.\n\nI do not get calling that demand when forced buybacks can do the lifting.\n\nIf spot keeps lagging futures, the squeeze story wins and my dumb question was the tell.\n\nReal buyers or a squeeze wearing a breakout costume, which one is it?\n\n$WLD #Worldcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance961dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T00:04:34.236868Z"
-    },
-    {
       "id": "d56ed7fee1c5",
       "text": "Wait, a fresh wallet pulled 350 billion PEPE off Binance and holds no ETH, so how is it supposed to move any of it?\n\nThat is a fortune parked in a wallet that cannot pay gas, which sounds less like conviction and more like a locked drawer.\n\nAnd it is only 0.08% of supply, so calling one stuck wallet accumulation feels generous to me.\n\nUntil ETH lands in that wallet, I am calling it a locked drawer, not accumulation, and the bulls can argue with the empty gas tank.\n\n$PEPE #Pepe",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance962dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-26T23:42:12.799654Z"
+    },
+    {
+      "id": "92f18255578f",
+      "text": "$3.53 billion of tokenized stocks now trade onchain, and the SEC is getting credit for a market offshore issuers already captured.\n\nHow can Washington claim the win when the biggest issuers sit offshore?\n\nThe market peaked in November and had already slipped 8.4% by Dec 13, before this rule filing could explain the sixfold year.\n\nIf the Dec 31 total reclaims that peak, permission mattered; if it stays below, the credit story fails. Offshore capture or US adoption?\n#TokenizedStocks #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1296-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-27T00:09:01.515115Z"
     }
   ]
 }
