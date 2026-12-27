@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cab3e41d7339",
-      "text": "Dogecoin led the six big coins on Saturday, up 4.7% to $0.0502, and somehow the meme coin is the strong one now.\n\nBy Sunday morning it had slipped back under five cents, holding up best while the rest of the board faded harder.\n\nIs that real strength, or just the lightest coin bouncing highest in a short squeeze?\n\nReal strength or lightest bounce, Monday spot buying settles it.\n\n$DOGE #Dogecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-977.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T08:05:38.354456Z"
-    },
-    {
       "id": "8a3d3d24e513",
       "text": "Gala's own bridge admin minted 3.5 billion GALA in one block, so who was the bridge guarding against?\n\nThe same key unpaused it, emptied the reserves, then paused it again six minutes later.\n\nThat is not a code bug to me, that is one key holding the whole vault door.\n\nGala still had said nothing by Saturday, so the silence is part of the damage.\n\nIf its statement blames a stolen key, I will call it a custody failure; if not, defend trusting that bridge again.\n\n$GALA #GalaGames",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-978.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T07:36:08.964477Z"
+    },
+    {
+      "id": "ade360a4890e",
+      "text": "Five addresses hold JPYSC, and it only leaves SBI's exchange on Jan. 6.\n\nDumb question: is that a yen stablecoin circulating, or a balance wearing a token costume?\n\nA tax form, not the chain, kept it locked inside since June, so supply never proved circulation.\n\nAfter the door opens, do outside wallets fill up, or does the costume stay on?\n#JPYSC #Stablecoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1312-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403328413830523?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T08:27:51.764677Z"
     }
   ]
 }
