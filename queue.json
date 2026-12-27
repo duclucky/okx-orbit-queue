@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ee1b5f0bca4d",
-      "text": "Alnylam shares are down 56.7% this year, and Monday the Nasdaq-100 removes the stock anyway.\n\nFriday still traded 16.2 million shares and closed green, so somebody was buying the forced exit, not running from it.\n\nCapitulation done or one more leg down, which side are you defending?\n\n$ALNYX #Alnylam",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-975.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T07:07:58.278446Z"
-    },
-    {
       "id": "dbe7b1f412d8",
       "text": "Tether destroyed 474.3 million USDT, then the same amount left its treasury minutes later, so what exactly got destroyed?\n\nA court let the US Marshals liquidate Iran central bank wallets for judgment creditors, yet no public filing confirms a sale or payment.\n\nI call that proof of issuer power, not proof the victims recovered anything.\n\nIf a filing names the buyer and the payout, I will call it recovery; until then, defend calling it a seizure.\n\n$USDT #Tether #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance976dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403302642162452?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T06:43:06.014975Z"
+    },
+    {
+      "id": "d27cba1f920c",
+      "text": "BitMart users cannot withdraw, while Brickken says about $71,000 of its tokens left a BitMart wallet and sold.\n\nDumb question: frozen for users, so who moved first, a hacker or the wallet guards?\n\nThe founder blames liquidators for delaying the safekeeping move; no reply, claims not open. The freeze stops owners, not movers.\n\nJan. 6 report names who authorized it, blame gets an address; silence leaves it floating. Share your call: delayed guard, or founder passing blame?\n#BitMart #CryptoExchange",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1310-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403309197463441?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T07:09:58.539876Z"
     }
   ]
 }
