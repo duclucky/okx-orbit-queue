@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6f065f244b03",
-      "text": "Old Bitcoin wallets moved 1.84 million BTC in a month, so why read every moved coin as a sold coin?\n\nA move only means an old coin changed address, and Glassnode found about 86% of the oldest coins that moved in the crash stayed with the same owner.\n\nI read this as a custody reshuffle with real selling mixed in, not a clean exit by long-term holders.\n\nCustody reshuffle or quiet distribution, which side does the next exchange-inflow print support?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance988dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T13:32:04.000574Z"
-    },
-    {
       "id": "a4830b43219a",
       "text": "Coinbase may take 24% of a losing Bitcoin sale, so is the tax now on the sale instead of the profit?\n\nThe cut uses gross proceeds when a W-9 is unverified, and even a BTC-to-ETH swap can count with no dollars received.\n\nIf paperwork can block the exit or shrink it first, is that normal broker plumbing or a trap for old accounts?\n\n$BTC $ETH #Bitcoin #Coinbase",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance989dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403397800137237?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T13:10:23.613039Z"
+    },
+    {
+      "id": "e9275649185c",
+      "text": "13 coins keep trading spot on Gate tomorrow while their collateral value goes to zero.\n\nAm I dumb, or does COMP sitting beside 0G on that list say the risk desk stopped grading projects?\n\nNo per-coin reason was given, only a Dec 28 deadline to top up, repay, or face a higher margin level.\n\nIf forced selling prints tomorrow, risk management protected the house, and borrowers paid for the calendar.\n\n$COMP $1INCH $0G #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1323-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403404315575723?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T13:37:00.500234Z"
     }
   ]
 }
