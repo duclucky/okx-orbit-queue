@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8736787e85ee",
-      "text": "Ether's futures pile grew 0.71% in coins in Saturday's bounce, while Bitcoin's shrank 1.74%.\n\nBoth rose, so why did only one add new bets?\n\nI thought a rebound means buyers arrived, not sellers carried out.\n\nEther ETFs took fresh money this week; Bitcoin's inflow stayed tiny beside what left.\n\nIs Ether leading, or is Bitcoin the one nobody new showed up for?\n\nIf Monday money follows Ether again, leadership wins; if it rotates to Bitcoin, the weekend fooled me.\n\n$BTC $ETH #Bitcoin #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance985dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T12:10:43.757444Z"
-    },
-    {
       "id": "ceca679bf749",
       "text": "Nasdaq waived a 30-day wait for 3x Bitcoin and Ether funds, so why can nobody buy one?\n\nThe listing rule is live, but the registration is not effective, with no ticker, fee or launch date.\n\nI thought cleared meant open, and cleared only means the door is unlocked from the other side.\n\nThe funds would hold futures, not coins, if that second gate opens.\n\nReal launch coming or paperwork trophy: which side are you on, and why? Tell me in the comments.\n\n$BTC $ETH #Bitcoin #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance986dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403374719226718?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T11:36:40.707805Z"
+    },
+    {
+      "id": "6755d75678e4",
+      "text": "Coinbase took 45.0% of tokenized-stock volume in 30 days, $5.1 billion, more than Robinhood, xStocks and bStocks combined.\n\nHow does the issuer with a tiny Nvidia token out-trade the giants holding the assets?\n\nAave collateral use gives its tokens a second job in loans, so the same inventory can turn over in pools.\n\nIf the next Dune print cuts Coinbase below those three combined, churn wins; if the lead holds, plumbing wins.\n\nReal demand, or collateral churn?\n$NVDAC #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1320-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403384984051154?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T12:18:57.856246Z"
     }
   ]
 }
