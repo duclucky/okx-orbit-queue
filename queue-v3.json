@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0606c0d62275",
-      "text": "Sixty-seven issuers, Nvidia and Apple included, objected to tokenised copies of their shares, so whose stock is it?\n\nThe SEC gives issuers 30 days, and a timely objection is conclusive, no appeal, no expiry.\n\nI thought tokenising a share needed a buyer and a blockchain, not the company's permission.\n\nIf objections get withdrawn, open market lives; if the list grows, permission was the product.\n\nPermission market or open market: defend your side.\n\n#TokenizedStocks #RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance987dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T13:03:43.207143Z"
-    },
-    {
       "id": "6f065f244b03",
       "text": "Old Bitcoin wallets moved 1.84 million BTC in a month, so why read every moved coin as a sold coin?\n\nA move only means an old coin changed address, and Glassnode found about 86% of the oldest coins that moved in the crash stayed with the same owner.\n\nI read this as a custody reshuffle with real selling mixed in, not a clean exit by long-term holders.\n\nCustody reshuffle or quiet distribution, which side does the next exchange-inflow print support?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance988dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403389140566544?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T12:34:55.485452Z"
+    },
+    {
+      "id": "647366647387",
+      "text": "Bittensor burned 11,147 TAO by Dec. 27, yet supply still grows about 2,600 a day.\n\nAm I dumb, or is that slower inflation with better marketing, not deflation?\n\nThe tax drains subnet pool reserves, not exchange buybacks, so no buyer must show up for the burn to print.\n\nIf volume fades while the burn holds, attention lifted price; if price holds as volume cools, supply matters.\n\nCall it deflation only when net supply turns negative.\n\n$TAO #Bittensor #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1322-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403397800137237?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T13:10:23.613039Z"
     }
   ]
 }
