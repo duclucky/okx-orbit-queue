@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d0d616717629",
-      "text": "2,038.29 ETH was rescued from a thief and still never reached its owner, so who got saved?\n\nWhitehats outbid a sweeper bot set to pay 99.5% to the block builder, and that bid was paid out to stETH holders.\n\nNow the owner asks LDO holders to compensate him from the DAO treasury.\n\nI call that a rescue for everyone except the victim, and precedent says the vote still ends no.\n\nWhich side do you defend: the owner who lost it, or holders asked to pay for it?\n\n$ETH $LDO #Ethereum #Lido",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-970.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T04:32:14.493658Z"
-    },
-    {
       "id": "9235f8b4a36e",
       "text": "Index funds had to buy Hilton before Monday, yet 21.1 million shares traded Friday for a 0.02% move, and that math confuses me.\n\nWas that forced buying meeting eager sellers, or just a transfer price both sides had already agreed?\n\nMonday's first session without the deadline tells me which story was real, because a drop then means sellers were waiting.\n\nPick eager sellers or agreed transfer and tell me why I am misreading it.\n\n$HLTX #Hilton #Nasdaq100",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-971.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403265984805146?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T04:14:13.832288Z"
+    },
+    {
+      "id": "695154ed4eb8",
+      "text": "At least 52 of 1,120 white paper links in the EU MiCA register fail, yet ESMA told investors on Dec 15 to check it.\n\nHow does a dead link verify anything, and who owns the error when national regulators supply the data?\n\nListed papers were not reviewed or approved anyway, so it proves notification, not safety.\n\nThat is a pointer to a spreadsheet, not a check an investor can finish.\n\nNext weekly file still has dead links, directory wins; links fixed, verification starts.\n#MiCA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1305-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403275899368342?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T04:54:28.096245Z"
     }
   ]
 }
