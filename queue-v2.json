@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "db9d3ef35ef3",
-      "text": "USDT supply shrank about $4.9 billion in a month, so why call that dry powder waiting to return?\n\nUSDC added only about $500 million over the same stretch.\n\nThat gap says most redeemed dollars never reappeared as another major stablecoin.\n\nIf total supply falls again on the next print, exit wins; if USDT supply stabilizes, pause wins.\n\nExit or pause, pick the side the next print will embarrass.\n\n$USDT $USDC #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1006-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T22:31:43.488626Z"
-    },
-    {
       "id": "60b563e9704a",
       "text": "Tesla shares gained about 13% in a week on FSD wins, pricing software like it already changed the earnings base.\n\nThe FSD run rate adds only about 8% to 2027 earnings, so are buyers paying for subscriptions or for robotaxis with no revenue line yet?\n\nLate January needs subscription growth near the old pace; slow growth leaves robotaxis carrying the price alone.\n\nSubscriptions or robotaxis, which one is carrying this price?\n\n$TSLAB #Tesla #FSD",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1007-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T22:15:35.868238Z"
+    },
+    {
+      "id": "841d0cb51af8",
+      "text": "8,698.8 BTC left OKX for one wallet in two months, and it sits about $112 million below withdrawal value.\n\nSorry, how is that whale conviction if nobody knows whether the wallet is one holder or a custodian?\n\nAnother 359.3 BTC arrived Dec 27 near 03:00 UTC, matching its other December pulls, which looks scheduled, not brave.\n\nIf another pull lands near that hour by Dec 31, call it a sweep program; if coins head back to an exchange, the conviction story dies.\n$BTC #Bitcoin #WhaleAlert",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1341-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403537292505993?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T22:38:03.645547Z"
     }
   ]
 }
