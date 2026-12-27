@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a4830b43219a",
-      "text": "Coinbase may take 24% of a losing Bitcoin sale, so is the tax now on the sale instead of the profit?\n\nThe cut uses gross proceeds when a W-9 is unverified, and even a BTC-to-ETH swap can count with no dollars received.\n\nIf paperwork can block the exit or shrink it first, is that normal broker plumbing or a trap for old accounts?\n\n$BTC $ETH #Bitcoin #Coinbase",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance989dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T14:04:52.209144Z"
-    },
-    {
       "id": "27419f427d14",
       "text": "103 nominees cleared in one vote just after midnight, including new commissioners at the SEC and CFTC.\n\nHow does a senator approve a crypto regulator without ever voting on that regulator by name?\n\nTheir terms run as far as 2031, well past the January handover of the Senate majority.\n\nDefend that as normal staffing or admit the package did the approving, because both stories cannot be true.\n\n#CryptoRegulation",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post990-dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403404315575723?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T13:37:00.500234Z"
+    },
+    {
+      "id": "fab4c94e82e3",
+      "text": "$1.85 billion in Christmas-week stock-token volume is circulating with no tracker or exchange confirming it.\n\nIs that 24/7 demand, or swaps and transfers counted twice, when verified weekend trading averaged $204 million a day?\n\nCounting both a swap and its transfer can make one trade print twice, which is the gap no dashboard has closed.\n\nWill a year-end settlement report land near that total, or will the counting method shrink it?\n$NVDAX #TokenizedStocks #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1324-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403411112551557?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T14:05:34.744062Z"
     }
   ]
 }
