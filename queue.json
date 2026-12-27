@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d56ed7fee1c5",
-      "text": "Wait, a fresh wallet pulled 350 billion PEPE off Binance and holds no ETH, so how is it supposed to move any of it?\n\nThat is a fortune parked in a wallet that cannot pay gas, which sounds less like conviction and more like a locked drawer.\n\nAnd it is only 0.08% of supply, so calling one stuck wallet accumulation feels generous to me.\n\nUntil ETH lands in that wallet, I am calling it a locked drawer, not accumulation, and the bulls can argue with the empty gas tank.\n\n$PEPE #Pepe",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance962dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T00:31:08.340711Z"
-    },
-    {
       "id": "8c789f9a218e",
       "text": "Wait, GM traded 75.8 million shares Friday, about nine times Thursday's volume, did a carmaker get nine times more popular overnight?\n\nIndex funds had to buy at Friday's close before GM joins the Nasdaq-100 Monday, so maybe nobody chose this volume, a rulebook did.\n\nMonday settles it: if volume collapses, it was forced flow, and if it stays hot, real buyers showed up.\n\nForced index flow or real demand, which side are you on and why? Explain it to me in the comments.\n\n$GMx #GeneralMotors",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance963dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T00:09:01.515115Z"
+    },
+    {
+      "id": "37059cc6b0df",
+      "text": "Iran claims 4 tankers hit Hormuz mines Friday, names none, while transits run 80% below normal.\n\nDumb question: if Washington is right on mines, why is the strait still empty?\n\nNo maritime authority confirmed a strike; an AFP attack review found no mine case.\n\nTwo Iranian forces publish separate counts that may overlap, so headlines grow with no named ship.\n\nMonday crude gaps up with a named vessel, claim side wins; calm Brent, thin traffic, denial wins mines, not the strait.\n#Hormuz #Oil",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1297-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403212570314289?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T00:36:35.388429Z"
     }
   ]
 }
