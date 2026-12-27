@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5664fee56f58",
-      "text": "Ethereum burned just 15 ETH in a day, against a 187 ETH daily average this month, so where did the deflation go?\n\nI thought busy blocks were supposed to shrink supply, not leave issuance almost untouched.\n\nIf tomorrow's burn stays near this level, cheap blocks win; if it jumps back, Sunday was just quiet.\n\n$ETH #Ethereum #ETHBurn",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1002-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T20:32:51.994620Z"
-    },
-    {
       "id": "6ec8bacba740",
       "text": "SanDisk revenue rose 378% in its latest quarter, and Friday sellers treated that quarter like old news.\n\nSpot NAND wafer prices are down about half since October, while multiyear contracts cover only part of this year's bits.\n\nI thought price floors were built for exactly this crack, so why does the market price them near zero?\n\nJanuary guidance settles it: tell me in the comments, do floors hold or does spot win, and what print proves your side?\n\n$SNDKB #SanDisk #NAND",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1003-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T20:14:38.282856Z"
+    },
+    {
+      "id": "7aa56a124531",
+      "text": "Cardano's 520 million ADA ceiling has 13.2% DRep support and needs over 50% by Jan. 9.\n\nAm I dumb for asking why a cap that releases no money is losing 68 to 18?\n\nThe old 500 million limit is 91% withdrawn, so No does not stop spending, it leaves 2027 with no boundary.\n\nIntersect reviews rival budgets Dec. 28, so this reads like a veto looking for a plan.\n\nStill under 50% on Jan. 9 and the ceiling crowd lost; flip it and the No camp was bargaining.\n$ADA #Cardano #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1337-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403507559030894?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T20:36:43.270880Z"
     }
   ]
 }
