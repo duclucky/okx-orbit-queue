@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ceca679bf749",
-      "text": "Nasdaq waived a 30-day wait for 3x Bitcoin and Ether funds, so why can nobody buy one?\n\nThe listing rule is live, but the registration is not effective, with no ticker, fee or launch date.\n\nI thought cleared meant open, and cleared only means the door is unlocked from the other side.\n\nThe funds would hold futures, not coins, if that second gate opens.\n\nReal launch coming or paperwork trophy: which side are you on, and why? Tell me in the comments.\n\n$BTC $ETH #Bitcoin #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance986dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T12:33:24.640243Z"
-    },
-    {
       "id": "0606c0d62275",
       "text": "Sixty-seven issuers, Nvidia and Apple included, objected to tokenised copies of their shares, so whose stock is it?\n\nThe SEC gives issuers 30 days, and a timely objection is conclusive, no appeal, no expiry.\n\nI thought tokenising a share needed a buyer and a blockchain, not the company's permission.\n\nIf objections get withdrawn, open market lives; if the list grows, permission was the product.\n\nPermission market or open market: defend your side.\n\n#TokenizedStocks #RWA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance987dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403384984051154?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T12:18:57.856246Z"
+    },
+    {
+      "id": "5919912755a3",
+      "text": "Antarctic Wallet called funds completely safe after 178 ETH had already left the thief's wallet.\n\nHow does that work when tracing counts about 1,565 ETH reaching it and the company gives no loss figure?\n\nA custodial balance is only a claim on the company, so the reserve pledge is the whole product while servers stay off.\n\nIf balances return with a loss figure, the pledge was real; if numbers stay missing, users carried the risk, and safe notice loses to late confession.\n$ETH #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1321-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403389140566544?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T12:34:55.485452Z"
     }
   ]
 }
