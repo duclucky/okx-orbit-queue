@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c60034046032",
-      "text": "Tokenized funds reached $40.1 billion, but about 62% is Treasury and credit products, so did crypto win or did old finance just change clothes?\n\nCredit is more than half of what actually sits in DeFi, while much Treasury exposure stays whitelist-locked outside it, so the safest asset is the one open finance cannot freely use.\n\nIf that split stays, I will call this record-keeping with a credit side door, not open finance, and defenders of the label can take the other side.\n\n#RWA #TokenizedFunds",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance964dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T01:34:59.200022Z"
-    },
-    {
       "id": "84467f2811b8",
       "text": "About 96% of Bitcoin's net gain yesterday arrived in the first two hours, and the rest of the day mostly just defended it.\n\nSpot buyers paid up first, then short covering did the urgent buying, which sounds less like fresh demand arriving all day and more like a squeeze finishing early.\n\nIf Monday's US session pushes through Saturday's high on spot volume, I will drop the squeeze read.\n\nTwo-hour squeeze or real demand taking a rest, Monday settles it and I am on the squeeze side.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-965.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403221233256740?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T01:11:45.150888Z"
+    },
+    {
+      "id": "b2f44d76abff",
+      "text": "1,199 BTC landed at a Binance-labeled address with a viral +$2.2 million profit label attached.\n\nHow is that profit when the same lot left in August and came back worth roughly $16 million less?\n\nTwo blocks later it was swept toward cold storage, and large transfers netted to an outflow that day.\n\nIf it moves to a hot wallet and sells this week, the dump call wins; if it sits cold, the screenshot was the trade.\n\nTell me your side: dump loading or reserve shuffle?\n$BTC #Bitcoin #WhaleAlert",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1299-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403227276541546?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T01:36:23.597452Z"
     }
   ]
 }
