@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "64ee184c4bd2",
-      "text": "Medline traded 83.0 million shares Friday, about seven times Thursday, and still closed down, so who was the index buying for?\n\nIt joins the Nasdaq-100 Monday, yet the close sat below the day's average price after an intraday high.\n\nWas that forced buying meeting eager sellers, or just a crowded door before Monday? Defend your side.\n\n$MDLNX #Medline #Nasdaq100",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance979dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T08:59:01.171107Z"
-    },
-    {
       "id": "34dd426f8b18",
       "text": "$119.8 million of USDf landed in one wallet in three moves, and total supply grew by almost exactly that much the same day.\n\nSo was that fresh demand arriving, or one depositor minting dollars to itself and calling it growth?\n\nNothing left the wallet, and supply is still below last month, so I read one big refill, not a crowd rushing in.\n\nFresh demand or one-wallet refill, the next supply print settles it.\n\n$USDf #FalconFinance",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance980dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T08:48:16.580419Z"
+    },
+    {
+      "id": "908ce888807d",
+      "text": "BIGTIME spiked about 121% on spot today, yet its perp never printed that wick.\n\nDumb question: did buyers find value, or did a thin spot book print a price futures refused to believe?\n\nFunding hit the minus 2% floor, so shorts paid longs while open interest roughly tripled, with no announcement.\n\nIf funding stays pinned while spot holds, squeeze wins; if it normalizes as price fades, the wick was the trade.\n\nShare your side: real repricing, or a price late chasers pay for?\n$BIGTIME #BIGTIME",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1314-dec27.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403339984258903?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-27T09:15:02.977928Z"
     }
   ]
 }
