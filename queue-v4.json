@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e8cadd33700d",
-      "text": "Tokenized stocks did $89.8 billion on DEXs, about 108 times last year, so why am I not cheering?\n\nBirdeye itself says memecoin launchpads used stock tokens as the quote asset, so part of that volume is meme traffic wearing a Nvidia or Tesla costume, and I read supply, not turnover.\n\nIf supply keeps climbing after meme volume cools, adoption wins; if both fade together, the casino-chip side was right.\n\n#TokenizedStocks #RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance983dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T11:06:10.540756Z"
-    },
-    {
       "id": "a7d8bd73125b",
       "text": "How does about $90 of collateral borrow $1.21 million, unless the pool stopped counting everyone else?\n\nEVAA says the attacker erased tsTON deposit records again and again, then borrowed against the inflated balance, and admits audits missed the bug.\n\nI read that as the audit badge protecting the brochure, not the depositors.\n\nDefend the badge or defend the depositors: if compensation falls short, only one side was ever covered.\n\n$TON #TON #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance984dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-27T10:36:11.576004Z"
+    },
+    {
+      "id": "33c4cfd8efbf",
+      "text": "$1.37 million is all the 2x Dogecoin ETF gathered, and 21shares is closing it with five other funds.\n\nDumb question: if doubling DOGE was the pitch, why did buyers never arrive?\n\nA 1.89% fee on assets that small cannot carry a leveraged wrapper, so shelf space became the product.\n\nA late asset surge before the Jan. 4 halt would refute me; silence into Jan. 8 cash confirms it.\n\nName your side: dead product cleaned up, or demand that never existed.\n$DOGE $HYPE $SUI #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1318-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-27T11:12:14.458438Z"
     }
   ]
 }
