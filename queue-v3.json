@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2962b1cb04d3",
-      "text": "Bybit INIT longs pay 1.0645% every eight hours while Bitget shorts pay 0.9996%, and that makes no sense to me.\n\nIs one crowd simply wrong, or does funding only measure which room got too full?\n\nEach venue prices its own perpetual, so I think the rent is local and the coin owes nobody a direction.\n\nIf the spread collapses with no big price move, the local-room read wins.\n\nLocal rooms or one crowd is wrong, tell me your side in the comments and why.\n\n$INIT #Initia #FundingRate",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance966dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T02:36:56.471579Z"
-    },
-    {
       "id": "c27b647d601c",
       "text": "Alibaba hit a CNY30 billion AI revenue run rate three months early, yet shares barely moved Friday, and that shrug confuses me.\n\nIs AI too small to matter, or is the shrinking marketplace eating the good news?\n\nCloud grows fast while e-commerce revenue fell last quarter, so both can be true.\n\nIf AI keeps beating plan while commerce shrinks, Alibaba is a cloud company carrying a mall.\n\nCloud company carrying a mall, or mall with a cloud side business, defend your label.\n\n$BABAB #Alibaba #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance967dec20.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403235619135648?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T02:10:41.707579Z"
+    },
+    {
+      "id": "5ddd80f92122",
+      "text": "Qureshi graded his stablecoin supply call a miss, and the 8% shrink is half the story.\n\nHow can adoption be dead when payment volume grew about 50%?\n\nHe forecast a large expansion, so turnover carried the year: the same balances recycled through payments instead of new dollars arriving.\n\nIf January payment volume falls while supply stays flat, velocity was a one-year trick.\n\nCall it failed adoption if payments fade in January, or admit the supply chart measured the wrong thing.\n\n#Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1301-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-27T02:41:07.948746Z"
     }
   ]
 }
