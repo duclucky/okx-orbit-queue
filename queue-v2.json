@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c27b647d601c",
-      "text": "Alibaba hit a CNY30 billion AI revenue run rate three months early, yet shares barely moved Friday, and that shrug confuses me.\n\nIs AI too small to matter, or is the shrinking marketplace eating the good news?\n\nCloud grows fast while e-commerce revenue fell last quarter, so both can be true.\n\nIf AI keeps beating plan while commerce shrinks, Alibaba is a cloud company carrying a mall.\n\nCloud company carrying a mall, or mall with a cloud side business, defend your label.\n\n$BABAB #Alibaba #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance967dec20.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-20T03:10:20.823483Z"
-    },
-    {
       "id": "0ca902180bae",
       "text": "The UXLINK hacker lost $7.43 million closing a 72,000 ETH long, and that still does not repay the people he robbed.\n\nAm I missing a recovery step, or did the market collect the money instead of the victims?\n\nIf no freeze or repayment follows, this was punishment by price, not payback, so which one actually counts?\n\n$ETH #Ethereum #UXLINK",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance968dec20.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403249433645620?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-27T03:06:33.439701Z"
+    },
+    {
+      "id": "5b3441e6519d",
+      "text": "Metaplanet received 2,272 BTC, yet tracked wallets show 25,837 BTC against 44,000 reported in October.\n\nDumb question: fresh accumulation, or applause for an inflow into a denominator nobody can see?\n\nIt stopped disclosing wallets on Dec 1 and may sell about 15% of holdings, so a QCP transfer proves movement, not intent.\n\nNext disclosure rises, accumulation wins; flat or lower, this was plumbing.\n\nTell me your side: accumulation or plumbing?\n$BTC #Bitcoin #Metaplanet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1303-dec27.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-27T03:31:14.756357Z"
     }
   ]
 }
