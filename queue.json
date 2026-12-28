@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cb3b91037841",
-      "text": "A treasury company sold 70,000 SOL for debt and closed its share-sale program on the same day, which leaves the coin as the only tap.\n\nAm I missing a third door, or does every next payment now come out of the same 302,000 SOL?\n\nManagement calls it strengthening the balance sheet, and shareholders dodge dilution while SOL holders absorb the supply.\n\nIs this discipline that protects shareholders, or a forced seller with a cleaner label?\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1054-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T22:31:29.615451Z"
-    },
-    {
       "id": "024691c02eb4",
       "text": "Anthropic joined the Nasdaq-100 and closed down 4.2% Monday, so the forced index bid looked optional.\n\nAm I dumb for thinking index funds had to buy, or did Friday buyers use that bid as an exit door?\n\nShares recovered much of the intraday drop, so a bid existed below Friday's record price.\n\nIf Tuesday cannot reclaim $155.07, Friday buyers paid for a calendar event, not a floor.\n\nCalendar bid or exit door: Tuesday's close makes one side eat the other's story.\n\n$ANTB #Anthropic",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1055-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403883364515492?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T22:06:36.587585Z"
+    },
+    {
+      "id": "4e9e1be78c9b",
+      "text": "Micron closed down 1.8% after CXMT left the Pentagon list, and SanDisk closed up 0.3%.\n\nDumb question: am I dumb, or did the market finally read which memory each one sells?\n\nCXMT makes DRAM, Micron's chip, not SanDisk's NAND flash.\n\nThe morning treated both as one memory trade, and the close sorted the rival from the bystander.\n\nDefend the group trade if SanDisk falls with Micron again on Dec. 29, or admit only one got a new competitor.\n$MUB $SNDKB #Micron #SanDisk",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1389-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403890154827003?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T22:33:32.181902Z"
     }
   ]
 }
