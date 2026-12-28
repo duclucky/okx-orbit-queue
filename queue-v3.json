@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c6250882d151",
-      "text": "Nine hours after losing 777,349 USDT, the MYTH vault held more stablecoins than before the attack, so did it recover or sell the hole to its own pool?\n\nHow is that a rescue if the pool ended 109,969 USDT poorer than before the attack?\n\nRecovery if the project refills the pool, loss-shifting if liquidity providers keep the cheaper token.\n\n$MYTH #BNBChain",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1026-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T08:31:09.106442Z"
-    },
-    {
       "id": "631aef73aaf0",
       "text": "Baird cut its Nebius target to $110, almost exactly where the shares traded Friday, so is the upside already gone?\n\nWall Street's average target is $215, nearly double that, which makes one camp look silly.\n\nAm I looking at a financing scare at full price, or a builder the bears already marked down?\n\nIf Monday's close clears $110 and holds, the financing-scare camp has explaining to do.\n\nCall it a financing scare only if Monday cannot hold above that target.\n\n$NBISB #Nebius #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1027-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403679979560544?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T08:19:11.998692Z"
+    },
+    {
+      "id": "e9888f87d85a",
+      "text": "Singapore charged Megaspeed over 576 Nvidia-chip servers worth about $161.84 million.\n\nSorry, if this was smuggling, why does the charge name fraud proceeds and leave Nvidia itself uncharged?\n\nThe bill lands on intermediaries first, so any token discount prices compliance fear, not a Nvidia fine.\n\nMonday erasing that discount kills the fear; a discount that survives the US session says intermediaries are enough.\n$NVDAB #NVIDIA #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1361-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403685008658151?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T08:38:49.121609Z"
     }
   ]
 }
