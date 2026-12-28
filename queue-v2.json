@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403663526308432?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T07:11:29.144634Z"
+    },
+    {
+      "id": "abd4ac31e75c",
+      "text": "Only 18 of 414 early Zcash miner blocks backed freezing Sapling on Jan 12, while 95.7% stayed silent.\n\nIf privacy holders are in danger, why is about 98% of Sapling's 241.5K ZEC still sitting there?\n\nSilence is not consent here: no client has merged the freeze height, so Jan 12 is a date looking for miners.\n\nFreeze camp needs ballots and code by Jan 5; precaution skeptics win if both stay missing.\n$ZEC #Zcash #Privacy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1359-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403668692007977?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T07:32:25.399406Z"
     }
   ]
 }
