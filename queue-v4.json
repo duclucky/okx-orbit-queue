@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f7757fd78f62",
-      "text": "Bitmine crossed its Ethereum finish line by only 953 ETH, reaching 5% of total supply.\n\nTom Lee called that level a hard cap, so does the weekly buying just stop now?\n\nA buyer that showed up every week was part of the bid, even when the purchases shrank.\n\nIf the next update shows no new ETH, the cap was real and that bid is gone.\n\nFinished buyer or new target, tell me which side you are on and why.\n\n$ETH #Ethereum #Bitmine",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1041-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T16:07:24.676746Z"
-    },
-    {
-      "id": "f73daaea715f",
-      "text": "Frozen ETH and ARB helped Binance recover about $51.34 million this month from a $6.4 billion hack.\n\nAm I dumb for reading that as the freeze button working, not the stolen money coming home?\n\nIf the next recovery print stays this small beside the loss, the freeze-button side wins and my recovery headline was generous.\n\nFreeze button works or recovery headline oversells it, the next recovery print settles it.\n\n$ETH $ARB #Ethereum #Arbitrum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1042-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T16:31:36.446784Z"
-    },
-    {
       "id": "f9ae8fda2e23",
       "text": "Nvidia shares rose 3.1% premarket after the Senate unanimously backed tighter chip export controls.\n\nAm I dumb for reading that as buyers pricing the House as a rubber stamp that never lands?\n\nShares are still down more than 40% from early-October highs, but tracking exported chips still costs sales or compliance.\n\nIf the House passes it too, this relief was rented; if the bill stalls, bulls called the bluff.\n\nHouse passes or bill stalls, which side is the bounce betting on?\n\n$NVDAB #Nvidia #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1043-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403793779539525?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T16:02:21.663489Z"
+    },
+    {
+      "id": "a157eb643ce8",
+      "text": "Zhipu fell 19.32% to HK$380 today, and MiniMax fell 11.13% beside it.\n\nHow is that just a weak Hong Kong tape if the flagship model slipped again?\n\nReports tie GLM-5.5's delay to overseas GPU access under US export controls, with a Jan. 8 lockup expiry next.\n\nIf the model ships before that lockup and the shares still bleed, delay was never the real bill; if they rebound first, sellers overcharged for it.\n\n$ZHIPUB $MINIMAXB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1377-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403802731963001?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T16:38:35.935720Z"
     }
   ]
 }
