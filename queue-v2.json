@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "be060fc1c288",
-      "text": "Mesh cleared 70.32% DRep support for 600,000 ADA and still got paid nothing, so whose vote actually runs Cardano's treasury?\n\nThe Constitutional Committee said no to paying for maintenance already done, turning a passed DRep vote into an expired request.\n\nIf a resubmission with auditors passes, guardrail wins; if it dies again, committee veto wins.\n\n$ADA #Cardano #Governance",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1009-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T00:08:21.684653Z"
-    },
-    {
-      "id": "ca8a0b3cc1d6",
-      "text": "Robinhood already holds $37.9 billion of customer crypto and wants a bank charter to hold it under a new supervisor.\n\nThe proposed trust bank would take no deposits, make no loans and carry no FDIC insurance for the coins.\n\nSo what gets safer for customers, the vault or just the nameplate on the vault?\n\nI read this as a custody label race, with Robinhood one of 15 applicants in the OCC queue.\n\nSafer custody or a fancier label, defend your side.\n\n#Robinhood #CryptoCustody",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1010-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T00:32:58.183635Z"
-    },
-    {
       "id": "0d4a6aaca5b9",
       "text": "Disney took an estimated $975 million worldwide in one weekend from Avengers: Doomsday, a record opening with the lowest CinemaScore grade of any Avengers film.\n\nHow does the biggest opening get the weakest audience grade, front-loaded fans or a film people keep recommending?\n\nChristmas week settles it: strong holds mean word of mouth survived the grade, a steep drop means fans arrived first and left.\n\nFront-loaded fans or lasting legs, which side are you picking?\n\n$DISON #Disney #BoxOffice",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1011-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403558340751459?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T00:03:58.016607Z"
+    },
+    {
+      "id": "04e8e82cbaa3",
+      "text": "91% support for paying Bitcoin miners in STRK still has no live mining pool attached.\n\nSorry, how is that security if StarkWare's code runs simulated mining jobs, not real hashrate?\n\nHolders can bless the design, but only pools can supply the work, and no committed pool is named.\n\nIf a major pool commits before the Dec. 29 close, the landslide gains teeth; if not, it was a rehearsal.\n\n$STRK $BTC #Starknet #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1345.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403567343922715?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T00:39:56.941062Z"
     }
   ]
 }
