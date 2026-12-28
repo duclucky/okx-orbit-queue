@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403758585868827?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T13:38:30.482506Z"
+    },
+    {
+      "id": "3c8ce8ed9289",
+      "text": "220 million VELO left 733 wallets on Dec 27, and some owners had already unstaked.\n\nHow is that self-custody if an old unlimited approval can still spend after you leave?\n\nIt follows 829.2 million VELO moved from a bridge partner on Dec 17, so former users carry the risk too.\n\nVelo's next verified count settles it: above 733 means the leak is still widening.\n\nWas unstaking an exit, or just closing the app while permission stayed open?\n$VELO #Velo #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1372-dec28.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-28T14:05:36.465592Z"
     }
   ]
 }
