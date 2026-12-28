@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9c66e9c0515e",
-      "text": "Alphabet shares jumped about 4% premarket after Gemini Helium matched its predecessor using over 40% fewer output tokens.\n\nToken prices stayed unchanged, so customers pay for fewer output tokens per finished task and Google runs each task cheaper.\n\nIs this a price cut wearing an efficiency headline, or margin expansion wearing a customer discount?\n\nThe next cloud print settles it: slower revenue growth means customers won, wider margins mean Google did.\n\n$GOOGLB #Alphabet #Gemini",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1039-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T15:04:29.949200Z"
-    },
-    {
       "id": "a2881aca923c",
       "text": "$411.1 million net short sits in Hyperliquid's 600 largest addresses, bear costume or hedge?.\n\nRetail accounts there are 68.5% long.\n\nAm I supposed to believe the small accounts saw something the big wallets missed?\n\nEvery long liquidation pays the other side, so one crowd is funding the other's confidence.\n\nIf that net short shrinks while retail stays long, hedge wins and my bear read was lazy.\n\nWhale conviction or hedge costume, the next tracker print settles it.\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1040-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403774309750567?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T14:42:11.462743Z"
+    },
+    {
+      "id": "aad7164fc5da",
+      "text": "Nomura is selling 100% of Laser Digital, yet still calls digital assets core.\n\nHow is it core if the balance sheet had to leave with Marex?\n\nEurope lost 43.5 billion yen over a year, and heavy capital rules made holding crypto unprofitable, Nikkei says.\n\nIf Marex closes by June and Nomura keeps clients by collaboration, renting access worked; delay leaves core as a slogan.\n\nDefend core without ownership, or admit capital rules priced Nomura out.\n#DigitalAssets #CryptoBanking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1374-dec28.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-28T15:04:50.741926Z"
     }
   ]
 }
