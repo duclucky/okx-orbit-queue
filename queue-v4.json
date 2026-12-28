@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f9ae8fda2e23",
-      "text": "Nvidia shares rose 3.1% premarket after the Senate unanimously backed tighter chip export controls.\n\nAm I dumb for reading that as buyers pricing the House as a rubber stamp that never lands?\n\nShares are still down more than 40% from early-October highs, but tracking exported chips still costs sales or compliance.\n\nIf the House passes it too, this relief was rented; if the bill stalls, bulls called the bluff.\n\nHouse passes or bill stalls, which side is the bounce betting on?\n\n$NVDAB #Nvidia #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1043-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T17:02:00.635388Z"
-    },
-    {
       "id": "5c8370e4466a",
       "text": "MOVR fell 71.1% after the delisting announcement, before its spot pairs even close at 03:00 UTC.\n\nIs the announcement the real delisting, with today only locking an empty room?\n\nIf other venues keep real volume after the close, the repricing was the event and the door was paperwork.\n\nAnnouncement repricing or closing door: post-close volume settles it.\n\n$MOVR #Delisting",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1044-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403802731963001?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T16:38:35.935720Z"
+    },
+    {
+      "id": "8ee91118c29b",
+      "text": "About $333,000 left Ultron's bridge today, while the alert claimed $400,000-plus.\n\nHow is that an outside drain if its own two relayer accounts approved every withdrawal?\n\nTransfer numbers jumped above 900 billion after September's 520, so the approval process looks broken.\n\nUltron naming the relayers and pausing the bridge would prove a key failure; silence leaves an insider-shaped hole.\n\nDefend the headline, or admit the keys are the story.\n$ULX $ETH #BridgeSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1378-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403809356372754?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T17:04:48.581970Z"
     }
   ]
 }
