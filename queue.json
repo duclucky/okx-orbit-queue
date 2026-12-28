@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "714791ea5c65",
-      "text": "Friday's agreement would switch off conflicting-vote slashing from Jan. 26 because one forged proof could punish 131,072 validators at once.\n\nThe penalty meant to keep validators honest is now described as a weapon against them, and that flip is the part I keep rereading.\n\nIs Ethereum removing protection, or taking away a loaded penalty before someone else fires it?\n\nTuesday's formal confirmation settles which side developers chose, protection or disarmament.\n\n$ETH #Ethereum #Staking",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1037-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T14:13:17.224009Z"
-    },
-    {
-      "id": "727f9986ba68",
-      "text": "3,504 BTC became 114,745 ETH through one whale cluster, and nobody needed an exchange account to do it.\n\nIs that conviction in Ethereum, or a Bitcoin holder quietly changing sides?\n\nMy dumb read: fresh money would arrive as dollars, while this money had to leave Bitcoin first.\n\nMore swaps from the same cluster support conviction; ETH moving to exchanges supports a trade already ending.\n\nConviction or changing sides, which one are you calling it in the comments?\n\n$BTC $ETH #Bitcoin #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1038.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T14:36:00.692075Z"
-    },
-    {
       "id": "9c66e9c0515e",
       "text": "Alphabet shares jumped about 4% premarket after Gemini Helium matched its predecessor using over 40% fewer output tokens.\n\nToken prices stayed unchanged, so customers pay for fewer output tokens per finished task and Google runs each task cheaper.\n\nIs this a price cut wearing an efficiency headline, or margin expansion wearing a customer discount?\n\nThe next cloud print settles it: slower revenue growth means customers won, wider margins mean Google did.\n\n$GOOGLB #Alphabet #Gemini",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1039-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-28T14:05:36.465592Z"
+    },
+    {
+      "id": "6c88a530ba6d",
+      "text": "$39.7 million of SOXLB traded in 24 hours, more than its $34.5 million token value, so this chip bet is churn, not conviction.\n\nHow is a 3x bull token conviction if more than its whole value changed hands in a day?\n\nDaily reset punishes holding through chop, so traders rent the bounce and hand decay to the next buyer.\n\nShare your side: a Monday close above Thursday's proves dip buyers rented well, or another red close proves churn was exit traffic.\n$SOXLB #Semiconductors #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1373-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403774309750567?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T14:42:11.462743Z"
     }
   ]
 }
