@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b4c2db4ee9ba",
-      "text": "A $500 minimum on the XRP Ledger sounds like a retail door, so why is Franklin's stablecoin reserve fund institutional only?\n\nThe same filing puts Ethereum at $5 million, makes Stellar the default, and bars the fund from holding XRP at all.\n\nIf the final prospectus keeps that bracket, cheap recordkeeping wins; if it rises, the XRP headline was just a placeholder.\n\n$XRP #XRP #Stablecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1032-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T11:32:51.385324Z"
-    },
-    {
       "id": "fa6fe53b3765",
       "text": "Grayscale's Zcash ETF took in $1.58 million last week for a second straight inflow week.\n\nSpot and futures markets sent out $283.82 million in the same stretch.\n\nHow can institutions be arriving when the trading crowd is leaving through a door that much bigger?\n\nNext week's flows settle it: ETF inflows rising with outflows shrinking supports accumulation, another outflow wave supports drowning.\n\nIs the ETF bid early accumulation, or a small bid getting drowned by sellers?\n\n$ZEC #Zcash #Privacy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1033-dec21.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-28T11:31:41.951209Z"
+    },
+    {
+      "id": "83076af48355",
+      "text": "Vietnam licensed its first crypto exchange for 17 million holders, yet nobody can trade there yet.\n\nDumb question: if the licence starts a six-month clock on unlicensed trading, where do users go before SCEX opens?\n\nNo launch date or asset list is announced, so legality arrived before liquidity.\n\nA launch date with major tokens this quarter kills my trap read; no date by then leaves users carrying the clock.\n\nIs this a market opening, or a countdown with no door?\n$BTC $ETH #Vietnam #Regulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1368-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403737183210690?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T12:12:20.618856Z"
     }
   ]
 }
