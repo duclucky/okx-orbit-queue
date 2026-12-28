@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fa6fe53b3765",
-      "text": "Grayscale's Zcash ETF took in $1.58 million last week for a second straight inflow week.\n\nSpot and futures markets sent out $283.82 million in the same stretch.\n\nHow can institutions be arriving when the trading crowd is leaving through a door that much bigger?\n\nNext week's flows settle it: ETF inflows rising with outflows shrinking supports accumulation, another outflow wave supports drowning.\n\nIs the ETF bid early accumulation, or a small bid getting drowned by sellers?\n\n$ZEC #Zcash #Privacy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1033-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T12:14:35.764881Z"
-    },
-    {
-      "id": "0cbb555839d8",
-      "text": "0.3% of Venus deposits sit on Arbitrum, zkSync Era and Base combined.\n\nBNB Chain holds more than 99%, so were the other three real Venus markets?\n\nAm I looking at expansion, or windows with almost nothing behind them?\n\nOnce collateral hits zero, borrowers repay in full first and XVS vault users bridge away.\n\nA rejecting vote proves those chains matter; approval admits they never carried weight.\n\nMultichain lending or one-chain lending with extra logos, the vote will name it.\n\n$XVS #Venus",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1034-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T12:35:00.916263Z"
-    },
-    {
       "id": "c7c889428d99",
       "text": "SK hynix spent 20 trillion won on a buyback that returns only about 10 trillion won to shareholders.\n\nThe rest is earmarked for employee compensation, not cancellation.\n\nAm I looking at a shareholder return, or a bonus pool wearing a buyback headline?\n\nIf those employee shares come back to market, the return story shrinks again.\n\nShareholder return or bonus pool, which side are you on? Tell me in the comments.\n\n$SKHYB #SKHynix",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1035-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403737183210690?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T12:12:20.618856Z"
+    },
+    {
+      "id": "61de1ee40eef",
+      "text": "OpenAI burned $13.5 billion in a quarter and missed its Q4 targets, so its suppliers are paying first.\n\nDumb question: if compute demand is unstoppable, why did Nebius fall 5.1% and CoreWeave 5.6% premarket?\n\nOracle fell 3.6% with a $300 billion contract behind it, so smaller suppliers are being charged more for the same customer.\n\nMonday closing Nebius above $95.17 kills my supplier-risk read; a close under $90.56 makes OpenAI bulls carry it.\n$NBISB $CRWVB $ORCLB #OpenAI #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1369-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403743701899546?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T12:38:06.338655Z"
     }
   ]
 }
