@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403890154827003?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T22:33:32.181902Z"
+    },
+    {
+      "id": "57e432cf321c",
+      "text": "BB and RVN collateral value drops from 30% to 10% on Dec. 31, with no price move required.\n\nDumb question: did margin holders just lose two-thirds of their borrowing power while the chart sat still?\n\nThe cut hits cross margin and portfolio margin at 06:00 UTC, and the notice itself warns uniMMR can push accounts toward liquidation.\n\nDefend calling that a routine ratio tweak, or admit the haircut lands before any candle does.\n$BB $RVN #Margin #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1390-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403897617236584?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T23:03:50.854792Z"
     }
   ]
 }
