@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c7c889428d99",
-      "text": "SK hynix spent 20 trillion won on a buyback that returns only about 10 trillion won to shareholders.\n\nThe rest is earmarked for employee compensation, not cancellation.\n\nAm I looking at a shareholder return, or a bonus pool wearing a buyback headline?\n\nIf those employee shares come back to market, the return story shrinks again.\n\nShareholder return or bonus pool, which side are you on? Tell me in the comments.\n\n$SKHYB #SKHynix",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1035-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T13:06:08.121073Z"
-    },
-    {
       "id": "b0163244616f",
       "text": "Strategy raised $629.5 million selling its own shares and spent $68.3 million on Bitcoin, so why is the Bitcoin part the headline?\n\nMost of the money went to buying back preferred stock and padding cash, not stacking coins.\n\nI read that as a treasury defending its funding machine first and buying the dip second.\n\nIf next week's filing flips that split, dip-buying wins; if preferred buybacks stay on top, funding defense wins.\n\n$BTC #Bitcoin #Strategy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1036-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403743701899546?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T12:38:06.338655Z"
+    },
+    {
+      "id": "db0cdb56ba31",
+      "text": "A $5,801 Polymarket bet swept Iran strike shares to 76.5 cents before bombs fell.\n\nDid the market find truth, or did a classified briefing buy it cheap from everyone else?\n\nProsecutors say the buyer was a briefed reserve major, so thin-book sellers funded a payout they could not price.\n\nTrump faces a Jan 2 deadline on the war-bet ban, yet it binds CFTC venues only, leaving offshore sellers exposed.\n\nDefend price discovery, or admit the other side was rigged.\n$USDC #Polymarket #PredictionMarkets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1370-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403750908342259?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T13:07:00.094068Z"
     }
   ]
 }
