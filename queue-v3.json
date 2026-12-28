@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3e3a80cc6fed",
-      "text": "Evernorth wants yield from part of its 500 million XRP, and its shares already trade at 1.34 times mNAV.\n\nAm I supposed to pay the premium before anyone prints the yield rate?\n\nSelling puts collects premium today and commits cash if XRP falls through the strike.\n\nThat is not free income, it is a paid promise to buy the dip.\n\nDefend the yield machine or the premium story.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1049.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T20:02:42.731531Z"
-    },
-    {
       "id": "8c5b6040b7ec",
       "text": "Ether ETFs added 22,384 ETH in one day, and Bitcoin ETFs added only 140 BTC.\n\nIs the rotation money choosing Ether first, or is one quiet Bitcoin day fooling me?\n\nIf the next print flips the order, my rotation read dies; if Ether leads again, Bitcoin holders are the ones waiting.\n\nEther first or one-day noise, tell me in the comments which side you hold.\n\n$BTC $ETH #ETF #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1050-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403846287107229?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T19:35:30.144607Z"
+    },
+    {
+      "id": "bed7651a6279",
+      "text": "56% of $CSPR spot volume sits on HTX at a 14.3% discount, one day after Casper asked HTX to delist it.\n\nDumb question: if withdrawals stay suspended, is the cheapest $CSPR a bargain or just the exit price for trapped holders?\n\nIf HTX reopens withdrawals by Dec. 31 and the gap closes, arbitrage was the lock; if the discount survives, defend calling it cheap.\n$CSPR #Casper #HTX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1384-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403854432882176?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T20:08:55.606212Z"
     }
   ]
 }
