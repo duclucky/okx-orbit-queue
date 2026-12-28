@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8b551fa6dacd",
-      "text": "Two septillion fake DOGE were minted through a bridge, and somehow Dogecoin itself is getting blamed.\n\nHow does a wrapped copy lose its backing and the native coin take the headline?\n\nThe ticker traveled to other chains, but the backing stayed behind a bridge signing key.\n\nIf the bridge refills reserves and proves that key is safe, wrapped holders recover; if not, they carry the loss.\n\nBridge failure or Dogecoin failure, name the one the evidence actually shows.\n\n$DOGE #Dogecoin #Bridge",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1017-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T04:11:47.985889Z"
-    },
-    {
-      "id": "e9ef6739615d",
-      "text": "NEAR shipped CODE_RED patches 27 hours apart after validators were flooded over the weekend.\n\nHow fragile is the networking if one patched pool then produced 213 of 213 blocks during another attack?\n\nI give the patch speed credit, but the official silence leaves the real question open.\n\nResilient response or fragile networking, which does the post-mortem prove?\n\n$NEAR #NEARProtocol",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1018-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T04:32:47.821573Z"
-    },
-    {
       "id": "ab0abbb0a5b5",
       "text": "Alphabet paid $362 million in EU income tax outside Ireland in 2025, on about $100 billion of European sales.\n\nEuropean sales channel through Ireland, while most profit is reported in the United States.\n\nSo does tax follow where customers spend, or where profit gets booked?\n\nI read this first filing as a map of booking, not a map of demand.\n\nIf regulators act on it, the booking map loses; if they shrug, the customer map was never the tax map.\n\n$GOOGLX #Alphabet #Tax",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1019-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403617975820154?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T04:06:14.795202Z"
+    },
+    {
+      "id": "dd15c62dbda4",
+      "text": "331 to 0 was the House vote, and Trump still cannot stop the chip law by refusing to sign it.\n\nSorry, why would tokenized Nvidia trade about 1.5% under the share's last close if his anger was supposed to rescue China sales?\n\nThe Blackwell ban becomes law Jan. 1, so the token is pricing Congress, not the signature.\n\nShare your side: Monday relief closes that discount, or the law keeps it open?\n$NVDAB #NVIDIA #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1353-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403625317781700?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T04:35:58.042382Z"
     }
   ]
 }
