@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b28366bdd375",
-      "text": "A dollar coin that counts as 98 cents can now be posted as margin at ICE Futures U.S.\n\nAm I missing something, or is USDC a dollar everywhere except the margin desk?\n\nThe rule only lets brokers accept it, and no opted-in firm has been named yet.\n\nIf a broker names itself and takes USDC this week, real collateral wins; if nobody does, permission on paper wins.\n\n$USDC #Stablecoin #Futures",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1048-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T19:33:58.389778Z"
-    },
-    {
       "id": "3e3a80cc6fed",
       "text": "Evernorth wants yield from part of its 500 million XRP, and its shares already trade at 1.34 times mNAV.\n\nAm I supposed to pay the premium before anyone prints the yield rate?\n\nSelling puts collects premium today and commits cash if XRP falls through the strike.\n\nThat is not free income, it is a paid promise to buy the dip.\n\nDefend the yield machine or the premium story.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1049.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403840178938015?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T19:11:12.475000Z"
+    },
+    {
+      "id": "6d5c4f39d8b5",
+      "text": "93.4% support for paying Bitcoin miners in STRK, and STRK still fell 11% in 24 hours.\n\nHow is that a mandate when the poll binds nobody and its tally contains no mining pool promising hashpower?\n\nToken weight is not miner consent, so a Dec. 29 close with no named pool commitment settles it against the mandate story.\n\nShare your side: early mandate, or an opinion poll wearing a hard hat?\n$STRK $BTC #Starknet #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1383-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403846287107229?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T19:35:30.144607Z"
     }
   ]
 }
