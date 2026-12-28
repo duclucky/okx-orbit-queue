@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f8e4209530d6",
-      "text": "XRP whales sent only about 159 million tokens to Binance in a month, so selling pressure should be gone, right?\n\nSellers still initiated 53.2% of XRP spot volume there.\n\nAm I watching whales hold back, or old balances already on the exchange doing the selling?\n\nA deposit chart cannot see coins that arrived months earlier.\n\nIf sellers keep leading while whale deposits stay this low, the quiet-whale story loses.\n\nQuiet whales or old balances selling, which one is setting the price?\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1029-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T10:09:24.205377Z"
-    },
-    {
       "id": "3b1f2c36b0eb",
       "text": "20,155 ETH left Lido staking and landed on Bitget, about $30.6 million in one move.\n\nWhy unstake first if the plan was to keep holding ETH?\n\nRedeeming gives up staking yield before the exchange deposit, so I read this as staged for an exit or collateral, not patient holding.\n\nA withdrawal back to staking would prove the collateral side; no withdrawal keeps the staged-exit read alive.\n\nStaged exit or exchange collateral, the next withdrawal settles it.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1030-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403705958345981?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T10:04:11.905942Z"
+    },
+    {
+      "id": "f716b5b17710",
+      "text": "Bitcoin was already near $48,295 at 05:43 UTC, over an hour before the Cuba strike announcement at 07:08.\n\nSo did Havana break $48,000, or did a crowded long book just need a headline?\n\nAbout $200 million liquidated in 12 hours, then BTC climbed back near $48,305 with no new strike news.\n\nAnother leg under $48,000 without fresh escalation exposes the leverage; holding above it leaves headline sellers paying.\n\nWas Cuba the cause, or the excuse longs were already waiting for?\n$BTC #Bitcoin #Cuba",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1364-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403707985405996?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T10:12:41.295965Z"
     }
   ]
 }
