@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c826b6e30067",
-      "text": "Kinexys moves about $10 billion a day, and JPMorgan will open its blockchain deposit accounts to Japanese banks.\n\nOne bank agreed to adopt, name undisclosed.\n\nWhy does a bank need second rails to move dollars and yen between its own branches?\n\nJPMorgan calls it backup for cyberattacks and system failures.\n\nI read resilience being sold, not crypto exposure.\n\nBackup rails or blockchain theatre, the first named bank sending live transfers settles it.\n\n#JPMorgan #Kinexys",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1022-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T06:35:39.190486Z"
-    },
-    {
-      "id": "209c07d00618",
-      "text": "JPMorgan added Microsoft to its focus list while forecasting capital spending up 63% this fiscal year.\n\nFree cash flow already fell 27% in the September quarter.\n\nHow is a cash machine still a cash machine when the machines eat the cash first?\n\nJanuary earnings show whether Azure growth pays the construction bill.\n\nCheap growth if Azure holds its guide, construction site if capex grows faster again.\n\n$MSFTB #Microsoft #Azure",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1023-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T07:09:38.622919Z"
-    },
-    {
       "id": "00551e35d5a7",
       "text": "Two funds supplied about 92% of the $902.4 million that left US spot Bitcoin ETFs last week.\n\nHow is that institutional adoption if the exit door is basically IBIT and FBTC?\n\nI call it rented flow until a weekly inflow survives without those two funds carrying it.\n\nSticky allocation or rented flow, pick the side the next print will embarrass.\n\n$BTC #Bitcoin #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1024-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403654015147132?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T06:32:38.125634Z"
+    },
+    {
+      "id": "e8f7310435b6",
+      "text": "34,358 BTC left Mt. Gox vaults today, and dump callers have no exchange deposit to point at.\n\nIf this was a selloff, why test each new address first, then park five stacks of 6,000.1 BTC untouched?\n\nEqual stacks with test payments look staged for a destination, not dumped into thin holiday liquidity.\n\nOne hop from any stack to a tagged exchange this week kills that read.\n\nDump callers pay if the stacks sit still all week; staged-prep callers pay if one hops to an exchange.\n$BTC #MtGox #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1358-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403663526308432?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T07:11:29.144634Z"
     }
   ]
 }
