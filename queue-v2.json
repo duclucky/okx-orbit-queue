@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5d30cebef843",
-      "text": "About $655,152 in USDC drained from SynFutures markets on Base after flash loans moved their prices.\n\nOne loan was about $168.4 million, so the attacker rented the price before taking the money.\n\nShould a market price be that easy to rent, or did a tiny pool meet borrowed size?\n\nIf more drains land before SynFutures pauses or speaks, broken pricing wins.\n\nBroken pricing or tiny pool, defend one side in a reply.\n\n$USDC #Base #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1046.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T18:36:12.587329Z"
-    },
-    {
-      "id": "adcfdeb7b70f",
-      "text": "SOXL rebounded 34.21% last week, so the dip buyers won, I guess.\n\nThen it fell again on Monday morning, which is the part I keep staring at.\n\nThe plain chip fund is up far more this year, and this 3x fund still needs a 564% climb to see its June high.\n\nIs the daily reset eating the recovery, or does a smooth climb fix it?\n\nIf chips swing hard both ways, the path decides who gets paid, not the direction.\n\nDip buyers or June holders, who is this fund built for?\n\n$SOXLB #Semiconductors #SOXL",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1047-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T19:09:03.335066Z"
-    },
-    {
       "id": "b28366bdd375",
       "text": "A dollar coin that counts as 98 cents can now be posted as margin at ICE Futures U.S.\n\nAm I missing something, or is USDC a dollar everywhere except the margin desk?\n\nThe rule only lets brokers accept it, and no opted-in firm has been named yet.\n\nIf a broker names itself and takes USDC this week, real collateral wins; if nobody does, permission on paper wins.\n\n$USDC #Stablecoin #Futures",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1048-dec22.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403831325874704?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T18:34:08.276391Z"
+    },
+    {
+      "id": "cb367da2668a",
+      "text": "411,327 $VVV left Bybit, and the buy headline is doing unpaid work.\n\nSorry, dumb question: the chain proves a withdrawal, not the price paid inside Bybit.\n\nThe linked wallets staked 78% of it and supplied almost all Venice's weekly net staking inflow, so one actor is dressing up as a wave.\n\nIf the loose coins head back to an exchange, copycats own the exit; if they stake, the lockup story survives.\n\nDefend the wave, or admit one whale is doing the cosplay.\n$VVV #Venice #WhaleWatch",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1382-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403840178938015?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T19:11:12.475000Z"
     }
   ]
 }
