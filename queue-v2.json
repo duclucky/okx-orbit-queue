@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f54e75e9c308",
-      "text": "Glassnode counted 656,700 BTC in options open interest, its largest reading ever, in a week Bitcoin fell about 5%.\n\nAm I reading leverage piling up, or the same dollar bets counting as more coins after the fall?\n\nA record in coins can hide shrinking dollar exposure, because cheaper coins inflate the coin count.\n\nIf next week's pulse shows dollar open interest rising too, the fragility callers win this one.\n\nComments open: leverage pile-up or shrinking denominator, and why?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1045-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T18:04:26.998734Z"
-    },
-    {
       "id": "5d30cebef843",
       "text": "About $655,152 in USDC drained from SynFutures markets on Base after flash loans moved their prices.\n\nOne loan was about $168.4 million, so the attacker rented the price before taking the money.\n\nShould a market price be that easy to rent, or did a tiny pool meet borrowed size?\n\nIf more drains land before SynFutures pauses or speaks, broken pricing wins.\n\nBroken pricing or tiny pool, defend one side in a reply.\n\n$USDC #Base #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1046.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403818406904562?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T17:41:50.931947Z"
+    },
+    {
+      "id": "fd79a74a7a1e",
+      "text": "A whale withdrew 5,043 ETH from Kraken today, and self-custody bulls call that strength.\n\nHow is it strength if the deposit seven months ago was worth $12.04 million and the withdrawal is worth $7.76 million, with 269 fewer coins?\n\nNo sale is proven by transfers alone, so Dec. 31 settles the read: staking or holding backs the bulls, a fresh exchange deposit backs capitulation callers.\n$ETH #Ethereum #WhaleWatch",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1380-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403825209485610?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T18:09:31.454339Z"
     }
   ]
 }
