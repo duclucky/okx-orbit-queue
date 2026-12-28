@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403567343922715?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T00:39:56.941062Z"
+    },
+    {
+      "id": "c31c495b5238",
+      "text": "$7.54 billion swapped on Solana DEXs in seven days, yet SOL closed Saturday two cents under $60.\n\nAm I missing something: if the chain is that busy, why did spot volume fall almost half from the prior Saturday?\n\nSwaps churn token to token on a small SOL fee balance, so turnover is not net SOL buying.\n\nA Monday close above $60 on recovering spot volume proves buyers arrived, another rejection leaves churn in charge.\n\nDefend a side: busy chain, empty bid, or buyers just late.\n$SOL #Solana #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1346-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403573872369935?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T01:06:54.741682Z"
     }
   ]
 }
