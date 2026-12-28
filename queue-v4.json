@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b0163244616f",
-      "text": "Strategy raised $629.5 million selling its own shares and spent $68.3 million on Bitcoin, so why is the Bitcoin part the headline?\n\nMost of the money went to buying back preferred stock and padding cash, not stacking coins.\n\nI read that as a treasury defending its funding machine first and buying the dip second.\n\nIf next week's filing flips that split, dip-buying wins; if preferred buybacks stay on top, funding defense wins.\n\n$BTC #Bitcoin #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1036-dec21.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/401280937312287?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-21T13:36:54.438727Z"
-    },
-    {
       "id": "714791ea5c65",
       "text": "Friday's agreement would switch off conflicting-vote slashing from Jan. 26 because one forged proof could punish 131,072 validators at once.\n\nThe penalty meant to keep validators honest is now described as a weapon against them, and that flip is the part I keep rereading.\n\nIs Ethereum removing protection, or taking away a loaded penalty before someone else fires it?\n\nTuesday's formal confirmation settles which side developers chose, protection or disarmament.\n\n$ETH #Ethereum #Staking",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1037-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403750908342259?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T13:07:00.094068Z"
+    },
+    {
+      "id": "ee93af37d5e9",
+      "text": "$348 million in Bitcoin shorts sits above $50,300, yet shorts are paying longs to stay short.\n\nSorry, dumb question: if spot is not panic selling, who exactly is supposed to push price into that fuel?\n\nOpen interest hit a three-week high while spot stayed quiet, so this drop looks rented from futures, not owned by sellers.\n\nIf BTC closes above $50,700 this week, shorts fund the squeeze; if $48,200 breaks first, longs pay for being early.\n$BTC #Bitcoin #Funding",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1371-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403758585868827?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T13:38:30.482506Z"
     }
   ]
 }
