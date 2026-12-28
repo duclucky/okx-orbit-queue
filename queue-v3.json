@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0bbf62bb78a3",
-      "text": "One whale stacked 13,550.4 ETH since December 12, and 8,813.6 ETH of it came from swapping out of BTC.\n\nHow is that fresh ETH demand if most of the money was already sitting in Bitcoin?\n\nThe coins went into Stakefish staking, so this looks like a relative bet with a lockup, not a quick flip.\n\nIf the next tranche arrives as new stablecoins, fresh demand wins; if BTC funds it again, rotation wins.\n\n$ETH $BTC #Ethereum #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1016-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T03:40:22.959976Z"
-    },
-    {
       "id": "8b551fa6dacd",
       "text": "Two septillion fake DOGE were minted through a bridge, and somehow Dogecoin itself is getting blamed.\n\nHow does a wrapped copy lose its backing and the native coin take the headline?\n\nThe ticker traveled to other chains, but the backing stayed behind a bridge signing key.\n\nIf the bridge refills reserves and proves that key is safe, wrapped holders recover; if not, they carry the loss.\n\nBridge failure or Dogecoin failure, name the one the evidence actually shows.\n\n$DOGE #Dogecoin #Bridge",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1017-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403603294461240?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T03:06:17.562448Z"
+    },
+    {
+      "id": "b67e4627707a",
+      "text": "4 hours 40 minutes on the real Cashtab site was enough to poison seed phrases, eCash says.\n\nHow does checking the official address protect anyone when the official address served the bad wallet?\n\nThe domain was the trust check; deployment access turned that check into the delivery route.\n\nCall web wallets safe only after eCash names the failed deployment control; until then, the address proves nothing.\n$XEC #eCash #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1351-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403612233344039?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T03:42:57.991953Z"
     }
   ]
 }
