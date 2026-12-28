@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5c8370e4466a",
-      "text": "MOVR fell 71.1% after the delisting announcement, before its spot pairs even close at 03:00 UTC.\n\nIs the announcement the real delisting, with today only locking an empty room?\n\nIf other venues keep real volume after the close, the repricing was the event and the door was paperwork.\n\nAnnouncement repricing or closing door: post-close volume settles it.\n\n$MOVR #Delisting",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1044-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T17:32:10.034036Z"
-    },
-    {
       "id": "f54e75e9c308",
       "text": "Glassnode counted 656,700 BTC in options open interest, its largest reading ever, in a week Bitcoin fell about 5%.\n\nAm I reading leverage piling up, or the same dollar bets counting as more coins after the fall?\n\nA record in coins can hide shrinking dollar exposure, because cheaper coins inflate the coin count.\n\nIf next week's pulse shows dollar open interest rising too, the fragility callers win this one.\n\nComments open: leverage pile-up or shrinking denominator, and why?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1045-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403809356372754?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T17:04:48.581970Z"
+    },
+    {
+      "id": "710013d0e2ab",
+      "text": "AguilaTrades just went 40x long on 100 BTC after a run of liquidations, so I am supposed to call that conviction.\n\nHow is it conviction if $47,110.39 liquidates him on a dip smaller than today's Bitcoin swing?\n\nHis margin is rented courage: one retest of Monday's low turns the comeback into forced selling, while holding above entry makes shorts pay for laughing.\n\nShare your side: comeback trader with timing, or a liquidation level begging to be visited?\n$BTC #Bitcoin #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1379-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403818406904562?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T17:41:50.931947Z"
     }
   ]
 }
