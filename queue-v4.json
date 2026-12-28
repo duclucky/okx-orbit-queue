@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5622db007c19",
-      "text": "Bitmine now holds 5% of all Ether, and the estimated paper loss is $11.1 billion.\n\nIs that a finish line to celebrate, or a hole they keep digging because stopping admits the price?\n\nThe release names no new target, so next Monday's count tells us if buying actually stopped at the goal.\n\nIf the count rises again, the goal was a slogan; if it holds, the finish line was real, tell me which one you expect.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1053-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T22:05:29.469948Z"
-    },
-    {
       "id": "cb3b91037841",
       "text": "A treasury company sold 70,000 SOL for debt and closed its share-sale program on the same day, which leaves the coin as the only tap.\n\nAm I missing a third door, or does every next payment now come out of the same 302,000 SOL?\n\nManagement calls it strengthening the balance sheet, and shareholders dodge dilution while SOL holders absorb the supply.\n\nIs this discipline that protects shareholders, or a forced seller with a cleaner label?\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1054-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403876697296103?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T21:39:12.315201Z"
+    },
+    {
+      "id": "2873fb754c88",
+      "text": "INIT rose 4.2% after OKX pulled its perp delisting a day earlier, to Dec. 30.\n\nDumb question: with Initia's chain producing no block since Dec. 16, what are buyers pricing, a restart nobody has dated or venues that keep leaving?\n\nThe halt followed a $3.5 million exploit, and Dec. 30 settles open perps at the prior hour's average index. Share your side: a dated restart lands first, or the exits keep coming.\n$INIT #Initia #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1388-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403883364515492?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T22:06:36.587585Z"
     }
   ]
 }
