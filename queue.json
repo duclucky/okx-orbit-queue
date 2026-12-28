@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "00551e35d5a7",
-      "text": "Two funds supplied about 92% of the $902.4 million that left US spot Bitcoin ETFs last week.\n\nHow is that institutional adoption if the exit door is basically IBIT and FBTC?\n\nI call it rented flow until a weekly inflow survives without those two funds carrying it.\n\nSticky allocation or rented flow, pick the side the next print will embarrass.\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1024-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T07:33:10.518158Z"
-    },
-    {
-      "id": "3736ec03a077",
-      "text": "Grayscale raised Hyperliquid's next-year earnings estimate 50% to about $1.5 billion, so is HYPE a cheap stock now?\n\nThe earnings are annualized buybacks, and holders get no legal claim on assets or dividends.\n\nAm I buying a business, or just renting its buyback bid?\n\nIf the next monthly revenue print cools and buybacks shrink with it, the cheap-stock story breaks.\n\nCheap business or rented buyback, which one survives a quiet month?\n\n$HYPE #Hyperliquid #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1025-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T08:10:20.857089Z"
-    },
-    {
       "id": "c6250882d151",
       "text": "Nine hours after losing 777,349 USDT, the MYTH vault held more stablecoins than before the attack, so did it recover or sell the hole to its own pool?\n\nHow is that a rescue if the pool ended 109,969 USDT poorer than before the attack?\n\nRecovery if the project refills the pool, loss-shifting if liquidity providers keep the cheaper token.\n\n$MYTH #BNBChain",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1026-dec21.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403668692007977?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T07:32:25.399406Z"
+    },
+    {
+      "id": "02903ff4d5ec",
+      "text": "Strive bought 40 BTC in its latest reported week, and each diluted share still lost 94 sats.\n\nSorry, if cash was already sitting there, why sell new shares faster than coins arrived?\n\nIssuance set the per-share result that week, so the hinted final buy must outrun new shares, not just add coins.\n\nNext report back above the old sats-per-share level kills that read; below it, dilution keeps winning.\n\nWas that accumulation, or shareholders paying to stand still?\n$BTC #Strive #BitcoinTreasury",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1360-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403679979560544?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T08:19:11.998692Z"
     }
   ]
 }
