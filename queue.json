@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "529d1a708ff4",
-      "text": "Culper says Nvidia may be the lender behind Amazon's $80 billion vendor financing, and I cannot tell where chip demand ends and Nvidia credit begins.\n\nReceivables reached $81.03 billion in October: is that demand Amazon chose, or demand Nvidia had to finance?\n\nI lean credit until collection days fall next quarter, because a customer that strong should not need longer terms to keep buying.\n\nTell me in the comments: real demand, or demand Nvidia financed?\n\n$NVDAB #Nvidia #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1031.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T11:09:23.287209Z"
-    },
-    {
       "id": "b4c2db4ee9ba",
       "text": "A $500 minimum on the XRP Ledger sounds like a retail door, so why is Franklin's stablecoin reserve fund institutional only?\n\nThe same filing puts Ethereum at $5 million, makes Stellar the default, and bars the fund from holding XRP at all.\n\nIf the final prospectus keeps that bracket, cheap recordkeeping wins; if it rises, the XRP headline was just a placeholder.\n\n$XRP #XRP #Stablecoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1032-dec21.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403721805065169?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T11:08:51.481879Z"
+    },
+    {
+      "id": "10dfa00b372b",
+      "text": "$281.7 million came back into Bitcoin ETFs on Christmas Eve, yet 2026 still sits about $7.5 billion underwater.\n\nHow is that a comeback if four sessions left cannot erase a first outflow year?\n\nNovember alone took out $6.2 billion, so one green week only proves sellers paused, not that buyers returned.\n\nIf Dec 28 to 31 prints another net outflow, the rebound story dies; a multi-billion inflow week would kill my read.\n$BTC #BitcoinETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1367-dec28.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-28T11:31:41.951209Z"
     }
   ]
 }
