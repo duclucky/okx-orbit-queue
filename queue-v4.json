@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "631aef73aaf0",
-      "text": "Baird cut its Nebius target to $110, almost exactly where the shares traded Friday, so is the upside already gone?\n\nWall Street's average target is $215, nearly double that, which makes one camp look silly.\n\nAm I looking at a financing scare at full price, or a builder the bears already marked down?\n\nIf Monday's close clears $110 and holds, the financing-scare camp has explaining to do.\n\nCall it a financing scare only if Monday cannot hold above that target.\n\n$NBISB #Nebius #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1027-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T09:09:07.564558Z"
-    },
-    {
-      "id": "a31a0afc22f9",
-      "text": "Kakao Pay has 43 million users and a new Coinbase deal for a won stablecoin, so why is there no coin to use?\n\nSouth Korea has not passed the law, and the draft would put banks in majority control of the issuer.\n\nIs this distribution being built early, or a partnership headline running ahead of permission?\n\nName the bank consortium and launch date, and the early-build side wins; another partner announcement first, and the headline side wins.\n\n#Stablecoin #Coinbase",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1028-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T09:38:27.517798Z"
-    },
-    {
       "id": "f8e4209530d6",
       "text": "XRP whales sent only about 159 million tokens to Binance in a month, so selling pressure should be gone, right?\n\nSellers still initiated 53.2% of XRP spot volume there.\n\nAm I watching whales hold back, or old balances already on the exchange doing the selling?\n\nA deposit chart cannot see coins that arrived months earlier.\n\nIf sellers keep leading while whale deposits stay this low, the quiet-whale story loses.\n\nQuiet whales or old balances selling, which one is setting the price?\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1029-dec21.png",
@@ -2679,6 +2663,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403685008658151?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T08:38:49.121609Z"
+    },
+    {
+      "id": "2963f300f50e",
+      "text": "$18M bought back only 23% of the ETH this whale dumped to repay Aave loans, and that is not a comeback yet.\n\nSorry, why call it smart money when his $1640 average buyback already sits above ETH near $1537?\n\nDebt forced the sale at a $1862 average, so this smaller return reads like balance-sheet repair, not conviction.\n\nIf he keeps buying past 23% and ETH reclaims $1640, comeback wins, and if he stops here, repair does.\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1362-dec28.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-28T09:56:19.255792Z"
     }
   ]
 }
