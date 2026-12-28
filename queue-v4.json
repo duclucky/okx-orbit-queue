@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3b1f2c36b0eb",
-      "text": "20,155 ETH left Lido staking and landed on Bitget, about $30.6 million in one move.\n\nWhy unstake first if the plan was to keep holding ETH?\n\nRedeeming gives up staking yield before the exchange deposit, so I read this as staged for an exit or collateral, not patient holding.\n\nA withdrawal back to staking would prove the collateral side; no withdrawal keeps the staged-exit read alive.\n\nStaged exit or exchange collateral, the next withdrawal settles it.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1030-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T10:41:33.785730Z"
-    },
-    {
       "id": "529d1a708ff4",
       "text": "Culper says Nvidia may be the lender behind Amazon's $80 billion vendor financing, and I cannot tell where chip demand ends and Nvidia credit begins.\n\nReceivables reached $81.03 billion in October: is that demand Amazon chose, or demand Nvidia had to finance?\n\nI lean credit until collection days fall next quarter, because a customer that strong should not need longer terms to keep buying.\n\nTell me in the comments: real demand, or demand Nvidia financed?\n\n$NVDAB #Nvidia #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1031.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403715006238813?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T10:40:49.223488Z"
+    },
+    {
+      "id": "571de098938e",
+      "text": "One wallet holds 93.6% of all USDe on Avalanche, so that stablecoin market is one leveraged position.\n\nDumb question: if collateral and debt are both dollars, what is the 10x loop betting on?\n\nBorrowing USDT to buy more USDe works only while peg and exit liquidity hold, with health factor near 1.03.\n\nA slide to 1.00 starts liquidation; a clean unwind under half the supply kills my trap read.\n\nShare your side: yield machine, or liquidation queue with one name on it?\n$USDe $AAVE #Avalanche",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1366-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403721805065169?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T11:08:51.481879Z"
     }
   ]
 }
