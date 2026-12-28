@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2dee1f7f87b6",
-      "text": "Armstrong calls tokenized stocks part of \"what actually works\" in crypto.\n\nThen why is the whole sector only $2.8 billion across 250 tokens, am I early or is \"works\" doing heavy lifting?\n\nI read that as a distribution pitch running ahead of demand.\n\nIf sector value jumps after Monday's US session, early wins; if it stays tiny, the pitch was the product.\n\nEarly or oversold?\n\n#TokenizedStocks #Coinbase",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1015-dec21.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T03:05:23.855945Z"
-    },
-    {
       "id": "0bbf62bb78a3",
       "text": "One whale stacked 13,550.4 ETH since December 12, and 8,813.6 ETH of it came from swapping out of BTC.\n\nHow is that fresh ETH demand if most of the money was already sitting in Bitcoin?\n\nThe coins went into Stakefish staking, so this looks like a relative bet with a lockup, not a quick flip.\n\nIf the next tranche arrives as new stablecoins, fresh demand wins; if BTC funds it again, rotation wins.\n\n$ETH $BTC #Ethereum #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1016-dec21.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403596268339917?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T02:37:47.100429Z"
+    },
+    {
+      "id": "e721b1532ad6",
+      "text": "$50,419 was Bitcoin's Sunday high, and the day still closed under the round number a third straight day.\n\nHow is that a breakout if erasing it took 47% more volume than making it?\n\nThin holiday books let small orders print big levels; the first heavy bar decides who was real.\n\nA Monday close above Sunday's high proves buyers returned with size, another fade leaves the spike as rent.\n\nIf size shows up Monday, breakout camp wins; if it fades again, spike buyers paid for the lesson.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1350-dec28.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403603294461240?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T03:06:17.562448Z"
     }
   ]
 }
