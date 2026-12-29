@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3cdab704228a",
-      "text": "A Binance-linked cluster put 1.23 million ETH into larger validators against 1.26 million ETH exiting old ones.\n\nHow is that an exodus if both sides nearly match?\n\nI side with validator replacement, because timing made housekeeping look like flight.\n\nReplacement or quiet exit: which side loses if the next batch has no matching deposit?\n\n$ETH #Ethereum #Staking",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1092dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T18:29:58.336760Z"
-    },
-    {
       "id": "eecf1d2172f6",
       "text": "540,000 SOL landed on four exchanges in 14 hours, worth about $30.9 million.\n\nEveryone reads that as a sale queue, but a seller wanting out quietly does not need four doors.\n\nSplitting venues fits collateral, lending or staged selling better than one market dump.\n\nI side with staged, not sold: a deposit proves intent to use the coins, not that they changed hands.\n\nSale side needs price damage next; collateral side wins if SOL just sits there.\n\n$SOL #Solana #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1093dec23.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404177345775992?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T18:02:06.003229Z"
+    },
+    {
+      "id": "a6c9a70a6695",
+      "text": "Nearly $176 million of crypto election spending could not keep the CLARITY Act alive past Jan. 3.\n\nDumb question: did the industry buy a market law, or only a stablecoin law and agency exemptions that can be rewritten?\n\nGENIUS takes effect Jan. 18, while exchanges and developers restart from zero under a new Congress.\n\nIf no fresh market bill with the same SEC and CFTC split is filed in January, the money bought delay, not clarity.\n#Crypto #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1429-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404185934829799?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T18:37:03.283908Z"
     }
   ]
 }
