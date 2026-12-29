@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3750270e7464",
-      "text": "Fear & Greed spent 15 straight days at its floor, a record run.\n\nBitcoin made its low close early, so what was fear measuring for the other 13 days?\n\nI side with numbness, not capitulation: a gauge pinned at the floor stops timing anything.\n\nCapitulation side needs a fresh low while fear stays pinned; numbness side wins if price keeps refusing one.\n\n$BTC #Bitcoin #FearAndGreed",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1090-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T16:37:29.912418Z"
-    },
-    {
       "id": "93281b58c52f",
       "text": "Circle is committing $300 million to move a derivatives venue onto Arc.\n\nThe venue is expected to bring more than $200 million in USDC deposits with it.\n\nWhy pay more than the deposits expected to arrive?\n\nOmni already settles in USDC, so Circle is buying where that settlement happens.\n\nI side with buying activity over renting balances.\n\nIf deposits land light and trading stays put, overpaid wins; if activity follows onto Arc, my side wins.\n\n$CRCLB #Circle #USDC",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1091.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404156363384638?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T16:37:04.120517Z"
+    },
+    {
+      "id": "6a4018e422fa",
+      "text": "2 Gemini models had code copied, yet Alphabet says no customer or training data was touched.\n\nDumb question: is the scary part the stolen code, or one employee credential opening the testing room?\n\nSecurity vendors rose while Alphabet fell 1.6%, so the market bills the credential path, not the models.\n\nIf the next update names weights, customer data or an unreleased model, contained dies.\n\nContained breach, or credential hole with a nicer label?\n\n$GOOGLB #AI #Cybersecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1426-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404163072999253?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T17:04:11.353329Z"
     }
   ]
 }
