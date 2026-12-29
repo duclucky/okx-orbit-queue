@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6463ff3ed70c",
-      "text": "Mega-whale wallets added 440,000 BTC this month, and I am supposed to call that buying.\n\nVanEck adjusted a similar raw surge in this bracket down to about 35,000 BTC of real growth, so is this dip buying or owners moving coins between addresses?\n\nI side with housekeeping over dip buying here, and my side loses only if an entity-adjusted December print keeps most of that surge.\n\n$BTC #Bitcoin #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1096-2026-12-23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T20:07:40.085674Z"
-    },
-    {
-      "id": "9c7a9febee35",
-      "text": "99.6% of XRP Christmas calls sit above the market, yet the same $1.50 strike is already the biggest March bet.\n\nAm I missing something, or is that not conviction, just the same lottery ticket with a later date?\n\nI think expiry will erase bullish bets without proving spot demand ever showed up.\n\nConviction or habit: the loser is whoever calls March positioning fresh demand before spot confirms it.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1097-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T20:34:10.665946Z"
-    },
-    {
       "id": "907c6e116247",
       "text": "Serving KeyBanc's team on Muse got about sevenfold pricier, and it still only trimmed Meta's target.\n\nThe firm now sees Meta spending $229 billion next year as heavier agent use raises serving costs.\n\nIs a pricier agent proof people rely on it, or proof every happy user burns margin?\n\nMy read: reliance wins for now, because a trained agent is harder to leave than a cheap chatbot.\n\nAdoption signal or margin leak: which side are you on before Meta guides expenses?\n\n$METAB #Meta #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1098-dec23.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404207982800683?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T20:06:51.365452Z"
+    },
+    {
+      "id": "91575165563f",
+      "text": "CEX.IO froze deposits and withdrawals for more than 12 hours, yet trading stayed open.\n\nDumb question: if funds are safe, why can customers trade money they cannot move?\n\nIt took 7 hours to name unusual activity, and there is still no reopening time.\n\nTrading without an exit is just numbers changing inside a locked room.\n\nIf processing is not back by Dec. 31, precaution starts looking like a lock-in.\n\nPrecaution, or maintenance with no door?\n#Crypto #Exchange",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1433-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404215342579293?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T20:36:38.979277Z"
     }
   ]
 }
