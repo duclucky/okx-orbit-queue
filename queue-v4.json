@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "31425c2b3157",
-      "text": "Darkfost says stablecoins total about $250B; DefiLlama prints about $277.6B today.\n\nAm I dumb for asking which bucket vanished from the count?\n\nTotals depend on issuers and chains counted, so coverage can fake missing money.\n\nI side with denominator mismatch until the excluded bucket is named.\n\nIf same-universe data confirms the fall, drain wins; if coverage explains it, denominator wins.\n\nDrain or denominator: give your side in the comments, and why.\n\n#Stablecoins #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1080-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T11:37:03.940503Z"
-    },
-    {
-      "id": "4affa8e112c6",
-      "text": "Korean venues took 69% of GTC spot volume as the token jumped 30.52% in 24 hours.\n\nAm I dumb for asking whether Korea discovered Gitcoin today, or a tiny float just changed hands fast?\n\nSpot volume topped the whole market cap, so the same coins can explain the move without new believers.\n\nI side with churn until Korean volume stays after the price stops rising.\n\nDiscovery or churn: pick one, and the loser is whoever calls this demand before tomorrow's volume print.\n\n$GTC #Gitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1081-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T12:03:39.523817Z"
-    },
-    {
       "id": "61022c16f70c",
       "text": "Eclipse Labs raised $65 million, and its network now holds near $36,000 in DeFi value as it winds down.\n\nDid the money build a network, or a company that gets to walk away from it?\n\nI side with company survival unless ES gets a migration before deposits close, so which loses: network duty or token holders?\n\n$ES #Eclipse #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1082.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404081927387154?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T11:33:44.465785Z"
+    },
+    {
+      "id": "040e7403915b",
+      "text": "$21.87 billion of Solana stablecoin loans in 30 days sounds like a boom, until open debt is only about $1.35 billion.\n\nDumb question: did Solana win borrowers, or did the same dollars spin faster through Jupiter?\n\nRepaid loans count again, so turnover can explode while credit stays small.\n\nIf the week ending Jan 3 shows open debt climbing, boom wins; if share falls back, it was churn.\n\nDefend boom if spinning dollars are demand, or churn if open debt is the honest number.\n$SOL #Solana #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1416-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404090966940952?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T12:10:40.331588Z"
     }
   ]
 }
