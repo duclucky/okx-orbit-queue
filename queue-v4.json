@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "03de64f9b5b2",
-      "text": "20x more Siri AI sits behind Apple's biggest storage plan, with shares closing up 1.26% Monday.\n\nAm I dumb for thinking iCloud just became Apple's AI subscription with a storage label?\n\nServices growth is slowing to single digits, so I read the cap as a toll booth, not a technical limit.\n\nFree glue or paid toll, the free-glue crowd loses if the next Services print shows users paying.\n\n$AAPLB #Apple #SiriAI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1063-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T03:10:19.127917Z"
-    },
-    {
-      "id": "266df464b07c",
-      "text": "Genesis Trading's largest ETH payout recipient moved 29,850 ETH to Coinbase Prime in six days.\n\nWhy call that a finished exit when it equals only 26.07% of the original holdings?\n\nThe total splits into three equal lots, which reads like a schedule to me, not a panic.\n\nA cleanup ends, a drip keeps arriving on the calendar.\n\nScheduled drip or one-off cleanup: does another equal deposit show up?\n\n$ETH #Ethereum #Genesis",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1064-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T03:35:44.528611Z"
-    },
-    {
       "id": "9ba5c712f168",
       "text": "$175 million of HOME traded in a day, about five times its whole market value, with no official announcement behind the jump.\n\nWhat am I missing: real discovery, or a small float being passed around at speed until the music stops?\n\nDiscovery or churn, churn loses if volume stays this high tomorrow without a catalyst, and discovery loses if it collapses.\n\n$HOME #DefiApp",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1065-dec22.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403957834156249?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T03:08:58.569395Z"
+    },
+    {
+      "id": "95e3e5c91f02",
+      "text": "690.1 BTC just became 21,429 ETH, so one whale is still rotating out of Bitcoin.\n\nDumb question: if his average ETH cost is $1,783 and spot is still below it, is that conviction or averaging into a loss?\n\nIf ETH closes above $1,783 this week, rotation wins; below it, he kept selling the safer seat.\n$BTC $ETH #Bitcoin #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1399-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403964399724277?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T03:36:26.699001Z"
     }
   ]
 }
