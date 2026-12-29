@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404244620385904?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T22:35:48.866637Z"
+    },
+    {
+      "id": "b34e6840e27a",
+      "text": "Gate pooled three Coinbase stock-token issuers into one book that traded only about $179,000 in 24 hours.\n\nDumb question: if matching is shared but each token keeps its own issuer, who pays when one issuer breaks?\n\nBybit's single COINX book did about $1.3 million in the same window. Pooling fixed Gate's shelf, not the market.\n\nIf the pooled book still trails it on Jan. 5, pooling was cosmetics.\n\nDefend pooled books, or admit one ticker should mean one issuer.\n$COIN #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1438-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404251550881211?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T23:04:04.208762Z"
     }
   ]
 }
