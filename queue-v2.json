@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403949650520930?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T02:35:37.198553Z"
+    },
+    {
+      "id": "23de77d20e88",
+      "text": "$476.9 million of frozen ETH loops survived Aave's freeze because staking rewards still paid the interest.\n\nDumb question: if liquidation can start before StakeWise's auto-exit trigger, who did that safeguard protect?\n\nFreeze the value Aave recognizes, keep charging interest, and the first osETH loop is liquidatable in about 53 days with ETH flat.\n\nDefend the loopers' free carry, or admit depositors carried that risk for them.\n$AAVE $ETH #Aave #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1398-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403957834156249?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T03:08:58.569395Z"
     }
   ]
 }
