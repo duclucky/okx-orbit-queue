@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "99bc9252a30c",
-      "text": "540,000 SOL landed across Binance, OKX, Coinbase and Bybit, and nobody has shown a sale behind it.\n\nAm I dumb for thinking four venues looks more like collateral plumbing than one seller rushing for the exit?\n\nIf more SOL follows to those venues, the exit read wins; if the coins sit or leave for staking, plumbing wins.\n\nCollateral plumbing or staged exit: the next transfer picks the side.\n\n$SOL #Solana #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1072-sol-crop.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T07:30:48.056382Z"
-    },
-    {
       "id": "09f8d1392cc9",
       "text": "Margin leverage on INIT ends at 09:00 UTC today, and the token is already down more than 26% in a day.\n\nAm I dumb for thinking buyers paid for a frozen chain, since Initia has produced no new block for days?\n\nIf spot holds after forced margin settlement, momentum wins; if it slides again, the frozen-chain read wins.\n\n$INIT #Initia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1073-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404016528757276?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T07:07:57.572912Z"
+    },
+    {
+      "id": "c7bf3a0ad6f2",
+      "text": "Bitcoin futures open interest reached 539,000 BTC, its highest since October 2025, and that is no recovery signal.\n\nDaily active addresses fell to 580,600, the lowest in Glassnode's series since 2020: leverage crowded, chain empty.\n\nDumb question: are traders bracing for a real move, or renting a bounce nobody settled on chain?\n\nIf tomorrow's print shows interest falling on a green day, owners beat leverage; rising interest on a red day means leverage owned it.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1407-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404025320732189?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T07:43:35.198768Z"
     }
   ]
 }
