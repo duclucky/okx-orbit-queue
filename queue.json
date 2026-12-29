@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "894753407588",
-      "text": "Litecoin gained 24.97% in two weeks, and Bitcoin ended almost unchanged.\n\nHow is that a breakout when late-November holders are still underwater?\n\nSix closes above $40 defended the reclaim, so my read is repair, not a fresh run.\n\nA daily close under $40 breaks it and leaves late buyers holding the story.\n\n$40 holds, breakout wins; $40 fails, recovery wins. Pick your loser.\n\n$LTC $BTC #Litecoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1061-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T02:07:22.075388Z"
-    },
-    {
-      "id": "8ce66346bcd2",
-      "text": "XRP ETFs lost a net $36.12 million in December, already a record outflow month.\n\nSolana ETFs gained $460,330 in a week, all on one Monday, so am I supposed to call that rotation?\n\nThree withdrawal days did XRP's damage, one fund on one day did Solana's rescue.\n\nIf December closes with XRP still setting the record and Solana flat again, rotation was a label, not a flow.\n\nRotation or two quiet exits at different speeds, December's final print settles it.\n\n$XRP $SOL #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1062.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T02:34:05.584181Z"
-    },
-    {
       "id": "03de64f9b5b2",
       "text": "20x more Siri AI sits behind Apple's biggest storage plan, with shares closing up 1.26% Monday.\n\nAm I dumb for thinking iCloud just became Apple's AI subscription with a storage label?\n\nServices growth is slowing to single digits, so I read the cap as a toll booth, not a technical limit.\n\nFree glue or paid toll, the free-glue crowd loses if the next Services print shows users paying.\n\n$AAPLB #Apple #SiriAI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1063-dec22.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403941814176107?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T02:03:49.538945Z"
+    },
+    {
+      "id": "4c9db40d16c0",
+      "text": "Nvidia fell to $137.71, then closed up 0.01% at $141.85 while the chip index rose 0.84%.\n\nHow is that an export-law selloff if the law takes effect Jan. 1 and buyers still took the close?\n\nMaybe the morning priced the headline and the close priced how little stock actually changed hands.\n\nIf Nvidia closes under $140 on Dec. 29, was the rebound real or just thin holiday tape?\n\n$NVDAB #NVIDIA #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1397-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403949650520930?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T02:35:37.198553Z"
     }
   ]
 }
