@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f8ec38874d3c",
-      "text": "One of 3 new margin tokens is a 2x Nvidia fund, so leverage can now back more leverage.\n\nWhy does a leveraged Nvidia fund belong as collateral, next to Kuaishou and Meituan tokens?\n\nIf Nvidia drops, the token falls faster and the margin cushion shrinks at the same moment.\n\nI side with stacked risk: if the first stress day forces sales, convenience side loses; if haircuts hold, mine does.\n\n$NVDLB $KUAISHOUB $MEITUANB #bStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1087-20261222.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T15:11:23.595047Z"
-    },
-    {
-      "id": "c67b6d08987d",
-      "text": "Eight IBIT wallets sent 2,378.29 BTC today, and calling that BlackRock selling feels too simple.\n\nMonday's outflow almost exactly matched the amount swept onward, so this looks like redemption plumbing in a sale headline.\n\nThen why did 92.83 BTC sit in a separate new wallet instead of following the rest?\n\nIf Tuesday's IBIT flow prints another big outflow, the sale crowd wins and my read loses.\n\nRedemption plumbing or staged sale: give your side in the comments, and why.\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1088-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T15:34:42.113923Z"
-    },
-    {
       "id": "c15c18fc3ed8",
       "text": "All 12 tokenized funds on Solana scored BBB+ or higher, with three at AAA.\n\nSo how can the chain under them score only 2 of 6 for infrastructure risk?\n\nI side with wrapper, not chain: AAA grades the fund structure, while S&P graded Solana itself. Wrapper safety or chain safety, which one would you trust with Treasury money?\n\n$SOL #Solana #RWA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1089.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404133819383844?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T15:05:00.229289Z"
+    },
+    {
+      "id": "abf1dd5f62df",
+      "text": "119.5 BTC untouched since 2011 just moved, yet only 28.3 BTC went to OTC desk Cumberland DRW.\n\nDumb question: is a 15-year holder selling, or testing the exit with a small slice?\n\nMost coins stayed in an unnamed wallet, so the split looks like a probe, not a full dump.\n\nOne source address was even sued as abandoned, yet the keys still work.\n\nIf the rest hits a trading desk by Jan. 5, exit wins; if it sits, probe holds.\n\nYour read: quiet exit or custody shuffle?\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1423-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404142907075350?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T15:41:54.187061Z"
     }
   ]
 }
