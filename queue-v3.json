@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e1343e11bf0e",
-      "text": "Wall Street targets for Tesla now run from $268 to $483, split over what robotaxis are worth.\n\nAm I dumb for asking if this is still a car stock, or a robotaxi ticket with cars attached?\n\nI side with robotaxi ticket, since deliveries in early January cannot settle a 2027 revenue claim.\n\nCar stock or robotaxi ticket: which side loses when January deliveries land?\n\n$TSLAB #Tesla #Robotaxi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1083-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T13:01:00.883704Z"
-    },
-    {
       "id": "7db2df6c758b",
       "text": "Galaxy must pay BitGo $100 million plus interest for quitting a $1.2 billion merger.\n\nThe judge said BitGo's financials met the deal, and Galaxy hid an SEC letter while trying to dodge that fee.\n\nDid Galaxy escape a bad merger, or rent years of court before paying the exit price?\n\nI side with rented delay, since the fee survived and interest kept running.\n\nIf the final order stacks that interest on top, the escape side loses; if an appeal cuts it, mine does.\n\n#BitGo #GalaxyDigital",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1084-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404096626586972?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T12:33:54.018079Z"
+    },
+    {
+      "id": "8c1d499ed506",
+      "text": "3.7 million Teslas entered a US door-handle probe, and China already recalled 2.98 million over emergency doors.\n\nDumb question: 34 complaints, or a design with no outside mechanical override?\n\n29 allege people were trapped when the 12-volt battery died, so this is shared design risk, not one bad batch.\n\nToday's US close tests it: back above $385.83 shrugs it off, another drop prices a recall path.\n\nTell me your side: complaint noise or recall rehearsal?\n$TSLAX #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1418-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404104616252361?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T13:06:41.203609Z"
     }
   ]
 }
