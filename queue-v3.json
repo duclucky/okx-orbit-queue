@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "60d92c309776",
-      "text": "Binance ETH open interest rose 20.1% since Dec 5, and I am supposed to call that fresh demand.\n\nPart is just a pricier coin, so contracts grew far less.\n\nAggressive buyers erased only 3.2% of the selling gap.\n\nWho carries this recovery, spot buyers or futures renting it?\n\nI think exposure rebuilt faster than buying, so recovery bulls hold the weaker receipt.\n\nIf CVD lags while open interest climbs, call it rented; erase the gap and I drop the charge.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1076-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T09:33:00.638283Z"
-    },
-    {
       "id": "15f606e89459",
       "text": "Futures traded $96.87M of $BMT in a day on a $14.71M market cap.\n\nAm I dumb for asking who sets price here, spot buyers or shorts forced to buy back?\n\nOpen interest roughly tripled with deeply negative funding, so shorts pay to stay wrong.\n\nI read a squeeze renting a tiny float, not spot demand repricing Bubblemaps.\n\nSpot-demand side, hold the gain after funding normalizes; squeeze side wins if open interest unwinds first.\n\n$BMT #Bubblemaps",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1077-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404045306232489?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T09:04:47.053718Z"
+    },
+    {
+      "id": "9a308c3db33a",
+      "text": "$18.15 million of BTC longs sit behind liquidation lines only $7 apart, and one trader already had $2.79 million force-closed in three rounds.\n\nDumb question: if BTC needs only about 0.95% down to reach $48,164, is that dip buying or standing in front of a forced seller?\n\nThe lines sit at $48,164 and $48,157, so the first break can feed the second instead of finding fresh demand.\n\nIf $48,164 holds tonight, the longs were brave; if it breaks, dip buyers paid for someone else's exit.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1411-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404052917419594?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T09:35:57.321412Z"
     }
   ]
 }
