@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "61022c16f70c",
-      "text": "Eclipse Labs raised $65 million, and its network now holds near $36,000 in DeFi value as it winds down.\n\nDid the money build a network, or a company that gets to walk away from it?\n\nI side with company survival unless ES gets a migration before deposits close, so which loses: network duty or token holders?\n\n$ES #Eclipse #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1082.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T12:33:15.892537Z"
-    },
-    {
       "id": "e1343e11bf0e",
       "text": "Wall Street targets for Tesla now run from $268 to $483, split over what robotaxis are worth.\n\nAm I dumb for asking if this is still a car stock, or a robotaxi ticket with cars attached?\n\nI side with robotaxi ticket, since deliveries in early January cannot settle a 2027 revenue claim.\n\nCar stock or robotaxi ticket: which side loses when January deliveries land?\n\n$TSLAB #Tesla #Robotaxi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1083-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404090966940952?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T12:10:40.331588Z"
+    },
+    {
+      "id": "12d22a8f10eb",
+      "text": "BTC bounced 25% from $40,800, yet realized cap fell 6.6% in a month to $994.7 billion.\n\nDumb question: if buyers are back, why is the cost basis still shrinking at its fastest pace since 2020?\n\nCoins bought higher keep changing hands lower, so the bounce is giving trapped holders an exit, not proof of fresh demand.\n\nNext Glassnode print decides: a smaller drop backs recovery, another deeper drop exposes exit liquidity.\n\nRecovery or exit door, which side are you on?\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1417-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404096626586972?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T12:33:54.018079Z"
     }
   ]
 }
