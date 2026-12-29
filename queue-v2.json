@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403964399724277?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T03:36:26.699001Z"
+    },
+    {
+      "id": "2e07b0248996",
+      "text": "340 test deposits across other platforms came before Coinbase called an estimated $87.56 million theft a small amount.\n\nDumb question: if the attacker needed only ordinary customer access, was this a hack or a deposit system crediting money it never kept?\n\nThat gap is the scandal: rehearsal elsewhere, payout at Coinbase, silence on the final loss.\n\nDefend \"small amount\" if Coinbase confirms far less; if it confirms near that estimate, the label loses.\n#Coinbase #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1400-dec29.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-29T04:01:16.016585Z"
     }
   ]
 }
