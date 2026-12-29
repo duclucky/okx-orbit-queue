@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "15f606e89459",
-      "text": "Futures traded $96.87M of $BMT in a day on a $14.71M market cap.\n\nAm I dumb for asking who sets price here, spot buyers or shorts forced to buy back?\n\nOpen interest roughly tripled with deeply negative funding, so shorts pay to stay wrong.\n\nI read a squeeze renting a tiny float, not spot demand repricing Bubblemaps.\n\nSpot-demand side, hold the gain after funding normalizes; squeeze side wins if open interest unwinds first.\n\n$BMT #Bubblemaps",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1077-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T10:03:50.469665Z"
-    },
-    {
       "id": "911085db0982",
       "text": "The same ZEC deposit is 0.17% of market value and 31% of one day of Binance spot volume, so which denominator is lying?\n\nAm I dumb for reading four separate source clusters as a custodian batch, not one whale running for the exit?\n\nIf those coins leave Binance again, the dump story dies; if reserves keep rising, the overhang is real.\n\nCustody batch or staged exit: which one are you pricing?\n\n$ZEC #Zcash #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1078-crop.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404052917419594?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T09:35:57.321412Z"
+    },
+    {
+      "id": "6edddedb80ae",
+      "text": "Ethereum holds $2.427 billion of RLUSD, the XRP Ledger just $653.84 million.\n\nDumb question: if Ripple's stablecoin lives mostly off Ripple's ledger, what is XRP supposed to capture?\n\nIssuance follows DeFi depth, so RLUSD can grow on Ethereum without creating activity on its home ledger.\n\nTomorrow's DefiLlama print settles it: XRPL supply rebounding refutes the bypass, another drop confirms it.\n\nDefend XRP utility, or admit RLUSD growth can leave XRP holders outside.\n$XRP $ETH #Ripple #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1412-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404059810035271?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T10:03:58.189834Z"
     }
   ]
 }
