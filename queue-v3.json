@@ -1,30 +1,6 @@
 {
   "jobs": [
     {
-      "id": "eecf1d2172f6",
-      "text": "540,000 SOL landed on four exchanges in 14 hours, worth about $30.9 million.\n\nEveryone reads that as a sale queue, but a seller wanting out quietly does not need four doors.\n\nSplitting venues fits collateral, lending or staged selling better than one market dump.\n\nI side with staged, not sold: a deposit proves intent to use the coins, not that they changed hands.\n\nSale side needs price damage next; collateral side wins if SOL just sits there.\n\n$SOL #Solana #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1093dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T19:13:18.424219Z"
-    },
-    {
-      "id": "5690df047148",
-      "text": "BitMine reached 5% of all ETH and stopped buying with an estimated $11 billion paper loss.\n\nHow is that a win for holders if the weekly buyer just left the room?\n\nI call it a bid retiring, not a victory lap, and the next update settles it if buying stays stopped.\n\nBid retired or staking machine: drop your side in the comments and say why.\n\n$ETH #Ethereum #BitMine",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1094dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T19:25:32.955232Z"
-    },
-    {
-      "id": "f8ffc0d43ff8",
-      "text": "92% of the Bitcoin Coinbase stores is already resistant to quantum attacks, Coinbase says.\n\nKBW cut its Coinbase target to $104 over cryptographic uncertainty anyway.\n\nHow can the vault be nearly fixed while the target falls that far?\n\nMy read: KBW is pricing quieter trading in 2027, not a broken vault, and January migration will not settle that.\n\nVault fixed or activity broken: if trading stays quiet after January, KBW wins; if it returns, the cut looks panicked.\n\n$COINX #Coinbase #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1095dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T19:34:56.705370Z"
-    },
-    {
       "id": "6463ff3ed70c",
       "text": "Mega-whale wallets added 440,000 BTC this month, and I am supposed to call that buying.\n\nVanEck adjusted a similar raw surge in this bracket down to about 35,000 BTC of real growth, so is this dip buying or owners moving coins between addresses?\n\nI side with housekeeping over dip buying here, and my side loses only if an entity-adjusted December print keeps most of that surge.\n\n$BTC #Bitcoin #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1096-2026-12-23.png",
@@ -2703,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404192129409349?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T19:02:13.377269Z"
+    },
+    {
+      "id": "19017c63422d",
+      "text": "A judge froze US stock perps trading over $1 billion a day, and $HYPE still printed a $63.55 low.\n\nDumb question: if the order never mentions Hyperliquid, why did its token take the hit?\n\nBitnomial is its planned US partner, and US users are blocked from the offshore stock markets that stayed open.\n\nCall the freeze a win over rivals if you want, the US customers still have nowhere legal to go.\n\n$HYPE #Hyperliquid #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1431-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404201255726372?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T19:39:25.355222Z"
     }
   ]
 }
