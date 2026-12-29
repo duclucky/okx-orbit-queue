@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6e18cb4239a3",
-      "text": "A bridge with one voter is not a consensus, and TAC lost about 63% of its circulating supply proving it.\n\nGoPlus says that voter approved fake messages behind an estimated $4.97 million drain.\n\nIs the bounty recovery, or rent paid to the person who drained the bridge?\n\nI side with rent until the coins return, because an attacker promise is not a reserve.\n\nNoon UTC settles which one it was.\n\nRecovery or rent: funds back by then and I lose, silence by then and the bounty side does.\n\n$TAC #TON",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1099-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T21:38:17.114710Z"
-    },
-    {
       "id": "fff77c6ed33f",
       "text": "45,389 altcoin deposit addresses showed up in seven days, and I still cannot tell if anyone actually sold.\n\nIs that a crowd rushing to exit, or the same wallets being counted again and again?\n\nI side with counted again: 83% of the jump came from unnamed exchanges, so the selloff side needs Ether to lose its lead over Bitcoin, not just more addresses.\n\n$ETH $BTC #Altcoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1100-dec23.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404229117592485?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T21:32:44.622450Z"
+    },
+    {
+      "id": "92a3e2f73c4a",
+      "text": "USDT held over 9% of all crypto for 27 straight days, a record, while its supply shrank to $169.2 billion.\n\nDumb question: if that money waits to buy the dip, why is the waiting room getting smaller?\n\nDominance rose because everything else fell faster. This is not dry powder piling up, it is an exit door shrinking slower than the room. A close under 9% by Jan. 5 proves me wrong.\n\nTell me your side: recovery money waiting, or capital already leaving?\n$BTC $USDT #Bitcoin #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1436-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404237454757824?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T22:06:41.726942Z"
     }
   ]
 }
