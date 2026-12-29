@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "09f8d1392cc9",
-      "text": "Margin leverage on INIT ends at 09:00 UTC today, and the token is already down more than 26% in a day.\n\nAm I dumb for thinking buyers paid for a frozen chain, since Initia has produced no new block for days?\n\nIf spot holds after forced margin settlement, momentum wins; if it slides again, the frozen-chain read wins.\n\n$INIT #Initia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1073-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T08:15:43.889599Z"
-    },
-    {
       "id": "cec008107147",
       "text": "366,060 votes back a rule letting Aave borrow caps rise once every 30 minutes, and I am stuck on why safety needs a clock.\n\nIs the danger an attacker draining unused room in one block, or honest borrowers hitting a slow ceiling?\n\nI read the clock as buying the guardian time after a bad draw, paid for by the growth crowd.\n\nIf execution slips past today, the safety story loses its teeth.\n\nSafety clock or growth brake, today's execution settles it.\n\n$AAVE #Aave #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1074-dec22.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404032408637746?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T08:13:13.884995Z"
+    },
+    {
+      "id": "d8b611fb65a7",
+      "text": "Nomura is selling 100% of Laser Digital after its Europe unit posted a $66 million pre-tax loss, so this is not a strategy tweak.\n\nDumb question: if digital assets are still core, why does the core business need a new owner?\n\nNomura says it stays committed and keeps working with Laser, while Marex gets the platform built since 2022.\n\nIs this commitment with a new owner, or an exit wearing commitment language until the June 2027 close?\n#Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1409-dec29.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-29T08:38:00.289456Z"
     }
   ]
 }
