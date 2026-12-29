@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fc7c3f16f621",
-      "text": "Amazon shares closed up 1.98% on the day it let an outside AI assistant into the store.\n\nInstinct can recommend products, but checkout still sends shoppers back to Amazon and Alexa.\n\nSo did Amazon open the store, or just rent out the doorway while keeping the register?\n\nI lean doorway rental: the rival agent gets the question, Amazon keeps the account, the payment and the ads.\n\nDoor opened or doorway rented, the next outside agent Amazon admits settles it.\n\n$AMZNX #Amazon #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1059-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T01:03:02.819512Z"
-    },
-    {
       "id": "826c4838e9e4",
       "text": "About $400 million of liquidated shorts, not fresh buyers, carried Bitcoin's rebound to $47,400, Wintermute says.\n\nAm I dumb for thinking a bounce borrowed from shorts has to be repaid once the squeeze ends?\n\nI trust this week's close more than that bounce: borrowed bounce, or real bottom?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/img1060dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-29T00:45:29.312260Z"
+    },
+    {
+      "id": "adfee37afda6",
+      "text": "BingX halted 4 assets, cut withdrawals, and still has not named the buyback price.\n\nDumb question: if OORT, ZRC, LUMIA and FRAX holders cannot trade or leave, who decides what their coins were worth?\n\nThe notice promises a buyback within 10 business days, priced on depth, liquidity and fees, then says no further notice will be given.\n\nDefend that as investor protection, or admit trapped holders just became forced sellers at a price set later.\n$OORT $ZRC $LUMIA #BingX #Delisting",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1394-dec29.png",
+      "square_url": "",
+      "status": "pending",
+      "queued_at": "2026-12-29T01:10:48.471985Z"
     }
   ]
 }
