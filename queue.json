@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6823440a314b",
-      "text": "MMT shorts pay 103% a year, and price is basically flat over 24 hours.\n\nIf that is squeeze fuel, why has nobody been forced to buy?\n\nOpen interest is rising into that flat price, so new shorts keep paying longs to wait.\n\nI side with paid-to-wait, since a flat tape gives shorts no reason to run.\n\nIf funding stays this negative while price breaks upward, squeeze wins and I lose.\n\nSqueeze fuel or paid-to-wait: give your side in the comments, and why.\n\n$MMT #Momentum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1085-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T14:04:49.628462Z"
-    },
-    {
       "id": "65b9e1a5c133",
       "text": "Russia estimates about 50,000 crypto miners, with only 1,489 registered, and now unregistered mining can bring prison.\n\nIs the registry a legalization door, or a list that turns everyone outside it into a suspect?\n\nI side with suspect list, since exempt home miners blur that denominator: legalization door or suspect list, the upper-house vote settles the threat.\n\n#BitcoinMining #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1086.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-29T14:03:23.672044Z"
+    },
+    {
+      "id": "b5a919b3f701",
+      "text": "$193.3 billion of December Bitcoin spot volume, up 74.1% from July's low, sounds like buyers came back.\n\nDumb question: if demand returned, why did a third of the counted volume trade in the Dec. 3 to 5 crash?\n\nA recount puts five exchanges nearer $167 billion, with Coinbase possibly counted twice.\n\nJanuary decides: volume high as price rises backs demand, volume fading backs capitulation.\n\nDemand back or panic counted twice, January gets the vote.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1421-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404127126052245?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T14:37:41.815803Z"
     }
   ]
 }
