@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7de171f8796e",
-      "text": "Bitmax will sell all 551.5 BTC, and its shares jumped 29.98% to the daily limit.\n\nAm I dumb for asking which news got paid, the Bitcoin exit or a raise worth about 3.5 times its market value?\n\nA treasury built on holding Bitcoin just chose Tether over waiting for a rebound.\n\nIf quitting Bitcoin was the prize, the next exit should not need a giant raise beside it.\n\nThat next clean exit will show whether quitting alone earns a limit-up.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1066dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T04:35:01.137440Z"
-    },
-    {
-      "id": "0fb951fb4e84",
-      "text": "Four tokenized stocks open on OKX today, and none of them makes you a shareholder.\n\nTencent, JD, MercadoLibre and Occidental trade 24/7 in USDT, with U.S. persons shut out.\n\nSo what is being sold here, stock access or just the price wearing a stock costume?\n\nIf buyers stay after the first U.S. session, access wins; if volume dies at the open, costume wins.\n\nAccess or costume: tell me your side in the comments, and why.\n\n$xTENCENT $xJD $xMELI #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1067-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T05:04:48.418477Z"
-    },
-    {
       "id": "aa59ad54368e",
       "text": "74,832 HYPE went to exchanges while exactly 60,000 stayed behind, and the kept pile looks too round to be an accident.\n\nAm I dumb for reading that as a planned trim instead of the first half of a full exit?\n\nIf the kept pile follows to an exchange next, staged exit wins, and if it gets restaked, planned trim wins.\n\nPlanned trim or staged exit, which one are you calling?\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1068-dec22.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403978092886227?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T04:31:13.612630Z"
+    },
+    {
+      "id": "2c2e8051cec6",
+      "text": "ZachXBT: \"which have extorted ~$100M from publicly traded and private companies since August 2026.\"\n\nDumb question: if only about $1M was frozen, did tracing catch the money or just name it after it left?\n\nThe published wallets emptied within hours, and none of this has been tested in court.\n\nA court filing or a much larger freeze update this week would break my read.\n\nIs this a takedown starting, or a receipt for money already gone?\n$BTC #Bitcoin #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1402-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403987890657845?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T05:12:01.351623Z"
     }
   ]
 }
