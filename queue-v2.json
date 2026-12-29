@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cec008107147",
-      "text": "366,060 votes back a rule letting Aave borrow caps rise once every 30 minutes, and I am stuck on why safety needs a clock.\n\nIs the danger an attacker draining unused room in one block, or honest borrowers hitting a slow ceiling?\n\nI read the clock as buying the guardian time after a bad draw, paid for by the growth crowd.\n\nIf execution slips past today, the safety story loses its teeth.\n\nSafety clock or growth brake, today's execution settles it.\n\n$AAVE #Aave #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1074-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T08:44:01.665411Z"
-    },
-    {
-      "id": "87f0ca76aa7b",
-      "text": "Micron says next year's HBM supply is sold out, and the $MUB token still fell 5.47% in a day.\n\nAm I dumb for thinking record revenue matters less than the consumer warning hiding inside the same call?\n\nOne Micron token traded about 660 times the volume of another, so even the exit door depends on which wrapper you picked.\n\nSold-out HBM or demand crack: which side does today's US open prove?\n\n$MUB $MUX #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1075.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T09:01:11.114690Z"
-    },
-    {
       "id": "60d92c309776",
       "text": "Binance ETH open interest rose 20.1% since Dec 5, and I am supposed to call that fresh demand.\n\nPart is just a pricier coin, so contracts grew far less.\n\nAggressive buyers erased only 3.2% of the selling gap.\n\nWho carries this recovery, spot buyers or futures renting it?\n\nI think exposure rebuilt faster than buying, so recovery bulls hold the weaker receipt.\n\nIf CVD lags while open interest climbs, call it rented; erase the gap and I drop the charge.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1076-dec22.png",
@@ -2687,6 +2671,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-29T08:38:00.289456Z"
+    },
+    {
+      "id": "2cac5c3e53b1",
+      "text": "Intel closed up 2.4% while a law restricting its China chip sales moved closer, makes no sense to me.\n\nDumb question: are buyers pricing $22 billion of chip orders, or $22 billion of commitments that are not firm orders yet?\n\nNo firm orders were placed for the China commitment amount.\n\nFriday's close under the law settles it: hold the gain and commitments beat the law, give it back and the law was the story.\n\nTell me your side: China demand is real, or buyers paid for a maybe.\n$INTCB #Intel",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1410-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404045306232489?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T09:04:47.053718Z"
     }
   ]
 }
