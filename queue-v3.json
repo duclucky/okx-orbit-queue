@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d729c92acf8e",
-      "text": "Bitget says tokenized stocks, Nvidia included, passed $10 billion, with nearly 52% of the earlier tally outside US hours.\n\nSo is the product the stock, or the clock?\n\nOvernight, market makers reference the last close, liquidity thins, and tokens can drift from the share.\n\nI lean clock: buyers pay for hours the exchange refuses to serve.\n\nIf the after-hours share falls next update, access was a launch trick.\n\nClock or stock: give your side in the comments, and why.\n\n$RNVDA #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1071.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T07:07:20.999719Z"
-    },
-    {
       "id": "99bc9252a30c",
       "text": "540,000 SOL landed across Binance, OKX, Coinbase and Bybit, and nobody has shown a sale behind it.\n\nAm I dumb for thinking four venues looks more like collateral plumbing than one seller rushing for the exit?\n\nIf more SOL follows to those venues, the exit read wins; if the coins sit or leave for staking, plumbing wins.\n\nCollateral plumbing or staged exit: the next transfer picks the side.\n\n$SOL #Solana #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1072-sol-crop.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404008741076444?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T06:36:05.436098Z"
+    },
+    {
+      "id": "e62015a4392f",
+      "text": "HOODx shows a 2.17% premium over the Robinhood share, on only $284,000 of on-chain liquidity.\n\nDumb question: if a real order fills near the share price, who is that premium for?\n\nThin liquidity writes the headline here, because the executable quote sits far closer to the share.\n\nToday's US open settles it: premium holding vindicates it, collapsing to the fill price exposes it.\n\nShare your side in the replies: real scarcity premium, or a thin pool shouting.\n$HOODX #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1406-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404016528757276?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T07:07:57.572912Z"
     }
   ]
 }
