@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403905973837388?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T23:38:09.273314Z"
+    },
+    {
+      "id": "3e7105b6fede",
+      "text": "OKX cannot agree with itself on when the FLEX perp dies, and the gap is 8 hours.\n\nEnglish notice: 00:00 UTC Dec 30. Chinese notice and OKX contract data: 16:00 UTC Dec 29.\n\nSo dumb question: do holders plan exits by the official text, or by the clock the matching engine believes?\n\nIf trading stops at the earlier time, the official-text side loses its exit window.\n\nTell me your side: text wins, or engine clock wins?\n\n$XFLEX #OKX #Delisting",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1392-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403912642813278?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T00:05:02.932894Z"
     }
   ]
 }
