@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9ba5c712f168",
-      "text": "$175 million of HOME traded in a day, about five times its whole market value, with no official announcement behind the jump.\n\nWhat am I missing: real discovery, or a small float being passed around at speed until the music stops?\n\nDiscovery or churn, churn loses if volume stays this high tomorrow without a catalyst, and discovery loses if it collapses.\n\n$HOME #DefiApp",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1065-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T04:03:33.064676Z"
-    },
-    {
       "id": "7de171f8796e",
       "text": "Bitmax will sell all 551.5 BTC, and its shares jumped 29.98% to the daily limit.\n\nAm I dumb for asking which news got paid, the Bitcoin exit or a raise worth about 3.5 times its market value?\n\nA treasury built on holding Bitcoin just chose Tether over waiting for a rebound.\n\nIf quitting Bitcoin was the prize, the next exit should not need a giant raise beside it.\n\nThat next clean exit will show whether quitting alone earns a limit-up.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1066dec22.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-29T04:01:16.016585Z"
+    },
+    {
+      "id": "8b42b4aff68a",
+      "text": "A decade-long Tesla bear flipped bullish after one Cybercab ride, and Tesla shares still closed down 1.95% at $385.83.\n\nDumb question: did Whitney Tilson see the future early, or did one good ride just make him forget why he was bearish?\n\nA convert is a story, not a delivery print, and Jan. 2 gets the first hard vote.\n\nTilson early, or Tilson seduced by the ride?\n$TSLAON #Tesla #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1401-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403978092886227?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T04:31:13.612630Z"
     }
   ]
 }
