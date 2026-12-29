@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "911085db0982",
-      "text": "The same ZEC deposit is 0.17% of market value and 31% of one day of Binance spot volume, so which denominator is lying?\n\nAm I dumb for reading four separate source clusters as a custodian batch, not one whale running for the exit?\n\nIf those coins leave Binance again, the dump story dies; if reserves keep rising, the overhang is real.\n\nCustody batch or staged exit: which one are you pricing?\n\n$ZEC #Zcash #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1078-crop.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T10:37:02.562719Z"
-    },
-    {
-      "id": "b75d60494801",
-      "text": "Nvidia shares fell 4.3% premarket after Congress cleared chip export curbs, and $NVDAB is down 7.43% in 24 hours.\n\nWhich part am I misreading: token traders front-running the open, or a thin overnight book overshooting?\n\nI read the extra drop as the token pricing the vote first, with Monday's relief buyers paying for it.\n\nIf the gap closes by the share falling, relief buyers lose twice; if by the token rising, overnight sellers do.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1079-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T11:04:45.135506Z"
-    },
-    {
       "id": "31425c2b3157",
       "text": "Darkfost says stablecoins total about $250B; DefiLlama prints about $277.6B today.\n\nAm I dumb for asking which bucket vanished from the count?\n\nTotals depend on issuers and chains counted, so coverage can fake missing money.\n\nI side with denominator mismatch until the excluded bucket is named.\n\nIf same-universe data confirms the fall, drain wins; if coverage explains it, denominator wins.\n\nDrain or denominator: give your side in the comments, and why.\n\n#Stablecoins #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1080-dec22.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404066755684461?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T10:32:06.781326Z"
+    },
+    {
+      "id": "9163387c5a5e",
+      "text": "Jensen Huang gave away 933,000 Nvidia shares for $0, and his trust still holds 500.66 million shares.\n\nDumb question: if nothing was sold, why does a $126 million gift read like an insider exit?\n\nTwo thirds went to the foundation, one third to a donor-advised fund. Any selling sits with the recipients, not today's tape.\n\nA sharp drop in today's US session supports the exit read; a flat close supports plumbing.\n\nTell me your side: quiet philanthropy, or an exit in a gift code?\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1414-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404074957166674?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T11:05:22.130374Z"
     }
   ]
 }
