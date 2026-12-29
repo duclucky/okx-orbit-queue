@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "65b9e1a5c133",
-      "text": "Russia estimates about 50,000 crypto miners, with only 1,489 registered, and now unregistered mining can bring prison.\n\nIs the registry a legalization door, or a list that turns everyone outside it into a suspect?\n\nI side with suspect list, since exempt home miners blur that denominator: legalization door or suspect list, the upper-house vote settles the threat.\n\n#BitcoinMining #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1086.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T14:40:52.351845Z"
-    },
-    {
       "id": "f8ec38874d3c",
       "text": "One of 3 new margin tokens is a 2x Nvidia fund, so leverage can now back more leverage.\n\nWhy does a leveraged Nvidia fund belong as collateral, next to Kuaishou and Meituan tokens?\n\nIf Nvidia drops, the token falls faster and the margin cushion shrinks at the same moment.\n\nI side with stacked risk: if the first stress day forces sales, convenience side loses; if haircuts hold, mine does.\n\n$NVDLB $KUAISHOUB $MEITUANB #bStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1087-20261222.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404127126052245?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T14:37:41.815803Z"
+    },
+    {
+      "id": "4ea280298772",
+      "text": "303 million Anthropic shares unlock on Jan. 5, yet the stock sits just under its record close.\n\nConfused here: if that supply is coming, why does the average analyst target already sit below Monday's close?\n\nThe same-sized Dec. 15 release rose instead of dumping, so the ceiling was never the supply, holders choosing not to sell was.\n\nJan. 5 settles it: does Anthropic hold above that target, or do unlock sellers finally show up?\n$ANTB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1422-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404133819383844?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T15:05:00.229289Z"
     }
   ]
 }
