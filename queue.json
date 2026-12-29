@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7db2df6c758b",
-      "text": "Galaxy must pay BitGo $100 million plus interest for quitting a $1.2 billion merger.\n\nThe judge said BitGo's financials met the deal, and Galaxy hid an SEC letter while trying to dodge that fee.\n\nDid Galaxy escape a bad merger, or rent years of court before paying the exit price?\n\nI side with rented delay, since the fee survived and interest kept running.\n\nIf the final order stacks that interest on top, the escape side loses; if an appeal cuts it, mine does.\n\n#BitGo #GalaxyDigital",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1084-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T13:36:30.890277Z"
-    },
-    {
       "id": "6823440a314b",
       "text": "MMT shorts pay 103% a year, and price is basically flat over 24 hours.\n\nIf that is squeeze fuel, why has nobody been forced to buy?\n\nOpen interest is rising into that flat price, so new shorts keep paying longs to wait.\n\nI side with paid-to-wait, since a flat tape gives shorts no reason to run.\n\nIf funding stays this negative while price breaks upward, squeeze wins and I lose.\n\nSqueeze fuel or paid-to-wait: give your side in the comments, and why.\n\n$MMT #Momentum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1085-dec22.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-29T13:32:49.400910Z"
+    },
+    {
+      "id": "dce24a7f84f1",
+      "text": "8 crypto ETFs with $23.8 million combined stop trading Jan. 4 and 5, yet new listings still get called adoption.\n\nDumb question: is Wall Street opening crypto to everyone, or clearing shelves nobody bought from?\n\nTwo-thirds of roughly 170 US crypto ETFs earn under $300,000 a year in fees, so the listing race eats its own tail.\n\nMore closures by Jan. 20 back the shelf story, filings outrunning them back adoption.\n\nCall it now: adoption wave or zombie shelf, one side only.\n$BTC $ETH #CryptoETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1420-dec29.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-29T14:03:23.672044Z"
     }
   ]
 }
