@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "93281b58c52f",
-      "text": "Circle is committing $300 million to move a derivatives venue onto Arc.\n\nThe venue is expected to bring more than $200 million in USDC deposits with it.\n\nWhy pay more than the deposits expected to arrive?\n\nOmni already settles in USDC, so Circle is buying where that settlement happens.\n\nI side with buying activity over renting balances.\n\nIf deposits land light and trading stays put, overpaid wins; if activity follows onto Arc, my side wins.\n\n$CRCLB #Circle #USDC",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1091.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T17:37:24.094843Z"
-    },
-    {
       "id": "3cdab704228a",
       "text": "A Binance-linked cluster put 1.23 million ETH into larger validators against 1.26 million ETH exiting old ones.\n\nHow is that an exodus if both sides nearly match?\n\nI side with validator replacement, because timing made housekeeping look like flight.\n\nReplacement or quiet exit: which side loses if the next batch has no matching deposit?\n\n$ETH #Ethereum #Staking",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1092dec23.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404170389397749?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T17:33:47.022034Z"
+    },
+    {
+      "id": "f6988cc2c131",
+      "text": "50,000 ZEC got a unanimous removal vote, yet not one coin has left circulation.\n\nDumb question: is this a supply cut, or a committee order waiting on a draft ZIP and a foundation board?\n\nThe upgrade is live and the Jan. 16 clock is running, but paperwork, not code, is the bottleneck.\n\nIf no transaction ID prints by Jan. 16, the supply-cut headline loses; if it does, the skeptics do.\n\n$ZEC #Zcash #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1428-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404177345775992?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T18:02:06.003229Z"
     }
   ]
 }
