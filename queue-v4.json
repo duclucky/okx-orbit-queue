@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c15c18fc3ed8",
-      "text": "All 12 tokenized funds on Solana scored BBB+ or higher, with three at AAA.\n\nSo how can the chain under them score only 2 of 6 for infrastructure risk?\n\nI side with wrapper, not chain: AAA grades the fund structure, while S&P graded Solana itself. Wrapper safety or chain safety, which one would you trust with Treasury money?\n\n$SOL #Solana #RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1089.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T16:01:01.264228Z"
-    },
-    {
       "id": "3750270e7464",
       "text": "Fear & Greed spent 15 straight days at its floor, a record run.\n\nBitcoin made its low close early, so what was fear measuring for the other 13 days?\n\nI side with numbness, not capitulation: a gauge pinned at the floor stops timing anything.\n\nCapitulation side needs a fresh low while fear stays pinned; numbness side wins if price keeps refusing one.\n\n$BTC #Bitcoin #FearAndGreed",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1090-dec22.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404142907075350?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T15:41:54.187061Z"
+    },
+    {
+      "id": "9bf101873c83",
+      "text": "45,216 Ethereum validators sign with quantum-resistant keys, yet none had to switch keys to get there.\n\nIf registering new keys on a live chain is the hard move, why call this readiness already?\n\nBulkier leanXMSS signatures force a voting cap, so finality leans on a 7,168-seat core.\n\nThis week a third of that core goes offline; a stall there refutes readiness.\n\nIf it recovers, readiness is real; if it stalls, only the destination was rehearsed.\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1424-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404150482561324?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T16:12:52.588115Z"
     }
   ]
 }
