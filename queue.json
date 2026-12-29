@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fff77c6ed33f",
-      "text": "45,389 altcoin deposit addresses showed up in seven days, and I still cannot tell if anyone actually sold.\n\nIs that a crowd rushing to exit, or the same wallets being counted again and again?\n\nI side with counted again: 83% of the jump came from unnamed exchanges, so the selloff side needs Ether to lose its lead over Bitcoin, not just more addresses.\n\n$ETH $BTC #Altcoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1100-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T22:08:53.492133Z"
-    },
-    {
-      "id": "603fda40a696",
-      "text": "Paribu paused deposits and withdrawals after an estimated $13.18 million left a tied wallet in 11.5 minutes, so why call it limited?\n\nThe CEO says customer funds are safe and the hot-wallet incident is contained, with no loss figure or reopening time, while ETH and fan tokens moved.\n\nI side with contained for now, because a full pause also stops a second drain before the first is counted.\n\nContained incident or a bigger hole: tell me your side and the reason in one reply.\n\n$ETH $CHZ #Paribu",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1101-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T22:34:45.220177Z"
-    },
-    {
       "id": "cfb3de197fa9",
       "text": "Anthropic is up about 67% from its IPO price, and Amazon plus Alphabet own 28% of it without selling a share.\n\nIs their possible Q4 gain real earnings, or spreadsheet weather?\n\nThey mark the stakes to market, so the year-end close can shrink that gain before cash arrives.\n\nI side with spreadsheet weather: the first lockup expiry freed only a small slice to sell.\n\nPaper profit or real earnings, that close settles which side was fooling itself.\n\n$AMZNX $GOOGLB #Anthropic",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1102-dec23.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404237454757824?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T22:06:41.726942Z"
+    },
+    {
+      "id": "769f388795e6",
+      "text": "Argentina wants $500,000 for citizenship, but refuses crypto payment from Dec. 30.\n\nDumb question: if the money is clean, why must a local bank touch it first?\n\nApplicants wire foreign currency through Argentine banks, or lend $1 million for seven years at zero interest.\n\nThe state wants dollars it can trace, not coins it must explain to the EU.\n\nIf approvals after Jan. 31 still demand bank wires, passport sellers lose.\n\nBank gate, or crypto passport?\n#Argentina #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1437-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404244620385904?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T22:35:48.866637Z"
     }
   ]
 }
