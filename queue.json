@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404059810035271?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T10:03:58.189834Z"
+    },
+    {
+      "id": "57c7dcc522cf",
+      "text": "A 600,000 USDT deposit reached Brasil Bitcoin at 08:53 UTC and left for a suspect address in under 90 seconds.\n\nDumb question: if the hot wallets were already flagged at 08:46, why was anyone still able to deposit into them?\n\nAbout $5.2 million left across 13 networks from 08:15 UTC, and the exchange still has not confirmed a hack.\n\nWas that a planned wallet move nobody announced, or a breach still collecting deposits?\n#CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1413-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404066755684461?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T10:32:06.781326Z"
     }
   ]
 }
