@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "aa59ad54368e",
-      "text": "74,832 HYPE went to exchanges while exactly 60,000 stayed behind, and the kept pile looks too round to be an accident.\n\nAm I dumb for reading that as a planned trim instead of the first half of a full exit?\n\nIf the kept pile follows to an exchange next, staged exit wins, and if it gets restaked, planned trim wins.\n\nPlanned trim or staged exit, which one are you calling?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1068-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T05:33:56.528391Z"
-    },
-    {
-      "id": "1e2d3a41da06",
-      "text": "86,153 UNI was burned this morning to claim a fee jar, at 5.3% below what the assets inside were worth.\n\nMost of that pile was fees collected since March, so is the burn proof of new demand or just old rent finally taken out?\n\nIf fresh weekly fees keep the burn rising with no old jar to drain, new demand wins, and if it fades, old rent wins.\n\n$UNI #Uniswap",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1069-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T06:03:27.734529Z"
-    },
-    {
       "id": "fc4fe5713a60",
       "text": "Selling even the gold token at a loss tells me this $15.2 million exit was not a rotation.\n\nAm I dumb for reading a full USDC exit after a year as giving up, not rebalancing?\n\nHe sold WBTC, ETH and PAXG together and took $23.1 million in USDC instead.\n\nIf that USDC buys back in this week, cleanup wins; if it sits still, capitulation wins.\n\nCapitulation or cleanup: pick the side the next wallet move proves.\n\n$WBTC $ETH $PAXG #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1070-dec22.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403993220696273?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T05:32:47.885988Z"
+    },
+    {
+      "id": "5929a91616b2",
+      "text": "$147.8 million entered US Bitcoin ETFs yesterday, while Ethereum ETFs lost $9.7 million with every fund but one at zero.\n\nDumb question: if ETH demand were alive, would every other fund print zero on the same day?\n\nOne Grayscale fund did all the leaving. This is not a crowd exit, it is an empty room.\n\nTomorrow's flow print settles it: an ETH fund turning positive breaks my read, more zeros confirm it.\n\nDefend the empty room, or admit one seller made ETH look abandoned.\n$BTC $ETH #ETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1404-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404002524549662?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T06:10:51.523669Z"
     }
   ]
 }
