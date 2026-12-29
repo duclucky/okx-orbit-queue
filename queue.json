@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "29fa3288acd3",
-      "text": "Twenty fresh wallets now hold 5,000 ETH each, and none has touched an exchange.\n\nAm I dumb for thinking a seller would not split the bag this evenly first?\n\nThe ICO wallet slept for six years, then moved 100,000 ETH in one split.\n\nEven chunks look like custody hygiene to me, not a dump already done.\n\nIf one chunk lands on an exchange this week, staging wins; if all twenty sit still, hygiene wins.\n\n$ETH #Ethereum #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1057-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T00:05:26.576694Z"
-    },
-    {
-      "id": "4e6d70b52410",
-      "text": "Wall Street pulled a net $7.46 billion from spot Bitcoin ETFs in 2026 through Dec. 18.\n\nThe same funds took in $35.25 billion in their first year, so is this adoption pausing or reversing?\n\nNovember alone did most of the damage, which makes a calm year-end rescue hard for me to picture.\n\nAdoption pausing or adoption reversing: tell me your side in the comments.\n\n$BTC #Bitcoin #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1058-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T00:34:49.882554Z"
-    },
-    {
       "id": "fc7c3f16f621",
       "text": "Amazon shares closed up 1.98% on the day it let an outside AI assistant into the store.\n\nInstinct can recommend products, but checkout still sends shoppers back to Amazon and Alexa.\n\nSo did Amazon open the store, or just rent out the doorway while keeping the register?\n\nI lean doorway rental: the rival agent gets the question, Amazon keeps the account, the payment and the ads.\n\nDoor opened or doorway rented, the next outside agent Amazon admits settles it.\n\n$AMZNX #Amazon #AI",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1059-dec22.png",
@@ -2687,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403912642813278?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T00:05:02.932894Z"
+    },
+    {
+      "id": "29b663549392",
+      "text": "Intel closed up 2.4% on Dec. 28, and its China chip pledge needs 4 million U.S. shipments to unlock.\n\nDumb question: if Chinese buyers committed to over 2 million chips, who committed to the 4 million American ones?\n\nThe license cap lets China take one chip for every two shipped for U.S. end use, against a 1 million-a-year supply target.\n\nDefend the pledge as revenue if a named firm order lands by Intel's January results, or admit it is demand with a lock on it.\n$INTCB #Intel #Semiconductors",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1393-dec29.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-29T00:45:29.312260Z"
     }
   ]
 }
