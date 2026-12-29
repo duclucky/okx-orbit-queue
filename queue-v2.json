@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "907c6e116247",
-      "text": "Serving KeyBanc's team on Muse got about sevenfold pricier, and it still only trimmed Meta's target.\n\nThe firm now sees Meta spending $229 billion next year as heavier agent use raises serving costs.\n\nIs a pricier agent proof people rely on it, or proof every happy user burns margin?\n\nMy read: reliance wins for now, because a trained agent is harder to leave than a cheap chatbot.\n\nAdoption signal or margin leak: which side are you on before Meta guides expenses?\n\n$METAB #Meta #AI",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1098-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T21:10:35.928062Z"
-    },
-    {
       "id": "6e18cb4239a3",
       "text": "A bridge with one voter is not a consensus, and TAC lost about 63% of its circulating supply proving it.\n\nGoPlus says that voter approved fake messages behind an estimated $4.97 million drain.\n\nIs the bounty recovery, or rent paid to the person who drained the bridge?\n\nI side with rent until the coins return, because an attacker promise is not a reserve.\n\nNoon UTC settles which one it was.\n\nRecovery or rent: funds back by then and I lose, silence by then and the bounty side does.\n\n$TAC #TON",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1099-dec23.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404222469354558?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T21:05:47.176461Z"
+    },
+    {
+      "id": "25b49e29b068",
+      "text": "A $10,000 exploit did not kill Save, the price of stopping the next one did.\n\nDumb question: if AI made attacks cheaper, why would any small lending team keep holding user funds?\n\nSave says borrowers must repay by Jan. 12, 2027, and open positions will be closed even with plenty of collateral.\n\nThat turns overcollateralization into a deadline, not protection, when the operator quits.\n\nTell me which small protocol survives that math, or admit size is now the security model.\n#Solana #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1435-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404229117592485?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T21:32:44.622450Z"
     }
   ]
 }
