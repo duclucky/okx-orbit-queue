@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cfb3de197fa9",
-      "text": "Anthropic is up about 67% from its IPO price, and Amazon plus Alphabet own 28% of it without selling a share.\n\nIs their possible Q4 gain real earnings, or spreadsheet weather?\n\nThey mark the stakes to market, so the year-end close can shrink that gain before cash arrives.\n\nI side with spreadsheet weather: the first lockup expiry freed only a small slice to sell.\n\nPaper profit or real earnings, that close settles which side was fooling itself.\n\n$AMZNX $GOOGLB #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1102-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T23:13:29.419444Z"
-    },
-    {
       "id": "a82dad991edf",
       "text": "Wintermute capped Bitcoin at $48,000 this week, yet price traded above it the same evening after $114.85 million of shorts liquidated in an hour.\n\nReal breakout, or forced buying in a costume?\n\nLiquidated shorts must buy back; that bid vanishes once they are gone.\n\nI side with forced buying until a close holds above the ceiling alone.\n\nTonight's PCE-day close shows if new demand followed.\n\nHold above it, range traders lose; slip under, breakout buyers were exit liquidity.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1103-dec23.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404251550881211?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T23:04:04.208762Z"
+    },
+    {
+      "id": "48e1329db45f",
+      "text": "Retail accounts are 62.7% long Bitcoin while tracked Hyperliquid whales hold about $1.06 billion in shorts.\n\nDumb question: if the crowd is bullish, why does the bigger money still sit short?\n\nAccount count says courage, position value says rent: longs pay funding while price goes nowhere, so sideways itself bleeds them.\n\nIf whales still sit net short on Jan. 5, retail was not early, it was funding the other side.\n\nDefend the crowd, or admit the whales own the clock.\n$BTC #Bitcoin #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1439-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404258189341425?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T23:31:04.962620Z"
     }
   ]
 }
