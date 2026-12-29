@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fc4fe5713a60",
-      "text": "Selling even the gold token at a loss tells me this $15.2 million exit was not a rotation.\n\nAm I dumb for reading a full USDC exit after a year as giving up, not rebalancing?\n\nHe sold WBTC, ETH and PAXG together and took $23.1 million in USDC instead.\n\nIf that USDC buys back in this week, cleanup wins; if it sits still, capitulation wins.\n\nCapitulation or cleanup: pick the side the next wallet move proves.\n\n$WBTC $ETH $PAXG #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1070-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T06:33:21.070110Z"
-    },
-    {
       "id": "d729c92acf8e",
       "text": "Bitget says tokenized stocks, Nvidia included, passed $10 billion, with nearly 52% of the earlier tally outside US hours.\n\nSo is the product the stock, or the clock?\n\nOvernight, market makers reference the last close, liquidity thins, and tokens can drift from the share.\n\nI lean clock: buyers pay for hours the exchange refuses to serve.\n\nIf the after-hours share falls next update, access was a launch trick.\n\nClock or stock: give your side in the comments, and why.\n\n$RNVDA #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1071.png",
@@ -2679,6 +2671,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404002524549662?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T06:10:51.523669Z"
+    },
+    {
+      "id": "3305a0d8b988",
+      "text": "RISEx calls it business as usual, then caps every withdrawal on the platform at $600,000 a day.\n\nDumb question: if no user funds were lost, why would a full exit take about 33 days at that cap?\n\nThe attacker tried to mint assets with stolen credentials, so caution has a reason, but rationing is still rationing.\n\nIf the cap lifts tomorrow, caution wins; if it survives the promised disclosure, the exit was rationed.\n\nCautious reopening, or a rationed exit?\n#RISEx #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1405-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404008741076444?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T06:36:05.436098Z"
     }
   ]
 }
