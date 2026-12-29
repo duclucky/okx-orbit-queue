@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403987890657845?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T05:12:01.351623Z"
+    },
+    {
+      "id": "b7d6a4b7f299",
+      "text": "$1.55 billion traded on MAGMA's Binance perpetual in 24 hours, while spot was only 1.1% of its week's volume.\n\nDumb question: if Binance lists no MAGMA spot market, who bought the token itself?\n\nThe roadmap came after the first leg and nothing in it was live, so leverage discovered this price, not owners.\n\nIf spot share is still under 2% tomorrow, longs rented a squeeze; above it, owners finally showed up.\n\n$MAGMA #MAGMA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1403-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403993220696273?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T05:32:47.885988Z"
     }
   ]
 }
