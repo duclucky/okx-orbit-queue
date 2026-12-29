@@ -2679,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404074957166674?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T11:05:22.130374Z"
+    },
+    {
+      "id": "b965699dd7ec",
+      "text": "$345.7 million of ETH landed at Binance after a validator fleet exited, and no second tranche followed today.\n\nDumb question: if staking locks ETH away, why did the exit door deliver it straight to an exchange?\n\nA deposit is not a sale, but principal that sat in validators is now exchange-ready in one move.\n\nIf another 50,000 ETH follows tomorrow, the tidy-up read breaks; if nothing follows, sell-pressure callers overread a deposit.\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1415-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404081927387154?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T11:33:44.465785Z"
     }
   ]
 }
