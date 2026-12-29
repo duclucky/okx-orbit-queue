@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "024691c02eb4",
-      "text": "Anthropic joined the Nasdaq-100 and closed down 4.2% Monday, so the forced index bid looked optional.\n\nAm I dumb for thinking index funds had to buy, or did Friday buyers use that bid as an exit door?\n\nShares recovered much of the intraday drop, so a bid existed below Friday's record price.\n\nIf Tuesday cannot reclaim $155.07, Friday buyers paid for a calendar event, not a floor.\n\nCalendar bid or exit door: Tuesday's close makes one side eat the other's story.\n\n$ANTB #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1055-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T23:15:05.951281Z"
-    },
-    {
-      "id": "4ee8f6666128",
-      "text": "312 days after conditional approval, Bridge won final OCC approval to issue dollar stablecoins as a federal trust bank.\n\nStablecoins just became bank plumbing, so why is no first coin named to move?\n\nIs the charter the product, or permission still waiting for one?\n\nExisting issuance moves in coming weeks, with no token or cutoff named.\n\nNamed issuer terms at migration would make boring plumbing real.\n\nCharter as product or permission without product: reply with your side.\n\n#Stablecoins #Stripe",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1056-dec22.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-21T23:34:12.715635Z"
-    },
-    {
       "id": "29fa3288acd3",
       "text": "Twenty fresh wallets now hold 5,000 ETH each, and none has touched an exchange.\n\nAm I dumb for thinking a seller would not split the bag this evenly first?\n\nThe ICO wallet slept for six years, then moved 100,000 ETH in one split.\n\nEven chunks look like custody hygiene to me, not a dump already done.\n\nIf one chunk lands on an exchange this week, staging wins; if all twenty sit still, hygiene wins.\n\n$ETH #Ethereum #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1057-dec22.png",
@@ -2687,6 +2671,22 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/403897617236584?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-28T23:03:50.854792Z"
+    },
+    {
+      "id": "783594fe1e3f",
+      "text": "15300 ETH just reached Kraken after nearly 3 years in staking, worth about $24.31 million at the transfer print.\n\nDumb question: three batches since Nov. 18, out at a $1589 average from a $2601 entry, is that panic or capitulation with a calendar?\n\nIf the ETH leaves Kraken unsold this week, my exit read dies. Does it sit there, or does the sale come next?\n$ETH #Ethereum #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1391-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403905973837388?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-28T23:38:09.273314Z"
+    },
+    {
+      "id": "3e7105b6fede",
+      "text": "OKX cannot agree with itself on when the FLEX perp dies, and the gap is 8 hours.\n\nEnglish notice: 00:00 UTC Dec 30. Chinese notice and OKX contract data: 16:00 UTC Dec 29.\n\nSo dumb question: do holders plan exits by the official text, or by the clock the matching engine believes?\n\nIf trading stops at the earlier time, the official-text side loses its exit window.\n\nTell me your side: text wins, or engine clock wins?\n\n$XFLEX #OKX #Delisting",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1392-dec29.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/403912642813278?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-29T00:05:02.932894Z"
     }
   ]
 }
