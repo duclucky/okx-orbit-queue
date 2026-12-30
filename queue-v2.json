@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fd0009fb7aa7",
-      "text": "Solana wants validator handoffs cut from 36.2 milliseconds to 17, using locations nobody can verify.\n\nThe draft stores self-reported coordinates onchain, and a later switch could shut unregistered validators out of consensus.\n\nSo is this a speed upgrade, or an honor system with a ban attached?\n\nIf fake coordinates start clustering for better turns, speed side loses; if lying gains nothing, honor-system critics lose their best argument.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1144-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402083446957241?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T20:01:55.893909Z"
-    },
-    {
       "id": "ce53134d8fbd",
       "text": "California is the 13th state the CFTC sued over prediction markets, and I do not get who licenses Kalshi.\n\nIf Washington approved the venue, how can one state call the same contract illegal gambling at $2,500 per violation?\n\nPer the CFTC, that could reach hundreds of millions, against fees of $0.07 to $1.75 per 100 contracts.\n\nPetitions hit the Supreme Court conference January 8: take a case and state bans lose their free run, pass and California keeps swinging.\n\n#Kalshi #PredictionMarkets",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1145-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404555752971750?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T19:41:50.810993Z"
+    },
+    {
+      "id": "f1c0a4ba8ed9",
+      "text": "Palantir hit a record $216.18 on Dec. 30, Nvidia fell 2.9%.\n\nDumb question: is the AI trade moving from chips to security, or did a thin year-end session flatter Palantir?\n\nCyberattack fears lifted defence names as chips slid, so the bid followed the threat, not the hardware.\n\nIf Nvidia rebounds Dec. 31 and Palantir gives back the record, chip bulls win; if not, chip-only holders lose the rotation claim.\n\nSecurity-software rotation, or year-end fluke: defend one.\n$NVDAB #Nvidia #Palantir",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1480-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404561670270700?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T20:06:05.910950Z"
     }
   ]
 }
