@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a82dad991edf",
-      "text": "Wintermute capped Bitcoin at $48,000 this week, yet price traded above it the same evening after $114.85 million of shorts liquidated in an hour.\n\nReal breakout, or forced buying in a costume?\n\nLiquidated shorts must buy back; that bid vanishes once they are gone.\n\nI side with forced buying until a close holds above the ceiling alone.\n\nTonight's PCE-day close shows if new demand followed.\n\nHold above it, range traders lose; slip under, breakout buyers were exit liquidity.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1103-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-22T23:33:28.099917Z"
-    },
-    {
-      "id": "1ab83d713a05",
-      "text": "18,150,112 BNB sit in a dead address nobody can spend from, so why does the burn feel invisible day to day?\n\nIs it a daily bid under the price, or quarterly accounting with a tiny gas-fee drip between prints?\n\nReal-time burn added only about 860 BNB in nearly two weeks; the dead pile mostly landed in quarterly chunks.\n\nI side with accounting, and January's auto-burn print settles it: daily bid or quarterly accounting, tell me which one you hold and why.\n\n$BNB #BNBChain",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1104-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T00:08:55.072211Z"
-    },
-    {
       "id": "1f88f1cc0c33",
       "text": "The whale sent the last 60,000 HYPE to Binance and OKX, taking exchange deposits to 134,800.\n\nYesterday that round remainder looked like a planned trim to me, so was I just naming the pause between tranches?\n\nI side with staged exit now: a kept core does not follow the first deposit that fast, and my side loses if the coins come back off exchanges and get restaked.\n\nStaged exit, or exchange parking: which explanation are you defending?\n\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1105-dec23.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404258189341425?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-29T23:31:04.962620Z"
+    },
+    {
+      "id": "48e0263fa4c0",
+      "text": "Zcash's quantum shield proves a payment in 529 milliseconds, but it is not live yet.\n\nDumb question: audits started Monday, NU9 has no activation date, so what did buyers just pay for?\n\nHinoki swaps every elliptic-curve proof for hash-based ones with no migration. Real engineering, still a promise, and promises do not stop quantum machines.\n\nJan. 31 settles it: an activation date means armor, silence means the premium was rent.\n$ZEC #Zcash #Privacy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1440-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404267747175037?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T00:09:58.328118Z"
     }
   ]
 }
