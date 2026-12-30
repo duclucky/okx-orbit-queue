@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404590596173654?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T22:03:33.686874Z"
+    },
+    {
+      "id": "19eefcd2d2c6",
+      "text": "Bitget printed 50,007.09 USDT for Bitcoin at 06:11 UTC+8, yet Polymarket gives a Binance close above $50,000 on Dec. 31 only 45%.\n\nDumb question: did Bitcoin reclaim $50,000, or did one venue just lend it the headline?\n\nThree Christmas attempts crossed intraday and still failed to finish a day above $50,000.\n\nClose the noon ET Binance candle above $50,000 on Dec. 31, or the reclaim was a venue trick.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1485-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404597527166538?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T22:31:47.036026Z"
     }
   ]
 }
