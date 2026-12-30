@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "633183c8d762",
-      "text": "Chinese buyers committed to more than 2 million Intel AI chips, and Intel shares still closed down on Tuesday.\n\nIs that a real order book, or a pledge nobody has signed as a firm order yet?\n\nIntel targets output of 1 million chips a year, so even the good version needs about two years to fill.\n\nI side with pledge until a firm order shows up in print.\n\nPledge side loses that day; order-book side loses if production slips: pick the loser.\n\n$INTCB #Intel #AIChips",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1106-intel-china-20261223.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T01:04:23.158550Z"
-    },
-    {
-      "id": "ab7a5da766d1",
-      "text": "Tom Lee's Bitmine pay is $188.08 million for fiscal 2026, more than the company took in as revenue.\n\nDumb question: is he paid for owning more ether, or for owning it well?\n\nMost of that pay is stock valued at grant, and the ether pile was worth less than half its cost this week.\n\nI side with quantity pay, because crossing 5% of all ether earns more shares even underwater.\n\nQuantity or value: pick one, and the next filing shows which scoreboard Bitmine uses.\n\n$ETH #BitMine #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1107-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T01:34:55.339592Z"
-    },
-    {
       "id": "d09b5bf903ee",
       "text": "Avalanche's short-stake reward floor landed at 7.5% on Monday, and validators can now stake for 48 hours.\n\nIs that network flexibility, or flexibility only for validators who fund a node?\n\nDelegations must fit inside the validator cycle, so the shortest validators take none at all, and I side with validator-only flexibility.\n\nIf the delegator minimum gets cut next, my read loses.\n\nValidator flexibility or delegator lockout: tell me your side and why in one reply.\n\n$AVAX #Avalanche #Staking",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1108-dec23.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404280944941924?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T01:03:42.496197Z"
+    },
+    {
+      "id": "babd0b895c3f",
+      "text": "Polygon moved over $1 trillion in stablecoins in 2026, and kept $31 million in fees.\n\nDumb question: payments empire, or a toll road that forgot to charge?\n\nPolymarket alone ran 1.35 billion stablecoin transactions, the busiest customer bets, not remits.\n\nNine of ten transfers were under $100, real usage, tiny take rate.\n\nIf January fees stay under $5 million, cheap was the product, not the moat.\n\nDefend the empire or the toll booth, the fee line already chose.\n$POL #Polygon #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1443-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404288791837784?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T01:35:32.852970Z"
     }
   ]
 }
