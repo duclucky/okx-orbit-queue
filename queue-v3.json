@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e20f364a5f9f",
-      "text": "Bitcoin ETFs lost $77.3 million Tuesday, so how did BlackRock's fund take in $8.3 million?\n\nBitwise and ARK did the leaving, and all $32.5 million of Ether ETF outflows came from BlackRock's own ETHA.\n\nI side with rotation between wrappers, not fresh conviction, until IBIT inflows survive a day when the others stop bleeding.\n\nIf IBIT turns red next print, wrapper rotation wins; if it stays green alone, BlackRock buyers were the real bid.\n\n$BTC $ETH #BitcoinETF #EthereumETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1115-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T05:38:04.824744Z"
-    },
-    {
-      "id": "dc75bcf912f1",
-      "text": "FTX in liquidation just sent 250,000 SOL to Wintermute, and I cannot tell if that is selling or moving furniture.\n\nTwo weeks ago the same estate sent 258,450 SOL to an exchange, so is a market maker the exit door here, or only the hallway?\n\nIf Wintermute wallets push SOL onto exchanges next, staged exit wins; estate housekeeping or staged exit, pick one.\n\n$SOL #Solana #FTX",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1116-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T06:03:34.179757Z"
-    },
-    {
       "id": "b59d2a7164fa",
       "text": "36.58 million GRAM unlocked today for TON Believers Fund, worth about $26.8 million.\n\nDoes a fund named Believers have to hold, or is that the nicest possible name for future supply?\n\nIt is classed large, over two days of Bybit futures volume, so the recipient's next wallet move is the whole story.\n\nI lean future supply until those coins stay put, because a name never absorbed an order book.\n\nLoyal holder or future supply: drop your side in the comments and say why.\n\n$GRAM #TON #TokenUnlocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1117-dec23.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404347258060954?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T05:33:58.904501Z"
+    },
+    {
+      "id": "7e7544201bd6",
+      "text": "20,800 extra BTC may belong to Satoshi, lifting the tally to 1,116,702 BTC without one coin moving.\n\nDumb question: did Bitcoin just get more dormant supply, or only a bigger label?\n\nGrogan's open ledger says the mining pattern fits, but ownership and keys remain unproven.\n\nThat gap matters: a label can scare holders, only keys can sell.\n\nIf independent checks confirm the pattern, defend the bigger overhang; if they break it, the extra fortune was spreadsheet theatre.\n$BTC #Bitcoin #Satoshi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1452-dec30.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-30T06:07:48.417551Z"
     }
   ]
 }
