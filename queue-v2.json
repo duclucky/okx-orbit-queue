@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "483e0874275e",
-      "text": "bitFlyer was about 79% of the 11,699 BTC drop in tracked exchange balances on Dec. 22.\n\nHow is that market-wide accumulation: broad buying, or one custody reshuffle?\n\nBinance added coins that day, so venues moved in opposite directions.\n\nFalling balances across big venues next would earn the accumulation headline.\n\nA bitFlyer-only rebound would expose a reshuffle.\n\nBroad accumulation or one-venue reshuffle, which side do you hold and why?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1132dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T14:04:21.720865Z"
-    },
-    {
       "id": "beca63876f17",
       "text": "A $300 million commitment where only $100 million is named cash is not the same signal.\n\nCircle can fund the rest of its Variational joint venture with shares, cash, or both.\n\nThat still buys Arc a flagship derivatives venue, but shareholders may carry part of the bill.\n\nHeadline size or cash committed, which one deserves the applause?\n\n$USDC #Circle #Arc",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1133-dec23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404472799434615?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T14:04:17.284661Z"
+    },
+    {
+      "id": "9773aeaa47cd",
+      "text": "Anthropic hid a module that could gather 136 fields from your computer, and called it a fraud test.\n\nDumb question: if it never read chats, why did a stranger have to find it?\n\nIt ran Dec. 15 to 27 on under 10% of personal accounts, then Anthropic pulled it, admitting the code was too broad.\n\nWednesday's close settles it: below Tuesday's close, the apology failed; above it, dip buyers forgave.\n\nShare your side: fraud prevention done badly, or spyware with a support page?\n$ANTB #Anthropic #Claude",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1466-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404458188630215?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T14:21:42.223254Z"
     }
   ]
 }
