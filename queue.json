@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dd3d50a760e4",
-      "text": "Eight 2x crypto ETFs missed today's effective date and moved to Jan. 20, 2027.\n\nIf a launch date can keep moving for 22 months, what exactly is being launched?\n\nThe filing gives no reason, and effectiveness still does not promise a first trade, so the calendar is doing the marketing.\n\nIf Jan. 20 slips again, shelfware wins; if shares trade that week, the long wait was plumbing, not a dead product.\n\n#CryptoETF #LeveragedETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1123-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T09:30:20.198305Z"
-    },
-    {
       "id": "8de2dae3ce43",
       "text": "95% of Uniswap volume came through outside interfaces, so is Uniswap a destination or just plumbing inside other apps?\n\nAdams puts 2026 volume over $690 billion, second only to Binance, and no independent full-year ranking has checked him yet.\n\nDecember volume settles it: plumbing that won, or a founder grading his own finish line, pick one.\n\n$UNI #Uniswap #DEX",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1124.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404404523722617?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T09:26:29.780162Z"
+    },
+    {
+      "id": "de6b36f39b64",
+      "text": "A 5.08% 10-year yield and a nearly 90% priced January hike, yet Bitcoin rose 1.5% to $48,794.\n\nAm I missing something, or are bond traders and crypto traders reading two different Feds?\n\nThe December minutes land at 19:00 GMT today, after a unanimous 25bp hike.\n\nIf the minutes show divisions, the hike pricing was the bluff; if they sound united, Bitcoin bought the wrong dip.\n\nBond market warning, or crypto smelling a pause?\n$BTC #Fed #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1459-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404406258184658?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T09:33:25.354669Z"
     }
   ]
 }
