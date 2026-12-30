@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d09b5bf903ee",
-      "text": "Avalanche's short-stake reward floor landed at 7.5% on Monday, and validators can now stake for 48 hours.\n\nIs that network flexibility, or flexibility only for validators who fund a node?\n\nDelegations must fit inside the validator cycle, so the shortest validators take none at all, and I side with validator-only flexibility.\n\nIf the delegator minimum gets cut next, my read loses.\n\nValidator flexibility or delegator lockout: tell me your side and why in one reply.\n\n$AVAX #Avalanche #Staking",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1108-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T02:13:43.339285Z"
-    },
-    {
       "id": "27812f44695e",
       "text": "3,914 BTC for 127,232 ETH is being sold as one clean rotation, and the USDT trail is the part I cannot square.\n\nIf some ether was bought with bridged USDT, is this really Bitcoin paying for ether, or mixed buying wearing a swap label?\n\nI side with mixed buying until the next cluster update separates BTC-funded ether from USDT-funded ether.\n\nIf Bitcoin funded nearly all of it, clean rotation wins; if USDT did the heavy lifting, mixed buying wins.\n\n$BTC $ETH #Whale",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1109.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404296634962196?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T02:07:34.305317Z"
+    },
+    {
+      "id": "52509c3fae88",
+      "text": "$5.78 billion of whale buying was mostly coins changing pockets, Galaxy says.\n\nDumb question: did whales accumulate, or did exchanges just move Bitcoin between their own addresses?\n\nThe smaller whale cohort gained coins while the biggest cohort shed about 90% as many, mostly under the same owners.\n\nIf the next weekly cohort print offsets near that level again, the buying headline loses.\n\nAccumulation or wallet housekeeping?\n$BTC #Bitcoin #Whales",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1445-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404303150152910?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T02:33:58.132612Z"
     }
   ]
 }
