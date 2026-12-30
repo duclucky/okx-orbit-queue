@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6cd33c4cc512",
-      "text": "$10 million is live in VanEck's stablecoin-reserve fund, split between Ethereum tokens and book entry, so why has no issuer been named as a holder?\n\nThe shelf is ready before GENIUS rules bite, built only from cash, short Treasuries and Treasury repo.\n\nI read that as plumbing waiting for a customer, not adoption already proven.\n\nAfter Jan. 18, does it stay near seed size or finally hold real reserves?\n\n$ETH $USDC #VanEck #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1111-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T03:32:02.547925Z"
-    },
-    {
       "id": "4b9a934a8811",
       "text": "Hut 8 sent 1,623 BTC to FalconX, the same firm behind its $200 million bitcoin-backed loan.\n\nIs that a miner dumping coins, or collateral going home to the lender?\n\nI side with lender traffic, and my side loses if the next filing shows the loan still open with the pledged pile unchanged, so defend miner dump or lender round trip.\n\n$BTC #Bitcoin #Hut8",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1112-20261223.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404311304683298?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T03:07:20.781284Z"
+    },
+    {
+      "id": "d7a1cd854d1f",
+      "text": "The SEC sized US ICOs at 248 of 1,096 using authors its source now calls pen names.\n\nDumb question: if the bylines were invented, who checked the count?\n\nCoinLaw scrubbed the names and dropped the estimate, while the proposed rule still cites both people in footnote 437.\n\nAn SEC amendment replacing that source saves the record; silence hands challengers a free exhibit.\n\nKeep that footnote unchanged into adoption, and the defense starts with two authors nobody can produce.\n#SEC #CryptoRegulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1447-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404317785307747?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T03:33:34.134079Z"
     }
   ]
 }
