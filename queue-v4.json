@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "02da44f93b21",
-      "text": "RM14.37 million left Hata's trust account without authorization, covered from the RM30 million Hata raised this year.\n\nSo the safeguard needed a bailout from the exchange it was safeguarding, right?\n\nMonths later, Hata says its former trustee still has no forensic report.\n\nIf it names an outside attacker, the trustee failed once, and if an inside approval, the trust label failed first.\n\nTrustee failure or trust-label failure, pick the side that report will embarrass.\n\n#Hata #Custody",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1139-dec24.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-23T17:36:12.759831Z"
-    },
-    {
       "id": "7ee2888c920d",
       "text": "Bitmax sold all 551.5 BTC in two days at about half its cost, and shareholders cheered twice.\n\nStrategy bought more Bitcoin the same week, so which treasury story am I supposed to believe?\n\nIf the Dec 29 payment lands, the exit funded a new company, and if it slips, the cheering was early.\n\nTreasury discipline or treasury surrender, tell me which side you hold and why.\n\n$BTC #Bitcoin #Treasury",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1140-dec24.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404523892756086?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T17:32:10.558145Z"
+    },
+    {
+      "id": "b49045ea4b31",
+      "text": "SpaceX fell about 3% after reports its engineers used Claude to train Grok, then got cut off.\n\nDumb question: if Anthropic can audit SpaceX, who is whose supplier here?\n\nAnthropic is set to pay SpaceX billions a month for compute, so the rival also pays the rent.\n\nMore distillation in the audit kills Grok independence story; none makes the cutoff look like leverage.\n\nStolen homework, or a customer policing its landlord: defend one.\n$SPCXB $ANTB #SpaceX #Anthropic",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1476-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404531101723743?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T18:01:43.881449Z"
     }
   ]
 }
