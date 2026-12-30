@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "54d6025568d7",
-      "text": "Apple is up about 26% in 2026, best of the Magnificent Seven, so why are memory bills suddenly the story?\n\nEvery iPhone needs memory from suppliers selling everything they make to AI data centers, and December-quarter margin guidance is only 45% to 46%.\n\nJanuary margin lands inside guidance and demand wins; below it, the year's safest winner was renting AI's leftovers.\n\n$AAPLB #Apple #MagnificentSeven",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1150-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402128419756122?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T23:05:24.142711Z"
-    },
-    {
-      "id": "c7889c2549d7",
-      "text": "Stablecoin issuers must park 12 months of expenses beside their reserves, so why is the OCC already offering case-by-case relief?\n\nMarketing and revenue-sharing count as expenses, so growing faster means locking up more cash to prove you can shut down.\n\nThat is not a wind-down buffer, it is a tax on distribution wearing a safety label.\n\nJan. 18 arrives with the full 12 months intact and small issuers lose; relief lands first and the safety rule was negotiable all along.\n\n#Stablecoins #GENIUSAct",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1151-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402135014921336?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T23:31:47.346912Z"
-    },
-    {
       "id": "faceb6edf30e",
       "text": "6,144 largest Ethereum validators would decide finality under draft PQ Orbit.\n\nQuantum-safe signatures are too bulky to bundle, so smaller validators get paid to vote without finalizing blocks.\n\nBitmine could hold about 640 core seats, roughly a tenth of that room.\n\nWiden the core or cap one operator at the next call, and decentralization survives; leave it, and size is the shortcut.\n\nQuantum survival or big-staker club, which side are you on, and why? Tell me in the comments.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1152-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404605499669074?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T23:04:32.174406Z"
+    },
+    {
+      "id": "83d4582181b0",
+      "text": "2.81 million USDT is read as Bitfinex's last dollars, yet another tracker counted $147.93 million the same day.\n\nDumb question: did dollars leave Bitfinex, or did one wallet list stop seeing them?\n\nOne scanner reads Bitcoin and Ethereum only, the other counts 46 public wallets on 16 chains, Tron included.\n\nSo this looks like labelling first, not a run, unless the 16-chain count collapses to single digits next snapshot.\n\nDefend the run story, or defend the wallet-list story?\n$USDT #Bitfinex",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1487-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404612880199179?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T23:34:42.825064Z"
     }
   ]
 }
