@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f00ca6b41c97",
-      "text": "Bitcoin closed up 6.6% on Tuesday, and coins moved by short-term holders still lost money for the 48th straight day.\n\nHow can a rally that big leave the movers underwater: are recent buyers trapped, or is the streak only counting the coins that moved?\n\nThe next SOPR print above break-even ends the streak, and a profit print on a down day would prove the recovery is real.\n\nTrapped buyers or counting trick, one side gets embarrassed by that print.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1121-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T08:34:00.919901Z"
-    },
-    {
       "id": "7608a7ecabd1",
       "text": "BNB Standard shares closed up 18.37% Tuesday, and I cannot find the buyer being priced in.\n\nYZi Labs could buy up to 487,744 more shares, with no minimum and no filing naming it as a buyer.\n\nEven a purchase pays selling shareholders, not the company, and leaves the BNB behind each share unchanged.\n\nThe next filing settles it: added shares mean a bid existed, none mean permission was the whole trade.\n\nPermission dressed as demand, or a real bid in the volume?\n\n$BNCB #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1122-dec23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404385764745585?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T08:10:25.929805Z"
+    },
+    {
+      "id": "3f2cd88d8223",
+      "text": "Fear is at 10, yet more than 330 Binance USDT pairs are green over 24 hours.\n\nAm I misreading the room, or is extreme fear grading the heavy coins while the median pair already turned?\n\nThe cap-weighted market is still red, so the index and the breadth are grading two different samples.\n\nTomorrow's Fear print settles it: green breadth beside extreme fear means sellers sold a costume, a red flip means the index was early.\n$BTC $ETH #Bitcoin #FearAndGreed",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1457-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404392292106861?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T08:37:07.599968Z"
     }
   ]
 }
