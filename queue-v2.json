@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "39cb22c965a4",
-      "text": "$88.5 million of HYPE buybacks in 30 days is 70% of the top ten combined, so is Hyperliquid carrying buybacks alone?\n\nThe denominator spoils the headline: that pace is only 6.5% of its $16.59 billion market cap a year.\n\nFive smaller programmes run above 10% a year.\n\nThe big number proves scale, not the strongest bid under its own token.\n\nIs that dominance, or nine rivals barely showing up?\n\n$HYPE #Hyperliquid #TokenBuybacks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1127dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T11:30:04.638069Z"
-    },
-    {
       "id": "91ac7e800167",
       "text": "18,734 more wallets sent XRP to Binance than withdrew it in seven days, and reserves rose only 1.2% in the week to Dec. 20.\n\nHow does a deposit gap double without the vault filling up: did sellers arrive, or did withdrawers stop showing up?\n\nThe next reserve reading separates them: staged selling needs coins to pile up, missing exits need almost no new XRP.\n\nMissing exits or staged selling, tell me which you believe and what print changes your mind.\n\n$XRP #XRP #CryptoFlows",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1128dec23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404428625835882?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T11:04:31.118433Z"
+    },
+    {
+      "id": "29de7ba795ef",
+      "text": "537,000 ETH went into whale wallets last week, yet US spot ETH ETFs lost $29.6 million in two sessions.\n\nDumb question: are whales buying the bottom, or catching coins ETF holders no longer want?\n\nExchange reserves fell 463,000 ETH, so supply left venues while regulated demand kept shrinking.\n\nIf ETH closes above $1,667 next, was that accumulation, or just a bigger bag under the same ceiling?\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1463-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404435717588527?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T11:33:26.125690Z"
     }
   ]
 }
