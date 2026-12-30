@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f458dec93564",
-      "text": "Ukraine legalized crypto at a 23% combined tax on annual net gains, and providers must report every client's trades each year.\n\nIs that a green light, or a receipt book with a flag on it?\n\nThe IMF already wants amendments by March 2027, before the main rules even start that July.\n\nIf the rewrite widens access, legalization wins; if it tightens monitoring, surveillance was the product.\n\n#Ukraine #CryptoTax",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1149-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402120799789761?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T22:34:00.858738Z"
-    },
-    {
       "id": "54d6025568d7",
       "text": "Apple is up about 26% in 2026, best of the Magnificent Seven, so why are memory bills suddenly the story?\n\nEvery iPhone needs memory from suppliers selling everything they make to AI data centers, and December-quarter margin guidance is only 45% to 46%.\n\nJanuary margin lands inside guidance and demand wins; below it, the year's safest winner was renting AI's leftovers.\n\n$AAPLB #Apple #MagnificentSeven",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1150-dec24.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404597527166538?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T22:31:47.036026Z"
+    },
+    {
+      "id": "935ef6d4f172",
+      "text": "BNB Chain passed 100,000 transfers a second, then pushed its new layer-1 mainnet to late 2027.\n\nDumb question: is that speed, or a lab trick with only four validators?\n\nThe public testnet slipped to Q1 2027 too, after a plan for testing by the end of 2026.\n\nSo the bottleneck is not raw speed. It is proving strangers can run and recover the chain.\n\nIf Q1 testnet opens on time, delay was discipline; if it slips again, speed bulls lose the roadmap claim.\n$BNB #BNBChain",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1486-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404605499669074?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T23:04:32.174406Z"
     }
   ]
 }
