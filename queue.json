@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "eef34bead164",
-      "text": "62,255 XRP trades in one hour could not keep the price above $0.80, and I keep reading that as demand.\n\nIf buyers were really in control, why did the hour end back under the level it just crossed?\n\nOne order can split into many executions, so a busy tape may count fills, not conviction.\n\nBreakout demand or busy churn, tell me which side you hold and why, because the next daily close above $0.80 settles it.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1136-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T16:02:21.157842Z"
-    },
-    {
       "id": "470841c9a599",
       "text": "992.42 million MON unlock tomorrow on one calendar and 492.71 million on another, and I am meant to price both.\n\nThat gap is not price noise, it is two trackers counting the same vesting day differently.\n\nCalendar error or double-counted tranche: tomorrow's circulating-supply print picks the loser.\n\n$MON #Monad #TokenUnlock",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1137-dec23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "",
       "status": "pending",
       "queued_at": "2026-12-30T15:38:23.328473Z"
+    },
+    {
+      "id": "5214807d6344",
+      "text": "15 AI-run businesses made $826 total, yet Microsoft AI head Mustafa Suleyman wants self-funding agents banned outright.\n\nDumb question: ban what, if none could even pay their own bills?\n\nHe says agents will run whole companies next year and buy their own compute, harder to switch off.\n\nA money-losing agent cannot rent its own survival; the off switch sits with whoever funds it.\n\nBan-now defenders lose if the next real-money test stays red; skeptics lose if one turns profitable.\n#AIAgents #Crypto",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1472-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404502514554121?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T16:05:29.724071Z"
     }
   ]
 }
