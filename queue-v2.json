@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "470841c9a599",
-      "text": "992.42 million MON unlock tomorrow on one calendar and 492.71 million on another, and I am meant to price both.\n\nThat gap is not price noise, it is two trackers counting the same vesting day differently.\n\nCalendar error or double-counted tranche: tomorrow's circulating-supply print picks the loser.\n\n$MON #Monad #TokenUnlock",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1137-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T16:34:12.368746Z"
-    },
-    {
       "id": "683ee9736a6e",
       "text": "S&P cut Nvidia to AA-, negative outlook, yet $NVDAB is up 13.24% in seven days. What got downgraded?\n\nS&P said financial strength stayed strong. The failure was oversight: concerns never reached the right executives.\n\nIf cash is fine and bosses are the problem, why price this like a chip story only?\n\nA second cut inside two years, or one violation finding, and scandal-is-noise loses.\n\nNoise or warning shot, defend one. The next investigation headline grades both.\n\n$NVDAB #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1138-dec23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404502514554121?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T16:05:29.724071Z"
+    },
+    {
+      "id": "5788ef5d9802",
+      "text": "Metaplanet cut stated capital to 1 yen today, and its shares still fell 6.25% to 150 yen.\n\nDumb question: if 2,272 BTC just arrived, why did shareholders need a prize lottery expanded twentyfold to show up?\n\nThe inflow is unconfirmed as a purchase, the addresses went dark Dec 1, and a 15% BTC sale option stays open.\n\nIf a confirmed buy follows, treasury bulls win; if buybacks funded by BTC sales come first, skeptics do.\n$BTC #Bitcoin #Metaplanet",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1473-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404510884626267?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T16:39:11.604425Z"
     }
   ]
 }
