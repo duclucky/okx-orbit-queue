@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "a372dba6f07d",
-      "text": "104,046 Bitcoin calls need $60,000 or more by Christmas morning, and I cannot tell if max pain is a magnet or a tombstone.\n\nThe calls were bought for a higher market, the puts underneath are insurance, and only one side is already in the money.\n\nIf settlement lands far under that strike, max pain was a tombstone, not a magnet, so defend your side: magnet or tombstone.\n\n$BTC #Bitcoin #Options",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1147-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402105989405709?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T21:33:41.311917Z"
-    },
-    {
       "id": "a2051c521dc6",
       "text": "92% of Coinbase's Bitcoin now has added quantum protection, yet Armstrong says there is no immediate threat.\n\nSo why the Code Red, and why must the rest move by January 19?\n\nFresh addresses hide public keys, but spending reveals them again, so this buys time, not immunity.\n\nFinish on time with no protocol change and housekeeping wins; exposed keys stay the argument and urgency was honest.\n\nHousekeeping or honest urgency: which fits a Code Red with no immediate threat?\n\n$BTC #Bitcoin #Quantum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1148-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404575894618379?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T21:04:02.334672Z"
+    },
+    {
+      "id": "325387da9673",
+      "text": "New York's stablecoin rule starts Jan. 18, but Washington has not certified New York under it.\n\nDumb question: how do issuers obey a state rule whose own referee still awaits approval?\n\nIssuers get 12 months to comply, yet AML certification is due in 180 days and state supervision caps at $10 billion.\n\nIf submissions are still shut on Jan. 18, gold-standard claims lose; if New York is certified by then, state issuers win.\n#Stablecoins #GENIUSAct",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1483-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404584258448610?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T21:37:50.655480Z"
     }
   ]
 }
