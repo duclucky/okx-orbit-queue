@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1f88f1cc0c33",
-      "text": "The whale sent the last 60,000 HYPE to Binance and OKX, taking exchange deposits to 134,800.\n\nYesterday that round remainder looked like a planned trim to me, so was I just naming the pause between tranches?\n\nI side with staged exit now: a kept core does not follow the first deposit that fast, and my side loses if the coins come back off exchanges and get restaked.\n\nStaged exit, or exchange parking: which explanation are you defending?\n\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1105-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T00:31:44.328698Z"
-    },
-    {
       "id": "633183c8d762",
       "text": "Chinese buyers committed to more than 2 million Intel AI chips, and Intel shares still closed down on Tuesday.\n\nIs that a real order book, or a pledge nobody has signed as a firm order yet?\n\nIntel targets output of 1 million chips a year, so even the good version needs about two years to fill.\n\nI side with pledge until a firm order shows up in print.\n\nPledge side loses that day; order-book side loses if production slips: pick the loser.\n\n$INTCB #Intel #AIChips",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1106-intel-china-20261223.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404267747175037?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T00:09:58.328118Z"
+    },
+    {
+      "id": "fc18fee36227",
+      "text": "Initia lost an estimated $6.8 million to three exploits, then decided its own chain was too expensive to secure.\n\nDumb question: if every app needs its own chain, who pays when attackers audit it for free?\n\nInitiaDEX monthly fees had already fallen 97.6% before the first exploit, so the security bill was chasing a shrinking business.\n\nDo claims open in late January as promised, or does the Ethereum migration become another IOU?\n$INIT #Initia #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1441-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404273174080797?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T00:31:56.768708Z"
     }
   ]
 }
