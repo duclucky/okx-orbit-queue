@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "683ee9736a6e",
-      "text": "S&P cut Nvidia to AA-, negative outlook, yet $NVDAB is up 13.24% in seven days. What got downgraded?\n\nS&P said financial strength stayed strong. The failure was oversight: concerns never reached the right executives.\n\nIf cash is fine and bosses are the problem, why price this like a chip story only?\n\nA second cut inside two years, or one violation finding, and scandal-is-noise loses.\n\nNoise or warning shot, defend one. The next investigation headline grades both.\n\n$NVDAB #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1138-dec23.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402042022583540?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T17:13:32.772635Z"
-    },
-    {
       "id": "02da44f93b21",
       "text": "RM14.37 million left Hata's trust account without authorization, covered from the RM30 million Hata raised this year.\n\nSo the safeguard needed a bailout from the exchange it was safeguarding, right?\n\nMonths later, Hata says its former trustee still has no forensic report.\n\nIf it names an outside attacker, the trustee failed once, and if an inside approval, the trust label failed first.\n\nTrustee failure or trust-label failure, pick the side that report will embarrass.\n\n#Hata #Custody",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1139-dec24.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404518252167173?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T17:09:29.834588Z"
+    },
+    {
+      "id": "bde4b44b87d3",
+      "text": "5 points is the whole death cross: S&P 500 50-day at 7,393.87 vs 200-day at 7,398.87, first since April 2025.\n\nDumb question: is that a trend warning, or two averages kissing after a 7.3% bounce?\n\nThe Dow crossed the same day, yet both indexes are still up for 2026, so the label arrived after the damage.\n\nIf Dec. 31 closes below the 200-day, chart bears keep the headline; if it reclaims it, was the cross just calendar noise?\n#SP500 #Stocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1475-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404523892756086?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T17:32:10.558145Z"
     }
   ]
 }
