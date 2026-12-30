@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "91ac7e800167",
-      "text": "18,734 more wallets sent XRP to Binance than withdrew it in seven days, and reserves rose only 1.2% in the week to Dec. 20.\n\nHow does a deposit gap double without the vault filling up: did sellers arrive, or did withdrawers stop showing up?\n\nThe next reserve reading separates them: staged selling needs coins to pile up, missing exits need almost no new XRP.\n\nMissing exits or staged selling, tell me which you believe and what print changes your mind.\n\n$XRP #XRP #CryptoFlows",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1128dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T12:04:09.815721Z"
-    },
-    {
       "id": "f59a53db0d39",
       "text": "A UAE-backed investor donated its 49% World Liberty stake, agreed at $500 million in January 2025, to a US charitable trust.\n\nHow does half a company leave for no payment: charity, or an exit before the Jan. 4 Senate records deadline?\n\nIf the trust later sells for real money, charity wins, and if Jan. 4 passes with no records, the timing was the message.\n\nCharity or timed exit, pick the side the January print will embarrass.\n\n$WLFI #WorldLibertyFinancial",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1129dec23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404435717588527?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T11:33:26.125690Z"
+    },
+    {
+      "id": "d2e58e1f5a08",
+      "text": "28,800 BTC left exchanges net in 7 days, yet US spot Bitcoin ETFs lost $12.6 million in one session.\n\nDumb question: if coins are leaving sellable float, why did the regulated buyer blink first?\n\nLarge transfers drove the exit, so smaller holders were not thinning the float.\n\nWednesday's ETF print, due Dec. 31, decides it: an inflow kills the exit read, another outflow wounds the bulls.\n\nDefend the withdrawal bulls or the ETF-exit skeptics, one side reads the wrong ledger.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1464-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404443343032443?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T12:04:40.612608Z"
     }
   ]
 }
