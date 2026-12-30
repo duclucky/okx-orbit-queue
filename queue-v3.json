@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "883daf33940d",
-      "text": "Broadcom made seven of 11 favorite lists for 2027, so why did shares close down 2.71% Tuesday?\n\nJPMorgan targets $600, Bank of America $425: same favorite, very different price.\n\nI side with $425 until custom-chip revenue proves $600, because a list is not an order book.\n\nReclaim the Dec. 21 close while peers lag and buyers were early; keep sliding and they were crowded.\n\nCrowded favorite or early winner, which side are you on and why?\n\n$AVGOB #Broadcom #AIChips",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1114-broadcom-2026-12-23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T05:10:40.782594Z"
-    },
-    {
       "id": "e20f364a5f9f",
       "text": "Bitcoin ETFs lost $77.3 million Tuesday, so how did BlackRock's fund take in $8.3 million?\n\nBitwise and ARK did the leaving, and all $32.5 million of Ether ETF outflows came from BlackRock's own ETHA.\n\nI side with rotation between wrappers, not fresh conviction, until IBIT inflows survive a day when the others stop bleeding.\n\nIf IBIT turns red next print, wrapper rotation wins; if it stays green alone, BlackRock buyers were the real bid.\n\n$BTC $ETH #BitcoinETF #EthereumETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1115-dec23.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404340904114792?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T05:07:56.800312Z"
+    },
+    {
+      "id": "ced7ce32bedd",
+      "text": "Up to 131,072 honest validators could be slashed by one forged aggregate vote, so Ethereum pauses attester slashing on Jan. 7.\n\nDumb question: is removing the penalty security, or admitting the signature scheme became the attack?\n\nProposer slashing stays, so double-signing a block still costs, while conflicting votes lose their automatic price.\n\nDefend the pause before Jan. 7: if updated stake is not a majority by then, protection was a press release, not a rule.\n$ETH #Ethereum #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1451-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404347258060954?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T05:33:58.904501Z"
     }
   ]
 }
