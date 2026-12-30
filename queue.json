@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7ee2888c920d",
-      "text": "Bitmax sold all 551.5 BTC in two days at about half its cost, and shareholders cheered twice.\n\nStrategy bought more Bitcoin the same week, so which treasury story am I supposed to believe?\n\nIf the Dec 29 payment lands, the exit funded a new company, and if it slips, the cheering was early.\n\nTreasury discipline or treasury surrender, tell me which side you hold and why.\n\n$BTC #Bitcoin #Treasury",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1140-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402054306151493?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T18:03:20.179007Z"
-    },
-    {
-      "id": "b4d0caccc86f",
-      "text": "About 1,694 BTC sit in Remixpoint's reported holdings, and 1,200 of them are lent out beyond recall during the loan term.\n\nIs the headline number the coins it owns, or the coins it can actually reach?\n\nIf the next disclosure still shows that loan parked with SBI, is this a treasury or a loan book?\n\n$BTC #Bitcoin #Treasury",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1141-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402061509294168?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T18:32:43.555607Z"
-    },
-    {
       "id": "c041e46c41b2",
       "text": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, and neither company has confirmed it.\n\nThe filed lease behind the buildout covers up to about $51.3 billion of GPU equipment, so is the rest booked demand or a borrowed headline?\n\nIf the next SpaceX filing shows commitments anywhere near the reported size, the concentration story is real.\n\nIf it does not, the cheering ran ahead of the paperwork, and that gap is the whole story.\n\n$SPCXB $NVDAB #SpaceX #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1142-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404531101723743?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T18:01:43.881449Z"
+    },
+    {
+      "id": "798d41936d34",
+      "text": "In 13 days, the claimed crossover fell from about 2,104 bits to below 384, with no algorithm or proof published.\n\nDumb question: are we supposed to fear P-521, or trust a hash?\n\nSanso says his method beats Pollard's rho on P-521 and P-384, yet live BTC and ETH wallets use secp256k1, which he never addressed.\n\nIf a Lean proof lands, panic sellers were early; if January passes with only a hash, the warning was the product.\n$BTC $ETH #Ethereum #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1477-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404539274493017?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T18:34:44.657313Z"
     }
   ]
 }
