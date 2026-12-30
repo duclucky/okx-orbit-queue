@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4b9a934a8811",
-      "text": "Hut 8 sent 1,623 BTC to FalconX, the same firm behind its $200 million bitcoin-backed loan.\n\nIs that a miner dumping coins, or collateral going home to the lender?\n\nI side with lender traffic, and my side loses if the next filing shows the loan still open with the pledged pile unchanged, so defend miner dump or lender round trip.\n\n$BTC #Bitcoin #Hut8",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1112-20261223.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T04:02:22.294293Z"
-    },
-    {
       "id": "6b54b47fd481",
       "text": "Two Ethereum layer 2s announced shutdowns on the same day, and only one gave separate exit deadlines.\n\nEclipse split deposits, withdrawal starts and claims across three dates, so why did Boba give stakers one date, Feb. 21?\n\nBoba unstaking opens only 2 days in every 16, then the bridge needs 7 more, so I side with a hidden earlier deadline.\n\nIf Boba publishes separate cutoffs, orderly wind-down wins; if Feb. 21 stays the only date, trapped staker wins.\n\n$BOBA $ETH #Layer2 #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1113dec23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404317785307747?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T03:33:34.134079Z"
+    },
+    {
+      "id": "ccb141fc89d3",
+      "text": "One whale swapped 7,089 BTC for 225,818 ETH, then staked most of the Ether instead of keeping it liquid.\n\nDumb question: is that rotation, or a Bitcoin exit wearing an Ethereum costume?\n\nStaking turns the trade into a commitment, because getting out means an exit queue, not one sell button.\n\nDefend rotation or exit before the next wallet update: unstaking or an exchange deposit kills the commitment story.\n$BTC $ETH #Ethereum #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1448-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404326523643379?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T04:09:03.279785Z"
     }
   ]
 }
