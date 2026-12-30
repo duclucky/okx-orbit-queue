@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6b54b47fd481",
-      "text": "Two Ethereum layer 2s announced shutdowns on the same day, and only one gave separate exit deadlines.\n\nEclipse split deposits, withdrawal starts and claims across three dates, so why did Boba give stakers one date, Feb. 21?\n\nBoba unstaking opens only 2 days in every 16, then the bridge needs 7 more, so I side with a hidden earlier deadline.\n\nIf Boba publishes separate cutoffs, orderly wind-down wins; if Feb. 21 stays the only date, trapped staker wins.\n\n$BOBA $ETH #Layer2 #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1113dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T04:32:59.710327Z"
-    },
-    {
       "id": "883daf33940d",
       "text": "Broadcom made seven of 11 favorite lists for 2027, so why did shares close down 2.71% Tuesday?\n\nJPMorgan targets $600, Bank of America $425: same favorite, very different price.\n\nI side with $425 until custom-chip revenue proves $600, because a list is not an order book.\n\nReclaim the Dec. 21 close while peers lag and buyers were early; keep sliding and they were crowded.\n\nCrowded favorite or early winner, which side are you on and why?\n\n$AVGOB #Broadcom #AIChips",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1114-broadcom-2026-12-23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404326523643379?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T04:09:03.279785Z"
+    },
+    {
+      "id": "78d38c5055f5",
+      "text": "7 stablecoin firms want a US licence, all 7 also want a waiver, and zero are approved.\n\nFidelity filed Dec. 28, asking permission and an exception at once.\n\nIs the licence the product, or is the waiver the real launch permit?\n\nThe law starts Jan. 18, while the OCC gets 120 days per complete file.\n\nIf Jan. 18 lands with waivers and no licences, the exception carried the launch.\n\nLicence first or waiver first: whoever misses Jan. 18 loses the head start.\n\n#Stablecoins #GENIUSAct",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1449-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404332623286253?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T04:34:02.804740Z"
     }
   ]
 }
