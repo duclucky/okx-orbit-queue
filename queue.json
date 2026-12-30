@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1d6fde905eef",
-      "text": "Netflix profit per share rose about 44% in a year, and shares closed Monday about 33% below the end of 2025.\n\nPart of that profit jump was one-time, while revenue growth slowed and the ad target came down.\n\nSo is this a cheaper Netflix, or a slower Netflix wearing a cheap multiple?\n\nIf January guidance lifts growth again, cheap wins; guide it down once more and slower was the honest label.\n\n$NFLXB #Netflix #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1126-netflix-20261223.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T11:03:00.952632Z"
-    },
-    {
       "id": "39cb22c965a4",
       "text": "$88.5 million of HYPE buybacks in 30 days is 70% of the top ten combined, so is Hyperliquid carrying buybacks alone?\n\nThe denominator spoils the headline: that pace is only 6.5% of its $16.59 billion market cap a year.\n\nFive smaller programmes run above 10% a year.\n\nThe big number proves scale, not the strongest bid under its own token.\n\nIs that dominance, or nine rivals barely showing up?\n\n$HYPE #Hyperliquid #TokenBuybacks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1127dec23.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2026-12-30T10:39:32.357177Z"
+    },
+    {
+      "id": "d1a97a0457c4",
+      "text": "$1.206 billion of bStocks sits on-chain, yet only $23.81 million is in DeFi.\n\nAm I misreading this, or did tokenized stocks move the vault on-chain and leave the market behind?\n\nPancakeSwap holds $11.13 million of that, nearly half. Nvidia, SpaceX and Circle tokens each sit near 1.5% DeFi use.\n\nIf use stays under 2.5% in the Jan. 6 print, the 24/7 pitch is custody, not composability.\n\nShare your read: early plumbing, or a billion-dollar vault?\n$NVDAB $SPCXB $CRCLB #TokenizedStocks #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1462-dec30.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404428625835882?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T11:04:31.118433Z"
     }
   ]
 }
