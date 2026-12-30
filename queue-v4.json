@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "8c962d61485a",
-      "text": "1,400 BTC reached exchanges since Dec. 4, so why quote only the last seven days?\n\nSmall, regular payments to one venue came first, then one payment over three times larger to another.\n\nIs that housekeeping getting faster, or a staged exit changing venue as size jumps?\n\nNo filing names a sale, so the pattern is the only witness readers get.\n\nHousekeeping or staged exit: which reading do you defend if another transfer lands this week?\n\n$BTC #Bitcoin #TrumpMedia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1125-dec23.png",
-      "square_url": "orbit-only:below-8",
-      "status": "pending",
-      "queued_at": "2026-12-23T10:35:08.803764Z"
-    },
-    {
       "id": "1d6fde905eef",
       "text": "Netflix profit per share rose about 44% in a year, and shares closed Monday about 33% below the end of 2025.\n\nPart of that profit jump was one-time, while revenue growth slowed and the ad target came down.\n\nSo is this a cheaper Netflix, or a slower Netflix wearing a cheap multiple?\n\nIf January guidance lifts growth again, cheap wins; guide it down once more and slower was the honest label.\n\n$NFLXB #Netflix #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1126-netflix-20261223.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404414700533627?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T10:07:48.472100Z"
+    },
+    {
+      "id": "77a83d121b67",
+      "text": "3.83 billion HBAR is listed as unlocking tomorrow, yet released supply grew only about 0.5 billion all quarter.\n\nAm I misreading this, or is the calendar calling a forecast a dump?\n\nThat figure is a fourth-quarter ceiling in the council treasury report, not a promised single-day transfer.\n\nIf tomorrow's ledger shows billions moving, the calendar was right; a quiet ledger means the headline sold fear the chain never delivered.\n$HBAR #Hedera #TokenUnlock",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1461-dec30.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2026-12-30T10:39:32.357177Z"
     }
   ]
 }
