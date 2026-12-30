@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c041e46c41b2",
-      "text": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, and neither company has confirmed it.\n\nThe filed lease behind the buildout covers up to about $51.3 billion of GPU equipment, so is the rest booked demand or a borrowed headline?\n\nIf the next SpaceX filing shows commitments anywhere near the reported size, the concentration story is real.\n\nIf it does not, the cheering ran ahead of the paperwork, and that gap is the whole story.\n\n$SPCXB $NVDAB #SpaceX #Nvidia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1142-dec24.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-23T19:13:33.125478Z"
-    },
-    {
-      "id": "b6d4f2c2b65e",
-      "text": "40,000 BTC left a wallet trackers label as Gemini's hot wallet, split into identical slices, then merged again 31 minutes later.\n\nIdentical slices do not look like separate buyers arriving by chance.\n\nSo is this a giant withdrawal, or the exchange rearranging its own furniture?\n\nIf that receiving address sits still, the whale-exit story loses its best evidence.\n\nIf it sends coins to another exchange next, the plumbing story is in trouble.\n\n$BTC #Bitcoin #Whale",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1143-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402076842551159?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-23T19:35:12.936365Z"
-    },
-    {
       "id": "fd0009fb7aa7",
       "text": "Solana wants validator handoffs cut from 36.2 milliseconds to 17, using locations nobody can verify.\n\nThe draft stores self-reported coordinates onchain, and a later switch could shut unregistered validators out of consensus.\n\nSo is this a speed upgrade, or an honor system with a ban attached?\n\nIf fake coordinates start clustering for better turns, speed side loses; if lying gains nothing, honor-system critics lose their best argument.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1144-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404546576900157?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-30T19:04:27.331964Z"
+    },
+    {
+      "id": "6dd2940458b3",
+      "text": "All 8 Massachusetts claims against Kalshi survived, so its sports contracts stay blocked there without a state license.\n\nDumb question: if federal regulation cannot open one state, what did the CFTC license buy?\n\nThe court says these contracts are not swaps and federal law does not preempt the state wagering act.\n\nIf the Supreme Court takes the related case on Jan. 8, the federal shield lives; if it passes, state licenses are the toll booth: which side are you on?\n#Kalshi #PredictionMarkets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1479-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404555752971750?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-30T19:41:50.810993Z"
     }
   ]
 }
