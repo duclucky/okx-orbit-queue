@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "451a27ec0008",
-      "text": "Eclipse raised $65 million and collected $47.12 in fees in 30 days, so was the chain ever the product?\n\nUsers must start ETH withdrawals by Feb. 15, and some tokens may have no route off at all.\n\nIf a network can raise that much and still leave holders racing a bridge, L2 count was never demand.\n\nHealthy shakeout or venture-funded ghost town, which side are you on?\n\n$ETH #Ethereum #Layer2",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1153-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402150833841697?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T00:36:13.690176Z"
-    },
-    {
-      "id": "6bd9db084339",
-      "text": "GameStop rose 4.2% on Wednesday, and eBay fell 2.8% after Erste downgraded it over GameStop's stake.\n\nErste says a merger likely fails, and failure could force GameStop to sell its eBay stake for liquidity.\n\nSo is that stake a takeover weapon, or an overhang eBay holders pay for either way?\n\nIf GameStop sells new shares without raising its rejected bid, dilution funds a shut door.\n\nTakeover weapon or forced-sale overhang, the next GameStop filing settles it.\n\n$GMEB #GameStop #eBay",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1154-dec24.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-24T01:05:29.702410Z"
-    },
-    {
       "id": "609281495ca4",
       "text": "Drift users say over $230 million in stolen USDC crossed Circle's bridge while a rival bridge shut transfers within 29 minutes.\n\nA judge let their case live and asked whether Circle owed them a duty to freeze, so is a bridge a pipe or a guard?\n\nMassachusetts' top court answers next: pipe with no duty or guard that waited, tell me which side loses.\n\n$USDC #Circle #Drift",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1155-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404627359335825?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T00:33:10.061127Z"
+    },
+    {
+      "id": "bdfe4135c53e",
+      "text": "Kalshi did $10.75 billion in stock perpetuals in November, and the CFTC wants an appeal to save them.\n\nDumb question: does promising an appeal keep a frozen market alive, or only a stay does?\n\nAn appeal alone leaves the injunction in place, compliance due Jan. 5, no open-position instructions.\n\nSo the clock, not the statement, decides if Coinbase, Kalshi and Bitnomial keep trading.\n\nNo stay by Jan. 5, venue bulls lose; a stay, and the Citadel and Cboe side loses its freeze.\n#CFTC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1490-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404635964101994?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T01:08:29.297022Z"
     }
   ]
 }
