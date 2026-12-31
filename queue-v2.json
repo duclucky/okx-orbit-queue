@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e3dbee9f7102",
-      "text": "Eight tokens kept trading after getting a Monitoring Tag today, so is that a warning label or a delisting countdown with no date?\n\nBB fell about 8% fast, JOE and MANTRA fell too, and holders heard the second one.\n\nNo token got its own reason, so nobody can tell which flaw to fix.\n\nIf a tag gets lifted at the next review, warning wins; if delisting lands first, countdown was the honest name.\n\nWarning label or slow countdown, defend the side your bag is on.\n\n$BB $JOE $MANTRA #Altcoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1165-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402239223564640?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T06:35:52.528012Z"
-    },
-    {
       "id": "54e6f7ae47a4",
       "text": "Every fresh Nvidia token trades below the share, the biggest version 0.64% under the close, so why is nobody closing that gap?\n\nTokens trade around the clock and the share market does not, and most holders cannot redeem for the share itself.\n\nIf shares open down near the tokens after the holiday, the discount was an early warning; if shares hold and tokens snap back, it was a bargain.\n\nEarly warning or holiday bargain, which one would you defend in the replies?\n\n$NVDAB #Nvidia #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1166-dec24.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404715692277621?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T06:32:49.551889Z"
+    },
+    {
+      "id": "265f8ce8b78e",
+      "text": "Five US agencies named Solana's Ed25519 and Ethereum's validator pairing crypto for urgent replacement, yet call the threat not immediate.\n\nDumb question: is urgent-but-not-immediate a real clock, or agencies covering themselves early?\n\nPairing crypto sits in Ethereum validator signatures, and NIST disallows curves under 384 bits after Dec. 31, 2027.\n\nIf Ethereum has no January plan to drop pairing signatures, wait-and-see loses; a dated plan buries my panic read.\n$ETH $SOL #PostQuantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1502-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404723891108463?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T07:06:05.732386Z"
     }
   ]
 }
