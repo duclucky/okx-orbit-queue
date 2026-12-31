@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6e3c207077a9",
-      "text": "8.18 million SCR voted to evict DeFi from Scroll, zero voted against, so where did the opposition go?\n\nThe first ballot drew more against than for and missed quorum, then the treasury and token terms were stripped out.\n\nIs this consensus, or did narrowing the question until only supporters showed up do the work?\n\n$SCR #Scroll #DeFi",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1163-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402226168570233?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T05:42:58.238446Z"
-    },
-    {
-      "id": "0cb8e1b5fe80",
-      "text": "Ripple wants XRP quantum-safe signatures ready for a validator vote by March, so why is the signature itself still undecided?\n\nFour methods survived AlphaNet tests, yet mainnet still signs the old way and no algorithm has been picked.\n\nActivation needs more than 80% of trusted validators holding yes for two straight weeks, and one slip restarts the clock.\n\nFast roadmap or deadline first, engineering later, January's detailed plan will expose which one.\n\n$XRP #XRP #XRPL",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1164-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402233928601268?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T06:14:38.322226Z"
-    },
-    {
       "id": "e3dbee9f7102",
       "text": "Eight tokens kept trading after getting a Monitoring Tag today, so is that a warning label or a delisting countdown with no date?\n\nBB fell about 8% fast, JOE and MANTRA fell too, and holders heard the second one.\n\nNo token got its own reason, so nobody can tell which flaw to fix.\n\nIf a tag gets lifted at the next review, warning wins; if delisting lands first, countdown was the honest name.\n\nWarning label or slow countdown, defend the side your bag is on.\n\n$BB $JOE $MANTRA #Altcoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1165-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404701514555689?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T05:35:09.413665Z"
+    },
+    {
+      "id": "3d0afe49cce6",
+      "text": "Delhi police traced 880 million USDT in suspected fraud, then liened bank funds equal to about 0.2% of that trail.\n\nIs USDT traceable but not recoverable, or did police catch the network after the money left?\n\nHawala operators switched to USDT thinking wallets were untraceable, yet tracing worked and freezing barely did.\n\nIf the next police update lifts frozen funds well above 0.2%, the escape story dies.\n\nShare your read: traceable enough, or a map drawn after the escape?\n$USDT #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1500-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404711373332060?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T06:15:06.557837Z"
     }
   ]
 }
