@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2feeae16868d",
-      "text": "Six 21shares ETFs held about $31.9 million combined on Sept. 30, so was this routine review or fee math with a polite name?\n\nThree are 2x daily HYPE, Sui and Dogecoin funds, and trading stops Jan. 4 before cash lands Jan. 8.\n\nHolders who wait cannot sell on exchange in between, so the wrapper chooses their exit date for them.\n\nRoutine cleanup or tiny funds that could not pay their own bills, which side loses if more closures follow?\n\n$HYPE $SUI $DOGE #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1157-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402179751705558?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T02:33:48.513442Z"
-    },
-    {
       "id": "426c4866e5a1",
       "text": "Anthropic jumped 10.9% Wednesday while Michael Burry says a large short is getting close, so who reads it right?\n\nJefferies kept it a top pick and Citi kept a buy rating after Claude models shipped with no price rise.\n\nThe rebound only erased most of a two-day slide, and a thin float makes a rush look like a verdict.\n\nOn Jan. 5, up to 303 million more shares can be sold, so early holders get the next vote.\n\nDefend the top pick through that supply, or Burry before he shorts it.\n\n$ANTB #Anthropic",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1158-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404650394995065?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T02:07:07.104028Z"
+    },
+    {
+      "id": "a68f150f72a9",
+      "text": "SK hynix committed €6.53 billion to ASML scanners, and its ADR still fell 1.06% on Dec. 30.\n\nPayments follow each machine through 2028, so the bill lands before the extra memory does.\n\nAm I dumb for asking if this is capacity insurance or peak-cycle spending on a schedule?\n\nA Dec. 31 close above $117.32 forgives the bill, another red close keeps peak callers in charge.\n\nCapacity insurance wins one print, peak spending wins the other.\n$SKHYB #SKHynix #ASML",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1493-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404657643383795?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T02:36:23.349815Z"
     }
   ]
 }
