@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f616d48ae2f1",
-      "text": "1,548 wallets got drained through an old Butter approval, and nobody had to click anything new.\n\nSo who failed here, users who left permission open, or docs still pointing at a legacy router with no warning?\n\nAbout $1.42 million sits in tokens issuers can freeze, so the next move tells us whether this was recoverable or just well documented.\n\nTell me your side in the comments: forgotten approvals or stale docs?\n\n#ButterNetwork #CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1179-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402342427952632?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T13:35:49.682198Z"
-    },
-    {
-      "id": "b36b05de3604",
-      "text": "12 bStocks pay a cash dividend that never arrives as cash.\n\nSo holders get more of the same token, minus tax and fees, while deposits and withdrawals pause in batches?\n\nIf holders still cannot withdraw after the Dec. 30 snapshot, the cash dividend was just a bigger position.\n\n$MUB $NVDLB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1180-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402349397239304?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T14:04:11.451553Z"
-    },
-    {
       "id": "43c1f4227854",
       "text": "Russia's largest bank took 40,000 crypto wallet applications, and a non-qualified customer can buy only $3,600 a year.\n\nExternal wallet transfers come later, so for now the bitcoin and ether stay inside the bank app.\n\nIs that adoption, or a display window with a test at the door?\n\nReal access or display window, the first cap increase settles it.\n\n$BTC $ETH #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1181-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404819013662672?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T13:33:07.303759Z"
+    },
+    {
+      "id": "f0e933438c29",
+      "text": "Bittensor lost about 229,000 TAO through its quantum upgrade door, not a broken quantum lock.\n\nSo the safer key was the way in, and owner signature was optional?\n\nA fix for the proof checker sat available 15 days, yet the release still shipped the vulnerable version.\n\nPatch lag turned a security migration into a key-swap service for whoever forged proof first.\n\nTell me your side: unforeseeable bug, or quantum-resistant claim loses until the debrief names the patch owner?\n$TAO #Bittensor",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1516-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404828280544886?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T14:10:52.639871Z"
     }
   ]
 }
