@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d36d4ff4e218",
-      "text": "GCSA says it sampled 30 OKX production tables holding KYC and fund records, and OKX says no personal data was affected.\n\nHow can both be true unless sampled means looked but never touched?\n\nOKX also says most of the 10 high-severity flaws cite code that is not even its own.\n\nPublish the report or publish the attack logs, one side's evidence ends this.\n\nReal access or wrong code, the first published document settles it.\n\n#OKX #CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1178-dec24.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-24T13:10:35.855048Z"
-    },
-    {
       "id": "f616d48ae2f1",
       "text": "1,548 wallets got drained through an old Butter approval, and nobody had to click anything new.\n\nSo who failed here, users who left permission open, or docs still pointing at a legacy router with no warning?\n\nAbout $1.42 million sits in tokens issuers can freeze, so the next move tells us whether this was recoverable or just well documented.\n\nTell me your side in the comments: forgotten approvals or stale docs?\n\n#ButterNetwork #CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1179-dec24.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404812525366675?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T13:06:49.862920Z"
+    },
+    {
+      "id": "bc57cbdbeb60",
+      "text": "ZeroStack is down about $605 million on paper on M, while two main M pools hold about 12,000 USDT.\n\nDumb question: can a treasury call that an asset if the exit door is that small?\n\nIts SEC filing compared the stack with 34.4 years of BNB Chain DEX volume at November pace.\n\nBy Jan. 15, do those pools refill above $1 million, or stay a price with no buyer?\n$M #MemeCore",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1515-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404819013662672?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T13:33:07.303759Z"
     }
   ]
 }
