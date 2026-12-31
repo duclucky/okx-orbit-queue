@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "267f837dcca9",
-      "text": "One fund just manufactured a Bitcoin ETF comeback headline out of $19.8 million.\n\nIBIT took in $58.7 million, the rest of the Bitcoin funds netted outflows, and Ether funds lost money the same day, all from one BlackRock fund.\n\nSo is this institutions returning, or one issuer's plumbing wearing a demand costume?\n\nSpread the buying beyond IBIT next full session and demand wins, keep it in one fund and reversal callers are renting the headline.\n\n$BTC $ETH #Bitcoin #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1172-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402290225326432?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T10:03:25.831476Z"
-    },
-    {
       "id": "004b6abb1851",
       "text": "Smarter Web sold 805 BTC to clear its Coinbase debt, then bought back 11.41 BTC at a higher price, so was the debt the danger or was the exit?\n\nThat is not a treasury rebuilding, that is a receipt for how expensive safety got.\n\nThe lender is gone, but almost all of that sold batch is still missing.\n\nDid removing the loan save shareholders, or did it just lock in the loss before the buyback started?\n\n$BTC #Bitcoin #Treasury",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1173-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404761395493392?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T09:38:28.503348Z"
+    },
+    {
+      "id": "2bfbffc5c030",
+      "text": "Five US agencies named Ethereum validator signatures for immediate mitigation, with Solana signatures flagged for a quick exit.\n\nDumb question: security warning, or a migration deadline wearing one?\n\nEthereum validators use pairing-based BLS, Solana uses Ed25519, and both schemes are on the list.\n\nIf Ethereum ships hash-based validator signatures in January, panic loses; if January ends in debate, calm does.\n\nShare your read: urgent migration, or agencies careful early?\n$ETH $SOL #PostQuantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1508-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404769201215480?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T10:10:32.627553Z"
     }
   ]
 }
