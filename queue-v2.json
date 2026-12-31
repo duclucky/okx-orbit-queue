@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "393a09e5be66",
-      "text": "A $554 billion Japanese manager wants its ETFs onchain, just not for anyone in Japan or the US.\n\nOndo and Asset Management One signed an MoU to explore it.\n\nNo fund, no blockchain and no launch date was named.\n\nHow is that opening Japan's ETF market instead of renting its label to sell access everywhere else?\n\nName a fund and a date and the bridge is real, keep signing MoUs and the press release was the product.\n\n$ONDO #TokenizedStocks #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1174-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402306413259026?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T11:09:33.654315Z"
-    },
-    {
-      "id": "7112c174a5e9",
-      "text": "26,138 BTC moved from one unknown wallet to another, so how did that become a dormant whale selling?\n\nBlackRock's 2,285 BTC to Coinbase Prime got the same treatment, even though the sweep matched IBIT redemption plumbing.\n\nIf those coins reach an exchange, the scare story wins, and if they sit still, the dump headline was just a transfer wearing a costume.\n\n$BTC #Bitcoin #WhaleAlert",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1175-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402312125905429?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T11:32:53.526826Z"
-    },
-    {
       "id": "3f0d0dba92a1",
       "text": "Whales added 80,000 BTC in a week, so why did the biggest wallets shrink by about the same amount?\n\nOne block split 35,833 BTC from three giant addresses into smaller pieces, enough to dress storage shuffling up as buying.\n\nSo is the accumulation chart counting purchases, or just coins changing pockets?\n\nAccumulation wins if the cohort keeps rising after that split washes out, bottom callers lose if it reverses into a wallet reorganization.\n\n$BTC #Bitcoin #WhaleAlert",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1176-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404782147780447?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T11:03:13.099320Z"
+    },
+    {
+      "id": "900acbc893be",
+      "text": "About $500 million sits in privacy pools a top Ethereum researcher just told users to evacuate, with no proof published.\n\nDumb question: do you empty a privacy pool on \"trust me bro,\" or wait for math while attackers read the same warning?\n\nJustin Drake says BN254 could let forged proofs drain Tornado Cash, and Tornado holdings already fell 35% since Dec. 6.\n\nEvacuate now, or stay and call the warning panic?\n$ETH #Ethereum #Privacy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1511-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404789537424388?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T11:33:00.918247Z"
     }
   ]
 }
