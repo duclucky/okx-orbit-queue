@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5372f2388a29",
-      "text": "Citi offers a 39.7% annual coupon on a note tied to BlackRock's Bitcoin ETF, and my dumb brain hears free yield.\n\nIt pays only when IBIT holds at least 80% of its starting price on monthly checks.\n\nMissed coupons are remembered, not guaranteed.\n\nNo upside if Bitcoin runs, magnified principal loss if IBIT finishes below that line, so who is selling insurance here?\n\nIncome product or downside rental, the first coupon date picks a winner.\n\n$BTC #Bitcoin #IBIT",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1161-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402209339704963?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T04:34:38.121860Z"
-    },
-    {
-      "id": "87808364af7a",
-      "text": "MP Materials rose 11.2% on a China rare-earth threat and closed down 1.8%, and nobody cancelled the rare-earth rules.\n\nWashington extended the trade truce, but the statement never mentions rare earths and Beijing has not confirmed the new date.\n\nSo was that a dead scarcity trade being dumped, or a live one sold on a headline?\n\nIf Beijing confirms the rare-earth pause, scarcity was dead; if silence holds, panic sold the headline.\n\n$MPON #RareEarths #TradeTruce",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1162-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402216981669203?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T05:05:31.179636Z"
-    },
-    {
       "id": "6e3c207077a9",
       "text": "8.18 million SCR voted to evict DeFi from Scroll, zero voted against, so where did the opposition go?\n\nThe first ballot drew more against than for and missed quorum, then the treasury and token terms were stripped out.\n\nIs this consensus, or did narrowing the question until only supporters showed up do the work?\n\n$SCR #Scroll #DeFi",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1163-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404686486608907?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T04:33:48.911607Z"
+    },
+    {
+      "id": "998f249246da",
+      "text": "About $600 million of crypto shorts were liquidated in 24 hours as Bitcoin touched $51,691, its highest in nearly four weeks.\n\nDumb question: did buyers return, or did forced buying do the rally's heavy lifting?\n\nMost liquidations landed within four hours, so forced exits supplied much of the bid, not fresh conviction.\n\nIf the next daily close holds above $51,000 on ETF inflows, squeeze skeptics lose; a slip back leaves comeback callers exposed.\n$BTC $ETH #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1498-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404694759384988?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T05:07:27.762408Z"
     }
   ]
 }
