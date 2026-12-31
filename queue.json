@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2dee397661f9",
-      "text": "An 84% premium to buy back its own shares says DDC thinks the market price is the mistake.\n\nIt suspended 13.5% preferred shares and says cash, not Bitcoin sales, funds the tender.\n\nSo is the treasury undervalued, or is the company paying up to defend its own story?\n\nIf holders tender in size, the discount was real; if they stay away, the premium was only a headline.\n\n$BTC #BitcoinTreasury",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1191-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402431792628847?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T19:39:57.797356Z"
-    },
-    {
       "id": "72e04444e455",
       "text": "Coinbase will suspend 5 more tokens on Jan. 22, for 16 in January.\n\nAll five books are already limit-only, so holders can name a price but cannot take the market price.\n\nCoinbase gave no token-level reason for any of them.\n\nSo is this listing standards doing their job, or a quieter exit door dressed as a review?\n\nFilled limit orders before the cutoff prove the door works; empty books prove it only looks open.\n\nYour side: standards, or exit door.\n\n$COINB $PNUT $BLUR #Coinbase",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1192-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404908317664086?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T19:36:18.929234Z"
+    },
+    {
+      "id": "e3d23d85e82c",
+      "text": "$12.63 billion moved through bStocks 1:1 conversions, yet nobody will say how many users did the moving.\n\nDumb question: is that adoption, or the same money walking through the door again and again?\n\nThe catalog grew from 5 to 131 assets across two markets, with no user count, period or retained balance disclosed.\n\nIf the next update still hides users, the adoption story loses; if it names them, skeptics like me lose.\n#TokenizedStocks #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1528-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404914651998778?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T20:02:26.484269Z"
     }
   ]
 }
