@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3f0d0dba92a1",
-      "text": "Whales added 80,000 BTC in a week, so why did the biggest wallets shrink by about the same amount?\n\nOne block split 35,833 BTC from three giant addresses into smaller pieces, enough to dress storage shuffling up as buying.\n\nSo is the accumulation chart counting purchases, or just coins changing pockets?\n\nAccumulation wins if the cohort keeps rising after that split washes out, bottom callers lose if it reverses into a wallet reorganization.\n\n$BTC #Bitcoin #WhaleAlert",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1176-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402320025513472?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T12:06:38.233449Z"
-    },
-    {
-      "id": "6789f271f5c2",
-      "text": "A quantum fix that burns 7% of a small bitcoin chunk in fees protects the chain by taxing its smallest holders.\n\nSo the safest bitcoin is the one too small to move?\n\nAt least 76% of outputs fail the modeled fee test because signatures charge for bytes, not balance.\n\nPrice of surviving quantum, or proof small coins were never really spendable?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1177-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402327149797495?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T12:33:36.123411Z"
-    },
-    {
       "id": "d36d4ff4e218",
       "text": "GCSA says it sampled 30 OKX production tables holding KYC and fund records, and OKX says no personal data was affected.\n\nHow can both be true unless sampled means looked but never touched?\n\nOKX also says most of the 10 high-severity flaws cite code that is not even its own.\n\nPublish the report or publish the attack logs, one side's evidence ends this.\n\nReal access or wrong code, the first published document settles it.\n\n#OKX #CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1178-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404797226286460?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T12:04:26.484439Z"
+    },
+    {
+      "id": "e72f2d43a47c",
+      "text": "IonQ rose 14.7% in two days to $33.92, and no customer had to buy a quantum computer for that.\n\nDumb question: is an index seat demand, or just a deadline with a ticker?\n\nPassive funds must own it by Jan. 4, volume hit 61.6 million shares, and Korean retail net sold $5 million into the forced bid.\n\nIf IonQ holds $33.92 after Jan. 4, index chasers win; if it fades once the deadline passes, they rented the rally.\n$IONQON #IonQ #QuantumComputing",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1513-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404804752656207?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T12:35:01.960434Z"
     }
   ]
 }
