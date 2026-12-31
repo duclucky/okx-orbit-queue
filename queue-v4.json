@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6e476b556a34",
-      "text": "Ten miners sold an estimated 17,021 BTC in 22 days, a monthly record since 2018.\n\nThat outran new supply, so reserves, not fresh coins, paid the bills.\n\nNow difficulty is projected to fall another 5.54% around Dec. 26, the second cut in two weeks.\n\nAm I misreading this, or did relief arrive after the vault already paid?\n\nIf the cut lands and January selling stays hot, relief was too small; if selling cools, the squeeze did the work.\n\n$BTC #Bitcoin #Mining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1195-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402461167678819?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T21:38:58.698636Z"
-    },
-    {
-      "id": "643a4434d428",
-      "text": "Micron's token fell 10.50% in seven days after a record quarter, and SanDisk's fell 9.85%.\n\nMicron says next year's HBM is sold out at higher prices. NAND is the part cracking.\n\nSo is this a memory peak, or the wrong memory getting punished?\n\nIf January HBM pricing lands higher and both still slide, peak callers win; a rebound says the crack was priced too wide.\n\nTell me your side: memory peak, or wrong memory punished.\n$MUB $SNDKB #Micron #SanDisk",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1196-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402467415722367?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T22:04:47.010822Z"
-    },
-    {
       "id": "16c4a8718df7",
       "text": "Bitcoin ETFs took in $68.85 million in a day and are still down $449.91 million over seven days.\n\nEther ETFs did the mirror trick, red on the day and green on the week, so why does one print get called a turn?\n\nA daily flow that flips sign against its own week is a coin toss wearing a suit.\n\nIf Monday's print flips red again, rebound callers paid for a label; another green day and the week starts healing.\n$BTC $ETH #BitcoinETF #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1197-dec25.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404936813882896?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T21:32:16.170175Z"
+    },
+    {
+      "id": "bd49c8039410",
+      "text": "Circle insiders sold $165.9 million in 12 months, zero buys, and the CFO left Dec. 31.\n\nDumb question: planned handover, or insiders voting with their wallets?\n\nThe exit was flagged Sept. 25, interim CFO starts Jan. 1, calendar orderly.\n\nBut orderly does not explain a one-way tape with shares about 46% below a year ago.\n\nA permanent CFO by Feb. 24 plus one insider buy kills the no-confidence read.\n\nShare your read: clean succession, or quiet no-confidence?\n$CRCLB #Circle #USDC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1532-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404945781624909?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T22:08:50.634246Z"
     }
   ]
 }
