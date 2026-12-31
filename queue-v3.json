@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "00044caee648",
-      "text": "BNB Chain puts quantum-safe signatures at about 700 TPS in its testnet estimate, against about 8,000 TPS today.\n\nMigration stays opt-in after the Hooke mainnet upgrade, so the old speed survives only while old signatures do.\n\nSo is this quantum protection, or a slower lane nobody has to enter?\n\nThe mainnet opt-in share settles it: wallets move, or the safe lane stays empty.\n\nQuantum shield, or empty slow lane: adoption decides.\n\n$BNB #BNBChain",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1190-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402424024127437?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T19:08:15.837669Z"
-    },
-    {
       "id": "2dee397661f9",
       "text": "An 84% premium to buy back its own shares says DDC thinks the market price is the mistake.\n\nIt suspended 13.5% preferred shares and says cash, not Bitcoin sales, funds the tender.\n\nSo is the treasury undervalued, or is the company paying up to defend its own story?\n\nIf holders tender in size, the discount was real; if they stay away, the premium was only a headline.\n\n$BTC #BitcoinTreasury",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1191-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404900282443731?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T19:03:37.528457Z"
+    },
+    {
+      "id": "b0bfd470407e",
+      "text": "Three platforms won stock-perp approval on Nov. 3, then one judge froze it.\n\nSo did they build a real market, or borrow the wrong referee's badge?\n\nI cannot tell if traders lost access, or only the friendlier rulebook.\n\nIf compliance lands Jan. 5, does the CFTC appeal save stock perps or just delay the funeral?\n\n#StockPerps #CFTC",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1527-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404908317664086?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T19:36:18.929234Z"
     }
   ]
 }
