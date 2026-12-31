@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0d6e61ab8f14",
-      "text": "Sanctioned crypto inflows fell 32%, so why did they rise 3% once one ruble token is removed?\n\nRecord designations landed, yet listed exchanges rotated wallets within hours and the money kept arriving after the listing.\n\nThat is not a network being cut off, it is one token shrinking while the pipes learn new addresses.\n\nDid sanctions shrink the network, or only teach it to change wallets?\n\n#Crypto #Sanctions",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1169-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402268033561749?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T08:33:02.540380Z"
-    },
-    {
       "id": "13fdcdbabb05",
       "text": "105 tokenized stocks just became VIP loan collateral, so why is the door shut below VIP 3?\n\nWall Street shuts early today and stays shut tomorrow, yet crypto loans watch collateral around the clock.\n\nOn holidays that price comes from the lender's own order book, smoothed and capped.\n\nSame group issues the token, lends against it and supplies the price. Holders do not own the share.\n\nReal liquidity or a closed loop in a stock costume, the first holiday stress test decides.\n\n#TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1170-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404739956008457?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T08:11:36.170033Z"
+    },
+    {
+      "id": "41cae80652df",
+      "text": "$NBISB fell 4.32% in 24 hours while $MSTRB jumped 5.72%, so year-end money chose Bitcoin beta over AI cloud.\n\nDumb question: is that rotation, or just shorts getting squeezed in one name and not the other?\n\nIf Jan. 2 keeps NBIS under $88 and MSTRB above $67, rotation wins and AI-cloud bulls pay for waiting.\n$NBISB $MSTRB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1505-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404745338820660?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T08:33:44.587616Z"
     }
   ]
 }
