@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7f8241224ed5",
-      "text": "A $17 million exploit that extracted about $29,200 is a headline counting coins that never left.\n\nSo did the attacker steal the vault, or only rattle it loud enough for everyone to hear?\n\nBridge limits trapped the rest inside, and contained only counts when stakers get their coins back.\n\n$XCN #Onyx",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1185-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402386546380225?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T16:35:15.987793Z"
-    },
-    {
       "id": "004a982d1aa0",
       "text": "Bitcoin open interest hit 402,100 BTC, highest since early August, and that looks like conviction until you check who pays whom.\n\nFunding stayed positive for 321 straight hours, so longs keep paying shorts to stay in.\n\nFresh money leaning in, or leverage refusing to leave thin Christmas books?\n\nOpen interest falling as funding resets means the crowd cleaned up, while a price slip first means forced selling does it.\n\nConviction, or a crowded exit door: the next flush settles it.\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1186-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404857827520499?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T16:11:00.663791Z"
+    },
+    {
+      "id": "fa02d8fc70cb",
+      "text": "Flipster will charge leftover balances 1% a month from March 1, minimum 1 USDT, and take the whole balance if it is smaller.\n\nDumb question: since when does closing an exchange turn forgotten money into rent?\n\nTrading stopped Dec. 29, deposits and signups stopped Dec. 31, and the app dies Feb. 1.\n\nAfter March 1 withdrawals run once a week, so waiting costs money and time.\n\nOrderly exit loses if small balances get eaten; dormant users lose if they sleep past March.\n#Crypto #Flipster",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1521-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404863786110528?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T16:35:20.586409Z"
     }
   ]
 }
