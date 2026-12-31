@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "df9893eb7873",
-      "text": "ETH longs pay 0.01% every 8 hours, near the top of the month range, and longs took 65% of ETH liquidations.\n\nSo is this an early crowd leaning in, or exit fuel paying rent while the door narrows?\n\nIf funding cools and price holds, early wins; one more long flush first and the rent was the tell.\n\nEarly crowd or rent-paying exit fuel, tell me which side you hold in the comments.\n\n$ETH #Ethereum #Funding",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1160-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402201769248743?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T04:03:26.932954Z"
-    },
-    {
       "id": "5372f2388a29",
       "text": "Citi offers a 39.7% annual coupon on a note tied to BlackRock's Bitcoin ETF, and my dumb brain hears free yield.\n\nIt pays only when IBIT holds at least 80% of its starting price on monthly checks.\n\nMissed coupons are remembered, not guaranteed.\n\nNo upside if Bitcoin runs, magnified principal loss if IBIT finishes below that line, so who is selling insurance here?\n\nIncome product or downside rental, the first coupon date picks a winner.\n\n$BTC #Bitcoin #IBIT",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1161-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404672391433384?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T03:36:56.333779Z"
+    },
+    {
+      "id": "781ede1d450f",
+      "text": "Vietnam's first licensed crypto exchange opens Jan. 5 with 16 assets, and a domestic newcomer still cannot buy Bitcoin with dong.\n\nDumb question: is SCEX opening a market, or checking a guest list at the door?\n\nInvestors must already own crypto to open custody, and their first transaction is a crypto deposit, while settlement runs in dong.\n\nTell me which side you are on: real onshore market from Jan. 5, or guest list until dong buying opens?\n$BTC $ETH #Vietnam #SCEX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1496-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404679195860407?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T04:04:04.885592Z"
     }
   ]
 }
