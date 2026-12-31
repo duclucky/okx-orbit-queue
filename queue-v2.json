@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "91171312743c",
-      "text": "Sui Group held SUI as a reserve and still spent 30 straight sessions under Nasdaq's $1 line, so what did the treasury wrapper actually add?\n\nNasdaq has not delisted it and the cure clock is running, yet the filing names no plan to climb back over the line.\n\nA wrapper that needs a rescue plan to keep its listing is not a shortcut to the token, it is a second risk stacked on top.\n\nReal recovery or paperwork rescue, the next compliance update settles it.\n\n$SUI #Sui",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1168-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402262194739151?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T08:09:23.268636Z"
-    },
-    {
       "id": "0d6e61ab8f14",
       "text": "Sanctioned crypto inflows fell 32%, so why did they rise 3% once one ruble token is removed?\n\nRecord designations landed, yet listed exchanges rotated wallets within hours and the money kept arriving after the listing.\n\nThat is not a network being cut off, it is one token shrinking while the pipes learn new addresses.\n\nDid sanctions shrink the network, or only teach it to change wallets?\n\n#Crypto #Sanctions",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1169-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404731887361878?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T07:38:37.082816Z"
+    },
+    {
+      "id": "d751c48ab257",
+      "text": "Stablecoin supply is $281.1 billion on Dec. 31, down 10.4% from May's record, while Bitcoin rallies.\n\nDumb question: where is the new cash, if the dollar pool keeps shrinking?\n\nUSDT and USDC both shrank from their peaks, so redemptions beat minting during a forced-buying bounce.\n\nBy Jan. 15, supply above $283 billion wounds my read; under $279.9 billion leaves rally bulls with no refill.\n\nTell me your side: cash offstage, or pool drained while shorts paid?\n$USDT $USDC #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1504-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404739956008457?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T08:11:36.170033Z"
     }
   ]
 }
