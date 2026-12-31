@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "426c4866e5a1",
-      "text": "Anthropic jumped 10.9% Wednesday while Michael Burry says a large short is getting close, so who reads it right?\n\nJefferies kept it a top pick and Citi kept a buy rating after Claude models shipped with no price rise.\n\nThe rebound only erased most of a two-day slide, and a thin float makes a rush look like a verdict.\n\nOn Jan. 5, up to 303 million more shares can be sold, so early holders get the next vote.\n\nDefend the top pick through that supply, or Burry before he shorts it.\n\n$ANTB #Anthropic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1158-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402188207764317?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T03:08:31.892990Z"
-    },
-    {
-      "id": "14198397153e",
-      "text": "Santiment calls it whale accumulation: over 80,000 BTC added to mid-size wallets in a week.\n\nOne split sent 35,833 BTC from giant wallets into neat smaller lots, so how much buying was storage chopped into bucket-sized pieces?\n\nIf the next snapshot keeps rising, accumulation wins; if it fades, rally callers were cheering a wallet reshuffle.\n\n$BTC #Bitcoin #Whales",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1159-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402194881943655?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T03:36:22.336093Z"
-    },
-    {
       "id": "df9893eb7873",
       "text": "ETH longs pay 0.01% every 8 hours, near the top of the month range, and longs took 65% of ETH liquidations.\n\nSo is this an early crowd leaning in, or exit fuel paying rent while the door narrows?\n\nIf funding cools and price holds, early wins; one more long flush first and the rent was the tell.\n\nEarly crowd or rent-paying exit fuel, tell me which side you hold in the comments.\n\n$ETH #Ethereum #Funding",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1160-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404664609030752?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T03:04:50.552948Z"
+    },
+    {
+      "id": "d373c2914024",
+      "text": "Hyperliquid Strategies unstaked 1.15 million HYPE in December, about $75 million, while its stash hit 39 million this year.\n\nDumb question: is a treasury trimming 3% housekeeping, or quietly opening the exit door?\n\nThe latest 245,870 HYPE left staking on Dec. 30, unexplained and with no confirmed sale.\n\nUnstaking is not selling, but the seven-day queue turns silence into a deadline.\n\nBy Jan. 6, does that HYPE hit an exchange, or sit still and make exit callers look dumb?\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1495-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404672391433384?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T03:36:56.333779Z"
     }
   ]
 }
