@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d719b5c04bd4",
-      "text": "Eligible state stablecoin issuers can issue up to 200% of last year's volume for 12 months, before any state regime is certified.\n\nThe certification window is not even open yet, so relief runs ahead of the approval it bridges to.\n\nSo is this a smooth transition, or issuing first and asking later?\n\nThe first certification decision settles it: a state approved in time, or relief expiring uncertified.\n\nTransition bridge, or issue-first loophole?\n\n#Stablecoins #GENIUSAct",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1189-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402416152293708?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T18:35:45.671416Z"
-    },
-    {
       "id": "00044caee648",
       "text": "BNB Chain puts quantum-safe signatures at about 700 TPS in its testnet estimate, against about 8,000 TPS today.\n\nMigration stays opt-in after the Hooke mainnet upgrade, so the old speed survives only while old signatures do.\n\nSo is this quantum protection, or a slower lane nobody has to enter?\n\nThe mainnet opt-in share settles it: wallets move, or the safe lane stays empty.\n\nQuantum shield, or empty slow lane: adoption decides.\n\n$BNB #BNBChain",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1190-dec25.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404886761425107?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T18:09:07.306301Z"
+    },
+    {
+      "id": "95238743dfd3",
+      "text": "Four Panoptic V2 reviews missed three accounting errors that credited an attacker with about 1.8 billion imaginary WETH.\n\nDumb question: what did the audits actually audit, if fake collateral could borrow real money?\n\nSome depositors kept only 7% of their money and compensation is still undecided, so pay them or admit the audit badge is decoration.\n#DeFi #Security",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1525-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404893698112076?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T18:36:55.673796Z"
     }
   ]
 }
