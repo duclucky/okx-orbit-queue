@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "43c1f4227854",
-      "text": "Russia's largest bank took 40,000 crypto wallet applications, and a non-qualified customer can buy only $3,600 a year.\n\nExternal wallet transfers come later, so for now the bitcoin and ether stay inside the bank app.\n\nIs that adoption, or a display window with a test at the door?\n\nReal access or display window, the first cap increase settles it.\n\n$BTC $ETH #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1181-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402358375403352?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T14:40:58.341016Z"
-    },
-    {
       "id": "583826f23755",
       "text": "Ethereum issued nearly 93 ETH for every 1 ETH it burned this week, and supply still hit a record.\n\nCheap rollup blobs cut the mainnet fees that used to feed the burn, so usage can grow while scarcity shrinks.\n\nIs ultrasound money dead, or is this just what a quiet week looks like?\n\nHolders who bought the scarcity story are the ones paying for the gap.\n\nIf the next weekly print shows the same gap, the deflation pitch loses; if burns jump back, the quiet-week side wins.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1182-dec24.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404833556328075?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T14:32:05.649418Z"
+    },
+    {
+      "id": "ba6a084a40d4",
+      "text": "Jan. 1 is the EU deadline for pre-2026 crypto accounts to give a tax number, not freeze day.\n\nDumb question: if a freeze needs two reminders and 60 days, why does it sound like midnight?\n\nAfter that clock, platforms must block trades and transfers, withdrawals included.\n\nThe lock is real, just slower: your exit window closes by reminder count, not calendar.\n\nFreeze-at-midnight loses if Jan. 1 passes quietly; nothing-happens loses at the first 60-day block.\n#DAC8 #CryptoTax #EU",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1518-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404841109913238?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T15:03:01.592725Z"
     }
   ]
 }
