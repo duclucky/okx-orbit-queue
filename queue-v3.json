@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "619294c0d91e",
-      "text": "$1.76 billion into five XRP ETFs since launch sounds like demand, until December takes $36.1 million back out.\n\nThat lead over Solana is old money talking, because Wednesday printed zero again, no net inflow.\n\nSo is the lead demand, or a head start nobody is adding to?\n\nThe next weekly XRP ETF print settles it: an inflow revives demand, another zero leaves the trophy dusty.\n\nDefend the trophy total or the zero flow, one is lying about demand.\n$XRP $SOL #Crypto #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1194.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402454645391804?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T21:14:00.189549Z"
-    },
-    {
       "id": "6e476b556a34",
       "text": "Ten miners sold an estimated 17,021 BTC in 22 days, a monthly record since 2018.\n\nThat outran new supply, so reserves, not fresh coins, paid the bills.\n\nNow difficulty is projected to fall another 5.54% around Dec. 26, the second cut in two weeks.\n\nAm I misreading this, or did relief arrive after the vault already paid?\n\nIf the cut lands and January selling stays hot, relief was too small; if selling cools, the squeeze did the work.\n\n$BTC #Bitcoin #Mining",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1195-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404930616995908?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T21:07:09.332427Z"
+    },
+    {
+      "id": "c2f526f1a046",
+      "text": "Canada can fine crypto users $500 for each missing tax ID as platforms start collecting them today, and the UAE starts the same day.\n\nDumb question: did offshore crypto just become a mailing address for your tax office?\n\nIn the US, broker-held sales lose own-records lot picking today, so silence defaults to FIFO.\n\nPrivacy sellers lose if this reporting spreads; tax offices lose if self-custody keeps the real flows off the form.\n#CryptoTax",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1531-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404936813882896?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T21:32:16.170175Z"
     }
   ]
 }
