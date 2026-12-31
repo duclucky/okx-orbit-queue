@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "72e04444e455",
-      "text": "Coinbase will suspend 5 more tokens on Jan. 22, for 16 in January.\n\nAll five books are already limit-only, so holders can name a price but cannot take the market price.\n\nCoinbase gave no token-level reason for any of them.\n\nSo is this listing standards doing their job, or a quieter exit door dressed as a review?\n\nFilled limit orders before the cutoff prove the door works; empty books prove it only looks open.\n\nYour side: standards, or exit door.\n\n$COINB $PNUT $BLUR #Coinbase",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1192-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402439714280317?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T20:11:38.981865Z"
-    },
-    {
-      "id": "232bc3b26b94",
-      "text": "Shorts were $271.61 million of Christmas Eve liquidations, and that is not fresh demand.\n\nForced buyers have to close, then they are gone, and Bitcoin spot volume fell 27% the same day.\n\nSo was the rally conviction, or shorts running for the exit?\n\nIf spot volume stays thin after the squeeze, the rally loses its engine; if spot buyers show up, bears paid for a real turn.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1193-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402444928057886?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T20:32:57.292266Z"
-    },
-    {
       "id": "619294c0d91e",
       "text": "$1.76 billion into five XRP ETFs since launch sounds like demand, until December takes $36.1 million back out.\n\nThat lead over Solana is old money talking, because Wednesday printed zero again, no net inflow.\n\nSo is the lead demand, or a head start nobody is adding to?\n\nThe next weekly XRP ETF print settles it: an inflow revives demand, another zero leaves the trophy dusty.\n\nDefend the trophy total or the zero flow, one is lying about demand.\n$XRP $SOL #Crypto #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1194.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404914651998778?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T20:02:26.484269Z"
+    },
+    {
+      "id": "127b3437b289",
+      "text": "Over $10 billion was stolen from crypto in 2026, yet the typical hack got smaller.\n\nDumb question: did security fail once at the top, or everywhere at once?\n\nExcluding each year's five largest hacks, theft still rose 58%.\n\nCheaper flaw hunting made small targets worth opening, while one breach supplied most of the headline.\n\nChainalysis' full 2027 report can kill that read by revising the rise away.\n\nShare your side: one giant failure, or cheaper break-ins becoming normal?\n#CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1529-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404922733274287?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T20:35:03.764806Z"
     }
   ]
 }
