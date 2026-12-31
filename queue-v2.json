@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "583826f23755",
-      "text": "Ethereum issued nearly 93 ETH for every 1 ETH it burned this week, and supply still hit a record.\n\nCheap rollup blobs cut the mainnet fees that used to feed the burn, so usage can grow while scarcity shrinks.\n\nIs ultrasound money dead, or is this just what a quiet week looks like?\n\nHolders who bought the scarcity story are the ones paying for the gap.\n\nIf the next weekly print shows the same gap, the deflation pitch loses; if burns jump back, the quiet-week side wins.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1182-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402365547127898?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T15:09:55.306930Z"
-    },
-    {
-      "id": "bbd1ddcf0ea0",
-      "text": "Paulo Guedes's firm could earn up to R$4 million a month from OnilX growth, with no duty to audit the returns behind that growth.\n\nPolice say the former minister helped sell trust in products Brazil's regulator never authorized, and his lawyers call it consulting.\n\nI am dumb here: if the bonus paid for more customers, who was paid to check the yield?\n\nIf prosecutors file charges, the consulting defense loses; if they close it, police turned a contract into a headline.\n\n#Crypto #Brazil",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1183-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402372487587779?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T15:38:26.174518Z"
-    },
-    {
       "id": "410d74408861",
       "text": "Four rival Korean brokerages just agreed to share tokenized-securities rails.\n\nThey may even sell each other's products through their own sales channels.\n\nIf a customer buys a rival's product without leaving their own brokerage, who owns the client, the shelf or the issuer?\n\nGovernance, first assets and the timetable still need a separate agreement.\n\nThat agreement, before the February 2027 framework, is the print that settles it.\n\nShelf wins, or issuer wins?\n\n#TokenizedSecurities #SouthKorea",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance1184dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404841109913238?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T15:03:01.592725Z"
+    },
+    {
+      "id": "792f3a34f285",
+      "text": "Fidelity took $56.69 million into FBTC on Dec. 30, more than every US spot Bitcoin ETF netted together.\n\nDumb question: is that institutions returning, or one fund outrunning everyone else's exit?\n\nThe group still ends 2026 with $7.34 billion in net outflows, its first outflow year.\n\nShare your side: Fidelity-led return, or one buyer hiding an exit year?\n$BTC #BitcoinETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1519-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404849929173219?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T15:38:49.091242Z"
     }
   ]
 }
