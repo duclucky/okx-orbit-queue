@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "05c2d3f20001",
-      "text": "Strategy shares are up 23% in a week, and Bitcoin is up 11%.\n\nDebt and preferred claims get paid before common holders, so the stock magnifies every Bitcoin move.\n\nSo is this a Bitcoin shortcut, or leverage that only looks clever while Bitcoin climbs?\n\nThe Monday filing shows how many new shares were sold to keep buying.\n\nTell me which side you are on: shortcut, or lever with a bill attached.\n\n$MSTRB #Strategy #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1188-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402408648899097?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T18:05:35.246226Z"
-    },
-    {
       "id": "d719b5c04bd4",
       "text": "Eligible state stablecoin issuers can issue up to 200% of last year's volume for 12 months, before any state regime is certified.\n\nThe certification window is not even open yet, so relief runs ahead of the approval it bridges to.\n\nSo is this a smooth transition, or issuing first and asking later?\n\nThe first certification decision settles it: a state approved in time, or relief expiring uncertified.\n\nTransition bridge, or issue-first loophole?\n\n#Stablecoins #GENIUSAct",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1189-dec25.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404878826327073?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T17:36:23.577111Z"
+    },
+    {
+      "id": "e88b68a48f30",
+      "text": "Crypto.com says customer funds were never at risk, yet Exchange transaction data may have been exposed through ScyllaDB, one of 11 customers notified after the breach.\n\nDumb question: if a scammer knows my trades, is safe money still a safe account?\n\nScyllaDB says data left a small number of clusters, and nobody has said whether Crypto.com was one of them.\n\nThe next update settles it: no copied records, or trade history was part of the vault all along?\n#Crypto #Security",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1524-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404886761425107?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T18:09:07.306301Z"
     }
   ]
 }
