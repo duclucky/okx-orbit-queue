@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "004b6abb1851",
-      "text": "Smarter Web sold 805 BTC to clear its Coinbase debt, then bought back 11.41 BTC at a higher price, so was the debt the danger or was the exit?\n\nThat is not a treasury rebuilding, that is a receipt for how expensive safety got.\n\nThe lender is gone, but almost all of that sold batch is still missing.\n\nDid removing the loan save shareholders, or did it just lock in the loss before the buyback started?\n\n$BTC #Bitcoin #Treasury",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1173-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402297460640109?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T10:33:02.404113Z"
-    },
-    {
       "id": "393a09e5be66",
       "text": "A $554 billion Japanese manager wants its ETFs onchain, just not for anyone in Japan or the US.\n\nOndo and Asset Management One signed an MoU to explore it.\n\nNo fund, no blockchain and no launch date was named.\n\nHow is that opening Japan's ETF market instead of renting its label to sell access everywhere else?\n\nName a fund and a date and the bridge is real, keep signing MoUs and the press release was the product.\n\n$ONDO #TokenizedStocks #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1174-dec24.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404769201215480?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T10:10:32.627553Z"
+    },
+    {
+      "id": "7c618a63a9e5",
+      "text": "SK hynix just committed €6.53 billion to older ASML scanners, nine months after €6.91 billion for the cutting-edge ones.\n\nDumb question: is the AI memory race now won by whoever hoards the boring machines first?\n\nASML says planned 2027-28 supply will not meet demand, and SK hynix pays per delivery through 2028, not per chip sold.\n\nIf Q1 DRAM contract prices fall, shortage bulls lose; if they rise again, capex bears were early, not wrong.\n$SKHYB #SKhynix #ASML",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1509-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404775140246018?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T10:34:35.925722Z"
     }
   ]
 }
