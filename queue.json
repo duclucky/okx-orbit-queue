@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "609281495ca4",
-      "text": "Drift users say over $230 million in stolen USDC crossed Circle's bridge while a rival bridge shut transfers within 29 minutes.\n\nA judge let their case live and asked whether Circle owed them a duty to freeze, so is a bridge a pipe or a guard?\n\nMassachusetts' top court answers next: pipe with no duty or guard that waited, tell me which side loses.\n\n$USDC #Circle #Drift",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1155-dec24.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-24T01:34:01.941244Z"
-    },
-    {
-      "id": "9c8a2bb066db",
-      "text": "Evernode needs over five days of voting to change hooks an attacker uses, so am I dumb for calling that a locked door, not decentralization?\n\nStolen host keys drained Xahau accounts, the same seeds sign on XRP Ledger, and the registry paid out 2.68 million EVR.\n\nShutdown plus a new token from a pre-attack snapshot rescues old balances and makes new buyers the losers.\n\nIf piloted_mode fails before everdrain passes, governance scheduled the argument after the drain.\n\n$XRP #Evernode",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1156-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402172982395418?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T02:06:46.042932Z"
-    },
-    {
       "id": "2feeae16868d",
       "text": "Six 21shares ETFs held about $31.9 million combined on Sept. 30, so was this routine review or fee math with a polite name?\n\nThree are 2x daily HYPE, Sui and Dogecoin funds, and trading stops Jan. 4 before cash lands Jan. 8.\n\nHolders who wait cannot sell on exchange in between, so the wrapper chooses their exit date for them.\n\nRoutine cleanup or tiny funds that could not pay their own bills, which side loses if more closures follow?\n\n$HYPE $SUI $DOGE #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1157-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404642074116338?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T01:33:05.801449Z"
+    },
+    {
+      "id": "a567e6dedf02",
+      "text": "A wallet dormant for seven years just emptied 2,913 ETH into Binance, about $4.62 million, leaving zero behind.\n\nDumb question: did an old holder finally quit, or is this housekeeping that forgot to keep a balance?\n\nA deposit is not proof of a sale, but emptying the whole address is how an exit starts, not a shuffle.\n\nIf another ancient wallet empties into an exchange by Jan. 7, bottom callers lose; if none does, this whale left alone. Share your side: exit, or housekeeping?\n$ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1492-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404650394995065?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T02:07:07.104028Z"
     }
   ]
 }
