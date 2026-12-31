@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404789537424388?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T11:33:00.918247Z"
+    },
+    {
+      "id": "9f231c0c665e",
+      "text": "Six Bybit perpetuals die on New Year's Day, and open positions get closed for you at an average index price.\n\nDumb question: is that a clean-up, or letting a thin holiday window pick your exit?\n\nThe notices kill the perps, not spot trading in THE, NOM, ALPINE, INX, AVAAI or STO, and the close uses a 30-minute average.\n\nSleep through it and the average decides; panic-sell spot and you punished the wrong market.\n\nTell me your side: clean-up, or forced exit in disguise?\n$THE $NOM $ALPINE #Bybit",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1512-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404797226286460?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T12:04:26.484439Z"
     }
   ]
 }
