@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "16c4a8718df7",
-      "text": "Bitcoin ETFs took in $68.85 million in a day and are still down $449.91 million over seven days.\n\nEther ETFs did the mirror trick, red on the day and green on the week, so why does one print get called a turn?\n\nA daily flow that flips sign against its own week is a coin toss wearing a suit.\n\nIf Monday's print flips red again, rebound callers paid for a label; another green day and the week starts healing.\n$BTC $ETH #BitcoinETF #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1197-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402475255429490?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T22:36:30.942241Z"
-    },
-    {
-      "id": "7a0846871cc7",
-      "text": "STRK rose 41.3% in a week for a quantum-proof chain that is not live yet.\n\nThe biggest jump came Dec. 20, before the Dec. 22 merged-mining plan, and stablecoin value rose just 3.79%.\n\nSo did buyers find the future early, or is price dressing up as adoption?\n\nIf stablecoins keep barely moving after the Dec. 29 vote, narrative buyers own the gap; real deposits would prove demand arrived.\n\nQuantum future, or price first and users later?\n$STRK $BTC #Starknet",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1198-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402483327458595?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T23:10:17.502414Z"
-    },
-    {
       "id": "467624b58af8",
       "text": "The minimum wind-down fee is 10 USDC, even on EU accounts being closed after the MiCA transition ended.\n\nSo why does the customer pay to leave through a door the platform could not keep open?\n\nThe cutoff moved from Dec. 24 to Dec. 22, so withdrawing on Dec. 23 was already too late to shrink the fee.\n\nOrderly wind-down or exit toll: the Dec. 31 closure settles the name, based on who paid to leave.\n\n#MiCA #CryptoRegulation",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1199-dec25.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404952275519554?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T22:35:09.132443Z"
+    },
+    {
+      "id": "951fae13bf59",
+      "text": "81 of 92 objections to Bitcoin's quantum plan targeted one rule, and Waystone just dropped it.\n\nDumb question: did consensus win, or did the quantum shield lose its teeth?\n\nNew bc1z coins may now use today's secp256k1 alone, stronger schemes only recommended, across 3 draft BIPs.\n\nIf no activation path lands by Jan. 31, the shield stays a draft; a dated path with strong defaults proves consensus kept its teeth.\n\nOptional armor, or protection diluted to pass?\n$BTC #Bitcoin #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1534-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404960946819029?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T23:10:33.178019Z"
     }
   ]
 }
