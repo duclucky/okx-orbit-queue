@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "004a982d1aa0",
-      "text": "Bitcoin open interest hit 402,100 BTC, highest since early August, and that looks like conviction until you check who pays whom.\n\nFunding stayed positive for 321 straight hours, so longs keep paying shorts to stay in.\n\nFresh money leaning in, or leverage refusing to leave thin Christmas books?\n\nOpen interest falling as funding resets means the crowd cleaned up, while a price slip first means forced selling does it.\n\nConviction, or a crowded exit door: the next flush settles it.\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1186-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402396222957298?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T17:15:18.779155Z"
-    },
-    {
-      "id": "3111fb91d128",
-      "text": "China's draft lists 8 machine activities as mining, and repairing a rig is one of them.\n\nSo is Beijing banning mining again, or banning the toolbox that keeps foreign miners running?\n\nBitmain, MicroBT and Canaan supplied over 99% of SHA-256 hardware in a 2024 snapshot, and the draft says nothing about exports.\n\nIf the final text after Jan. 21 covers export factories, rig makers lose; if exports stay silent, this is a domestic cleanup.\n\n$BTC #BitcoinMining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1187-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402400936341185?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T17:33:50.063610Z"
-    },
-    {
       "id": "05c2d3f20001",
       "text": "Strategy shares are up 23% in a week, and Bitcoin is up 11%.\n\nDebt and preferred claims get paid before common holders, so the stock magnifies every Bitcoin move.\n\nSo is this a Bitcoin shortcut, or leverage that only looks clever while Bitcoin climbs?\n\nThe Monday filing shows how many new shares were sold to keep buying.\n\nTell me which side you are on: shortcut, or lever with a bill attached.\n\n$MSTRB #Strategy #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1188-dec25.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404871501100369?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T17:06:35.241614Z"
+    },
+    {
+      "id": "f4c9efb6555d",
+      "text": "Anthropic shares fell about 6% on Dec. 31, while SpaceX's token slipped only 0.3%.\n\nDumb question: why is the alleged victim paying more than the accused?\n\nMusk calls the Claude examples microscopic, yet Anthropic still rents SpaceX compute, so outrage has a landlord.\n\nA close back above the Dec. 30 level next session favors dip buyers; another red close says dependence is the discount.\n\nShare your side: overreaction, or the customer cannot punish its landlord?\n$ANTB $SPCXB #Anthropic #SpaceX",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1523-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404878826327073?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T17:36:23.577111Z"
     }
   ]
 }
