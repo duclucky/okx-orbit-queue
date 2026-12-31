@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404893698112076?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T18:36:55.673796Z"
+    },
+    {
+      "id": "9067a2afba53",
+      "text": "One holder swapped at least 9,500 BTC into ETH and staked about 95% of it, which is not a trade, it is a lock-in.\n\nDumb question: did he leave Bitcoin for Ethereum, or a coin that pays nothing for one that pays him to wait?\n\nBTC maximalists lose their best story if he stays, and unstaking in the next tracker update would refute the lock-in.\n\nTell me your side: conviction rotation, or the priciest way to chase yield?\n$BTC $ETH #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1526-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404900282443731?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T19:03:37.528457Z"
     }
   ]
 }
