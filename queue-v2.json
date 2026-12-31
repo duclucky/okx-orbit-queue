@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "54e6f7ae47a4",
-      "text": "Every fresh Nvidia token trades below the share, the biggest version 0.64% under the close, so why is nobody closing that gap?\n\nTokens trade around the clock and the share market does not, and most holders cannot redeem for the share itself.\n\nIf shares open down near the tokens after the holiday, the discount was an early warning; if shares hold and tokens snap back, it was a bargain.\n\nEarly warning or holiday bargain, which one would you defend in the replies?\n\n$NVDAB #Nvidia #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1166-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402247390428283?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T07:10:11.550723Z"
-    },
-    {
-      "id": "4640387909f7",
-      "text": "Tom Lee's $188.08 million Bitmine package landed while the stock roughly halved, so is he paid for owning ether or buying it well?\n\nAbout $33 million came as cash, while much of the rest waits on targets for owning a bigger share of ether supply.\n\nIf shareholders bless it in February, scale wins; if they balk, buying price finally gets a vote.\n\n$ETH #Bitmine #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1167-dec24.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402253907330434?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T07:35:38.810756Z"
-    },
-    {
       "id": "91171312743c",
       "text": "Sui Group held SUI as a reserve and still spent 30 straight sessions under Nasdaq's $1 line, so what did the treasury wrapper actually add?\n\nNasdaq has not delisted it and the cure clock is running, yet the filing names no plan to climb back over the line.\n\nA wrapper that needs a rescue plan to keep its listing is not a shortcut to the token, it is a second risk stacked on top.\n\nReal recovery or paperwork rescue, the next compliance update settles it.\n\n$SUI #Sui",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1168-dec24.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404723891108463?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T07:06:05.732386Z"
+    },
+    {
+      "id": "476a36ec2091",
+      "text": "ENJ topped CoinGecko gainers at +67.8% to $0.02552, and is already down to $0.02276.\n\nDumb question: was that adoption, or perps renting a gaming token for a morning?\n\nOpen interest jumped 230.5% to $13.7 million with funding at -0.28%, so shorts paid crowded longs while no project announcement explained the move.\n\nBy Jan. 2, does ENJ reclaim $0.0255, or does the perp rental expire below it?\n$ENJ #ENJ",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1503-dec31.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404731887361878?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T07:38:37.082816Z"
     }
   ]
 }
