@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "467624b58af8",
-      "text": "The minimum wind-down fee is 10 USDC, even on EU accounts being closed after the MiCA transition ended.\n\nSo why does the customer pay to leave through a door the platform could not keep open?\n\nThe cutoff moved from Dec. 24 to Dec. 22, so withdrawing on Dec. 23 was already too late to shrink the fee.\n\nOrderly wind-down or exit toll: the Dec. 31 closure settles the name, based on who paid to leave.\n\n#MiCA #CryptoRegulation",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1199-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402490021388668?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-24T23:36:32.552869Z"
-    },
-    {
       "id": "ea4ebaa61bad",
       "text": "AMD shares fell 1.34% after Trump said he will sign the chip export bill, while Nvidia shares rose 0.72%.\n\nSame bill, same China risk on paper, so why did one chip name pay and the other keep its gain?\n\nMaybe the market is pricing who can replace China sales, not who loses them first.\n\nMonday's open settles the first read: AMD recovering says knee-jerk, another slide says the bill found its target.\n\nTell me your side: knee-jerk selloff, or AMD is the exposed name.\n$AMDB $NVDAB #AMD #Nvidia",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1200-dec25.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404960946819029?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T23:10:33.178019Z"
+    },
+    {
+      "id": "73fe7f43e985",
+      "text": "36,387 BTC, about $1.86 billion, moved to a fresh address on Dec. 31.\n\nDumb question: whale waking up, or a working wallet doing its rounds?\n\nA smaller peel went to the same busy address on Christmas Day too, and repeats like that read operational, not panicked.\n\nIf the fresh address next sends to a labeled exchange, the waking-whale camp wins; if it peels again to the same busy address, the working-wallet read wins.\n\n$BTC #Bitcoin #WhaleAlert",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1535-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404968445464204?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2026-12-31T23:41:00.889587Z"
     }
   ]
 }
