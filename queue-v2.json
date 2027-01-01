@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0d5c9c42a689",
-      "text": "USD1 lost about 31% of its market cap in 30 days, far beyond the stablecoin market's 0.76% slip.\n\nSo is that adoption leaving, or rented supply going home after the early yield faded?\n\nThe peg held, so holders redeemed at par instead of dumping in panic, which makes the exit look like a yield decision, not a trust run.\n\nIf DefiLlama still shows supply shrinking on Jan. 8, rented demand wins; if it has stabilized without richer incentives, adoption does.\n$USD1 #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1227-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402695982987309?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T13:34:33.858735Z"
-    },
-    {
-      "id": "04839bd46c4c",
-      "text": "9.5 times as much ETH is queued to leave staking as to enter it, and that ratio is lying by omission.\n\nThe exit backlog shrank since Dec. 16. The entry queue fell about 55%.\n\nWhy call it a stampede out when the entrance emptied faster, and newcomers vanishing widened the gap?\n\nMonday's ValidatorQueue print settles it: entry rebounds, or the missing-newcomer read wins.\n\nDefend the stampede headline or the empty entrance, only one fits both queues.\n$ETH #Ethereum #Staking",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1228-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402703854932980?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T14:06:20.346500Z"
-    },
-    {
       "id": "51ff55184fe7",
       "text": "SBI and FPT eye a combined 49% of VIXEX, an exchange with no operating license yet.\n\nSo am I dumb for reading 49% as control when nothing is bought and no split is disclosed?\n\nAn investor can back just one licensed platform, so this memorandum buys an option on a scarce slot before capital moves.\n\nIf the ministry filing names price, split and fresh capital, commitment is real; if none follows, the headline bought the ceiling first.\n\nLicense funding or headline first?\n#Vietnam #CryptoExchange",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1229-dec25.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405172815081787?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T13:32:39.758297Z"
+    },
+    {
+      "id": "1f37598634b2",
+      "text": "Bitcoin's AHR999 printed 0.1888 on Jan. 1, and a 44-day stay below the panic line still is not a floor.\n\nDumb question: if this is the buy-the-dip zone, why has the zone needed 44 days and counting?\n\nThe index puts price in both ratios, so a falling price makes cheap look cheaper twice, while neither ratio counts actual buyers.\n\nBet by Jan. 31: another print below the panic line buries dip buyers' bottom call, a climb above the accumulation line saves it.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1564-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405182144164639?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T14:10:32.951677Z"
     }
   ]
 }
