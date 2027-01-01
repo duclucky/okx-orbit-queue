@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bfa6b55a7305",
-      "text": "53 wallets and about $6 million got a seizure order, but only providers under Israeli law must close and seize.\n\nSo am I dumb for asking who holds the keys on the rest?\n\nAn order can blacklist an address at compliant exchanges and stablecoin issuers, yet it cannot sign a transaction by itself.\n\nProviders confirming most of it seized by New Year means enforcement wins, addresses still moving means blacklist only: which print comes first?\n#Crypto #WalletSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/poster-1213.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402592886764251?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T06:34:58.526967Z"
-    },
-    {
       "id": "65843bf73f3e",
       "text": "ZEC closed at $808.10 on Dec. 24 while its ETF took in exactly zero.\nSo who carried it, if the fund sat out the whole session?\nFutures open interest fell 4.4% in coin terms as price rose, so this looks like shorts closing, not fresh leverage piling in.\nDec. 28 is the referee: ETF money returning above $800 means demand, another zero with a fade means squeeze.\nFund demand or short squeeze, the next ETF print picks the loser.\n$ZEC #Zcash #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1214-20261225.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405069627617233?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T06:32:49.751622Z"
+    },
+    {
+      "id": "4e36b7962a94",
+      "text": "$37.67 million of 20x ETH long went on at $1,598.61, and ETH was already near $1,591 when the trade was reported.\n\nDumb question: did he rotate into strength, or buy the exact ceiling ETH kept failing at in December? The same wallet just banked $8.97 million closing its Bitcoin long, so this was a choice, not desperation.\n\nCeiling break or ceiling trap: which side loses if ETH cannot hold $1,600 by Sunday?\n$ETH $BTC #Ethereum #CryptoWhale",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1550-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405076969056975?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T07:02:49.951460Z"
     }
   ]
 }
