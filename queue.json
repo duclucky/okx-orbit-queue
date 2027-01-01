@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ee35b9acca69",
-      "text": "$36.4 million entered Ethereum ETFs on Dec. 24, and every cent landed in one Grayscale fund.\nSo is Ether demand back, or did one desk just flip the sign?\nThe week still barely stayed positive after two outflow days, so breadth has not shown up yet.\nDec. 28 settles it: inflows beyond Grayscale mean demand, another one-fund print means rescue.\nShare your read: broad return, or one-fund rescue?\n$ETH #EthereumETF #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1216-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402615613895491?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T08:07:44.626759Z"
-    },
-    {
-      "id": "2d30b6714733",
-      "text": "Strategy jumped 7.31% on Christmas Eve and is still down 56.6% this year.\n\nI get confused because $MSTRB kept trading above the share close while the stock market sat shut.\n\nMaybe the token voted early, and Monday's open must ratify a premium share buyers never approved.\n\nIf Dec. 28 opens below that close, the holiday vote failed; if it holds above the token, the token read it first.\n\nHoliday premium or Monday rejection, which side are you defending?\n$MSTRB #Strategy #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1217-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402622912847301?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T08:37:16.169223Z"
-    },
-    {
       "id": "0ed2b47cdb0b",
       "text": "41.67 ETH is what the Dec. 23 Curve attacker lost, without borrowing any crvUSD.\n\nDid arbitrageurs defend Curve, or did emergency governance arrive after the attacker had already paid them?\n\nIf borrowing caps return before the oracle update, the lesson was ignored; if they wait for it, the plumbing bought Curve time.\n\nPlumbing or governance, defend one: the oracle vote grades both.\n$CRV $ETH #CurveFinance",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/curve-1218-crop.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405092702666058?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T08:06:49.691311Z"
+    },
+    {
+      "id": "c7edb53c8cb1",
+      "text": "Virgo's private token sale opens Jan. 4, each token backed by one share the buyer will not own.\n\nSilly me, if there is no vote and no redemption while Virgo stays private, what did access buy?\n\nShares sit in a Bermuda vehicle and the token is a claim on it, so control stays with the issuer.\n\nIf Jan. 4 terms publish price, size and full disclosure and the sale fills, access camp wins; if terms stay thin, locked-claim camp wins.\n#TokenizedStocks #PrivateMarkets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1553-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405100440968571?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T08:38:10.317115Z"
     }
   ]
 }
