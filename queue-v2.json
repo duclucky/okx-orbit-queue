@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "303ed6a8df0f",
-      "text": "182,498 ETH came from selling Bitcoin since October, at a $1,848 average cost.\n\nAm I dumb for calling that conviction while ETH still trades below the average?\n\nA rotation needs Ether to beat Bitcoin, not merely bounce with it, so the tuition is relative too.\n\nIf ETH reclaims that average before the whale swaps back, conviction wins; if the swaps reverse first, tuition was the trade.\n$BTC $ETH #Ethereum #WhaleWatch",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1219-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402636312231327?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T09:31:32.423724Z"
-    },
-    {
       "id": "0cf069f29fa5",
       "text": "71.6% of XRP accounts are long, yet only 44.3% of taker flow is buying long.\n\nSo who pushes price up, crowded accounts or sellers hitting bids?\n\nAccounts show the stock of bets, takers show marginal aggression, and aggression is selling into this rally.\n\nIf next flow flips taker buying above half while open interest holds, distribution was wrong; if not, crowded longs are exit liquidity.\n\nCrowded longs or quiet distribution, defend one.\n$XRP #XRP #CryptoDerivatives",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1220-dec25.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405107115410267?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T09:05:33.794927Z"
+    },
+    {
+      "id": "28f52641dcca",
+      "text": "Crypto VC funding fell about 40% in 2026, and prediction markets took 27% of what was left.\n\nDumb question: did venture money leave crypto, or just stop buying tokens?\n\nDeals got fewer and bigger, and the winners sell transactions, not a future token, so the toll booth beat the coin.\n\nIf token sales reclaim a real share of Q1 funding, the token model lives; if prediction markets still dominate, it was fired.\n\nIs this crypto maturing, or the token model being fired?\n#CryptoVC #PredictionMarkets",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1555-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405113875648319?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T09:32:43.987175Z"
     }
   ]
 }
