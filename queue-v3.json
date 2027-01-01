@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "545e06db1980",
-      "text": "Hyperliquid whales are net short $578M, but five wallets carry the whole net short.\n\nSo am I reading a crowd, or just a group chat with leverage?\n\nAnother tracker counting only the biggest accounts puts the net short at $278M, less than half, so maybe the label changes the story before price moves.\n\nIf those five wallets cover, does the bearish whale headline die with them, or was it real all along?\n\n$HYPE $BTC #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1201-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402504059657703?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T00:33:28.036855Z"
-    },
-    {
-      "id": "187c6ac5647f",
-      "text": "Samani-linked wallets sent about 1.56 million SOL to trading firms, and I cannot tell if that is selling or debt repayment.\n\nSo is the biggest SOL treasury chairman exiting, or unwinding loans?\n\nMost USDC that came back repaid Kamino loans, and $27.1M is still owed, more than the free SOL left is worth.\n\nIf the debt keeps falling, it was deleveraging; if transfers continue after loans clear, it was an exit.\n\nCall it deleveraging only if the next USDC print cuts that debt again.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1202-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402511529606440?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T01:04:09.939578Z"
-    },
-    {
       "id": "f34fd606d7de",
       "text": "Hylo collected $2.68 million in fees from its own exploit, about half the $5.19 million the attacker netted.\n\nSo who is the victim here, the protocol or the depositors whose pool paid both sides?\n\nHylo filed an FBI complaint on Dec. 24 and asks Solana teams to return exploit fees, after moving its own fees to a multisig.\n\nIf the recovery plan names amounts and dates, users were first; if fees return with no payout schedule, the hunt was the headline.\n\n$SOL #Solana",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1203-dec25.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404981117571288?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T00:32:34.961229Z"
+    },
+    {
+      "id": "e93d6591b27c",
+      "text": "Bitcoin fell about 45% in 2026 while gold fell 17%, so digital gold lost to the metal it was meant to replace.\n\nDumb question: if both pay no income, why did the scarce one fall more than twice as hard?\n\nRates explain part of it, but the extra drop is the safe-haven label being repriced, not just the Fed.\n\nDefend the label if January ETF money returns, or admit Bitcoin traded like risk all year.\n$BTC #Bitcoin #Gold",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1538-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404988991713483?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T01:04:42.997220Z"
     }
   ]
 }
