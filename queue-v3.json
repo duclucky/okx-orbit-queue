@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f34fd606d7de",
-      "text": "Hylo collected $2.68 million in fees from its own exploit, about half the $5.19 million the attacker netted.\n\nSo who is the victim here, the protocol or the depositors whose pool paid both sides?\n\nHylo filed an FBI complaint on Dec. 24 and asks Solana teams to return exploit fees, after moving its own fees to a multisig.\n\nIf the recovery plan names amounts and dates, users were first; if fees return with no payout schedule, the hunt was the headline.\n\n$SOL #Solana",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1203-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402518987265995?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T01:34:11.334190Z"
-    },
-    {
       "id": "9975b4ad9eb2",
       "text": "KBW cut Circle's target from $90 to $50, and the shares still closed higher next session.\n\nAm I dumb for thinking a cut nearly in half should hurt more?\n\nUSDC in circulation has slid since September, and reserve income follows balances sitting still, not transactions flying past.\n\nIf the next weekly circulation print climbs, KBW cut into a bottom; if it slides again, the Street average is the fantasy.\n\nTell me which you trust, KBW's cut or the Street average.\n\n$CRCLB $USDC #Circle",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1204-dec25.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404988991713483?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T01:04:42.997220Z"
+    },
+    {
+      "id": "73678969499d",
+      "text": "Nearly $475 million in Iran-linked USDT is going to 1,300+ US victims, and the freeze button did the work.\n\nDumb question: if one issuer can block a central bank, was this dollar token ever outside the system?\n\nSix wallets were frozen in April and July, then a court turned blocked coins into compensation.\n\nSanctions enforcement worked, but custody sat with Tether, not the holder.\n\nFreeze power as justice, or freeze power as control, which side are you on?\n$USDT #Tether #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1539-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404997471873525?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T01:39:07.285219Z"
     }
   ]
 }
