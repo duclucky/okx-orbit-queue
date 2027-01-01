@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "548266e19baf",
-      "text": "About $80 million left Coinbase on Dec. 25, then swapped into roughly 38,000 ETH.\n\nCoinbase calls its Christmas theft a small amount of company funds, with no figure attached.\n\nSo how small is small when Coinbase has not said whether that exit was its loss?\n\nThe swap matters because ETH has no issuer freeze switch, so recovery depends on tracing wallets, not blacklisting USDC.\n\nShare your read: small loss, or a missing figure doing the heavy lifting?\n$ETH #Coinbase #CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1225.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-25T12:35:11.497353Z"
-    },
-    {
-      "id": "b220f8fd7ab7",
-      "text": "A $500B Japanese manager may tokenize its ETFs for investors outside Japan and the US.\n\nSo is this Japanese market access, or a Japanese product exported past its home crowd?\n\nEligibility follows the platform's jurisdiction, not the asset's origin, so the footnote, not the headline, decides who can buy.\n\nIf the first named product admits Japan residents, access widened; if it keeps the footnote, the export read wins.\n\nAccess widened or export only?\n$ONDO #RWA #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1226-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402689201615382?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T13:07:06.800932Z"
-    },
-    {
       "id": "0d5c9c42a689",
       "text": "USD1 lost about 31% of its market cap in 30 days, far beyond the stablecoin market's 0.76% slip.\n\nSo is that adoption leaving, or rented supply going home after the early yield faded?\n\nThe peg held, so holders redeemed at par instead of dumping in panic, which makes the exit look like a yield decision, not a trust run.\n\nIf DefiLlama still shows supply shrinking on Jan. 8, rented demand wins; if it has stabilized without richer incentives, adoption does.\n$USD1 #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1227-dec25.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405157733669989?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T12:31:09.880920Z"
+    },
+    {
+      "id": "3e8e2419303f",
+      "text": "One issuer lists 3,322 tokenized stocks and ETFs, yet holds only $219.44 million in market value.\n\nDumb question: is that a market, or just the longest menu?\n\nListings are cheap to print, buyers are not. Most value still sits with a few big issuers, so the catalog is winning, not demand.\n\nIf the Jan. 31 issuer table still shows that gap, catalog bragging loses to actual money.\n#TokenizedStocks #RWA",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1562-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405167443257575?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T13:10:47.103843Z"
     }
   ]
 }
