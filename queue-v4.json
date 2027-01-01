@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "3adb54585340",
-      "text": "$281.7 million came into Bitcoin ETFs on Dec. 24, and two funds took 98% of it.\nSo is that broad demand returning, or two desks carrying a holiday headline?\nThe week barely turned positive, so one session repaired the sign, not the trend.\nDec. 28 breadth is the referee: money outside Fidelity and BlackRock means demand, another two-fund print means concentration.\nBroad return or two-desk rescue, Monday picks the loser.\n$BTC #BitcoinETF #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1215-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402608253055533?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T07:37:50.223454Z"
-    },
-    {
       "id": "ee35b9acca69",
       "text": "$36.4 million entered Ethereum ETFs on Dec. 24, and every cent landed in one Grayscale fund.\nSo is Ether demand back, or did one desk just flip the sign?\nThe week still barely stayed positive after two outflow days, so breadth has not shown up yet.\nDec. 28 settles it: inflows beyond Grayscale mean demand, another one-fund print means rescue.\nShare your read: broad return, or one-fund rescue?\n$ETH #EthereumETF #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1216-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405084479887939?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T07:33:09.416193Z"
+    },
+    {
+      "id": "4e1287d56d98",
+      "text": "$206.1 million was lost to crypto hacks in December, and 66.5% came from institutional and CEX incidents.\n\nDumb question: is crypto getting safer, or did the risk move back to the center?\n\nTotal losses fell from November, yet one Coinbase breach topped the month, so the edge may be hardening while the center leaks.\n\nIf January's CEX share collapses, December was a blip. If it stays near two thirds, the center is the weak point.\n\nYour side: safer edges, or weaker center?\n#CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1552-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405092702666058?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T08:06:49.691311Z"
     }
   ]
 }
