@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405167443257575?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T13:10:47.103843Z"
+    },
+    {
+      "id": "51250e1c0909",
+      "text": "$23.5 billion of dollar-stablecoin supply vanished in 2026, down to $278.1 billion on Jan. 1.\n\nDumb question: if this was rotation, why did $USDT fall 9.6% and $USDC 8.6% in the same year for the first time, with redemptions beating issuance at both?\n\nCash leaving before US rules start Jan. 18, or rotation hiding elsewhere?\n#Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1563-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405172815081787?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T13:32:39.758297Z"
     }
   ]
 }
