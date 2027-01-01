@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405224845979178?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T17:04:43.953097Z"
+    },
+    {
+      "id": "286698f39767",
+      "text": "Hyperliquid whales are $573,402,714 net short, so bottom callers are volunteering as exit liquidity.\n\nDumb question: if smart money is this short, is that squeeze fuel or just early?\n\nThe biggest near-liquidation long sits much closer to price than the biggest short's liquidation, so a dip forces longs out long before a rally squeezes shorts.\n\nIf BTC loses $47,379 first, bottom callers pay before shorts do.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1571-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405231834147782?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T17:32:45.008146Z"
     }
   ]
 }
