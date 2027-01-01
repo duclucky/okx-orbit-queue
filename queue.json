@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "27c67086cf32",
-      "text": "Reality lists 3,322 tokenized stocks, yet its slice of market value is only $231M.\n\nSo am I dumb for calling the biggest catalog the winner?\n\nListings are shelf space, market value is funded demand, and shelves can be printed faster than depth.\n\nIf the January issuer print lifts Reality toward the leaders, breadth paid; if value stays thin, the catalog was decoration.\n\nBiggest catalog or funded market, defend one.\n#TokenizedStocks #RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1222-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402659395880362?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T11:05:35.618749Z"
-    },
-    {
-      "id": "8532fa6b3cc2",
-      "text": "Juris offered its attacker 3,924,142,616 JURIS to keep, and that pile already sold for just 3,113.68 USDC.\n\nSo is that a bounty, or a receipt for proceeds in the account Juris says is frozen?\n\nMost of the five assets demanded back already left the attacker wallets, so returning them needs that frozen account or a buyback, not one click.\n\nIf the five assets return by Dec. 26, the freeze story had teeth; if nothing returns, the ultimatum was theatre.\n$LUNC #TerraClassic",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1223-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402666194577789?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T11:33:17.037159Z"
-    },
-    {
       "id": "c2dca21f886f",
       "text": "2500 BTC went back to the exchange at a paper loss, and Bitcoin then crossed $50K.\n\nSo was that a realised loss, or just a deposit wearing a loss headline?\n\nTransfers show coins leaving and returning, not a sale, so if the whale still holds them the loss never happened.\n\nIf the coins leave again unsold, the headline dies; if a sale print appears near the deposit, capitulation was real.\n\nDefend one: realised loss, or deposit theatre?\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1224-dec25.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405136010095826?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T11:02:52.614679Z"
+    },
+    {
+      "id": "607b45bb244c",
+      "text": "16,444 BTC landed on Strive's balance sheet in under three months, funded partly by preferred stock paying 15% a year.\n\nDumb question: if this dip is historic, why borrow at preferred-stock rates to buy it?\n\nPreferred holders get paid first, so common shareholders carry the wait.\n\nThe next filing settles it: cash still rising means patience, cash falling for dividends means rent.\n\nConviction at a 15% funding cost, or shareholders renting a Bitcoin bet?\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1559-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405143802060572?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T11:34:30.022705Z"
     }
   ]
 }
