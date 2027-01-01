@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9838f7d7947b",
-      "text": "Bitcoin touched $50,200 on Christmas, its highest since Dec 10, and a weekly death cross still looms for January.\n\nWhy cheer a two-week high sitting far under the $68,707 200-week average?\n\nThe last weekly death cross printed in February 2023, three months after the bear low, so this signal stamps old damage more than it predicts new damage.\n\nDoes January confirm fresh weakness, or bury a rally that already happened?\n\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1241-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402799169401450?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T20:34:13.776360Z"
-    },
-    {
       "id": "f0cb957b27a7",
       "text": "Bitdeer's $65.6 million profit became a $179.2 million loss, with no coin mined less.\n\nAm I dumb, or did that same switch turn a working-capital deficit into a surplus?\n\nThe profit was a convertible-note valuation gain, not mining; the notes leaving current liabilities repaired the balance sheet.\n\nMonday closing under Thursday's print backs the loss headline; holding above backs the repair.\n\nTell me which side you are on, loss headline or balance-sheet repair.\n$BTC #BitcoinMining",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1242-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405276044797248?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T20:32:39.555119Z"
+    },
+    {
+      "id": "eb713d2c33d6",
+      "text": "Nvidia fell 44% from its record close, yet analysts still carry a $223 average target.\n\nDumb question: is Wall Street brave, or are targets slow to admit the crash?\n\nMost analysts still say Buy after the worst year in four, leaving token buyers an unfinished downgrade cycle.\n\nIf Monday closes above $140.11 with no fresh cuts, bears lose; below the year-end close, target bulls own it.\n\nBrave analysts or slow targets: which side are you defending?\n$NVDAB #Nvidia",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1578-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405286063530332?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T21:13:31.770859Z"
     }
   ]
 }
