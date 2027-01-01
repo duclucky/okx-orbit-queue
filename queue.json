@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4b7d1e1488b1",
-      "text": "Robinhood handed its CEO a $17.3 billion award that its own filing books at zero expense today.\n\nSo is that pay, or a lottery ticket shareholders fund only if it wins?\n\nNo tranche is probable, nothing vests before Dec. 2031, and even tranche one needs a sustained $278 share price.\n\nIf a future filing calls a tranche probable and books the expense, the ticket has a price; until then the headline is free.\n\nShare your read: alignment, or a free headline?\n$HOODB #Robinhood",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1208-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402556582635261?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T04:07:42.450037Z"
-    },
-    {
       "id": "86e4c492553e",
       "text": "WalletConnect links over 700 wallets to 80,000 apps, yet one breach reached people who never signed up with it.\n\nPrivy auto-created a project ID per developer app, so developer emails sat in a database they never chose.\n\nNo private keys were there to take, so am I dumb for thinking the phishing script is the real loot?\n\nIf WalletConnect names the fields and count first, contained; if fake messages quote real details first, the database was the product.\n#WalletConnect #CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1209-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405032800411905?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T04:03:00.581109Z"
+    },
+    {
+      "id": "32774fa6ae1d",
+      "text": "Tesla's Optimus Gen 3 debut was a 159-second edited video of a robot not for sale.\n\nNo price, no success rate, no outside check of the no-teleoperation claim. Outside deliveries wait until late 2027.\n\nDumb question: a robot business, or the story renewed for another year?\n\nJan. 2 deliveries against the 481,871 consensus decide what the market pays for first.\n\nRobot business or renewed story, a miss makes the soccer clip rent paid on patience.\n$TSLAB #Tesla #Optimus",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1545-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405039772370478?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T04:31:18.752861Z"
     }
   ]
 }
