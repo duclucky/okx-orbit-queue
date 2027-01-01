@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c2dca21f886f",
-      "text": "2500 BTC went back to the exchange at a paper loss, and Bitcoin then crossed $50K.\n\nSo was that a realised loss, or just a deposit wearing a loss headline?\n\nTransfers show coins leaving and returning, not a sale, so if the whale still holds them the loss never happened.\n\nIf the coins leave again unsold, the headline dies; if a sale print appears near the deposit, capitulation was real.\n\nDefend one: realised loss, or deposit theatre?\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1224-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402673629140265?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T12:04:39.967663Z"
-    },
-    {
       "id": "548266e19baf",
       "text": "About $80 million left Coinbase on Dec. 25, then swapped into roughly 38,000 ETH.\n\nCoinbase calls its Christmas theft a small amount of company funds, with no figure attached.\n\nSo how small is small when Coinbase has not said whether that exit was its loss?\n\nThe swap matters because ETH has no issuer freeze switch, so recovery depends on tracing wallets, not blacklisting USDC.\n\nShare your read: small loss, or a missing figure doing the heavy lifting?\n$ETH #Coinbase #CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/binance-post-1225.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405143802060572?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T11:34:30.022705Z"
+    },
+    {
+      "id": "bc5794be7c52",
+      "text": "Hyperliquid reached 3.7 million users in 2026, yet its peak open interest barely grew.\n\nDumb question: if the crowd really arrived, why did the money not follow?\n\nOil, metals and index contracts did the heavy lifting, so this is non-crypto flow wearing a crypto badge.\n\nBet by Jan. 8: live core open interest still near $6.77 billion kills the crowd story, a sharp rebound saves it.\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1560-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405151718766127?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T12:06:47.299497Z"
     }
   ]
 }
