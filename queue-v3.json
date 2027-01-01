@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "65843bf73f3e",
-      "text": "ZEC closed at $808.10 on Dec. 24 while its ETF took in exactly zero.\nSo who carried it, if the fund sat out the whole session?\nFutures open interest fell 4.4% in coin terms as price rose, so this looks like shorts closing, not fresh leverage piling in.\nDec. 28 is the referee: ETF money returning above $800 means demand, another zero with a fade means squeeze.\nFund demand or short squeeze, the next ETF print picks the loser.\n$ZEC #Zcash #Crypto",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1214-20261225.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402600909213316?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T07:07:46.144141Z"
-    },
-    {
       "id": "3adb54585340",
       "text": "$281.7 million came into Bitcoin ETFs on Dec. 24, and two funds took 98% of it.\nSo is that broad demand returning, or two desks carrying a holiday headline?\nThe week barely turned positive, so one session repaired the sign, not the trend.\nDec. 28 breadth is the referee: money outside Fidelity and BlackRock means demand, another two-fund print means concentration.\nBroad return or two-desk rescue, Monday picks the loser.\n$BTC #BitcoinETF #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1215-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405076969056975?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T07:02:49.951460Z"
+    },
+    {
+      "id": "6ab788327171",
+      "text": "99.5% of Solana stake is ready for seven upgrades, and the issuance cut is stuck at 84%.\n\nDumb question: did validators sprint through the free upgrades and slow-walk the one that pays them less?\n\nSIMD-0550 doubles the yearly inflation cut to 30%, about 18.9 million fewer SOL over six years.\n\nReadiness is not activation, so the switch has not flipped yet.\n\nIf 84% becomes 99% by Jan. 25, it was software lag, and if it stays stuck, the delay was a quiet second vote.\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1551-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405084479887939?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T07:33:09.416193Z"
     }
   ]
 }
