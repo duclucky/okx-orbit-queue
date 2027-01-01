@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "05caedbefc54",
-      "text": "Base leads Solana in DeFi deposits, $4.181 billion to $4.097 billion.\n\nAm I dumb for calling that a chain win, when most of Base sits in one lending market?\n\nSolana spreads deposits across Jupiter, Kamino and Raydium, so one app cooling hurts its rank less.\n\nTomorrow's DefiLlama close settles it: Base ahead after Morpho cools means breadth, Solana back ahead means concentration wore the crown.\n\nChain strength, or one app wearing a chain badge?\n$SOL #Solana #Base",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1210-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402572407325122?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T05:11:36.824532Z"
-    },
-    {
       "id": "bf153afc340a",
       "text": "1,463 BTC left Coinbase for an unknown wallet in the alert, and the main output is labelled a Coinbase Institutional deposit.\n\nSo am I supposed to count coins moving between Coinbase shelves as an exchange outflow?\n\nOutflow bulls lose that print until the receiving address spends the coins outside Coinbase custody.\n\nMy referee is that address over the next seven days: a spend outside Coinbase kills my reshuffle read, silence keeps the outflow print on the shelf.\n$BTC #Bitcoin #WhaleWatch",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1211-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405047855454741?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T05:04:11.427486Z"
+    },
+    {
+      "id": "6b602d449240",
+      "text": "XRP Ledger test code hit 14,185 payments a second, and mainnet still sits near 1500.\n\nDumb question: if the fast code has no ETA and is in no release, what exactly did holders gain?\n\nThe private test held above 10000 for 180 seconds, but zero of three 10-minute goal runs are done.\n\nSpeed headline or lab result: tell me which side loses if mainnet stays near 1500 through January.\n$XRP #XRP #XRPL",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1547-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405056072955114?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T05:37:35.615475Z"
     }
   ]
 }
