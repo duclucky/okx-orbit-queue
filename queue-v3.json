@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "f33e0927413d",
-      "text": "Strategy raised $629.5 million selling common stock, and only 11% bought Bitcoin.\n\nAm I dumb for calling this a Bitcoin treasury, when most money repaired the capital stack?\n\nThe rest bought back preferred stock and sat in cash, so new holders funded senior claims before coins.\n\nIf next week's filing sends most proceeds to Bitcoin, this was repair; if buybacks keep winning, the label is marketing.\n\nBitcoin buyer, or financing machine with a Bitcoin logo?\n\n$BTC #Strategy #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1205-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402534495669478?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T02:37:29.058120Z"
-    },
-    {
-      "id": "d15004643c74",
-      "text": "Nine XRPI shares can turn into cash at the reverse split, while ten stay invested as one share.\n\nAm I dumb for thinking a split changes the wrapper, not who gets evicted from the fund?\n\nXRPI holds futures, not spot XRP, so redeeming a fraction needs no token sale and leaves the exit to broker plumbing.\n\nIf brokers keep fractions invested, this was housekeeping; if small accounts wake up in cash, the split chose who stays.\n$XRP #XRP #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1206-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402540994070543?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T03:03:50.847027Z"
-    },
-    {
       "id": "2226730a1319",
       "text": "UAE crypto firms start collecting tax IDs on Jan. 1, 2027, a full 20 months before the first cross-border exchange.\n\nSo the file on every user grows for almost two years before a foreign tax office sees a page of it.\n\nIs the low-friction hub closing, or just building the cabinet first?\n\nJan. 1 signup forms settle it: a tax ID box means the clock already started.\n\nHub closing or cabinet building, name the clock you believe.\n\n#UAE #Crypto",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1207-dec25.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405010866559508?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T02:33:40.423372Z"
+    },
+    {
+      "id": "83c57d5a7674",
+      "text": "A team-linked wallet sold 113.01 million WLD three days after a fresh allocation, with another January unlock still ahead.\n\nDumb question: is this treasury management, or is the unlock calendar just a selling schedule with better branding?\n\nTreasury management or selling schedule, the first January transfer of that 98.48 million unlock to an exchange decides which story holders paid for.\n$WLD #Worldcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1542-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405019186254675?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T03:07:38.526654Z"
     }
   ]
 }
