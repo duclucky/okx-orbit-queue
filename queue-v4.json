@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405211468323401?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T16:10:02.009003Z"
+    },
+    {
+      "id": "d62f63563e68",
+      "text": "Hong Kong crypto tax reporting started on Jan. 1, but the first exchange is not until 2028.\n\nDumb question: if nobody shares it until 2028, why does 2027 count?\n\nCanada and Singapore started the same day, so the file is being built now, with tax residence and wallet transfers attached to your name.\n\nTreating 2028 as the start date means reading the delivery date, not the recording date.\n\nIf platforms freeze accounts for missing tax forms this year, the late crowd loses first.\n#CryptoTax #CARF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1569-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405216730718071?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T16:31:12.263268Z"
     }
   ]
 }
