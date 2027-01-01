@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405121146928073?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T10:02:24.591576Z"
+    },
+    {
+      "id": "724f299ff79d",
+      "text": "$10.9M is suspected gone from Relay, yet Relay says no user funds are at risk.\n\nI am confused: if the money was not users', whose was it, and why is every chain paused?\n\nSolvers front their own liquidity, so the assurance can be true while a solver still eats the loss.\n\nIf Relay names the wallet owner and reopens clean, it holds; if a solver claim appears, it breaks.\n\nReassurance camp versus receipt camp: defend yours before the report lands.\n#CrossChain #BridgeSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1557-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405128234442588?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T10:31:09.681979Z"
     }
   ]
 }
