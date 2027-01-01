@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "86e4c492553e",
-      "text": "WalletConnect links over 700 wallets to 80,000 apps, yet one breach reached people who never signed up with it.\n\nPrivy auto-created a project ID per developer app, so developer emails sat in a database they never chose.\n\nNo private keys were there to take, so am I dumb for thinking the phishing script is the real loot?\n\nIf WalletConnect names the fields and count first, contained; if fake messages quote real details first, the database was the product.\n#WalletConnect #CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1209-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402563164660563?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T04:34:03.115480Z"
-    },
-    {
       "id": "05caedbefc54",
       "text": "Base leads Solana in DeFi deposits, $4.181 billion to $4.097 billion.\n\nAm I dumb for calling that a chain win, when most of Base sits in one lending market?\n\nSolana spreads deposits across Jupiter, Kamino and Raydium, so one app cooling hurts its rank less.\n\nTomorrow's DefiLlama close settles it: Base ahead after Morpho cools means breadth, Solana back ahead means concentration wore the crown.\n\nChain strength, or one app wearing a chain badge?\n$SOL #Solana #Base",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1210-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405039772370478?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T04:31:18.752861Z"
+    },
+    {
+      "id": "fbf8e7eacd5f",
+      "text": "Five brand-new wallets pulled 547,479 HYPE off Flowdesk, BitGo and FalconX in 14 hours, and nobody knows whose they are.\n\nDumb question: is that accumulation, or custody wearing a whale costume? Fresh wallets prove a hidden owner, not a committed holder.\n\nAccumulation or custody costume: which side loses if a redeposit lands by Sunday?\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1546-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405047855454741?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T05:04:11.427486Z"
     }
   ]
 }
