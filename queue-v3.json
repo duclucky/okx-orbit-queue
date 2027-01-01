@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0ed2b47cdb0b",
-      "text": "41.67 ETH is what the Dec. 23 Curve attacker lost, without borrowing any crvUSD.\n\nDid arbitrageurs defend Curve, or did emergency governance arrive after the attacker had already paid them?\n\nIf borrowing caps return before the oracle update, the lesson was ignored; if they wait for it, the plumbing bought Curve time.\n\nPlumbing or governance, defend one: the oracle vote grades both.\n$CRV $ETH #CurveFinance",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/curve-1218-crop.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402629328761362?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T09:03:12.559064Z"
-    },
-    {
       "id": "303ed6a8df0f",
       "text": "182,498 ETH came from selling Bitcoin since October, at a $1,848 average cost.\n\nAm I dumb for calling that conviction while ETH still trades below the average?\n\nA rotation needs Ether to beat Bitcoin, not merely bounce with it, so the tuition is relative too.\n\nIf ETH reclaims that average before the whale swaps back, conviction wins; if the swaps reverse first, tuition was the trade.\n$BTC $ETH #Ethereum #WhaleWatch",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1219-dec25.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405100440968571?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T08:38:10.317115Z"
+    },
+    {
+      "id": "f80ce67c8cf1",
+      "text": "Brazil now makes crypto exits above $10,000 wait 24 hours before reaching a self-custody wallet.\n\nSo is that fraud protection, or custody with a timer?\n\nThe clock starts at deposit and same-day splitting still counts, so the rule taxes speed at the exit, not ownership itself.\n\nShield camp needs January holds released early; timer camp wins if the wait only grows. Defend one side.\n#SelfCustody #CryptoRegulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1554-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405107115410267?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T09:05:33.794927Z"
     }
   ]
 }
