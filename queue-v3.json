@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "158555e1ba0d",
-      "text": "18367 ETH bought back at $1633 turns a November sale into a bigger stack, not an exit.\n\nThe same ICO wallet sold fewer coins six weeks ago for more money, so how dumb is calling the first move distribution?\n\nTwo CoW swaps minutes apart say the size was deliberate, and a sale from this wallet before Jan 1 breaks the reset read.\n\nDistribution or reload, one side has to explain why an exiting whale came back larger.\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1233-dec25-crop.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402740217283556?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T16:34:18.547528Z"
-    },
-    {
-      "id": "c9bcaf59847c",
-      "text": "NVDAB fell 2.25% on Christmas while Nvidia shares had no market to answer back.\n\nAm I supposed to call that price discovery when the weekend token price has called Monday's direction only 60% of the time?\n\nWith arbitrage waiting for the bell, a thin holiday book can move first and explain later.\n\nMonday's open settles this one: below Thursday's close means signal, back above it means drift.\n\nPrice discovery or holiday drift?\n$NVDAB #TokenizedStocks #RWA",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1234-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402746818044989?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T17:01:11.429107Z"
-    },
-    {
       "id": "fa8ced65b432",
       "text": "$10.83 billion of Bitcoin and Ether options expired with Bitcoin settling at $49,697, far from the max pain level the expiry crowd kept quoting.\n\nAm I dumb, or did removing that pin matter less than the bullish book dying quietly above spot?\n\nMonday's US session settles it for me: a close back above that settlement print supports release, another rejection supports ceiling.\n\nTell me which side you are on, expiry release or ceiling.\n$BTC $ETH #Bitcoin #Options",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1235-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405216730718071?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T16:31:12.263268Z"
+    },
+    {
+      "id": "8d95d94bceac",
+      "text": "Tokenized Tesla at $393 is pricing a record year before Tesla prints a single delivery number.\n\nDumb question: if the share market is shut, who is setting Tesla's price, delivery bulls or holiday thinness?\n\nThe record needs 483,901 Q4 cars, above the company-compiled average, so token buyers are paying for the beat before it exists.\n\nIf Jan. 2 lands under that bar, premium buyers lose first: record or miss?\n$TSLAX #Tesla #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1570-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405224845979178?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T17:04:43.953097Z"
     }
   ]
 }
