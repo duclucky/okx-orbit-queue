@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "e2af90aca903",
-      "text": "903,736 HYPE entered a seven-day unstaking queue while 1,818,045 HYPE from the same five wallets stayed staked.\n\nHow is that an exit already when the queued coins cannot move until year-end?\n\nA queue built in rounds looks like a planned trim, not a panic door slam.\n\nIf the coins reach an exchange after unlocking, exit wins; if they sit still or restake, trim wins.\n\nWhich side are you on, exit or trim? $HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1237-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402770145568968?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T18:36:59.566324Z"
-    },
-    {
       "id": "335ae5cae0f0",
       "text": "More than $8.96 billion was stolen from crypto services in 2026, yet one October hack supplied roughly 71%.\n\nHow dumb am I for reading a tripled record as every exchange getting three times worse?\n\nRemove that breach and the remainder sits near last year's total, while attack count nearly tripled.\n\nChainalysis lifting the ex-largest-hack total above last year in its final revision would break my read.\n\nTell me which side you are on, broad collapse or one giant breach. $BTC $ETH #CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1238-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405246929017180?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T18:34:09.946709Z"
+    },
+    {
+      "id": "7c9baeb344c0",
+      "text": "$SOXLB turned over 88% of its value in one day while the share market was shut.\n\nDumb question: is that dip buyers loading a triple-leveraged semi bet, or a hot potato nobody wants to hold overnight?\n\nSOXL shares closed Dec. 31 at $33.70, and a daily-reset leveraged fund punishes anyone who sits through chop.\n\nIf Monday semis slip again, overnight holders pay triple; if they bounce, the flippers sold the bottom.\n\nDip buyers loading, or hot potato passing?\n$SOXLB #Semiconductors #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1574-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405254049417804?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T19:03:18.637043Z"
     }
   ]
 }
