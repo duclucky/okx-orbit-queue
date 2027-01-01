@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9975b4ad9eb2",
-      "text": "KBW cut Circle's target from $90 to $50, and the shares still closed higher next session.\n\nAm I dumb for thinking a cut nearly in half should hurt more?\n\nUSDC in circulation has slid since September, and reserve income follows balances sitting still, not transactions flying past.\n\nIf the next weekly circulation print climbs, KBW cut into a bottom; if it slides again, the Street average is the fantasy.\n\nTell me which you trust, KBW's cut or the Street average.\n\n$CRCLB $USDC #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1204-dec25.png",
-      "square_url": "",
-      "status": "pending",
-      "queued_at": "2026-12-25T02:04:58.124031Z"
-    },
-    {
       "id": "f33e0927413d",
       "text": "Strategy raised $629.5 million selling common stock, and only 11% bought Bitcoin.\n\nAm I dumb for calling this a Bitcoin treasury, when most money repaired the capital stack?\n\nThe rest bought back preferred stock and sat in cash, so new holders funded senior claims before coins.\n\nIf next week's filing sends most proceeds to Bitcoin, this was repair; if buybacks keep winning, the label is marketing.\n\nBitcoin buyer, or financing machine with a Bitcoin logo?\n\n$BTC #Strategy #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1205-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405003601786681?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T02:04:04.081871Z"
+    },
+    {
+      "id": "95934f3f9289",
+      "text": "$1.65 a share is JPMorgan's cash dividend, but JPMB holders will not see cash.\n\nDumb question: if the money must buy more JPMB after taxes and fees, is that owning the bank or renting its price?\n\nMRVLB and ORCLB get the same treatment at the Jan. 8 snapshot, one hour after transfers pause.\n\nIf the Jan. 6 credit lands as spendable cash, ownership wins; if it lands as more token, the tracker read stands.\n$JPMB $MRVLB $ORCLB #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1541-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405010866559508?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T02:33:40.423372Z"
     }
   ]
 }
