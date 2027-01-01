@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9b08a3189744",
-      "text": "About 79% of Bitcoin's Christmas Deribit options expired worthless, even as the Santa rally crossed a round number.\n\nHow dumb am I for calling that a bull win when the puts paid about $514 million?\n\nThe bounce arrived too late for the far-upside calls, so crash protection collected while moon tickets died.\n\nIf the January expiry settles above max pain, recovery wins; if it settles below, protection wins.\n\nShare your side, recovery or protection? $BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1246-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402837433505550?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T23:10:48.438230Z"
-    },
-    {
-      "id": "06a405bd5390",
-      "text": "$208.6 million USDT returned to Tether Treasury about five hours after $160 million left it for Bitfinex, and neither leg proves new demand.\n\nAm I dumb for reading that as a revolving door between sister firms, not buyers arriving?\n\nThe net back is only about $48.6 million, so the gross headline overstates any exit by more than four times.\n\nIf the next treasury leg sends it straight back out, plumbing wins; if supply actually shrinks, redemption wins.\n$USDT #Tether #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1247-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402842861320276?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T23:32:16.635104Z"
-    },
-    {
       "id": "166b17059bfa",
       "text": "GUN rose 4.8% in a day while its mainnet made no blocks for about 36 hours.\n\nWho prices recovery before the chain can move a token?\n\nThe game and testnet returned, but mainnet items stay frozen and the release window opens tomorrow.\n\nThat makes the playable game the headline and the halted chain the bill nobody has dated.\n\nIf mainnet restarts inside the release window, recovery wins; if the window slips, frozen wins.\n$GUN #Gaming",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1248-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-01T23:08:38.255835Z"
+    },
+    {
+      "id": "732bacf0c087",
+      "text": "12,888.94 BTC moved through the Cambodia case, yet police seized only $768,135.96 in cash.\n\nDumb question: did investigators catch the money, or just count how much passed through?\n\nThe court gave no victim count or loss total, and no Bitcoin appears on the seized list.\n\nIf the confiscation order names seized BTC, recovery is real; if it stays cash and two cars, the $1.21 billion headline was flow, not rescue.\n$BTC #Bitcoin #CryptoCrime",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1583-jan02.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2027-01-01T23:38:39.975076Z"
     }
   ]
 }
