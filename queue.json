@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "6d8066f518c2",
-      "text": "ETHE needs 5.45% staking yield to match ETH supply growth, but Grayscale reported 2.81%.\n\nAm I dumb for calling that income when the wrapper fee still leaves holders diluted?\n\nMini clears its bar on similar staking because less reward leaks to fees, so the product decides who keeps up.\n\nIf the next print nears break-even or the fee falls, dilution was temporary; if neither moves, the fee is the yield.\n\nFee drag or staking income, tell me your side.\n$ETH #Ethereum #ETF",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1231-dec25.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-25T15:42:19.013693Z"
-    },
-    {
-      "id": "c77a9baead93",
-      "text": "ETH liquidations hit longs for $45.7M and shorts for $32.2M in 24 hours, the reverse of Bitcoin.\n\nAm I dumb for calling that a short squeeze when ETH bulls paid more than the bears?\n\nA rolling window can flush longs on the dip before the bounce, so the green tape hides who entered late with leverage.\n\nIf tomorrow's same-time print flips shorts above longs, timing did it; if longs still lead, crowded bulls are the fuel.\n$ETH $BTC #Ethereum #Liquidations",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1232-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402732316503970?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T16:02:08.531822Z"
-    },
-    {
       "id": "158555e1ba0d",
       "text": "18367 ETH bought back at $1633 turns a November sale into a bigger stack, not an exit.\n\nThe same ICO wallet sold fewer coins six weeks ago for more money, so how dumb is calling the first move distribution?\n\nTwo CoW swaps minutes apart say the size was deliberate, and a sale from this wallet before Jan 1 breaks the reset read.\n\nDistribution or reload, one side has to explain why an exiting whale came back larger.\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1233-dec25-crop.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405202266160762?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T15:32:28.564866Z"
+    },
+    {
+      "id": "e29b8ab86c86",
+      "text": "Only 226,000 HYPE is announced for claim on Jan. 6, against a 9.92 million unlock headline.\n\nDumb question: if the calendar says a supply flood, why is the announced claim barely a puddle?\n\nA calendar counts permission to claim, not coins hitting the market, and December claimed almost none of its schedule either.\n\nJan. 6 transfers settle it: near the claim means calendar panic, far above means skeptics were exit liquidity. Which side are you on, calendar or claim?\n$HYPE #Hyperliquid",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1568-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405211468323401?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T16:10:02.009003Z"
     }
   ]
 }
