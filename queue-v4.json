@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7c26771a8e2d",
-      "text": "94,056 NFTs left 2,454 Kaia wallets through old Pala approvals, and the warning came four hours after the last one.\n\nSo am I dumb for thinking disconnecting from a dead marketplace closed the door?\n\nIt did not: approvals stay live until revoked, so Pala could be inactive while its permission kept working.\n\nMore Pala transfers after the Dec. 25 warning means revoke lag, a return from the receiving wallet means cleanup: which print comes first?\n#Kaia #WalletSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1221-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402651648205935?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T10:34:04.785213Z"
-    },
-    {
       "id": "27c67086cf32",
       "text": "Reality lists 3,322 tokenized stocks, yet its slice of market value is only $231M.\n\nSo am I dumb for calling the biggest catalog the winner?\n\nListings are shelf space, market value is funded demand, and shelves can be printed faster than depth.\n\nIf the January issuer print lifts Reality toward the leaders, breadth paid; if value stays thin, the catalog was decoration.\n\nBiggest catalog or funded market, defend one.\n#TokenizedStocks #RWA",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1222-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405128234442588?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T10:31:09.681979Z"
+    },
+    {
+      "id": "fb7e6b552049",
+      "text": "$26.6 million of tokenized Nvidia traded in 24 hours on one issuer, $3.4 million on the other, for the same share.\n\nDumb question: if both tokens track one Nvidia share, why does one trade nearly 8 times more? Liquidity is following the venue, not the backing, and the quieter token's holders pay for that gap.\n\nIf Monday's US open does not narrow it, the backing story loses to the order book.\n$NVDAB $NVDAX #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1558-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405136010095826?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T11:02:52.614679Z"
     }
   ]
 }
