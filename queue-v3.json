@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0cf069f29fa5",
-      "text": "71.6% of XRP accounts are long, yet only 44.3% of taker flow is buying long.\n\nSo who pushes price up, crowded accounts or sellers hitting bids?\n\nAccounts show the stock of bets, takers show marginal aggression, and aggression is selling into this rally.\n\nIf next flow flips taker buying above half while open interest holds, distribution was wrong; if not, crowded longs are exit liquidity.\n\nCrowded longs or quiet distribution, defend one.\n$XRP #XRP #CryptoDerivatives",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1220-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402643555630957?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T10:01:05.711944Z"
-    },
-    {
       "id": "7c26771a8e2d",
       "text": "94,056 NFTs left 2,454 Kaia wallets through old Pala approvals, and the warning came four hours after the last one.\n\nSo am I dumb for thinking disconnecting from a dead marketplace closed the door?\n\nIt did not: approvals stay live until revoked, so Pala could be inactive while its permission kept working.\n\nMore Pala transfers after the Dec. 25 warning means revoke lag, a return from the receiving wallet means cleanup: which print comes first?\n#Kaia #WalletSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1221-dec25.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405113875648319?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T09:32:43.987175Z"
+    },
+    {
+      "id": "f6cc289fb619",
+      "text": "1,000,000,000 XRP became releasable at midnight UTC, yet it still sat unclaimed this morning.\n\nDumb question: is an unlock still supply if nobody presses release, or is the dump just waiting for one transaction?\n\nAnyone can finish it to Ripple, and Ripple usually re-locks 700 million XRP, so the re-lock size decides the real supply.\n\nBet on that print: 700 million back kills the dump story, less back and the discipline camp loses.\n$XRP #Ripple #XRP",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1556-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405121146928073?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T10:02:24.591576Z"
     }
   ]
 }
