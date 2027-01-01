@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5c6407dff737",
-      "text": "RWA perp volume hit $246B in November while crypto market cap nearly halved.\n\nSo is DEX growth a crypto recovery, or did stocks and oil move in and pay the rent?\n\nOutside-crypto flow lets venues grow as native demand shrinks, so volume is a landlord metric, not a tenant health check.\n\nIf January RWA share falls under a third as crypto recovers, I called a recovery a rental; if it holds, imported flow wins.\n#RWA #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1230-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402719069569411?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T15:08:49.215694Z"
-    },
-    {
       "id": "6d8066f518c2",
       "text": "ETHE needs 5.45% staking yield to match ETH supply growth, but Grayscale reported 2.81%.\n\nAm I dumb for calling that income when the wrapper fee still leaves holders diluted?\n\nMini clears its bar on similar staking because less reward leaks to fees, so the product decides who keeps up.\n\nIf the next print nears break-even or the fee falls, dilution was temporary; if neither moves, the fee is the yield.\n\nFee drag or staking income, tell me your side.\n$ETH #Ethereum #ETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1231-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405195137465697?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T15:03:31.945363Z"
+    },
+    {
+      "id": "a80fa0510939",
+      "text": "100 straight days of Coinbase discount at -0.15% is being read as US capitulation.\n\nDumb question: if US buyers had really vanished, why did spot ETFs take in $489.8 million from Dec. 23 to Dec. 30?\n\nThe index prices USDT at exactly $1, so is this US selling, or arithmetic wearing a capitulation costume?\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1567-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405202266160762?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T15:32:28.564866Z"
     }
   ]
 }
