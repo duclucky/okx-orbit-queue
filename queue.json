@@ -2687,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/404968445464204?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2026-12-31T23:41:00.889587Z"
+    },
+    {
+      "id": "b2bbeaa5890f",
+      "text": "Ethereum kept the RWA vault but lost the checkout: transfer share fell from 80% in January to 14% in November.\n\nDumb question: is holding assets enough if trading happens elsewhere?\n\nBase and Solana took the activity while Ethereum held the most value, so distribution beat the vault.\n\nIf the next monthly print keeps Ethereum behind both, vault defenders lose; a rebound proves the checkout can return.\n\nVault or checkout, which side are you on? Share your view.\n$ETH $SOL #RWA #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1536-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/404974086108876?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T00:04:08.081751Z"
     }
   ]
 }
