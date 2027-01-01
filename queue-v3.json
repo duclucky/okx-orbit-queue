@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bf153afc340a",
-      "text": "1,463 BTC left Coinbase for an unknown wallet in the alert, and the main output is labelled a Coinbase Institutional deposit.\n\nSo am I supposed to count coins moving between Coinbase shelves as an exchange outflow?\n\nOutflow bulls lose that print until the receiving address spends the coins outside Coinbase custody.\n\nMy referee is that address over the next seven days: a spend outside Coinbase kills my reshuffle read, silence keeps the outflow print on the shelf.\n$BTC #Bitcoin #WhaleWatch",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1211-dec25.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402578951145526?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T05:38:13.101203Z"
-    },
-    {
       "id": "85cbff439fd5",
       "text": "Burry went long Broadcom while saying an Anthropic short is getting close, and Anthropic is set to be its top chip customer.\n\nSo is he buying the seller, or doubting the customer who pays?\n\nBroadcom AI revenue hit $22.3 billion, and it agreed to up to $42 billion in Anthropic note financing.\n\nHis stake is decent size, not full: trust demand, distrust the payer. A full stake before the short kills my read.\n\nYour side: succession trade, or circular financing?\n$AVGOB $NVDAB #Broadcom #AIChips",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1212-dec25.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405056072955114?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T05:37:35.615475Z"
+    },
+    {
+      "id": "db239569eb8b",
+      "text": "US spot Bitcoin ETFs took in $53 million on Dec. 30, and still closed the year $7.34 billion in the red.\n\nDumb question: is the ETF bid back, or did one green day get photographed next to an exit?\n\nFidelity led the inflow while BlackRock's fund still bled, so even the green day was one buyer carrying the headline.\n\nIf January's first prints stay green, call it a bid; one red week and the exit story wins.\n$BTC #Bitcoin #CryptoETF",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1548-jan01.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405062195195996?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T06:02:37.934978Z"
     }
   ]
 }
