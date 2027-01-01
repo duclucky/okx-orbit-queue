@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fa8ced65b432",
-      "text": "$10.83 billion of Bitcoin and Ether options expired with Bitcoin settling at $49,697, far from the max pain level the expiry crowd kept quoting.\n\nAm I dumb, or did removing that pin matter less than the bullish book dying quietly above spot?\n\nMonday's US session settles it for me: a close back above that settlement print supports release, another rejection supports ceiling.\n\nTell me which side you are on, expiry release or ceiling.\n$BTC $ETH #Bitcoin #Options",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1235-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402754933380333?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T17:34:26.895990Z"
-    },
-    {
       "id": "94e0dcdbf8da",
       "text": "$1.96 billion left USDT in seven days, yet the whole stablecoin market only shrank about $1.25 billion.\n\nAm I dumb, or is that not money leaving crypto dollars, it is money changing dollar landlords while USDe and RLUSD added $532.7 million?\n\nIf USDT falls again next week while rivals grow, rotation wins; if rivals stall, the exit story takes it back.\n\n$USDT $RLUSD #Stablecoins",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1236-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405231834147782?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T17:32:45.008146Z"
+    },
+    {
+      "id": "ec960381645b",
+      "text": "21Shares may keep up to 45% of ASOL staking rewards from Jan. 4, leaving holders about 0.27% a year.\n\nDumb question: if fees eat almost all staking income, is ASOL a yield product or just SOL with a toll?\n\nIts own cheaper Solana ETP leaves far more income, so ASOL holders pay for size and tighter spreads.\n\nIf January shares hold steady, fee skeptics lose; if outflows speed up, the toll booth wins.\n\nShare your side: convenience worth the toll, or a staking label without the yield?\n$SOL #Solana",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1572-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405240795571336?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T18:09:28.290584Z"
     }
   ]
 }
