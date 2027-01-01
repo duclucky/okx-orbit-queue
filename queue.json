@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2ed85f2aaf48",
-      "text": "Korea paid a 4.81% premium for Bitcoin at the crash low, yet the rebound there kept less than the headline.\n\nAm I dumb, or did the premium eat the recovery before price even moved?\n\nThat premium averaged 0.96% week to Dec 23 as Upbit volume collapsed and bids stopped leading.\n\nA print under zero proves Korean demand left; a jump back to the crash markup proves it only rested.\n\nPremium chasers lose if demand is gone, dip buyers lose if it returns: defend your side.\n$BTC #Bitcoin #KimchiPremium",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1240-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402792880733310?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T20:09:33.887499Z"
-    },
-    {
       "id": "9838f7d7947b",
       "text": "Bitcoin touched $50,200 on Christmas, its highest since Dec 10, and a weekly death cross still looms for January.\n\nWhy cheer a two-week high sitting far under the $68,707 200-week average?\n\nThe last weekly death cross printed in February 2023, three months after the bear low, so this signal stamps old damage more than it predicts new damage.\n\nDoes January confirm fresh weakness, or bury a rally that already happened?\n\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1241-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405270154909447?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T20:08:42.930026Z"
+    },
+    {
+      "id": "9fae287fbd89",
+      "text": "Greece's 10% crypto tax can hit your whole sale price if one purchase receipt is missing.\n\nDumb question: is that a gains tax, or a paperwork tax wearing a friendly label?\n\nFrom Jan. 1, no record means cost counts as zero, while swapping coins stays untaxed, so the exit door is where holders get caught.\n\nCall it fair only if a missing receipt should turn your whole sale into profit.\n#CryptoTax #Greece",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1577-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405276044797248?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T20:32:39.555119Z"
     }
   ]
 }
