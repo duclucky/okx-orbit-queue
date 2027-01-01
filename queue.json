@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "38a983ca4135",
-      "text": "Bitcoin's nearest short liquidation wall sits at $52,306, just 4.15% above the post-expiry print.\n\nThe nearest long wall sits far below, so forced buyers are parked much closer than forced sellers.\n\nWhy would shorts leave their exit door nearer than the longs leave theirs?\n\nTag that level first and short covering funds the next leg; roll over under it and the squeeze story runs out of fuel.\n\nSqueeze fuel or dead rally, the first wall tagged settles it.\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1244-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402822960826122?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-25T22:11:04.331410Z"
-    },
-    {
       "id": "9081d75152d4",
       "text": "Lookonchain put Christmas withdrawals from Coinbase at over $86 million, yet Coinbase called its loss a small amount of corporate cash.\n\nSorry, is small a measurement or what an $8.6 billion cash pile lets a company say?\n\nThe ether swaps looked like whale buying, but turning freezable stablecoins into ether also fits an exit route.\n\nDoes a smaller disclosed loss save the whale story, or does confirming the tracker range expose small as balance-sheet language?\n$ETH $USDC #Coinbase #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1245-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405299696871967?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-01T22:08:59.510865Z"
+    },
+    {
+      "id": "51375a7a8d30",
+      "text": "Bitcoin shorts now pay longs at -0.0016% per 8 hours, so the crowded side flipped overnight.\n\nDumb question: is that squeeze fuel, or rent nobody notices?\n\nBybit settled negative first time since Dec. 28, after two +0.010000% prints, and open interest ended lower.\n\nIf funding stays negative into Monday and $50,000 stays unclaimed, squeeze callers lose; a fast reclaim makes shorts pay twice.\n\nCall it fuel only if rent this small can move a market this scared.\n$BTC #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1581-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405306566777021?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-01T22:36:45.408635Z"
     }
   ]
 }
