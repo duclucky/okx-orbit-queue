@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "651fc96cff62",
-      "text": "TEPCO built a 350 million yen Bitcoin miner to eat wasted solar power, then quietly sold it.\n\nDumb question: if stranded power needed a buyer, why leave the year Tokyo first curtailed solar?\n\nIts flagship mine is now a cafe demo on hot-spring gas, waiting on capital to expand.\n\nGrow past the cafe and the second founding wins; stay a demo and the exit was the verdict.\n\nShare your read: too small to matter, or proof the buyer thesis failed?\n$BTC #BitcoinMining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1262-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402954807744368?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T07:07:42.840726Z"
-    },
-    {
       "id": "436ae755f677",
       "text": "30.8 billion XRP in Ripple escrows could be destroyed, and formal voting has not even started.\n\nDumb question: how does a burn headline beat a Jan. 1 release it cannot touch in time?\n\nThe amendment needs two straight weeks of validator approval, so the next 1 billion XRP becomes eligible first.\n\nIf voting opens before that release finishes, the burn is real politics; if Jan. 1 passes quietly, it was only a headline.\n\n$XRP #XRP",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1263-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405430803001025?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T07:02:26.102319Z"
+    },
+    {
+      "id": "5b927a733fb8",
+      "text": "452 payments drained 3.25 BTC from Alby Hubs, and self-custody stopped none of them.\n\nDumb question: if only you hold the key, how does one breach empty wallet after wallet?\n\nA hosted node decrypts the seed in memory to stay online, so the working key sits on Alby's server, not in your drawer.\n\nAlby confirms hosted hubs were hit, while self-hosted losses are only reported where an account was linked.\n\nHosted accident, or a self-custody label hiding server custody?\n$BTC #Bitcoin #Lightning",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1599-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405439215433581?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T07:36:38.191128Z"
     }
   ]
 }
