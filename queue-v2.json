@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "1c6def6353c1",
-      "text": "At 12:24 UTC, Antarctic Wallet promised full compensation for a hack its own site still calls a technical issue.\n\nDumb question: is a reserve pledge protection, if users cannot check the reserve, the loss, or move their balances?\n\nIts custodial USDT QR wallet is offline, so that unverifiable promise is currently the only exit users have.\n\nWhen service returns, does a published loss figure make the pledge real, or does silence expose it?\n$USDT #AntarcticWallet #CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1279-dec26.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-26T15:41:35.639528Z"
-    },
-    {
       "id": "0da686e4be35",
       "text": "11,125 Boss Info share tokens left in 50 purchases for one real payment today.\n\nDumb question: who actually lost, if the share register can still refuse the thief?\n\nAktionariat's PaymentHub kept checking the same starting balance, so SHIB crumbs passed as payment.\n\nA lending market then turned the pledged shares into ETH before any register could matter.\n\nRegister saves ownership or lending already cashed it out, Sunday's collateral move picks one.\n$ETH #TokenizedStocks #CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1280-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405556676469310?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T15:34:33.479078Z"
+    },
+    {
+      "id": "e948652b922d",
+      "text": "Solana's quantum checkpoint needs 60% of stake signing, and today it has 0.17%.\n\nDumb question: is a shield nobody switched on still a shield, or a press release with math?\n\nAfterglow is opt-in and unaudited, so no exchange can lean on a checkpoint that never finalizes.\n\nJan. 9 tracker print settles it: signed stake climbing toward quorum backs early movers, near zero backs the marketing camp.\n$SOL #Solana #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1616-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405563395384292?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T16:01:57.213596Z"
     }
   ]
 }
