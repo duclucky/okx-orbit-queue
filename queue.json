@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "56611ded1d78",
-      "text": "31 BTC landed in El Salvador's reserve in 30 days, taking it to 7,876.37 BTC, and headlines call every coin a buy.\n\nSo who paid, the state, or the private donor the IMF described on Oct 1?\n\nThe IMF said reserve growth came from documented donations, one BTC a day, held in separate wallets.\n\nSigned wallet statements due from late December will list the addresses: state buying or donated stacking, that list decides.\n$BTC #Bitcoin #ElSalvador",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1290-dec27.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-26T21:08:37.154294Z"
-    },
-    {
       "id": "3b04529c4947",
       "text": "Binance TAO open interest jumped 31% in 24 hours, and I do not buy the short-squeeze story.\n\nHow did only $347.2K of liquidated shorts supposedly drag the price this far?\n\nAI coins fell as a group, so new leverage chased one token, it did not rotate into a sector.\n\nIf TAO holds above $180 while open interest stays up, buyers meant it; if both roll over, leverage rented the headline.\n\nReal demand or leveraged chase?\n$TAO #Bittensor",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1291-dec27.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405638576370786?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T21:08:12.972212Z"
+    },
+    {
+      "id": "fb989351ef49",
+      "text": "Bitcoin bounced over 1% to $47,700 after Trump declared Khamenei dead, while Tehran insists he survived.\n\nDumb question: is that relief, or traders renting certainty by the hour?\n\nAraghchi admitted he had not spoken to Khamenei personally, so the denial is confidence without contact.\n\nA live appearance kills the claim and the bounce; Tehran confirmation does the opposite.\n\nCall it relief if confirmation lands by Monday; call it rented certainty if silence drags on.\n$BTC #Bitcoin #Iran",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1627-jan03.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405644994389223?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T21:34:23.237928Z"
     }
   ]
 }
