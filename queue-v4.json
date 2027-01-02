@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "7660fe6d2044",
-      "text": "Strategy spent $14.73 billion buying Bitcoin this year, and each share now carries 8.7% less of it.\n\nAm I dumb, or is the treasury growing while my slice shrinks?\n\nDiluted shares rose about 39%, faster than the Bitcoin pile, so the buying machine diluted its own owners.\n\nIf the next weekly filing still shows negative BTC Yield, dilution beat the buying machine again.\n$MSTRB $BTC #Strategy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1285-dec27.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403123524268358?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T18:34:05.151771Z"
-    },
-    {
       "id": "a61e2086dbd0",
       "text": "MOVE is still up 27.54% in 24 hours, and shorts are paying funding at a -2505% yearly rate to stay in.\n\nHow is that a squeeze when open interest is still piled up instead of cleared out?\n\nKorean buying lifted a tiny token with no announcement, fresh shorts piled in, and price is well off its high.\n\nIf funding flips positive, shorts surrendered; if the rally floor breaks first, they were only early.\n\nShare your read: momentum with fuel, or rent collectors waiting for the drop?\n$MOVE #Movement",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1286-dec27.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405594145683326?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T18:07:21.355337Z"
+    },
+    {
+      "id": "991dce4953a5",
+      "text": "Only 89 of 370 Nobitex assets could leave as crypto 12 hours after withdrawals reopened.\n\nDumb question: is a stablecoin hedge still a hedge if the open door pays you back in rials?\n\nUSDT kept one route out, its Tron and Ethereum routes stayed shut, and Iran internet access fell to 2%.\n\nFull restoration during the strikes backs the safety case; another freeze makes custody the risk.\n\nTell me your side: cold-wallet safety, or an exit that closes when it matters most?\n$USDT #Iran #Stablecoins",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1621-jan03.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405601390068343?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T18:36:37.412038Z"
     }
   ]
 }
