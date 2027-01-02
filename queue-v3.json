@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "39198ccb83fe",
-      "text": "Micron perps traded $114 million in a day while its spot stock tokens traded only $838,800.\n\nDid tokenized stocks win, or did leverage just rent the ticker?\n\nA perp gives price exposure without the share claim, so the busy market is the one holding no stock.\n\nCall it ownership if spot volume catches the perps tomorrow; call it rented exposure if this gap stays.\n$MUB #Micron #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1264-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402969248943681?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T08:06:51.618674Z"
-    },
-    {
       "id": "c182bcb1d286",
       "text": "$2.98 billion of ZEC perp volume against $307 million of spot volume is leverage, not demand.\n\nDumb question: is the privacy story being bought, or just rented by the hour?\n\nShort liquidations are thinning, so each new high needs real buyers instead of forced ones.\n\nReclaim $825 and the squeeze lives; lose $800 and breakout buyers become the exit.\n\nSqueeze, or rented move?\n$ZEC #Zcash",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1265-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405446307143549?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T08:05:30.454144Z"
+    },
+    {
+      "id": "09906cb6e57e",
+      "text": "Bitdeer mined 280.3 BTC last week and sold all 280.3 BTC, ending with zero.\n\nDumb question: if miners will not hold the coin they dig up, who is supposed to catch it?\n\nA miner selling everything turns new supply into a weekly bill the market must absorb, not a treasury.\n\nShare your side: disciplined cash machine, or the smartest seller leaving first?\n$BTC #Bitcoin #Mining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1601-jan02.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2027-01-02T08:33:51.944870Z"
     }
   ]
 }
