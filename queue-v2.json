@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "16ddb0402f1b",
-      "text": "42 zkLink Nova withdrawals are ready to claim, and the oldest start falling off the claim page today.\n\nSo is Nova's Jan. 25 shutdown orderly, or are users losing exits to a calendar?\n\nStarting a withdrawal is not receiving it: the second claim step can vanish from view while some bridge routes stay shut.\n\nShare your read: orderly sunset, or trapped exit?\n$ETH #zkLink #Layer2",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1254-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402895471947282?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T03:06:25.655371Z"
-    },
-    {
       "id": "787afc3eccdb",
       "text": "Deutsche Bank lifted Tesla Q4 deliveries to 495,000, and still kept EPS below consensus at $0.46.\n\nSo is a record car count worth less when each car carries less profit?\n\nEurope volume offsets China weakness, but price and mix decide what a delivery is worth.\n\nIf Jan. 2 clears the record line and Jan. 27 EPS still misses, volume bulls lose; if profit follows the cars, profit bears lose.\n$TSLAB #Tesla #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1255-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405372721241265?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T03:06:07.483760Z"
+    },
+    {
+      "id": "f9c4db505770",
+      "text": "Bitcoin mining difficulty ended 2026 down 14.6%, its first annual fall on record.\n\nDumb question: is that relief for miners still running, or proof the sites already left for AI?\n\nThe Dec. 27 cut to 126.67 trillion eases margins, yet converted AI sites are costly to switch back.\n\nDoes the Jan. 8 adjustment rise and prove miners returned, or fall again and prove they did not?\n\n$BTC #Bitcoin #Mining",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1591-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405379115106704?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T03:32:06.581307Z"
     }
   ]
 }
