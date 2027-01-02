@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "5a14060dde72",
-      "text": "The two busiest stock tokens sit under their closed shares, SOXLB by about 2.2%, MSTRB by about 1.0%.\n\nDumb question: Monday priced early, or a toll for trading with no arbitrage desk open?\n\nA 3x chip fund and a Bitcoin treasury stock do not share a story. They share a closed market.\n\nMonday near Thursday's closes, toll wins. A gap down to the tokens, weekend traders saw it first.\n\nMonday pricing or weekend toll, one side pays.\n$SOXLB $MSTRB #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1260-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402938816446253?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T06:02:39.622506Z"
-    },
-    {
       "id": "2b8872f77b81",
       "text": "A swing of more than $46M ended with 1,200 BTC landing on an exchange at a paper loss.\n\nHow does moving coins become realizing a loss if nobody saw a sale?\n\nHe refused the peak gain, then moved every coin after the loss, and a deposit still proves no sale.\n\nIf the coins leave unsold, the realized-loss headline dies. If they never return, the refused peak was the real exit.\n\nCapitulation, or parked?\n$BTC #Bitcoin #WhaleAlert",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1261-dec26.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405409868169831?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T05:37:15.222620Z"
+    },
+    {
+      "id": "74f3c3ac23c7",
+      "text": "$150.5 million flowed into Zcash futures while spot sellers led the week.\n\nDumb question: who owns this rally, leveraged buyers or the holders selling into them?\n\nFutures can lift the price without buying a single coin, so spot supply decides how long the bid lasts.\n\nMonday settles it: a reclaim of $1,000 backs conviction, another rejection backs a rented rally.\n\nLeveraged conviction if it reclaims, rented rally if it does not: that is my line.\n$ZEC #Zcash #Privacy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1596-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405416998219116?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T06:06:18.338306Z"
     }
   ]
 }
