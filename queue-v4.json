@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "9f341c4b85be",
-      "text": "CRCLB at $47.44 sits below Circle's $47.91 Thursday close, and the share market is shut.\n\nIs the weekend token warning Monday, or just charging rent for a thin holiday book?\n\nWith no share trading to pull it back, the discount can sit there until arbitrage returns.\n\nMonday decides: open near the token and it led, reclaim the close and the discount was rent.\n$CRCLB #Circle",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1268-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402999600562685?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T10:09:46.389683Z"
-    },
-    {
-      "id": "6100759ab847",
-      "text": "$0.0652 on HTX is 29% below CC everywhere else, and that gap is the warning.\n\nDumb question: is that a bargain, or a price tag on coins that cannot leave?\n\nHTX withdrawals are suspended while other exchange rails stay open, so arbitrage has no road home.\n\nIf HTX reopens withdrawals and the gap closes, it was trapped supply; if the discount survives reopening, something else is broken.\n\nBargain, or trapped discount?\n$CC #CantonNetwork",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1269-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403005376903947?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T10:33:22.806961Z"
-    },
-    {
       "id": "fc2f80968bcd",
       "text": "A whale sat through a $2.736 million unrealized loss, then sold all 11,990 ETH for $808,000 profit.\n\nDumb question: was that conviction, or relief at the first green exit?\n\nIf ETH closes Sunday above that exit, relief sold too early; if it fades below, patience finally paid.\n\nTell me your side: smart profit-taking, or a tired holder handing supply to the bounce?\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1270-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-02T10:06:42.621916Z"
+    },
+    {
+      "id": "05a1b7b0fb05",
+      "text": "A 49-50 Senate vote killed debate, and the CLARITY Act expires at noon on Jan. 3.\n\nDumb question: did crypto lose clarity, or only lose the referee it was promised?\n\nNo law leaves the SEC and CFTC boundary to agency rules, which the next administration can rewrite without Congress.\n\nIf the Senate revives it before noon tomorrow, this read dies; if not, a new bill starts from zero.\n\nShare your side: dead bill, or clarity by agency rule?\n#CLARITYAct #CryptoRegulation",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1605-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405482956751354?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T10:34:32.406573Z"
     }
   ]
 }
