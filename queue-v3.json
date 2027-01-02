@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dad9f2ba34fe",
-      "text": "Hyperliquid burned 1.39 million HYPE in a month, and Jan. 6 carries a 9.92 million calendar line.\n\nHow is that a supply cliff, if the team has only queued a far smaller distribution for that date?\n\nDecember gave the answer in miniature: permission to release is not a flow of tokens for sale.\n\nIf Jan. 6 stays small, the burn carries the supply story; if millions move, the cliff was real, burn or cliff?\n$HYPE #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1274-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403043570823226?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T13:08:45.976326Z"
-    },
-    {
-      "id": "b29b8d216f3b",
-      "text": "Total stablecoin value is $277.463 billion and rose 0.05% in seven days, even as USDT shrank.\n\nHow is that money leaving crypto, if the dollar pool grew while Tether lost share?\n\nEthena and Sky issuance offset Tether redemptions, so the headline is share loss, not liquidity loss.\n\nIf next week's total falls with USDT, exit wins; if rivals keep offsetting, rotation wins.\n$USDT #Stablecoins",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1275-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403049622734201?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T13:33:36.020753Z"
-    },
-    {
       "id": "780a7e9cec5f",
       "text": "Centralized exchanges handled 94.9% of $4.23 trillion in stock perp volume in 2026.\n\nDumb question: are onchain stocks winning, or did old exchanges just rent new tickers?\n\nPerps need margin, not share custody, so the flow pooled where leverage already lives.\n\nJanuary's venue print settles it: DEX share jumps, or CEX keeps the stock casino.\n\nOnchain ownership or exchange leverage, the next print picks one.\n#TokenizedStocks #StockPerps",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1276-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-02T13:03:20.080937Z"
+    },
+    {
+      "id": "1446338ea56b",
+      "text": "Only $170K of a $1.6M exchange theft is frozen, and even that freeze is temporary.\n\nDumb question: if investigators answered in 2 minutes, why is $1.43 million still outside the freeze?\n\nBybit had frozen just 3.84% two months after its hack, so 10.6% in a day is fast tracing, not yet recovery.\n\nIf the next update returns money, recovery wins; if the frozen share stays near 10.6%, the freeze was the headline.\n#CryptoSecurity #ExchangeHack",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1611-jan02.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2027-01-02T13:36:09.917477Z"
     }
   ]
 }
