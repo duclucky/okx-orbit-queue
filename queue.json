@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "53ca1cf55b6f",
-      "text": "$1.74 billion more ETH was sold than bought on Binance spot in three days, then the price rose 19% anyway.\n\nHow does a rally run on only $22 million of net buying over the next 20 days?\n\nThe dump was concentrated Dec 3 to 5, after that sellers thinned out and a slim bid kept lifting thin offers.\n\nIf the next three-day print flips back to heavy net selling and ETH still holds, exhaustion was real.\n\nSeller exhaustion, or a rally with no buyers under it?\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1288-dec27.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-26T20:01:16.245965Z"
-    },
-    {
       "id": "9b4da12248d8",
       "text": "$897,300 of AAPLx traded on Kraken while Nasdaq was shut, 2.45 times NVDAx and TSLAx combined, and Apple supposedly won Christmas.\n\nThen why did 67.5% of it land in the first three hours, before NVDAx led the later window $49,100 to $34,400?\n\nIf AAPLx cannot stay ahead when US markets reopen Monday, that was one holiday burst wearing a crown, not new demand.\n$AAPLX $NVDAX $TSLAX #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1289-dec27.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405616265575710?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T19:37:14.750588Z"
+    },
+    {
+      "id": "6e74840ce747",
+      "text": "Ethereum just raised its post-quantum bounty cap to $5 million, five times the normal ceiling.\n\nDumb question: if no practical attack exists, why pay panic prices against a Jan. 7 deadline?\n\nThe multiplier covers validator key-registration code, while user wallets wait until late Q1, so validators are being treated as the weak door.\n\nA critical find before expiry backs the rush; a quiet Jan. 7 backs the cheap-insurance camp.\n$ETH #Ethereum #Quantum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1624-jan03.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405623944502047?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T20:08:19.120156Z"
     }
   ]
 }
