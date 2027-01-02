@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "c182bcb1d286",
-      "text": "$2.98 billion of ZEC perp volume against $307 million of spot volume is leverage, not demand.\n\nDumb question: is the privacy story being bought, or just rented by the hour?\n\nShort liquidations are thinning, so each new high needs real buyers instead of forced ones.\n\nReclaim $825 and the squeeze lives; lose $800 and breakout buyers become the exit.\n\nSqueeze, or rented move?\n$ZEC #Zcash",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1265-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402976045433035?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T08:34:02.636518Z"
-    },
-    {
       "id": "0e534d5ea7d5",
       "text": "$40.35 million of longs were liquidated today, 86% of the total, and open interest still rose.\n\nWas leverage washed out, or did fresh longs just replace the dead ones?\n\nBinance spot showed net selling while perp open interest climbed, so the crowd leaned in as price slipped.\n\nTell me which side you take: a clean reset, or the same crowded long wearing a new face?\n$BTC #Bitcoin",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1266-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-02T08:33:51.944870Z"
+    },
+    {
+      "id": "1ac20f13af9e",
+      "text": "Rivian needs 25,193 deliveries in the fourth quarter just to reach the low end of guidance it raised itself.\n\nDumb question: is guidance a forecast, or a dare management set for its own factory?\n\nThat bar sits 31% above its best quarter ever, so the second R2 shift has to work, not just exist.\n\nThe early-January delivery print settles it: under the bar, guidance was the story; over it, the ramp was real.\n\nForecast, or dare?\n$RIVNON #Rivian #EV",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1602-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405460512051986?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T09:03:11.237722Z"
     }
   ]
 }
