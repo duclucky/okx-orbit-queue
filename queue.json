@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0da686e4be35",
-      "text": "11,125 Boss Info share tokens left in 50 purchases for one real payment today.\n\nDumb question: who actually lost, if the share register can still refuse the thief?\n\nAktionariat's PaymentHub kept checking the same starting balance, so SHIB crumbs passed as payment.\n\nA lending market then turned the pledged shares into ETH before any register could matter.\n\nRegister saves ownership or lending already cashed it out, Sunday's collateral move picks one.\n$ETH #TokenizedStocks #CryptoSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1280-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403087094620148?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T16:06:34.569120Z"
-    },
-    {
-      "id": "d718f760c835",
-      "text": "The Gelephu register lists 15 active firms, and Binance Asia is not one of them, yet its new terms call it licensed.\n\nHow is a user supposed to verify that claim before staying past January 1 counts as accepting the switch?\n\nContracts and data move to Bhutan while execution stays in Abu Dhabi, so the paper counterparty changes before the plumbing does.\n\nIf Binance Asia appears in the register by January 1, paperwork lag wins; if not, consent by use wins.\n#CryptoRegulation #Bhutan",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1281-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403094018578407?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T16:34:06.619751Z"
-    },
-    {
       "id": "54921cd629ff",
       "text": "Jupiter had 335.1 million votes in by Dec. 25, still short of a 385.3 million quorum.\n\nSilence is not neutral here, because a missed quorum defeats the extension just like an End majority.\n\nThat makes holiday apathy the cheapest campaign in the vote: do nothing, and rewards end after Q4.\n\nSunday at 14:30 UTC settles it, clear quorum for half-rate rewards or miss it and the program stops.\n\nTell me your side: apathy killed it, or late voters save it?\n$JUP #Jupiter",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1282-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405563395384292?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T16:01:57.213596Z"
+    },
+    {
+      "id": "bd91ddb12b81",
+      "text": "China's banks risk up to 500,000 yuan for missing a crypto gambling transfer, and the fine hits the bank, not the gambler.\n\nDumb question: block first and ask later, or only chase real gambling money?\n\nOrder No. 852, live Jan. 1, lets banks restrict services, but a cleared appeal restores them at once.\n\nAppeals by Jan. 31 settle it: quick restorations back targeted enforcement, frozen innocent accounts back block-first.\n\nShare your side: targeted crackdown, or block-first banking?\n#China",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1617-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405571687801993?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T16:35:37.658532Z"
     }
   ]
 }
