@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "57b3921ae0c8",
-      "text": "$28,800 was stolen from Gno.land, and every GNOT transfer is still frozen.\n\nSo did the attacker rob one reserve, or did the rescue bill every holder?\n\nThe reserve is 15.7% short, so letting wrapped claims redeem first would pay early exiters with other depositors' coins.\n\nIf the reserve is refilled and transfers reopen, the freeze was a bridge; if it stays short, holders are funding the pause.\n\nShare your read: prudent freeze, or every holder paying for one thief?\n$GNOT #GnoLand #DeFiSecurity",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1258-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402925384180606?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T05:07:53.781564Z"
-    },
-    {
-      "id": "a4d7aca52fcf",
-      "text": "$68.1 million sits on Manta Pacific, and its chain has made no block since 01:36 UTC.\n\nSo why is $MANTA still trading near $0.0313 like nothing broke?\n\nFour exchanges shut transfers, so the calm price only proves trapped coins cannot reach the sell button.\n\nIf blocks resume and MANTA holds $0.0313, calm was real; if reopening sends it under $0.0307, the freeze hid the exit.\n$MANTA #MantaNetwork #Layer2",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1259-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402932237565964?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T05:36:16.962380Z"
-    },
-    {
       "id": "5a14060dde72",
       "text": "The two busiest stock tokens sit under their closed shares, SOXLB by about 2.2%, MSTRB by about 1.0%.\n\nDumb question: Monday priced early, or a toll for trading with no arbitrage desk open?\n\nA 3x chip fund and a Bitcoin treasury stock do not share a story. They share a closed market.\n\nMonday near Thursday's closes, toll wins. A gap down to the tokens, weekend traders saw it first.\n\nMonday pricing or weekend toll, one side pays.\n$SOXLB $MSTRB #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1260-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405401697287413?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T05:04:00.067394Z"
+    },
+    {
+      "id": "2a1594d4708d",
+      "text": "Options writers collect least at $49,500 today, yet puts outnumber calls into expiry.\n\nDumb question: if the pin sits above price, why is the near book leaning down?\n\nThe Jan. 2 count is 1,219 puts to 1,097 calls.\n\nJan. 29 flips it: 48,502 calls against 39,169 puts, with max pain at $52,000.\n\nFear this weekend, hope by Jan. 29: which expiry has it right?\n$BTC #Bitcoin #Options",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1595-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405409868169831?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T05:37:15.222620Z"
     }
   ]
 }
