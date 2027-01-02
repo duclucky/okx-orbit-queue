@@ -2687,6 +2687,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-01T23:38:39.975076Z"
+    },
+    {
+      "id": "237c70162080",
+      "text": "1,073,357 ETH are queued to leave staking, against 11,711 ETH waiting to enter, so the record-staked story is leaking.\n\nDumb question: if staking is winning, why is the door in almost empty?\n\nA separate consolidation queue is even bigger, so some exits are reshuffles, not sales.\n\nIf entry rebuilds into six figures this week, exit panic loses; if it stays near empty while exits clear, record-staked bulls lose.\n\nTell me your side: reshuffle, or slow exit?\n$ETH #Ethereum #Staking",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1584-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405328829619049?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T00:07:26.403642Z"
     }
   ]
 }
