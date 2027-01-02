@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2868f0bf0d16",
-      "text": "142.8 million 0G counted as non-circulating were transferable on Nov 30, by the foundation's own update.\n\nSo was \"locked\" ever a lock, or just a label?\n\nIt admits team and investor tokens had no smart-contract lock, only wallets that had not sold.\n\nThe Oct 2027 delay squeezes the same Sep 2029 end date into 24 months instead of 36.\n\nIf trackers cut circulating supply toward 477 million this week, the label finally matches; if 620 million stays, wording is still doing the locking.\n$0G #0G",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1267-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402991362868261?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T09:36:13.018460Z"
-    },
-    {
       "id": "9f341c4b85be",
       "text": "CRCLB at $47.44 sits below Circle's $47.91 Thursday close, and the share market is shut.\n\nIs the weekend token warning Monday, or just charging rent for a thin holiday book?\n\nWith no share trading to pull it back, the discount can sit there until arbitrage returns.\n\nMonday decides: open near the token and it led, reclaim the close and the discount was rent.\n$CRCLB #Circle",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1268-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405467688828994?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T09:32:28.848060Z"
+    },
+    {
+      "id": "32acabb44fb8",
+      "text": "$13 million in Ether still sits in the Hayes-linked wallet after \"dumped the entire portfolio.\"\n\nDumb question: is Ether not in the portfolio, or did the dump stop at the altcoins?\n\n$8.16 million in HYPE, UNI, ENA and VVV moved to exchanges, so selling was real, just not everything.\n\nIf that Ether moves by Monday, the claim was early; if it sits, \"entire\" meant the trade book.\n\nAll-out or trade-book only, the wallet gets the last word.\n$ETH $HYPE $UNI #ArthurHayes",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1604-jan02.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2027-01-02T10:06:42.621916Z"
     }
   ]
 }
