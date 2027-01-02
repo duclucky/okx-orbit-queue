@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "4f87813a153a",
-      "text": "XMR jumped 6.25% in a day, but 78.7% of its spot volume sat on HTX alone.\n\nIs that a privacy bid, or one crowded venue wearing a market-wide costume?\n\nKuCoin holders cannot sell there anymore, only withdraw by Dec. 31, so one exit is closing while the surviving tape gets thinner.\n\nA thinner tape can lift a price without proving broad demand arrived.\n\nPrivacy demand holds above $414 after that exit closes; a venue print gives the gain back. $XMR #Monero #Privacy",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1252-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402881247385570?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T02:08:36.733697Z"
-    },
-    {
       "id": "0561b0bf2753",
       "text": "About 1.6 million ETH is queued to leave staking, while only 176,393 ETH waits to enter.\n\nAm I dumb, or is the exit door now nine times wider than the entry door?\n\nOne whale rotating from Bitcoin makes a nice headline, but validators are voting with a much bigger stack.\n\nRotation bulls lose if those exits reach exchanges in January, and exit bears lose if the coins simply restake.\n\nIs this distribution, or just operators reshuffling?\n\n$ETH #Ethereum",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1253-dec26.png",
@@ -2687,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-02T01:36:48.098851Z"
+    },
+    {
+      "id": "0c50657f3e70",
+      "text": "1,506 $BTC long ($70.2M), and this whale is adding while Bitcoin falls, not hedging.\n\nDumb question: is he catching the washout, or volunteering to be the next liquidation headline?\n\nHis resting orders would add 1,000 BTC at $45,000 and $46,000, so his bid sits below the panic, not at it.\n\nIf those orders fill and hold, dip buyers win; if he pulls them, the brave long was just rent.\n$BTC #Bitcoin #WhaleAlert",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1588-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405359131661327?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T02:11:00.287150Z"
     }
   ]
 }
