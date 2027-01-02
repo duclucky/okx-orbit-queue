@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "486eed00e797",
-      "text": "55 voters are deciding whether up to 80% of Aave's app vault can lend USAT on Avalanche, with no quorum set.\n\nDumb question: is that DAO governance, or a small room signing a concentration mandate?\n\nThe vault held $70.0 million across 5,534 accounts on Dec 7, so the mandate touches more balances than voters.\n\nThe vote closes today at 15:56 UTC; a late voter surge kills the small-room read, a quiet close confirms it.\n\nTell me your side: efficient delegation, or governance theatre?\n$AAVE #Aave",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1273-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403035324155297?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T12:35:09.190089Z"
-    },
-    {
       "id": "dad9f2ba34fe",
       "text": "Hyperliquid burned 1.39 million HYPE in a month, and Jan. 6 carries a 9.92 million calendar line.\n\nHow is that a supply cliff, if the team has only queued a far smaller distribution for that date?\n\nDecember gave the answer in miniature: permission to release is not a flow of tokens for sale.\n\nIf Jan. 6 stays small, the burn carries the supply story; if millions move, the cliff was real, burn or cliff?\n$HYPE #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1274-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405512047922757?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T12:32:56.760340Z"
+    },
+    {
+      "id": "10995e940c8e",
+      "text": "$93.9 billion of Sandisk contracts sounds locked in, but only $16.5 billion is guaranteed.\n\nDumb question: if a customer walks, does Sandisk hold a contract or just a deposit?\n\nThe guarantee covers under a fifth of the minimum book, so the rest still depends on customers needing the memory.\n\nMonday's close above the year-end price backs the locked-in camp; a red close says the guarantee gap matters.\n\nLocked in, or only partly collateralised: tell me which side you are on.\n$SNDKB #Sandisk #Memory",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1610-jan02.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2027-01-02T13:03:20.080937Z"
     }
   ]
 }
