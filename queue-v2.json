@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "34e285d31262",
-      "text": "Bithumb priced INIT 32.6% below Binance, and holders cannot move a token to close the gap.\n\nDumb question: is a Jan. 25 sell deadline protection when withdrawals have no date?\n\nThe halted chain breaks arbitrage, so this discount is trapped inventory, not a bargain signal.\n\nIf Initia restarts and withdrawals reopen before Jan. 25, the gap can close; if trading ends first, both exits shut.\n\nTell me your side: orderly delisting, or trapped discount with a deadline?\n$INIT #Initia",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1250-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402865295792463?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T01:03:28.580741Z"
-    },
-    {
-      "id": "a81182da5de2",
-      "text": "Tokenized Coinbase trades 2.7% below the $101.72 share close it is meant to track.\n\nSo is the token pricing the Christmas theft early, or just drifting in a thin holiday book?\n\nShares cannot reopen until Monday, so arbitrage cannot force the gap shut and token sellers set the only live price.\n\nIf Monday opens near the token, early pricing wins; if shares hold near Thursday's close, holiday drift wins.\n$COINB #Coinbase #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1251-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402873370401398?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T01:36:12.563360Z"
-    },
-    {
       "id": "4f87813a153a",
       "text": "XMR jumped 6.25% in a day, but 78.7% of its spot volume sat on HTX alone.\n\nIs that a privacy bid, or one crowded venue wearing a market-wide costume?\n\nKuCoin holders cannot sell there anymore, only withdraw by Dec. 31, so one exit is closing while the surviving tape gets thinner.\n\nA thinner tape can lift a price without proving broad demand arrived.\n\nPrivacy demand holds above $414 after that exit closes; a venue print gives the gain back. $XMR #Monero #Privacy",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1252-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405342166718689?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T01:01:39.840801Z"
+    },
+    {
+      "id": "e1b3f202cede",
+      "text": "$12 million, mostly solver capital, is Relay's loss estimate, so \"no user funds\" never meant nobody paid.\n\nDumb question: if solvers front the money, are they users or the shock absorber?\n\n208 fake deposits reportedly inflated a small ETH balance, and the payout wallet released real tokens.\n\nIf the post-mortem shows the key untouched, ledger-trust wins; a compromised key means solvers paid for a key failure.\n\nDefend the shock absorber or admit the assurance hid the loser.\n#Relay #BridgeSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1587-jan02.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2027-01-02T01:36:48.098851Z"
     }
   ]
 }
