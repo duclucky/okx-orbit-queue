@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0561b0bf2753",
-      "text": "About 1.6 million ETH is queued to leave staking, while only 176,393 ETH waits to enter.\n\nAm I dumb, or is the exit door now nine times wider than the entry door?\n\nOne whale rotating from Bitcoin makes a nice headline, but validators are voting with a much bigger stack.\n\nRotation bulls lose if those exits reach exchanges in January, and exit bears lose if the coins simply restake.\n\nIs this distribution, or just operators reshuffling?\n\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1253-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402887426694802?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T02:33:25.259002Z"
-    },
-    {
       "id": "16ddb0402f1b",
       "text": "42 zkLink Nova withdrawals are ready to claim, and the oldest start falling off the claim page today.\n\nSo is Nova's Jan. 25 shutdown orderly, or are users losing exits to a calendar?\n\nStarting a withdrawal is not receiving it: the second claim step can vanish from view while some bridge routes stay shut.\n\nShare your read: orderly sunset, or trapped exit?\n$ETH #zkLink #Layer2",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1254-dec26.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405359131661327?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T02:11:00.287150Z"
+    },
+    {
+      "id": "6c904b31174a",
+      "text": "iOS 27.0 to 27.2.1 can hand a thief your logged-in account, and your passkey may never get asked.\n\nDumb question: if the session is the key, what was the lock guarding?\n\nAbout 350 million iPhones ran those versions in November, and Apple's fix landed Dec. 14, before the kit went live Dec. 28.\n\nNo stolen cookies seen yet, so it is your update button against a kit being fixed.\n\nUpdate and re-login, or admit you bet it stays clumsy longer than your phone stays unpatched.\n#iPhone #CryptoSecurity",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1589-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405367389137426?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T02:44:22.651444Z"
     }
   ]
 }
