@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0e534d5ea7d5",
-      "text": "$40.35 million of longs were liquidated today, 86% of the total, and open interest still rose.\n\nWas leverage washed out, or did fresh longs just replace the dead ones?\n\nBinance spot showed net selling while perp open interest climbed, so the crowd leaned in as price slipped.\n\nTell me which side you take: a clean reset, or the same crowded long wearing a new face?\n$BTC #Bitcoin",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1266-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402984115278826?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T09:06:44.513140Z"
-    },
-    {
       "id": "2868f0bf0d16",
       "text": "142.8 million 0G counted as non-circulating were transferable on Nov 30, by the foundation's own update.\n\nSo was \"locked\" ever a lock, or just a label?\n\nIt admits team and investor tokens had no smart-contract lock, only wallets that had not sold.\n\nThe Oct 2027 delay squeezes the same Sep 2029 end date into 24 months instead of 36.\n\nIf trackers cut circulating supply toward 477 million this week, the label finally matches; if 620 million stays, wording is still doing the locking.\n$0G #0G",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1267-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405460512051986?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T09:03:11.237722Z"
+    },
+    {
+      "id": "31c72118c819",
+      "text": "A $55.1M bid wall at $46,825 faces a $60.3M ask wall at $46,925.\n\nDumb question: is that a floor and a ceiling, or two posters waiting to be pulled?\n\nWalls only count if they stay when price touches them, and both sides can cancel for free.\n\nIf $46,925 breaks with the ask wall still standing, buyers paid real money; if it vanishes first, the wall was theatre.\n$BTC #Bitcoin #OrderBook",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1603-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405467688828994?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T09:32:28.848060Z"
     }
   ]
 }
