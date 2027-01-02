@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "b74affb41343",
-      "text": "One whale swapped 5,105 BTC into ETH since Nov 24, then staked 121,892 ETH.\n\nI am dumb here: conviction, or parking the exit where nobody watches?\n\nStaking locks most of it, so the unstaked tail can reach an exchange first.\n\nThat tail moving to exchanges breaks conviction; more BTC swapping in holds it.\n\nCall it conviction, own that first deposit; call it parking, own the next swap.\n\n$BTC $ETH #Ethereum #WhaleAlert",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1256-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402910229643819?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T04:06:53.272533Z"
-    },
-    {
-      "id": "08f4125c0035",
-      "text": "A $40.2M Bitcoin short was liquidated, and 18 minutes later the same wallet shorted even bigger.\n\nSo was he wrong on Bitcoin, or only wrong on leverage?\n\nHe kept the thesis and moved liquidation far away, which is sizing admitting fault, not the view.\n\nIf Bitcoin reclaims $50,445 and he cuts the short, thesis loses; if he holds through it, leverage was the mistake.\n\nWrong thesis, or wrong leverage?\n$BTC #Bitcoin #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1257-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402916342538779?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T04:31:31.198744Z"
-    },
-    {
       "id": "57b3921ae0c8",
       "text": "$28,800 was stolen from Gno.land, and every GNOT transfer is still frozen.\n\nSo did the attacker rob one reserve, or did the rescue bill every holder?\n\nThe reserve is 15.7% short, so letting wrapped claims redeem first would pay early exiters with other depositors' coins.\n\nIf the reserve is refilled and transfers reopen, the freeze was a bridge; if it stays short, holders are funding the pause.\n\nShare your read: prudent freeze, or every holder paying for one thief?\n$GNOT #GnoLand #DeFiSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1258-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405387130948997?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T04:05:04.051596Z"
+    },
+    {
+      "id": "0386746aaba6",
+      "text": "More than $73 million sits in Aave V2, cut off Jan. 1 from routine security fixes.\n\nDumb question: is a market with no withdrawal deadline retired, or left alone with the money inside?\n\nAll 37 Ethereum V2 reserves are frozen, borrowing disabled, so the door swings only toward exit.\n\nIf V2 TVL drains fast by Feb. 1, orderly exit wins.\n\nIf it barely moves, legacy handed users the risk and left them the keys.\n\nShare your side: clean retirement, or risk dumped on whoever stayed?\n$AAVE #Aave #DeFi",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1593-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405394457946176?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T04:34:33.149706Z"
     }
   ]
 }
