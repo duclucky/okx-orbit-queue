@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "2b8872f77b81",
-      "text": "A swing of more than $46M ended with 1,200 BTC landing on an exchange at a paper loss.\n\nHow does moving coins become realizing a loss if nobody saw a sale?\n\nHe refused the peak gain, then moved every coin after the loss, and a deposit still proves no sale.\n\nIf the coins leave unsold, the realized-loss headline dies. If they never return, the refused peak was the real exit.\n\nCapitulation, or parked?\n$BTC #Bitcoin #WhaleAlert",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1261-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402948353524535?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T06:41:24.934398Z"
-    },
-    {
       "id": "651fc96cff62",
       "text": "TEPCO built a 350 million yen Bitcoin miner to eat wasted solar power, then quietly sold it.\n\nDumb question: if stranded power needed a buyer, why leave the year Tokyo first curtailed solar?\n\nIts flagship mine is now a cafe demo on hot-spring gas, waiting on capital to expand.\n\nGrow past the cafe and the second founding wins; stay a demo and the exit was the verdict.\n\nShare your read: too small to matter, or proof the buyer thesis failed?\n$BTC #BitcoinMining",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1262-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405424228538604?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T06:35:31.073880Z"
+    },
+    {
+      "id": "22b36d5c48aa",
+      "text": "AMD gained 115.36% in 2026, yet its token sells at a weekend discount before CES.\n\nDumb question: are weekend sellers front-running Monday, or handing CES buyers a cheaper entry?\n\nThe token sat 2.9% under the share close on Jan. 2 while Nasdaq was shut. That gap is the rent for trading a closed market.\n\nMonday settles it: open near the close and fear was rented, open at the token and sellers were early.\n$AMDB #AMD #CES2027",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1598-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405430803001025?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T07:02:26.102319Z"
     }
   ]
 }
