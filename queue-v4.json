@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "88dcd8e30fb3",
-      "text": "CoreWeave leases 913 MW from Bitcoin miners, 73% of disclosed AI hosting load.\n\nHow is that a diversified pivot, when one tenant decides if the rent story survives?\n\nMiners supply power and shells, CoreWeave brings servers: landlord income tied to one customer.\n\nThat makes miner AI revenue a counterparty bet before a compute business.\n\nIf that share drops next quarter, diversification is arriving; if it stays near today, one tenant wears the miner logos.\n\n$BTC #BitcoinMining",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1271-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403020390975021?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T11:34:37.563226Z"
-    },
-    {
       "id": "d5af64b1631c",
       "text": "Anthropic's token took 92% of the 7-day volume in six new 24/7 stock pools, while Nvidia's took $0.\n\nHow is that a tokenized-equity market, if the listed stocks are the empty shelves?\n\nEach pool was seeded with about $102,000, so liquidity arrived; demand only showed up for the pre-IPO tracker.\n\nThat makes 24/7 access the wrapper, and private-company access the actual product.\n\nListed stocks catch up by Monday, or the wrapper story loses to the tracker story.\n\n$ANTX $NVDAX #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1272-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-02T11:34:19.263875Z"
+    },
+    {
+      "id": "99bcc1834201",
+      "text": "52.81 million HYPE is called burned, yet supply only erased 1.52 million HYPE.\n\nDumb question: if the Assistance Fund holds the rest, is that a burn or a locked drawer?\n\nA keyless address cannot sell, but totalSupply still counts it, so deflation rests on a definition, not destruction.\n\nIf a supply print drops by the fund balance, burn wins; until then, the drawer has the ledger.\n\nBurned, or parked unspendable: holders price the word, not the supply.\n$HYPE #Hyperliquid #TokenBurn",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1608-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405505690383468?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T12:07:27.176053Z"
     }
   ]
 }
