@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fc2f80968bcd",
-      "text": "A whale sat through a $2.736 million unrealized loss, then sold all 11,990 ETH for $808,000 profit.\n\nDumb question: was that conviction, or relief at the first green exit?\n\nIf ETH closes Sunday above that exit, relief sold too early; if it fades below, patience finally paid.\n\nTell me your side: smart profit-taking, or a tired holder handing supply to the bounce?\n$ETH #Ethereum",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1270-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403013564534780?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T11:06:51.050582Z"
-    },
-    {
       "id": "88dcd8e30fb3",
       "text": "CoreWeave leases 913 MW from Bitcoin miners, 73% of disclosed AI hosting load.\n\nHow is that a diversified pivot, when one tenant decides if the rent story survives?\n\nMiners supply power and shells, CoreWeave brings servers: landlord income tied to one customer.\n\nThat makes miner AI revenue a counterparty bet before a compute business.\n\nIf that share drops next quarter, diversification is arriving; if it stays near today, one tenant wears the miner logos.\n\n$BTC #BitcoinMining",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1271-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-02T11:01:37.470337Z"
+    },
+    {
+      "id": "1547de1efa4d",
+      "text": "116 million WLD pledged for a $12 million loan is not a sale, the foundation says.\n\nDumb question: if the lender holds those tokens until repayment, who carries the fall, World Assets or WLD holders?\n\nA lender takes that much collateral when it prices a steep drop before it gets repaid.\n\nIf the pledge is released after repayment, the not-a-sale camp wins; if collateral moves to the lender, holders paid for the loan.\n$WLD #Worldcoin",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1607-jan02.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2027-01-02T11:34:19.263875Z"
     }
   ]
 }
