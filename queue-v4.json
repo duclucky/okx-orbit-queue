@@ -1,22 +1,6 @@
 {
   "jobs": [
     {
-      "id": "780a7e9cec5f",
-      "text": "Centralized exchanges handled 94.9% of $4.23 trillion in stock perp volume in 2026.\n\nDumb question: are onchain stocks winning, or did old exchanges just rent new tickers?\n\nPerps need margin, not share custody, so the flow pooled where leverage already lives.\n\nJanuary's venue print settles it: DEX share jumps, or CEX keeps the stock casino.\n\nOnchain ownership or exchange leverage, the next print picks one.\n#TokenizedStocks #StockPerps",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1276-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403057946443282?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T14:07:20.225219Z"
-    },
-    {
-      "id": "f3b82378684a",
-      "text": "79.4 million IBIT shares sat short on Dec 15, yet covering them needs only about 1.0 day of normal trading.\n\nAm I dumb for asking why a record short book sounds trapped when the exit door is that wide?\n\nIBIT still took in $135.7 million on Dec 24, so dip buyers and hedge desks were using the same fund for opposite jobs.\n\nIf the Dec 31 print falls, squeeze talk was rented, if it rises again, inflow headlines were.\n\n$BTC #Bitcoin #IBIT",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1277-dec26.png",
-      "square_url": "orbit-only:below-7",
-      "status": "pending",
-      "queued_at": "2026-12-26T14:35:52.459369Z"
-    },
-    {
       "id": "44147dd286df",
       "text": "Down $7 million in 30 days, a trader flipped to a $22.26 million BTC long at 25x.\n\nHow does a 50.51% win rate leave $3.32 million in lifetime losses, unless direction was never the leak?\n\nWin more often, bleed anyway: losers are sized bigger, so flipping fixes the sign, not the size.\n\nCut before Sunday's close, revenge sizing wins. Survive above $50,000, conviction gets a receipt.\n\nTell me which: reading the tape, or the same sizing mistake in a long costume?\n\n$BTC #Bitcoin #Hyperliquid",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1278-dec26.png",
@@ -2695,6 +2679,14 @@
       "square_url": "orbit-only:below-7",
       "status": "pending",
       "queued_at": "2027-01-02T14:03:16.133558Z"
+    },
+    {
+      "id": "a2b1ebdf996c",
+      "text": "8.64M ETH sits with Lido Curated operators, and nine committee members could move it, no vote each time.\n\nDumb question: if five signatures can empty an operator, is that decentralisation with an emergency key?\n\nIt starts with missed security deadlines, then covers reputation and yield, with no cap, notice or appeal.\n\nJan. 4 votes settle it: safeguards mean emergency tool, unchanged text means standing power.\n\nYour call: emergency speed, or permanent override?\n$ETH #Lido #Ethereum",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1613-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405542962036065?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T14:38:47.019123Z"
     }
   ]
 }
