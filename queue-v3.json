@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "54921cd629ff",
-      "text": "Jupiter had 335.1 million votes in by Dec. 25, still short of a 385.3 million quorum.\n\nSilence is not neutral here, because a missed quorum defeats the extension just like an End majority.\n\nThat makes holiday apathy the cheapest campaign in the vote: do nothing, and rewards end after Q4.\n\nSunday at 14:30 UTC settles it, clear quorum for half-rate rewards or miss it and the program stops.\n\nTell me your side: apathy killed it, or late voters save it?\n$JUP #Jupiter",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1282-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403101626657440?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T17:05:09.642001Z"
-    },
-    {
       "id": "d1b40fc20f0e",
       "text": "$122 million got liquidated in 24 hours, longs paid $68.15 million of it, and ETH still went the other way.\n\nAm I dumb, or is ETH squeezing shorts inside a market that is flushing longs?\n\nETH shorts lost $11,359,400 against $10,655,000 for longs, the reverse of the whole tape.\n\nIf the next 24h print keeps ETH shorts on top, rotation into ETH is real; if longs retake it, this was holiday noise.\n$ETH $BTC #Liquidations",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1283-dec27.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405571687801993?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T16:35:37.658532Z"
+    },
+    {
+      "id": "1c28c9a12cda",
+      "text": "Tokenized Strategy trades at $60.48 while the real share sits frozen at its $64.10 close.\n\nDumb question: did the weekend token already take Monday's hit, or is it panicking alone?\n\nBitcoin kept falling after Nasdaq shut, so token holders could sell a gap share holders cannot touch yet.\n\nSunday night settles it: a print near the token backs weekend discovery, a snap back toward the close backs the panic camp.\n\nWeekend discovery, or lonely panic?\n$MSTRB $BTC #TokenizedStocks",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1618-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405579437724279?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T17:07:22.641030Z"
     }
   ]
 }
