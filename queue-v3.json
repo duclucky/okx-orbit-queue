@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d1b40fc20f0e",
-      "text": "$122 million got liquidated in 24 hours, longs paid $68.15 million of it, and ETH still went the other way.\n\nAm I dumb, or is ETH squeezing shorts inside a market that is flushing longs?\n\nETH shorts lost $11,359,400 against $10,655,000 for longs, the reverse of the whole tape.\n\nIf the next 24h print keeps ETH shorts on top, rotation into ETH is real; if longs retake it, this was holiday noise.\n$ETH $BTC #Liquidations",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1283-dec27.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403108885709103?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T17:34:28.411632Z"
-    },
-    {
       "id": "801c86f037fd",
       "text": "$7.45 billion left US spot Bitcoin ETFs this year, and the calendar is nearly out of sessions to undo it.\n\nAm I dumb, or did one month flip the institutional adoption story?\n\nStill positive at the end of October, the funds then lost $6.20 billion in November, their worst month since launch.\n\nA negative final tally after Dec 31 makes the first outflow year real; only a record inflow week escapes it.\n\nDid institutions leave, or just stop overpaying?\n$BTC #BitcoinETF",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1284-dec27.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405579437724279?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T17:07:22.641030Z"
+    },
+    {
+      "id": "7492835312d2",
+      "text": "21,301 forced liquidations happened before police asked who Bithumb's real lender was.\n\nBithumb says a partner lent the coins and it only ran the platform, so am I dumb for thinking the contract name settles it?\n\nPolice suspect Bithumb supplied the coins, set terms and split revenue, making the platform label do the heavy lifting.\n\nIf prosecutors take the case, control beat the contract; if they drop it, the partner shield worked, so which side are you on?\n#CryptoLending #SouthKorea",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1619-jan03.png",
+      "square_url": "orbit-only:below-7",
+      "status": "pending",
+      "queued_at": "2027-01-02T17:36:01.362912Z"
     }
   ]
 }
