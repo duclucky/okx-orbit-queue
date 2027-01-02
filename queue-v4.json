@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "787afc3eccdb",
-      "text": "Deutsche Bank lifted Tesla Q4 deliveries to 495,000, and still kept EPS below consensus at $0.46.\n\nSo is a record car count worth less when each car carries less profit?\n\nEurope volume offsets China weakness, but price and mix decide what a delivery is worth.\n\nIf Jan. 2 clears the record line and Jan. 27 EPS still misses, volume bulls lose; if profit follows the cars, profit bears lose.\n$TSLAB #Tesla #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1255-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402902236288194?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T03:34:12.115296Z"
-    },
-    {
       "id": "b74affb41343",
       "text": "One whale swapped 5,105 BTC into ETH since Nov 24, then staked 121,892 ETH.\n\nI am dumb here: conviction, or parking the exit where nobody watches?\n\nStaking locks most of it, so the unstaked tail can reach an exchange first.\n\nThat tail moving to exchanges breaks conviction; more BTC swapping in holds it.\n\nCall it conviction, own that first deposit; call it parking, own the next swap.\n\n$BTC $ETH #Ethereum #WhaleAlert",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1256-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405379115106704?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T03:32:06.581307Z"
+    },
+    {
+      "id": "4cf65b72cb10",
+      "text": "Solana perp volume sank to $1.667 billion in a week, a three-year low, while spot rose.\n\nDumb question: did leverage traders leave Solana, or just take the holidays off?\n\nDecentralized spot trades reached $7.24 billion that week, so cash showed up as perp desks emptied.\n\nIf the next weekly perp print stays near this low after the holidays, the empty-desk read wins; a sharp snap back kills it.\n\nHoliday dip or leverage exodus: the next print decides.\n$SOL #Solana #Perps",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1592-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405387130948997?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T04:05:04.051596Z"
     }
   ]
 }
