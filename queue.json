@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "44147dd286df",
-      "text": "Down $7 million in 30 days, a trader flipped to a $22.26 million BTC long at 25x.\n\nHow does a 50.51% win rate leave $3.32 million in lifetime losses, unless direction was never the leak?\n\nWin more often, bleed anyway: losers are sized bigger, so flipping fixes the sign, not the size.\n\nCut before Sunday's close, revenge sizing wins. Survive above $50,000, conviction gets a receipt.\n\nTell me which: reading the tape, or the same sizing mistake in a long costume?\n\n$BTC #Bitcoin #Hyperliquid",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1278-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403071929989657?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T15:04:10.146837Z"
-    },
-    {
       "id": "1c6def6353c1",
       "text": "At 12:24 UTC, Antarctic Wallet promised full compensation for a hack its own site still calls a technical issue.\n\nDumb question: is a reserve pledge protection, if users cannot check the reserve, the loss, or move their balances?\n\nIts custodial USDT QR wallet is offline, so that unverifiable promise is currently the only exit users have.\n\nWhen service returns, does a published loss figure make the pledge real, or does silence expose it?\n$USDT #AntarcticWallet #CryptoSecurity",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1279-dec26.png",
@@ -2687,6 +2679,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405542962036065?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T14:38:47.019123Z"
+    },
+    {
+      "id": "15e22d8d5db5",
+      "text": "Broadcom guides $125 billion of AI chip sales, with residual-value guarantee caps totalling $72 billion behind customer leases.\n\nDumb question: if buyers need Broadcom backing to take the machines, is that demand or vendor courage?\n\nThe caps are not debt, but a default plus weak rack values can send part of the bill back to Broadcom.\n\nMarch 3 report is the test: cash catching sales backs demand, fresh backing backs the courage camp.\n\nDemand, or vendor courage?\n$AVGOB #Broadcom #AIChips",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1614-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405550786356722?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T15:10:53.225946Z"
     }
   ]
 }
