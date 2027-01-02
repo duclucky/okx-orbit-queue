@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "436ae755f677",
-      "text": "30.8 billion XRP in Ripple escrows could be destroyed, and formal voting has not even started.\n\nDumb question: how does a burn headline beat a Jan. 1 release it cannot touch in time?\n\nThe amendment needs two straight weeks of validator approval, so the next 1 billion XRP becomes eligible first.\n\nIf voting opens before that release finishes, the burn is real politics; if Jan. 1 passes quietly, it was only a headline.\n\n$XRP #XRP",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1263-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/402963335000630?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T07:42:20.838726Z"
-    },
-    {
       "id": "39198ccb83fe",
       "text": "Micron perps traded $114 million in a day while its spot stock tokens traded only $838,800.\n\nDid tokenized stocks win, or did leverage just rent the ticker?\n\nA perp gives price exposure without the share claim, so the busy market is the one holding no stock.\n\nCall it ownership if spot volume catches the perps tomorrow; call it rented exposure if this gap stays.\n$MUB #Micron #TokenizedStocks",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1264-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405439215433581?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T07:36:38.191128Z"
+    },
+    {
+      "id": "a8604fd16b4e",
+      "text": "Strategy added 182,500 BTC in 2026, yet each share claims 8.7% less Bitcoin.\n\nDumb question: did shareholders buy more Bitcoin, or just more shares chasing it?\n\nThe treasury grew, but diluted shares grew faster, so the financing machine ate the per-share gain.\n\nMonday's filing is the next print: BTC per share rising backs the machine, falling again backs dilution.\n\nTreasury growth or per-share shrinkage: holders only get paid on one of them.\n\n$BTC #Bitcoin #Strategy",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1600-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405446307143549?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T08:05:30.454144Z"
     }
   ]
 }
