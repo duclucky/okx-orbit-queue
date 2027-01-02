@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "d5af64b1631c",
-      "text": "Anthropic's token took 92% of the 7-day volume in six new 24/7 stock pools, while Nvidia's took $0.\n\nHow is that a tokenized-equity market, if the listed stocks are the empty shelves?\n\nEach pool was seeded with about $102,000, so liquidity arrived; demand only showed up for the pre-IPO tracker.\n\nThat makes 24/7 access the wrapper, and private-company access the actual product.\n\nListed stocks catch up by Monday, or the wrapper story loses to the tracker story.\n\n$ANTX $NVDAX #TokenizedStocks",
-      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1272-dec26.png",
-      "square_url": "https://app.binance.com/uni-qr/cpos/403028359745813?r=IKV7IP28&l=vi",
-      "status": "pending",
-      "queued_at": "2026-12-26T12:07:44.836290Z"
-    },
-    {
       "id": "486eed00e797",
       "text": "55 voters are deciding whether up to 80% of Aave's app vault can lend USAT on Avalanche, with no quorum set.\n\nDumb question: is that DAO governance, or a small room signing a concentration mandate?\n\nThe vault held $70.0 million across 5,534 accounts on Dec 7, so the mandate touches more balances than voters.\n\nThe vote closes today at 15:56 UTC; a late voter surge kills the small-room read, a quiet close confirms it.\n\nTell me your side: efficient delegation, or governance theatre?\n$AAVE #Aave",
       "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1273-dec26.png",
@@ -2695,6 +2687,14 @@
       "square_url": "https://app.binance.com/uni-qr/cpos/405505690383468?r=IKV7IP28&l=vi",
       "status": "pending",
       "queued_at": "2027-01-02T12:07:27.176053Z"
+    },
+    {
+      "id": "e9d6703bc62d",
+      "text": "$465M short against $57.2M long is not caution, it is a crowd standing on one trapdoor.\n\nDumb question: if the 40 profitable whales are this sure, who is left to sell to them?\n\nA short that crowded needs fresh sellers, not just bad news, and any bounce forces the same wallets to buy back.\n\nNext print: long share above 25% means the trapdoor shut, still near 11% means shorts keep the floor.\n$BTC $ETH #Hyperliquid #Whales",
+      "image_url": "https://raw.githubusercontent.com/duclucky/okx-orbit-queue/main/images/post1609-jan02.png",
+      "square_url": "https://app.binance.com/uni-qr/cpos/405512047922757?r=IKV7IP28&l=vi",
+      "status": "pending",
+      "queued_at": "2027-01-02T12:32:56.760340Z"
     }
   ]
 }
